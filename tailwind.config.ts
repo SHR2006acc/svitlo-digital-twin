@@ -18,11 +18,16 @@ export default {
         svitlo: {
           primary: 'var(--color-primary)',
           background: 'var(--color-background)',
+          'secondary-bg': 'var(--color-secondary-bg)',
           card: 'var(--color-card)',
+          border: 'var(--color-border)',
           critical: 'var(--color-critical)',
           warning: 'var(--color-warning)',
           success: 'var(--color-success)',
           info: 'var(--color-info)',
+          'text-primary': 'var(--color-text-primary)',
+          'text-secondary': 'var(--color-text-secondary)',
+          'text-muted': 'var(--color-text-muted)',
         },
       },
       fontFamily: {

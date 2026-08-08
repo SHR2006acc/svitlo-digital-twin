@@ -2,60 +2,47 @@
 
 ## Current Milestone
 
-⏳ Milestone 2 — Core Architecture
+Milestone 3 — Application Shell & Navigation
 
 ## Progress
 
-Documentation  
-✅
+Documentation        ✅
+Mock Data             ✅
+Project Foundation    ✅
+Core Architecture     ✅
+Application Shell     ✅
 
-Mock Data  
-✅
+Dashboard             ⬜
+Infrastructure        ⬜
+Telemetry             ⬜
+Alerts                ⬜
+Missions              ⬜
+AI                    ⬜
+Analytics             ⬜
+Reports               ⬜
+Digital Twin          ⬜
 
-Architecture  
-✅
+## Validation
 
-Project Foundation  
-✅
+ESLint       ✅
+TypeScript   ✅
+Build        ✅
 
-Core Architecture  
-⏳
+## Completed Milestones
 
-Dashboard  
-⬜
+### Milestone 1 — Project Foundation
+✅ Complete
 
-Infrastructure  
-⬜
+### Milestone 2 — Core Architecture
+✅ Complete
 
-Telemetry  
-⬜
+Git commit:
+6fc7624
 
-Alerts  
-⬜
-
-Missions  
-⬜
-
-AI  
-⬜
-
-Analytics  
-⬜
-
-Reports  
-⬜
-
-Digital Twin  
-⬜
-
-## Last Validation
-
-✅ TypeScript
-
-✅ ESLint
-
-✅ Build
+### Milestone 3 — Application Shell & Navigation
+✅ Implementation complete
+⏳ Pending Git commit
 
 ## Next Milestone
 
-Milestone 2 — Core Architecture
+Milestone 4 — Dashboard

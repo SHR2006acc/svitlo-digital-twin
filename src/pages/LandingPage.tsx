@@ -18,7 +18,7 @@ export default function LandingPage() {
           The command center foundation is ready. Operational modules will be introduced in
           successive, validated milestones.
         </p>
-        <Link className="primary-action" to="/dashboard">
+        <Link className="primary-action" to="/home">
           Enter Command Center <ArrowRight aria-hidden="true" size={18} />
         </Link>
       </section>
