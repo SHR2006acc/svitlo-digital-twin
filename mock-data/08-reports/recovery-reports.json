@@ -1,0 +1,3275 @@
+[
+  {
+    "id": "RCV-0001",
+    "reportNumber": "RCV-0001",
+    "reportVersion": "1.0.0",
+    "reportType": "Recovery Report",
+    "reportCategory": "Recovery",
+    "title": "Recovery Report — Chernihiv",
+    "summary": "Chernihiv recovery at 33.3%, 2 of 6 missions complete.",
+    "description": "Consolidated recovery status for Chernihiv across infrastructure, operations, energy and population dimensions.",
+    "generatedAt": "2026-08-07T21:50:00Z",
+    "reportPeriod": "Last 24 Hours",
+    "estimatedReadingTime": "2 min",
+    "status": "Generated",
+    "priority": "Critical",
+    "confidence": 90.0,
+    "tags": [
+      "Recovery",
+      "Infrastructure",
+      "Energy"
+    ],
+    "sourceDatasets": [
+      "05-missions",
+      "06-ai",
+      "07-analytics"
+    ],
+    "relatedObjects": {
+      "cityId": "CTY-CHE",
+      "cityAnalyticsId": "CTA-001",
+      "missions": [
+        "MSN-00031",
+        "MSN-00032",
+        "MSN-00033",
+        "MSN-00057",
+        "MSN-00058",
+        "MSN-00059"
+      ],
+      "missionGroups": [
+        "MG-010",
+        "MG-018"
+      ],
+      "incidents": [
+        "INC-00013",
+        "INC-00016",
+        "INC-00034",
+        "INC-00041"
+      ],
+      "decisions": [
+        "DEC-000015",
+        "DEC-000018",
+        "DEC-000028",
+        "DEC-000053",
+        "DEC-000061",
+        "DEC-000080",
+        "DEC-000185",
+        "DEC-000216",
+        "DEC-000237",
+        "DEC-000294",
+        "DEC-000298"
+      ]
+    },
+    "sections": [
+      {
+        "id": "RCV-0001-SEC-01",
+        "title": "Recovery Summary",
+        "description": "Objective, progress and current readiness of recovery operations.",
+        "content": {
+          "recoveryObjective": "Restore infrastructure and services affected by incidents in Chernihiv.",
+          "currentProgress": "2 of 6 missions completed",
+          "recoveryPercentage": 33.3,
+          "overallReadiness": 72.8,
+          "currentSituation": "Chernihiv health at 88.8%, trend Improving."
+        },
+        "importance": "critical",
+        "relatedObjects": [
+          "CTY-CHE"
+        ],
+        "visualization": {
+          "preferredChart": "Gauge",
+          "compatibleCharts": [
+            "Gauge",
+            "Progress Chart"
+          ]
+        }
+      },
+      {
+        "id": "RCV-0001-SEC-02",
+        "title": "Infrastructure Recovery",
+        "description": "Assets restored and pending across hospitals, power stations, substations and communications.",
+        "content": {
+          "assetsRestored": [
+            "PWR-CHE-01",
+            "SHL-CHE-03"
+          ],
+          "assetsPending": [
+            "SUB-CHE-02",
+            "PWR-CHE-01",
+            "PWR-CHE-01",
+            "PWR-CHE-01"
+          ],
+          "hospitalsRestored": 0,
+          "powerStationsRestored": 0,
+          "substationsRestored": 2,
+          "communicationRestored": null
+        },
+        "importance": "high",
+        "relatedObjects": [
+          "MSN-00032",
+          "MSN-00059"
+        ],
+        "visualization": {
+          "preferredChart": "Bar Chart",
+          "compatibleCharts": [
+            "Bar Chart"
+          ]
+        }
+      },
+      {
+        "id": "RCV-0001-SEC-03",
+        "title": "Operational Recovery",
+        "description": "Completed and remaining missions plus resource utilization.",
+        "content": {
+          "completedMissions": [
+            "MSN-00032",
+            "MSN-00059"
+          ],
+          "remainingMissions": [
+            "MSN-00031",
+            "MSN-00033",
+            "MSN-00057",
+            "MSN-00058"
+          ],
+          "resourcesUtilized": 10,
+          "recoveryEfficiency": 72.8,
+          "averageRecoveryTime": 82.5
+        },
+        "importance": "high",
+        "relatedObjects": [
+          "MSN-00031",
+          "MSN-00032",
+          "MSN-00033",
+          "MSN-00057",
+          "MSN-00058",
+          "MSN-00059"
+        ],
+        "visualization": {
+          "preferredChart": "Stacked Bar",
+          "compatibleCharts": [
+            "Stacked Bar"
+          ]
+        }
+      },
+      {
+        "id": "RCV-0001-SEC-04",
+        "title": "Energy Recovery",
+        "description": "Energy restored and remaining deficit for this city.",
+        "content": {
+          "energyRestored": 256.3,
+          "remainingEnergyDeficit": 512.6,
+          "gridStability": 88.8,
+          "generatorUsage": 0,
+          "batteryUsage": 2
+        },
+        "importance": "medium",
+        "relatedObjects": [
+          "MSN-00032",
+          "MSN-00059"
+        ],
+        "visualization": {
+          "preferredChart": "Line Chart",
+          "compatibleCharts": [
+            "Line Chart"
+          ]
+        }
+      },
+      {
+        "id": "RCV-0001-SEC-05",
+        "title": "Population Impact",
+        "description": "Population protected, still at risk, and medical/shelter service restoration.",
+        "content": {
+          "populationProtected": 31419,
+          "populationStillAtRisk": 62838,
+          "medicalServicesRestored": 0,
+          "shelterAvailability": 72.8
+        },
+        "importance": "high",
+        "relatedObjects": [
+          "MSN-00031",
+          "MSN-00032",
+          "MSN-00033",
+          "MSN-00057",
+          "MSN-00058",
+          "MSN-00059"
+        ],
+        "visualization": {
+          "preferredChart": "Statistic Card",
+          "compatibleCharts": [
+            "Statistic Card"
+          ]
+        }
+      },
+      {
+        "id": "RCV-0001-SEC-06",
+        "title": "AI Support",
+        "description": "AI predictions and recommendations applied during recovery.",
+        "content": {
+          "predictionsUsed": [
+            "PRED-000156",
+            "PRED-000023",
+            "PRED-000238",
+            "PRED-000168",
+            "PRED-000104",
+            "PRED-000128",
+            "PRED-000093",
+            "PRED-000118",
+            "PRED-000118",
+            "PRED-000115",
+            "PRED-000238"
+          ],
+          "recommendationsApplied": [
+            "REC-000119",
+            "REC-000161",
+            "REC-000075",
+            "REC-000123",
+            "REC-000125",
+            "REC-000168",
+            "REC-000114",
+            "REC-000038",
+            "REC-000038",
+            "REC-000046",
+            "REC-000075"
+          ],
+          "forecastAccuracy": 89.4090909090909,
+          "decisionConfidence": 87.15454545454546
+        },
+        "importance": "medium",
+        "relatedObjects": [
+          "DEC-000015",
+          "DEC-000018",
+          "DEC-000028",
+          "DEC-000053",
+          "DEC-000061",
+          "DEC-000080",
+          "DEC-000185",
+          "DEC-000216",
+          "DEC-000237",
+          "DEC-000294",
+          "DEC-000298"
+        ],
+        "visualization": {
+          "preferredChart": "AI Card",
+          "compatibleCharts": [
+            "AI Card"
+          ]
+        }
+      },
+      {
+        "id": "RCV-0001-SEC-07",
+        "title": "Future Outlook",
+        "description": "Expected recovery trajectory and mission load.",
+        "content": {
+          "expectedRecovery": "Improving",
+          "expectedMissionLoad": 4,
+          "expectedInfrastructureStatus": "88.4% projected",
+          "expectedRisks": 41.4
+        },
+        "importance": "medium",
+        "relatedObjects": [
+          "CTY-CHE"
+        ],
+        "visualization": {
+          "preferredChart": "Line Chart",
+          "compatibleCharts": [
+            "Line Chart"
+          ]
+        }
+      }
+    ],
+    "recommendations": [
+      {
+        "id": "RCV-0001-REC-01",
+        "title": "Sustain recovery resourcing",
+        "description": "Recovery is 33.3% complete with 4 mission(s) remaining for Chernihiv.",
+        "priority": "High",
+        "category": "Recovery",
+        "expectedImpact": "Accelerated restoration of remaining infrastructure",
+        "relatedObjects": [
+          "MSN-00031",
+          "MSN-00033",
+          "MSN-00057"
+        ],
+        "sourceReference": "CTA-001"
+      }
+    ],
+    "attachments": [
+      {
+        "id": "RCV-0001-ATT-01",
+        "type": "analytics",
+        "title": "Chernihiv City Analytics",
+        "referenceId": "CTA-001",
+        "referenceDataset": "07-analytics",
+        "description": "Source city analytics record for recovery tracking."
+      },
+      {
+        "id": "RCV-0001-ATT-M01",
+        "type": "mission",
+        "title": "Emergency Inspection - Chernihiv",
+        "referenceId": "MSN-00032",
+        "referenceDataset": "05-missions",
+        "description": "Completed mission contributing to recovery."
+      },
+      {
+        "id": "RCV-0001-ATT-M02",
+        "type": "mission",
+        "title": "Shelter Support - Chernihiv",
+        "referenceId": "MSN-00059",
+        "referenceDataset": "05-missions",
+        "description": "Completed mission contributing to recovery."
+      }
+    ],
+    "generatedBy": "SVITLO Enterprise Reporting Engine v1.0.0",
+    "lastUpdated": "2026-08-07T21:50:00Z"
+  },
+  {
+    "id": "RCV-0002",
+    "reportNumber": "RCV-0002",
+    "reportVersion": "1.0.0",
+    "reportType": "Recovery Report",
+    "reportCategory": "Recovery",
+    "title": "Recovery Report — Dnipro",
+    "summary": "Dnipro recovery at 40.0%, 4 of 10 missions complete.",
+    "description": "Consolidated recovery status for Dnipro across infrastructure, operations, energy and population dimensions.",
+    "generatedAt": "2026-08-07T21:50:00Z",
+    "reportPeriod": "Last 24 Hours",
+    "estimatedReadingTime": "2 min",
+    "status": "Generated",
+    "priority": "Critical",
+    "confidence": 89.7,
+    "tags": [
+      "Recovery",
+      "Infrastructure",
+      "Energy"
+    ],
+    "sourceDatasets": [
+      "05-missions",
+      "06-ai",
+      "07-analytics"
+    ],
+    "relatedObjects": {
+      "cityId": "CTY-DNI",
+      "cityAnalyticsId": "CTA-002",
+      "missions": [
+        "MSN-00012",
+        "MSN-00013",
+        "MSN-00014",
+        "MSN-00046",
+        "MSN-00047",
+        "MSN-00048",
+        "MSN-00049",
+        "MSN-00078",
+        "MSN-00079",
+        "MSN-00080"
+      ],
+      "missionGroups": [
+        "MG-004",
+        "MG-015",
+        "MG-024"
+      ],
+      "incidents": [
+        "INC-00005",
+        "INC-00006",
+        "INC-00024",
+        "INC-00025",
+        "INC-00029",
+        "INC-00032",
+        "INC-00036",
+        "INC-00037",
+        "INC-00038",
+        "INC-00042",
+        "INC-00053",
+        "INC-00055"
+      ],
+      "decisions": [
+        "DEC-000079",
+        "DEC-000120",
+        "DEC-000156",
+        "DEC-000181",
+        "DEC-000189",
+        "DEC-000193",
+        "DEC-000277",
+        "DEC-000282"
+      ]
+    },
+    "sections": [
+      {
+        "id": "RCV-0002-SEC-01",
+        "title": "Recovery Summary",
+        "description": "Objective, progress and current readiness of recovery operations.",
+        "content": {
+          "recoveryObjective": "Restore infrastructure and services affected by incidents in Dnipro.",
+          "currentProgress": "4 of 10 missions completed",
+          "recoveryPercentage": 40.0,
+          "overallReadiness": 71.8,
+          "currentSituation": "Dnipro health at 88.4%, trend Improving."
+        },
+        "importance": "critical",
+        "relatedObjects": [
+          "CTY-DNI"
+        ],
+        "visualization": {
+          "preferredChart": "Gauge",
+          "compatibleCharts": [
+            "Gauge",
+            "Progress Chart"
+          ]
+        }
+      },
+      {
+        "id": "RCV-0002-SEC-02",
+        "title": "Infrastructure Recovery",
+        "description": "Assets restored and pending across hospitals, power stations, substations and communications.",
+        "content": {
+          "assetsRestored": [
+            "SUB-DNI-03",
+            "WH-DNI-01",
+            "PWR-DNI-01",
+            "PWR-DNI-01"
+          ],
+          "assetsPending": [
+            "HOS-DNI-02",
+            "HOS-DNI-02",
+            "SHL-DNI-01",
+            "PWR-DNI-02",
+            "PWR-DNI-01"
+          ],
+          "hospitalsRestored": 0,
+          "powerStationsRestored": 1,
+          "substationsRestored": 3,
+          "communicationRestored": null
+        },
+        "importance": "high",
+        "relatedObjects": [
+          "MSN-00012",
+          "MSN-00047",
+          "MSN-00049",
+          "MSN-00080"
+        ],
+        "visualization": {
+          "preferredChart": "Bar Chart",
+          "compatibleCharts": [
+            "Bar Chart"
+          ]
+        }
+      },
+      {
+        "id": "RCV-0002-SEC-03",
+        "title": "Operational Recovery",
+        "description": "Completed and remaining missions plus resource utilization.",
+        "content": {
+          "completedMissions": [
+            "MSN-00012",
+            "MSN-00047",
+            "MSN-00049",
+            "MSN-00080"
+          ],
+          "remainingMissions": [
+            "MSN-00013",
+            "MSN-00014",
+            "MSN-00046",
+            "MSN-00048",
+            "MSN-00079"
+          ],
+          "resourcesUtilized": 15,
+          "recoveryEfficiency": 71.8,
+          "averageRecoveryTime": 127.5
+        },
+        "importance": "high",
+        "relatedObjects": [
+          "MSN-00012",
+          "MSN-00013",
+          "MSN-00014",
+          "MSN-00046",
+          "MSN-00047",
+          "MSN-00048",
+          "MSN-00049",
+          "MSN-00078",
+          "MSN-00079",
+          "MSN-00080"
+        ],
+        "visualization": {
+          "preferredChart": "Stacked Bar",
+          "compatibleCharts": [
+            "Stacked Bar"
+          ]
+        }
+      },
+      {
+        "id": "RCV-0002-SEC-04",
+        "title": "Energy Recovery",
+        "description": "Energy restored and remaining deficit for this city.",
+        "content": {
+          "energyRestored": 365.2,
+          "remainingEnergyDeficit": 615.0,
+          "gridStability": 88.4,
+          "generatorUsage": 3,
+          "batteryUsage": 1
+        },
+        "importance": "medium",
+        "relatedObjects": [
+          "MSN-00012",
+          "MSN-00047",
+          "MSN-00049",
+          "MSN-00080"
+        ],
+        "visualization": {
+          "preferredChart": "Line Chart",
+          "compatibleCharts": [
+            "Line Chart"
+          ]
+        }
+      },
+      {
+        "id": "RCV-0002-SEC-05",
+        "title": "Population Impact",
+        "description": "Population protected, still at risk, and medical/shelter service restoration.",
+        "content": {
+          "populationProtected": 215852,
+          "populationStillAtRisk": 388556,
+          "medicalServicesRestored": 0,
+          "shelterAvailability": 71.8
+        },
+        "importance": "high",
+        "relatedObjects": [
+          "MSN-00012",
+          "MSN-00013",
+          "MSN-00014",
+          "MSN-00046",
+          "MSN-00047",
+          "MSN-00048",
+          "MSN-00049",
+          "MSN-00078",
+          "MSN-00079",
+          "MSN-00080"
+        ],
+        "visualization": {
+          "preferredChart": "Statistic Card",
+          "compatibleCharts": [
+            "Statistic Card"
+          ]
+        }
+      },
+      {
+        "id": "RCV-0002-SEC-06",
+        "title": "AI Support",
+        "description": "AI predictions and recommendations applied during recovery.",
+        "content": {
+          "predictionsUsed": [
+            "PRED-000097",
+            "PRED-000243",
+            "PRED-000155",
+            "PRED-000243",
+            "PRED-000243",
+            "PRED-000241",
+            "PRED-000243",
+            "PRED-000097"
+          ],
+          "recommendationsApplied": [
+            "REC-000028",
+            "REC-000111",
+            "REC-000057",
+            "REC-000111",
+            "REC-000162",
+            "REC-000141",
+            "REC-000111",
+            "REC-000028"
+          ],
+          "forecastAccuracy": 91.6625,
+          "decisionConfidence": 88.1
+        },
+        "importance": "medium",
+        "relatedObjects": [
+          "DEC-000079",
+          "DEC-000120",
+          "DEC-000156",
+          "DEC-000181",
+          "DEC-000189",
+          "DEC-000193",
+          "DEC-000277",
+          "DEC-000282"
+        ],
+        "visualization": {
+          "preferredChart": "AI Card",
+          "compatibleCharts": [
+            "AI Card"
+          ]
+        }
+      },
+      {
+        "id": "RCV-0002-SEC-07",
+        "title": "Future Outlook",
+        "description": "Expected recovery trajectory and mission load.",
+        "content": {
+          "expectedRecovery": "Improving",
+          "expectedMissionLoad": 5,
+          "expectedInfrastructureStatus": "88.4% projected",
+          "expectedRisks": 42.1
+        },
+        "importance": "medium",
+        "relatedObjects": [
+          "CTY-DNI"
+        ],
+        "visualization": {
+          "preferredChart": "Line Chart",
+          "compatibleCharts": [
+            "Line Chart"
+          ]
+        }
+      }
+    ],
+    "recommendations": [
+      {
+        "id": "RCV-0002-REC-01",
+        "title": "Sustain recovery resourcing",
+        "description": "Recovery is 40.0% complete with 5 mission(s) remaining for Dnipro.",
+        "priority": "High",
+        "category": "Recovery",
+        "expectedImpact": "Accelerated restoration of remaining infrastructure",
+        "relatedObjects": [
+          "MSN-00013",
+          "MSN-00014",
+          "MSN-00046"
+        ],
+        "sourceReference": "CTA-002"
+      }
+    ],
+    "attachments": [
+      {
+        "id": "RCV-0002-ATT-01",
+        "type": "analytics",
+        "title": "Dnipro City Analytics",
+        "referenceId": "CTA-002",
+        "referenceDataset": "07-analytics",
+        "description": "Source city analytics record for recovery tracking."
+      },
+      {
+        "id": "RCV-0002-ATT-M01",
+        "type": "mission",
+        "title": "Grid Load Redistribution - Dnipro",
+        "referenceId": "MSN-00012",
+        "referenceDataset": "05-missions",
+        "description": "Completed mission contributing to recovery."
+      },
+      {
+        "id": "RCV-0002-ATT-M02",
+        "type": "mission",
+        "title": "Mobile Command Deployment - Dnipro",
+        "referenceId": "MSN-00047",
+        "referenceDataset": "05-missions",
+        "description": "Completed mission contributing to recovery."
+      },
+      {
+        "id": "RCV-0002-ATT-M03",
+        "type": "mission",
+        "title": "Inspect Infrastructure - Dnipro",
+        "referenceId": "MSN-00049",
+        "referenceDataset": "05-missions",
+        "description": "Completed mission contributing to recovery."
+      }
+    ],
+    "generatedBy": "SVITLO Enterprise Reporting Engine v1.0.0",
+    "lastUpdated": "2026-08-07T21:50:00Z"
+  },
+  {
+    "id": "RCV-0003",
+    "reportNumber": "RCV-0003",
+    "reportVersion": "1.0.0",
+    "reportType": "Recovery Report",
+    "reportCategory": "Recovery",
+    "title": "Recovery Report — Kharkiv",
+    "summary": "Kharkiv recovery at 0.0%, 0 of 9 missions complete.",
+    "description": "Consolidated recovery status for Kharkiv across infrastructure, operations, energy and population dimensions.",
+    "generatedAt": "2026-08-07T21:50:00Z",
+    "reportPeriod": "Last 24 Hours",
+    "estimatedReadingTime": "2 min",
+    "status": "Generated",
+    "priority": "High",
+    "confidence": 89.4,
+    "tags": [
+      "Recovery",
+      "Infrastructure",
+      "Energy"
+    ],
+    "sourceDatasets": [
+      "05-missions",
+      "06-ai",
+      "07-analytics"
+    ],
+    "relatedObjects": {
+      "cityId": "CTY-KHA",
+      "cityAnalyticsId": "CTA-003",
+      "missions": [
+        "MSN-00018",
+        "MSN-00019",
+        "MSN-00020",
+        "MSN-00028",
+        "MSN-00029",
+        "MSN-00030",
+        "MSN-00054",
+        "MSN-00055",
+        "MSN-00056"
+      ],
+      "missionGroups": [
+        "MG-006",
+        "MG-009",
+        "MG-017"
+      ],
+      "incidents": [
+        "INC-00011",
+        "INC-00012",
+        "INC-00022",
+        "INC-00028",
+        "INC-00047",
+        "INC-00050",
+        "INC-00058"
+      ],
+      "decisions": [
+        "DEC-000026",
+        "DEC-000049",
+        "DEC-000057",
+        "DEC-000069",
+        "DEC-000075",
+        "DEC-000132",
+        "DEC-000147",
+        "DEC-000148",
+        "DEC-000170",
+        "DEC-000171",
+        "DEC-000184",
+        "DEC-000196",
+        "DEC-000219",
+        "DEC-000223",
+        "DEC-000224",
+        "DEC-000256",
+        "DEC-000274",
+        "DEC-000281"
+      ]
+    },
+    "sections": [
+      {
+        "id": "RCV-0003-SEC-01",
+        "title": "Recovery Summary",
+        "description": "Objective, progress and current readiness of recovery operations.",
+        "content": {
+          "recoveryObjective": "Restore infrastructure and services affected by incidents in Kharkiv.",
+          "currentProgress": "0 of 9 missions completed",
+          "recoveryPercentage": 0.0,
+          "overallReadiness": 78.2,
+          "currentSituation": "Kharkiv health at 88.2%, trend Improving."
+        },
+        "importance": "critical",
+        "relatedObjects": [
+          "CTY-KHA"
+        ],
+        "visualization": {
+          "preferredChart": "Gauge",
+          "compatibleCharts": [
+            "Gauge",
+            "Progress Chart"
+          ]
+        }
+      },
+      {
+        "id": "RCV-0003-SEC-02",
+        "title": "Infrastructure Recovery",
+        "description": "Assets restored and pending across hospitals, power stations, substations and communications.",
+        "content": {
+          "assetsRestored": [],
+          "assetsPending": [
+            "HOS-KHA-04",
+            "HOS-KHA-04",
+            "SUB-KHA-02",
+            "PWR-KHA-02",
+            "SUB-KHA-03",
+            "PWR-KHA-01",
+            "PWR-KHA-01",
+            "WH-KHA-01",
+            "PWR-KHA-01"
+          ],
+          "hospitalsRestored": 0,
+          "powerStationsRestored": 0,
+          "substationsRestored": 0,
+          "communicationRestored": null
+        },
+        "importance": "high",
+        "relatedObjects": [],
+        "visualization": {
+          "preferredChart": "Bar Chart",
+          "compatibleCharts": [
+            "Bar Chart"
+          ]
+        }
+      },
+      {
+        "id": "RCV-0003-SEC-03",
+        "title": "Operational Recovery",
+        "description": "Completed and remaining missions plus resource utilization.",
+        "content": {
+          "completedMissions": [],
+          "remainingMissions": [
+            "MSN-00018",
+            "MSN-00019",
+            "MSN-00020",
+            "MSN-00028",
+            "MSN-00029",
+            "MSN-00030",
+            "MSN-00054",
+            "MSN-00055",
+            "MSN-00056"
+          ],
+          "resourcesUtilized": 14,
+          "recoveryEfficiency": 78.2,
+          "averageRecoveryTime": null
+        },
+        "importance": "high",
+        "relatedObjects": [
+          "MSN-00018",
+          "MSN-00019",
+          "MSN-00020",
+          "MSN-00028",
+          "MSN-00029",
+          "MSN-00030",
+          "MSN-00054",
+          "MSN-00055",
+          "MSN-00056"
+        ],
+        "visualization": {
+          "preferredChart": "Stacked Bar",
+          "compatibleCharts": [
+            "Stacked Bar"
+          ]
+        }
+      },
+      {
+        "id": "RCV-0003-SEC-04",
+        "title": "Energy Recovery",
+        "description": "Energy restored and remaining deficit for this city.",
+        "content": {
+          "energyRestored": 0,
+          "remainingEnergyDeficit": 1722.3,
+          "gridStability": 88.2,
+          "generatorUsage": 1,
+          "batteryUsage": 1
+        },
+        "importance": "medium",
+        "relatedObjects": [],
+        "visualization": {
+          "preferredChart": "Line Chart",
+          "compatibleCharts": [
+            "Line Chart"
+          ]
+        }
+      },
+      {
+        "id": "RCV-0003-SEC-05",
+        "title": "Population Impact",
+        "description": "Population protected, still at risk, and medical/shelter service restoration.",
+        "content": {
+          "populationProtected": 0,
+          "populationStillAtRisk": 413772,
+          "medicalServicesRestored": 0,
+          "shelterAvailability": 78.2
+        },
+        "importance": "high",
+        "relatedObjects": [
+          "MSN-00018",
+          "MSN-00019",
+          "MSN-00020",
+          "MSN-00028",
+          "MSN-00029",
+          "MSN-00030",
+          "MSN-00054",
+          "MSN-00055",
+          "MSN-00056"
+        ],
+        "visualization": {
+          "preferredChart": "Statistic Card",
+          "compatibleCharts": [
+            "Statistic Card"
+          ]
+        }
+      },
+      {
+        "id": "RCV-0003-SEC-06",
+        "title": "AI Support",
+        "description": "AI predictions and recommendations applied during recovery.",
+        "content": {
+          "predictionsUsed": [
+            "PRED-000114",
+            "PRED-000155",
+            "PRED-000114",
+            "PRED-000160",
+            "PRED-000151",
+            "PRED-000151",
+            "PRED-000147",
+            "PRED-000089",
+            "PRED-000147",
+            "PRED-000084",
+            "PRED-000151",
+            "PRED-000155",
+            "PRED-000114",
+            "PRED-000161",
+            "PRED-000160",
+            "PRED-000089",
+            "PRED-000029",
+            "PRED-000155"
+          ],
+          "recommendationsApplied": [
+            "REC-000145",
+            "REC-000039",
+            "REC-000146",
+            "REC-000134",
+            "REC-000064",
+            "REC-000076",
+            "REC-000040",
+            "REC-000153",
+            "REC-000152",
+            "REC-000023",
+            "REC-000076",
+            "REC-000039",
+            "REC-000145",
+            "REC-000050",
+            "REC-000134",
+            "REC-000153",
+            "REC-000062",
+            "REC-000039"
+          ],
+          "forecastAccuracy": 88.5,
+          "decisionConfidence": 86.91111111111111
+        },
+        "importance": "medium",
+        "relatedObjects": [
+          "DEC-000026",
+          "DEC-000049",
+          "DEC-000057",
+          "DEC-000069",
+          "DEC-000075",
+          "DEC-000132",
+          "DEC-000147",
+          "DEC-000148",
+          "DEC-000170",
+          "DEC-000171",
+          "DEC-000184",
+          "DEC-000196",
+          "DEC-000219",
+          "DEC-000223",
+          "DEC-000224",
+          "DEC-000256",
+          "DEC-000274",
+          "DEC-000281"
+        ],
+        "visualization": {
+          "preferredChart": "AI Card",
+          "compatibleCharts": [
+            "AI Card"
+          ]
+        }
+      },
+      {
+        "id": "RCV-0003-SEC-07",
+        "title": "Future Outlook",
+        "description": "Expected recovery trajectory and mission load.",
+        "content": {
+          "expectedRecovery": "Improving",
+          "expectedMissionLoad": 9,
+          "expectedInfrastructureStatus": "87.2% projected",
+          "expectedRisks": 37.6
+        },
+        "importance": "medium",
+        "relatedObjects": [
+          "CTY-KHA"
+        ],
+        "visualization": {
+          "preferredChart": "Line Chart",
+          "compatibleCharts": [
+            "Line Chart"
+          ]
+        }
+      }
+    ],
+    "recommendations": [
+      {
+        "id": "RCV-0003-REC-01",
+        "title": "Sustain recovery resourcing",
+        "description": "Recovery is 0.0% complete with 9 mission(s) remaining for Kharkiv.",
+        "priority": "High",
+        "category": "Recovery",
+        "expectedImpact": "Accelerated restoration of remaining infrastructure",
+        "relatedObjects": [
+          "MSN-00018",
+          "MSN-00019",
+          "MSN-00020"
+        ],
+        "sourceReference": "CTA-003"
+      }
+    ],
+    "attachments": [
+      {
+        "id": "RCV-0003-ATT-01",
+        "type": "analytics",
+        "title": "Kharkiv City Analytics",
+        "referenceId": "CTA-003",
+        "referenceDataset": "07-analytics",
+        "description": "Source city analytics record for recovery tracking."
+      }
+    ],
+    "generatedBy": "SVITLO Enterprise Reporting Engine v1.0.0",
+    "lastUpdated": "2026-08-07T21:50:00Z"
+  },
+  {
+    "id": "RCV-0004",
+    "reportNumber": "RCV-0004",
+    "reportVersion": "1.0.0",
+    "reportType": "Recovery Report",
+    "reportCategory": "Recovery",
+    "title": "Recovery Report — Kherson",
+    "summary": "Kherson recovery at 0.0%, 0 of 6 missions complete.",
+    "description": "Consolidated recovery status for Kherson across infrastructure, operations, energy and population dimensions.",
+    "generatedAt": "2026-08-07T21:50:00Z",
+    "reportPeriod": "Last 24 Hours",
+    "estimatedReadingTime": "2 min",
+    "status": "Generated",
+    "priority": "High",
+    "confidence": 90.0,
+    "tags": [
+      "Recovery",
+      "Infrastructure",
+      "Energy"
+    ],
+    "sourceDatasets": [
+      "05-missions",
+      "06-ai",
+      "07-analytics"
+    ],
+    "relatedObjects": {
+      "cityId": "CTY-KHE",
+      "cityAnalyticsId": "CTA-004",
+      "missions": [
+        "MSN-00025",
+        "MSN-00026",
+        "MSN-00027",
+        "MSN-00060",
+        "MSN-00061",
+        "MSN-00062"
+      ],
+      "missionGroups": [
+        "MG-008",
+        "MG-019"
+      ],
+      "incidents": [
+        "INC-00010",
+        "INC-00043",
+        "INC-00052"
+      ],
+      "decisions": [
+        "DEC-000011",
+        "DEC-000029",
+        "DEC-000038",
+        "DEC-000051",
+        "DEC-000106",
+        "DEC-000112",
+        "DEC-000135",
+        "DEC-000137",
+        "DEC-000186",
+        "DEC-000250"
+      ]
+    },
+    "sections": [
+      {
+        "id": "RCV-0004-SEC-01",
+        "title": "Recovery Summary",
+        "description": "Objective, progress and current readiness of recovery operations.",
+        "content": {
+          "recoveryObjective": "Restore infrastructure and services affected by incidents in Kherson.",
+          "currentProgress": "0 of 6 missions completed",
+          "recoveryPercentage": 0.0,
+          "overallReadiness": 75.6,
+          "currentSituation": "Kherson health at 88.3%, trend Improving."
+        },
+        "importance": "critical",
+        "relatedObjects": [
+          "CTY-KHE"
+        ],
+        "visualization": {
+          "preferredChart": "Gauge",
+          "compatibleCharts": [
+            "Gauge",
+            "Progress Chart"
+          ]
+        }
+      },
+      {
+        "id": "RCV-0004-SEC-02",
+        "title": "Infrastructure Recovery",
+        "description": "Assets restored and pending across hospitals, power stations, substations and communications.",
+        "content": {
+          "assetsRestored": [],
+          "assetsPending": [
+            "SUB-KHE-01",
+            "HOS-KHE-01",
+            "SHL-KHE-03"
+          ],
+          "hospitalsRestored": 0,
+          "powerStationsRestored": 0,
+          "substationsRestored": 0,
+          "communicationRestored": null
+        },
+        "importance": "high",
+        "relatedObjects": [],
+        "visualization": {
+          "preferredChart": "Bar Chart",
+          "compatibleCharts": [
+            "Bar Chart"
+          ]
+        }
+      },
+      {
+        "id": "RCV-0004-SEC-03",
+        "title": "Operational Recovery",
+        "description": "Completed and remaining missions plus resource utilization.",
+        "content": {
+          "completedMissions": [],
+          "remainingMissions": [
+            "MSN-00025",
+            "MSN-00026",
+            "MSN-00027",
+            "MSN-00060",
+            "MSN-00061",
+            "MSN-00062"
+          ],
+          "resourcesUtilized": 8,
+          "recoveryEfficiency": 75.6,
+          "averageRecoveryTime": null
+        },
+        "importance": "high",
+        "relatedObjects": [
+          "MSN-00025",
+          "MSN-00026",
+          "MSN-00027",
+          "MSN-00060",
+          "MSN-00061",
+          "MSN-00062"
+        ],
+        "visualization": {
+          "preferredChart": "Stacked Bar",
+          "compatibleCharts": [
+            "Stacked Bar"
+          ]
+        }
+      },
+      {
+        "id": "RCV-0004-SEC-04",
+        "title": "Energy Recovery",
+        "description": "Energy restored and remaining deficit for this city.",
+        "content": {
+          "energyRestored": 0,
+          "remainingEnergyDeficit": 756.9,
+          "gridStability": 88.3,
+          "generatorUsage": 0,
+          "batteryUsage": 1
+        },
+        "importance": "medium",
+        "relatedObjects": [],
+        "visualization": {
+          "preferredChart": "Line Chart",
+          "compatibleCharts": [
+            "Line Chart"
+          ]
+        }
+      },
+      {
+        "id": "RCV-0004-SEC-05",
+        "title": "Population Impact",
+        "description": "Population protected, still at risk, and medical/shelter service restoration.",
+        "content": {
+          "populationProtected": 0,
+          "populationStillAtRisk": 33297,
+          "medicalServicesRestored": 0,
+          "shelterAvailability": 75.6
+        },
+        "importance": "high",
+        "relatedObjects": [
+          "MSN-00025",
+          "MSN-00026",
+          "MSN-00027",
+          "MSN-00060",
+          "MSN-00061",
+          "MSN-00062"
+        ],
+        "visualization": {
+          "preferredChart": "Statistic Card",
+          "compatibleCharts": [
+            "Statistic Card"
+          ]
+        }
+      },
+      {
+        "id": "RCV-0004-SEC-06",
+        "title": "AI Support",
+        "description": "AI predictions and recommendations applied during recovery.",
+        "content": {
+          "predictionsUsed": [
+            "PRED-000051",
+            "PRED-000234",
+            "PRED-000043",
+            "PRED-000241",
+            "PRED-000004",
+            "PRED-000110",
+            "PRED-000126",
+            "PRED-000095",
+            "PRED-000051",
+            "PRED-000234"
+          ],
+          "recommendationsApplied": [
+            "REC-000066",
+            "REC-000143",
+            "REC-000081",
+            "REC-000044",
+            "REC-000090",
+            "REC-000133",
+            "REC-000032",
+            "REC-000012",
+            "REC-000066",
+            "REC-000143"
+          ],
+          "forecastAccuracy": 88.08,
+          "decisionConfidence": 87.95
+        },
+        "importance": "medium",
+        "relatedObjects": [
+          "DEC-000011",
+          "DEC-000029",
+          "DEC-000038",
+          "DEC-000051",
+          "DEC-000106",
+          "DEC-000112",
+          "DEC-000135",
+          "DEC-000137",
+          "DEC-000186",
+          "DEC-000250"
+        ],
+        "visualization": {
+          "preferredChart": "AI Card",
+          "compatibleCharts": [
+            "AI Card"
+          ]
+        }
+      },
+      {
+        "id": "RCV-0004-SEC-07",
+        "title": "Future Outlook",
+        "description": "Expected recovery trajectory and mission load.",
+        "content": {
+          "expectedRecovery": "Improving",
+          "expectedMissionLoad": 6,
+          "expectedInfrastructureStatus": "87.2% projected",
+          "expectedRisks": 37.6
+        },
+        "importance": "medium",
+        "relatedObjects": [
+          "CTY-KHE"
+        ],
+        "visualization": {
+          "preferredChart": "Line Chart",
+          "compatibleCharts": [
+            "Line Chart"
+          ]
+        }
+      }
+    ],
+    "recommendations": [
+      {
+        "id": "RCV-0004-REC-01",
+        "title": "Sustain recovery resourcing",
+        "description": "Recovery is 0.0% complete with 6 mission(s) remaining for Kherson.",
+        "priority": "High",
+        "category": "Recovery",
+        "expectedImpact": "Accelerated restoration of remaining infrastructure",
+        "relatedObjects": [
+          "MSN-00025",
+          "MSN-00026",
+          "MSN-00027"
+        ],
+        "sourceReference": "CTA-004"
+      }
+    ],
+    "attachments": [
+      {
+        "id": "RCV-0004-ATT-01",
+        "type": "analytics",
+        "title": "Kherson City Analytics",
+        "referenceId": "CTA-004",
+        "referenceDataset": "07-analytics",
+        "description": "Source city analytics record for recovery tracking."
+      }
+    ],
+    "generatedBy": "SVITLO Enterprise Reporting Engine v1.0.0",
+    "lastUpdated": "2026-08-07T21:50:00Z"
+  },
+  {
+    "id": "RCV-0005",
+    "reportNumber": "RCV-0005",
+    "reportVersion": "1.0.0",
+    "reportType": "Recovery Report",
+    "reportCategory": "Recovery",
+    "title": "Recovery Report — Kyiv",
+    "summary": "Kyiv recovery at 12.5%, 1 of 8 missions complete.",
+    "description": "Consolidated recovery status for Kyiv across infrastructure, operations, energy and population dimensions.",
+    "generatedAt": "2026-08-07T21:50:00Z",
+    "reportPeriod": "Last 24 Hours",
+    "estimatedReadingTime": "2 min",
+    "status": "Generated",
+    "priority": "High",
+    "confidence": 89.7,
+    "tags": [
+      "Recovery",
+      "Infrastructure",
+      "Energy"
+    ],
+    "sourceDatasets": [
+      "05-missions",
+      "06-ai",
+      "07-analytics"
+    ],
+    "relatedObjects": {
+      "cityId": "CTY-KYV",
+      "cityAnalyticsId": "CTA-005",
+      "missions": [
+        "MSN-00005",
+        "MSN-00006",
+        "MSN-00007",
+        "MSN-00008",
+        "MSN-00050",
+        "MSN-00051",
+        "MSN-00052",
+        "MSN-00053"
+      ],
+      "missionGroups": [
+        "MG-002",
+        "MG-016"
+      ],
+      "incidents": [
+        "INC-00002",
+        "INC-00003",
+        "INC-00017",
+        "INC-00023",
+        "INC-00026",
+        "INC-00027",
+        "INC-00033",
+        "INC-00044",
+        "INC-00049"
+      ],
+      "decisions": [
+        "DEC-000045",
+        "DEC-000065",
+        "DEC-000084",
+        "DEC-000103",
+        "DEC-000107",
+        "DEC-000159",
+        "DEC-000191",
+        "DEC-000229",
+        "DEC-000232",
+        "DEC-000251",
+        "DEC-000291"
+      ]
+    },
+    "sections": [
+      {
+        "id": "RCV-0005-SEC-01",
+        "title": "Recovery Summary",
+        "description": "Objective, progress and current readiness of recovery operations.",
+        "content": {
+          "recoveryObjective": "Restore infrastructure and services affected by incidents in Kyiv.",
+          "currentProgress": "1 of 8 missions completed",
+          "recoveryPercentage": 12.5,
+          "overallReadiness": 78.4,
+          "currentSituation": "Kyiv health at 89.2%, trend Improving."
+        },
+        "importance": "critical",
+        "relatedObjects": [
+          "CTY-KYV"
+        ],
+        "visualization": {
+          "preferredChart": "Gauge",
+          "compatibleCharts": [
+            "Gauge",
+            "Progress Chart"
+          ]
+        }
+      },
+      {
+        "id": "RCV-0005-SEC-02",
+        "title": "Infrastructure Recovery",
+        "description": "Assets restored and pending across hospitals, power stations, substations and communications.",
+        "content": {
+          "assetsRestored": [
+            "PWR-KYV-02"
+          ],
+          "assetsPending": [
+            "HOS-KYV-03",
+            "PWR-KYV-02",
+            "HOS-KYV-03",
+            "SUB-KYV-02",
+            "PWR-KYV-02",
+            "PWR-KYV-02",
+            "SHL-KYV-06"
+          ],
+          "hospitalsRestored": 0,
+          "powerStationsRestored": 1,
+          "substationsRestored": 1,
+          "communicationRestored": null
+        },
+        "importance": "high",
+        "relatedObjects": [
+          "MSN-00053"
+        ],
+        "visualization": {
+          "preferredChart": "Bar Chart",
+          "compatibleCharts": [
+            "Bar Chart"
+          ]
+        }
+      },
+      {
+        "id": "RCV-0005-SEC-03",
+        "title": "Operational Recovery",
+        "description": "Completed and remaining missions plus resource utilization.",
+        "content": {
+          "completedMissions": [
+            "MSN-00053"
+          ],
+          "remainingMissions": [
+            "MSN-00005",
+            "MSN-00006",
+            "MSN-00007",
+            "MSN-00008",
+            "MSN-00050",
+            "MSN-00051",
+            "MSN-00052"
+          ],
+          "resourcesUtilized": 13,
+          "recoveryEfficiency": 78.4,
+          "averageRecoveryTime": 180.0
+        },
+        "importance": "high",
+        "relatedObjects": [
+          "MSN-00005",
+          "MSN-00006",
+          "MSN-00007",
+          "MSN-00008",
+          "MSN-00050",
+          "MSN-00051",
+          "MSN-00052",
+          "MSN-00053"
+        ],
+        "visualization": {
+          "preferredChart": "Stacked Bar",
+          "compatibleCharts": [
+            "Stacked Bar"
+          ]
+        }
+      },
+      {
+        "id": "RCV-0005-SEC-04",
+        "title": "Energy Recovery",
+        "description": "Energy restored and remaining deficit for this city.",
+        "content": {
+          "energyRestored": 59.5,
+          "remainingEnergyDeficit": 1085.3,
+          "gridStability": 89.2,
+          "generatorUsage": 1,
+          "batteryUsage": 1
+        },
+        "importance": "medium",
+        "relatedObjects": [
+          "MSN-00053"
+        ],
+        "visualization": {
+          "preferredChart": "Line Chart",
+          "compatibleCharts": [
+            "Line Chart"
+          ]
+        }
+      },
+      {
+        "id": "RCV-0005-SEC-05",
+        "title": "Population Impact",
+        "description": "Population protected, still at risk, and medical/shelter service restoration.",
+        "content": {
+          "populationProtected": 161393,
+          "populationStillAtRisk": 751011,
+          "medicalServicesRestored": 0,
+          "shelterAvailability": 78.4
+        },
+        "importance": "high",
+        "relatedObjects": [
+          "MSN-00005",
+          "MSN-00006",
+          "MSN-00007",
+          "MSN-00008",
+          "MSN-00050",
+          "MSN-00051",
+          "MSN-00052",
+          "MSN-00053"
+        ],
+        "visualization": {
+          "preferredChart": "Statistic Card",
+          "compatibleCharts": [
+            "Statistic Card"
+          ]
+        }
+      },
+      {
+        "id": "RCV-0005-SEC-06",
+        "title": "AI Support",
+        "description": "AI predictions and recommendations applied during recovery.",
+        "content": {
+          "predictionsUsed": [
+            "PRED-000129",
+            "PRED-000084",
+            "PRED-000182",
+            "PRED-000124",
+            "PRED-000055",
+            "PRED-000155",
+            "PRED-000084",
+            "PRED-000019",
+            "PRED-000182",
+            "PRED-000072",
+            "PRED-000194"
+          ],
+          "recommendationsApplied": [
+            "REC-000102",
+            "REC-000113",
+            "REC-000005",
+            "REC-000010",
+            "REC-000035",
+            "REC-000051",
+            "REC-000113",
+            "REC-000054",
+            "REC-000005",
+            "REC-000149",
+            "REC-000048"
+          ],
+          "forecastAccuracy": 90.27272727272727,
+          "decisionConfidence": 87.35454545454546
+        },
+        "importance": "medium",
+        "relatedObjects": [
+          "DEC-000045",
+          "DEC-000065",
+          "DEC-000084",
+          "DEC-000103",
+          "DEC-000107",
+          "DEC-000159",
+          "DEC-000191",
+          "DEC-000229",
+          "DEC-000232",
+          "DEC-000251",
+          "DEC-000291"
+        ],
+        "visualization": {
+          "preferredChart": "AI Card",
+          "compatibleCharts": [
+            "AI Card"
+          ]
+        }
+      },
+      {
+        "id": "RCV-0005-SEC-07",
+        "title": "Future Outlook",
+        "description": "Expected recovery trajectory and mission load.",
+        "content": {
+          "expectedRecovery": "Improving",
+          "expectedMissionLoad": 7,
+          "expectedInfrastructureStatus": "89.6% projected",
+          "expectedRisks": 35.3
+        },
+        "importance": "medium",
+        "relatedObjects": [
+          "CTY-KYV"
+        ],
+        "visualization": {
+          "preferredChart": "Line Chart",
+          "compatibleCharts": [
+            "Line Chart"
+          ]
+        }
+      }
+    ],
+    "recommendations": [
+      {
+        "id": "RCV-0005-REC-01",
+        "title": "Sustain recovery resourcing",
+        "description": "Recovery is 12.5% complete with 7 mission(s) remaining for Kyiv.",
+        "priority": "High",
+        "category": "Recovery",
+        "expectedImpact": "Accelerated restoration of remaining infrastructure",
+        "relatedObjects": [
+          "MSN-00005",
+          "MSN-00006",
+          "MSN-00007"
+        ],
+        "sourceReference": "CTA-005"
+      }
+    ],
+    "attachments": [
+      {
+        "id": "RCV-0005-ATT-01",
+        "type": "analytics",
+        "title": "Kyiv City Analytics",
+        "referenceId": "CTA-005",
+        "referenceDataset": "07-analytics",
+        "description": "Source city analytics record for recovery tracking."
+      },
+      {
+        "id": "RCV-0005-ATT-M01",
+        "type": "mission",
+        "title": "Inspect Infrastructure - Kyiv",
+        "referenceId": "MSN-00053",
+        "referenceDataset": "05-missions",
+        "description": "Completed mission contributing to recovery."
+      }
+    ],
+    "generatedBy": "SVITLO Enterprise Reporting Engine v1.0.0",
+    "lastUpdated": "2026-08-07T21:50:00Z"
+  },
+  {
+    "id": "RCV-0006",
+    "reportNumber": "RCV-0006",
+    "reportVersion": "1.0.0",
+    "reportType": "Recovery Report",
+    "reportCategory": "Recovery",
+    "title": "Recovery Report — Lviv",
+    "summary": "Lviv recovery at 50.0%, 3 of 6 missions complete.",
+    "description": "Consolidated recovery status for Lviv across infrastructure, operations, energy and population dimensions.",
+    "generatedAt": "2026-08-07T21:50:00Z",
+    "reportPeriod": "Last 24 Hours",
+    "estimatedReadingTime": "2 min",
+    "status": "Generated",
+    "priority": "High",
+    "confidence": 89.4,
+    "tags": [
+      "Recovery",
+      "Infrastructure",
+      "Energy"
+    ],
+    "sourceDatasets": [
+      "05-missions",
+      "06-ai",
+      "07-analytics"
+    ],
+    "relatedObjects": {
+      "cityId": "CTY-LVI",
+      "cityAnalyticsId": "CTA-006",
+      "missions": [
+        "MSN-00009",
+        "MSN-00010",
+        "MSN-00011",
+        "MSN-00040",
+        "MSN-00041",
+        "MSN-00042"
+      ],
+      "missionGroups": [
+        "MG-003",
+        "MG-013"
+      ],
+      "incidents": [
+        "INC-00004",
+        "INC-00020",
+        "INC-00031",
+        "INC-00046",
+        "INC-00056"
+      ],
+      "decisions": [
+        "DEC-000003",
+        "DEC-000085",
+        "DEC-000098",
+        "DEC-000122",
+        "DEC-000198",
+        "DEC-000204",
+        "DEC-000210"
+      ]
+    },
+    "sections": [
+      {
+        "id": "RCV-0006-SEC-01",
+        "title": "Recovery Summary",
+        "description": "Objective, progress and current readiness of recovery operations.",
+        "content": {
+          "recoveryObjective": "Restore infrastructure and services affected by incidents in Lviv.",
+          "currentProgress": "3 of 6 missions completed",
+          "recoveryPercentage": 50.0,
+          "overallReadiness": 79.8,
+          "currentSituation": "Lviv health at 88.9%, trend Improving."
+        },
+        "importance": "critical",
+        "relatedObjects": [
+          "CTY-LVI"
+        ],
+        "visualization": {
+          "preferredChart": "Gauge",
+          "compatibleCharts": [
+            "Gauge",
+            "Progress Chart"
+          ]
+        }
+      },
+      {
+        "id": "RCV-0006-SEC-02",
+        "title": "Infrastructure Recovery",
+        "description": "Assets restored and pending across hospitals, power stations, substations and communications.",
+        "content": {
+          "assetsRestored": [
+            "HOS-LVI-03",
+            "SUB-LVI-02",
+            "PWR-LVI-01"
+          ],
+          "assetsPending": [
+            "SHL-LVI-02",
+            "SUB-LVI-02",
+            "WH-LVI-01"
+          ],
+          "hospitalsRestored": 1,
+          "powerStationsRestored": 2,
+          "substationsRestored": 2,
+          "communicationRestored": null
+        },
+        "importance": "high",
+        "relatedObjects": [
+          "MSN-00010",
+          "MSN-00041",
+          "MSN-00042"
+        ],
+        "visualization": {
+          "preferredChart": "Bar Chart",
+          "compatibleCharts": [
+            "Bar Chart"
+          ]
+        }
+      },
+      {
+        "id": "RCV-0006-SEC-03",
+        "title": "Operational Recovery",
+        "description": "Completed and remaining missions plus resource utilization.",
+        "content": {
+          "completedMissions": [
+            "MSN-00010",
+            "MSN-00041",
+            "MSN-00042"
+          ],
+          "remainingMissions": [
+            "MSN-00009",
+            "MSN-00011",
+            "MSN-00040"
+          ],
+          "resourcesUtilized": 9,
+          "recoveryEfficiency": 79.8,
+          "averageRecoveryTime": 90.0
+        },
+        "importance": "high",
+        "relatedObjects": [
+          "MSN-00009",
+          "MSN-00010",
+          "MSN-00011",
+          "MSN-00040",
+          "MSN-00041",
+          "MSN-00042"
+        ],
+        "visualization": {
+          "preferredChart": "Stacked Bar",
+          "compatibleCharts": [
+            "Stacked Bar"
+          ]
+        }
+      },
+      {
+        "id": "RCV-0006-SEC-04",
+        "title": "Energy Recovery",
+        "description": "Energy restored and remaining deficit for this city.",
+        "content": {
+          "energyRestored": 530.4,
+          "remainingEnergyDeficit": 724.2,
+          "gridStability": 88.9,
+          "generatorUsage": 1,
+          "batteryUsage": 1
+        },
+        "importance": "medium",
+        "relatedObjects": [
+          "MSN-00010",
+          "MSN-00041",
+          "MSN-00042"
+        ],
+        "visualization": {
+          "preferredChart": "Line Chart",
+          "compatibleCharts": [
+            "Line Chart"
+          ]
+        }
+      },
+      {
+        "id": "RCV-0006-SEC-05",
+        "title": "Population Impact",
+        "description": "Population protected, still at risk, and medical/shelter service restoration.",
+        "content": {
+          "populationProtected": 177207,
+          "populationStillAtRisk": 133683,
+          "medicalServicesRestored": 1,
+          "shelterAvailability": 79.8
+        },
+        "importance": "high",
+        "relatedObjects": [
+          "MSN-00009",
+          "MSN-00010",
+          "MSN-00011",
+          "MSN-00040",
+          "MSN-00041",
+          "MSN-00042"
+        ],
+        "visualization": {
+          "preferredChart": "Statistic Card",
+          "compatibleCharts": [
+            "Statistic Card"
+          ]
+        }
+      },
+      {
+        "id": "RCV-0006-SEC-06",
+        "title": "AI Support",
+        "description": "AI predictions and recommendations applied during recovery.",
+        "content": {
+          "predictionsUsed": [
+            "PRED-000020",
+            "PRED-000250",
+            "PRED-000153",
+            "PRED-000227",
+            "PRED-000153",
+            "PRED-000010",
+            "PRED-000132"
+          ],
+          "recommendationsApplied": [
+            "REC-000016",
+            "REC-000121",
+            "REC-000094",
+            "REC-000110",
+            "REC-000094",
+            "REC-000065",
+            "REC-000091"
+          ],
+          "forecastAccuracy": 85.27142857142857,
+          "decisionConfidence": 87.94285714285715
+        },
+        "importance": "medium",
+        "relatedObjects": [
+          "DEC-000003",
+          "DEC-000085",
+          "DEC-000098",
+          "DEC-000122",
+          "DEC-000198",
+          "DEC-000204",
+          "DEC-000210"
+        ],
+        "visualization": {
+          "preferredChart": "AI Card",
+          "compatibleCharts": [
+            "AI Card"
+          ]
+        }
+      },
+      {
+        "id": "RCV-0006-SEC-07",
+        "title": "Future Outlook",
+        "description": "Expected recovery trajectory and mission load.",
+        "content": {
+          "expectedRecovery": "Improving",
+          "expectedMissionLoad": 3,
+          "expectedInfrastructureStatus": "88.4% projected",
+          "expectedRisks": 35.2
+        },
+        "importance": "medium",
+        "relatedObjects": [
+          "CTY-LVI"
+        ],
+        "visualization": {
+          "preferredChart": "Line Chart",
+          "compatibleCharts": [
+            "Line Chart"
+          ]
+        }
+      }
+    ],
+    "recommendations": [
+      {
+        "id": "RCV-0006-REC-01",
+        "title": "Sustain recovery resourcing",
+        "description": "Recovery is 50.0% complete with 3 mission(s) remaining for Lviv.",
+        "priority": "High",
+        "category": "Recovery",
+        "expectedImpact": "Accelerated restoration of remaining infrastructure",
+        "relatedObjects": [
+          "MSN-00009",
+          "MSN-00011",
+          "MSN-00040"
+        ],
+        "sourceReference": "CTA-006"
+      }
+    ],
+    "attachments": [
+      {
+        "id": "RCV-0006-ATT-01",
+        "type": "analytics",
+        "title": "Lviv City Analytics",
+        "referenceId": "CTA-006",
+        "referenceDataset": "07-analytics",
+        "description": "Source city analytics record for recovery tracking."
+      },
+      {
+        "id": "RCV-0006-ATT-M01",
+        "type": "mission",
+        "title": "Deploy Generator - Lviv",
+        "referenceId": "MSN-00010",
+        "referenceDataset": "05-missions",
+        "description": "Completed mission contributing to recovery."
+      },
+      {
+        "id": "RCV-0006-ATT-M02",
+        "type": "mission",
+        "title": "Grid Load Redistribution - Lviv",
+        "referenceId": "MSN-00041",
+        "referenceDataset": "05-missions",
+        "description": "Completed mission contributing to recovery."
+      },
+      {
+        "id": "RCV-0006-ATT-M03",
+        "type": "mission",
+        "title": "Deploy Battery Unit - Lviv",
+        "referenceId": "MSN-00042",
+        "referenceDataset": "05-missions",
+        "description": "Completed mission contributing to recovery."
+      }
+    ],
+    "generatedBy": "SVITLO Enterprise Reporting Engine v1.0.0",
+    "lastUpdated": "2026-08-07T21:50:00Z"
+  },
+  {
+    "id": "RCV-0007",
+    "reportNumber": "RCV-0007",
+    "reportVersion": "1.0.0",
+    "reportType": "Recovery Report",
+    "reportCategory": "Recovery",
+    "title": "Recovery Report — Mykolaiv",
+    "summary": "Mykolaiv recovery at 33.3%, 2 of 6 missions complete.",
+    "description": "Consolidated recovery status for Mykolaiv across infrastructure, operations, energy and population dimensions.",
+    "generatedAt": "2026-08-07T21:50:00Z",
+    "reportPeriod": "Last 24 Hours",
+    "estimatedReadingTime": "2 min",
+    "status": "Generated",
+    "priority": "High",
+    "confidence": 89.5,
+    "tags": [
+      "Recovery",
+      "Infrastructure",
+      "Energy"
+    ],
+    "sourceDatasets": [
+      "05-missions",
+      "06-ai",
+      "07-analytics"
+    ],
+    "relatedObjects": {
+      "cityId": "CTY-MYK",
+      "cityAnalyticsId": "CTA-007",
+      "missions": [
+        "MSN-00015",
+        "MSN-00016",
+        "MSN-00017",
+        "MSN-00043",
+        "MSN-00044",
+        "MSN-00045"
+      ],
+      "missionGroups": [
+        "MG-005",
+        "MG-014"
+      ],
+      "incidents": [
+        "INC-00008",
+        "INC-00021",
+        "INC-00048"
+      ],
+      "decisions": [
+        "DEC-000032",
+        "DEC-000088",
+        "DEC-000166",
+        "DEC-000177",
+        "DEC-000180",
+        "DEC-000202",
+        "DEC-000279",
+        "DEC-000297"
+      ]
+    },
+    "sections": [
+      {
+        "id": "RCV-0007-SEC-01",
+        "title": "Recovery Summary",
+        "description": "Objective, progress and current readiness of recovery operations.",
+        "content": {
+          "recoveryObjective": "Restore infrastructure and services affected by incidents in Mykolaiv.",
+          "currentProgress": "2 of 6 missions completed",
+          "recoveryPercentage": 33.3,
+          "overallReadiness": 76.5,
+          "currentSituation": "Mykolaiv health at 88.6%, trend Improving."
+        },
+        "importance": "critical",
+        "relatedObjects": [
+          "CTY-MYK"
+        ],
+        "visualization": {
+          "preferredChart": "Gauge",
+          "compatibleCharts": [
+            "Gauge",
+            "Progress Chart"
+          ]
+        }
+      },
+      {
+        "id": "RCV-0007-SEC-02",
+        "title": "Infrastructure Recovery",
+        "description": "Assets restored and pending across hospitals, power stations, substations and communications.",
+        "content": {
+          "assetsRestored": [
+            "HOS-MYK-01",
+            "PWR-MYK-01"
+          ],
+          "assetsPending": [
+            "SHL-MYK-03",
+            "HOS-MYK-01",
+            "HOS-MYK-01",
+            "WH-MYK-01"
+          ],
+          "hospitalsRestored": 1,
+          "powerStationsRestored": 1,
+          "substationsRestored": 1,
+          "communicationRestored": null
+        },
+        "importance": "high",
+        "relatedObjects": [
+          "MSN-00015",
+          "MSN-00045"
+        ],
+        "visualization": {
+          "preferredChart": "Bar Chart",
+          "compatibleCharts": [
+            "Bar Chart"
+          ]
+        }
+      },
+      {
+        "id": "RCV-0007-SEC-03",
+        "title": "Operational Recovery",
+        "description": "Completed and remaining missions plus resource utilization.",
+        "content": {
+          "completedMissions": [
+            "MSN-00015",
+            "MSN-00045"
+          ],
+          "remainingMissions": [
+            "MSN-00016",
+            "MSN-00017",
+            "MSN-00043",
+            "MSN-00044"
+          ],
+          "resourcesUtilized": 9,
+          "recoveryEfficiency": 76.5,
+          "averageRecoveryTime": 127.5
+        },
+        "importance": "high",
+        "relatedObjects": [
+          "MSN-00015",
+          "MSN-00016",
+          "MSN-00017",
+          "MSN-00043",
+          "MSN-00044",
+          "MSN-00045"
+        ],
+        "visualization": {
+          "preferredChart": "Stacked Bar",
+          "compatibleCharts": [
+            "Stacked Bar"
+          ]
+        }
+      },
+      {
+        "id": "RCV-0007-SEC-04",
+        "title": "Energy Recovery",
+        "description": "Energy restored and remaining deficit for this city.",
+        "content": {
+          "energyRestored": 343.7,
+          "remainingEnergyDeficit": 687.4,
+          "gridStability": 88.6,
+          "generatorUsage": 1,
+          "batteryUsage": 0
+        },
+        "importance": "medium",
+        "relatedObjects": [
+          "MSN-00015",
+          "MSN-00045"
+        ],
+        "visualization": {
+          "preferredChart": "Line Chart",
+          "compatibleCharts": [
+            "Line Chart"
+          ]
+        }
+      },
+      {
+        "id": "RCV-0007-SEC-05",
+        "title": "Population Impact",
+        "description": "Population protected, still at risk, and medical/shelter service restoration.",
+        "content": {
+          "populationProtected": 53670,
+          "populationStillAtRisk": 107340,
+          "medicalServicesRestored": 1,
+          "shelterAvailability": 76.5
+        },
+        "importance": "high",
+        "relatedObjects": [
+          "MSN-00015",
+          "MSN-00016",
+          "MSN-00017",
+          "MSN-00043",
+          "MSN-00044",
+          "MSN-00045"
+        ],
+        "visualization": {
+          "preferredChart": "Statistic Card",
+          "compatibleCharts": [
+            "Statistic Card"
+          ]
+        }
+      },
+      {
+        "id": "RCV-0007-SEC-06",
+        "title": "AI Support",
+        "description": "AI predictions and recommendations applied during recovery.",
+        "content": {
+          "predictionsUsed": [
+            "PRED-000068",
+            "PRED-000249",
+            "PRED-000022",
+            "PRED-000174",
+            "PRED-000198",
+            "PRED-000209",
+            "PRED-000209",
+            "PRED-000068"
+          ],
+          "recommendationsApplied": [
+            "REC-000053",
+            "REC-000105",
+            "REC-000024",
+            "REC-000071",
+            "REC-000164",
+            "REC-000137",
+            "REC-000137",
+            "REC-000053"
+          ],
+          "forecastAccuracy": 93.5875,
+          "decisionConfidence": 88.64999999999999
+        },
+        "importance": "medium",
+        "relatedObjects": [
+          "DEC-000032",
+          "DEC-000088",
+          "DEC-000166",
+          "DEC-000177",
+          "DEC-000180",
+          "DEC-000202",
+          "DEC-000279",
+          "DEC-000297"
+        ],
+        "visualization": {
+          "preferredChart": "AI Card",
+          "compatibleCharts": [
+            "AI Card"
+          ]
+        }
+      },
+      {
+        "id": "RCV-0007-SEC-07",
+        "title": "Future Outlook",
+        "description": "Expected recovery trajectory and mission load.",
+        "content": {
+          "expectedRecovery": "Improving",
+          "expectedMissionLoad": 4,
+          "expectedInfrastructureStatus": "88.5% projected",
+          "expectedRisks": 37.9
+        },
+        "importance": "medium",
+        "relatedObjects": [
+          "CTY-MYK"
+        ],
+        "visualization": {
+          "preferredChart": "Line Chart",
+          "compatibleCharts": [
+            "Line Chart"
+          ]
+        }
+      }
+    ],
+    "recommendations": [
+      {
+        "id": "RCV-0007-REC-01",
+        "title": "Sustain recovery resourcing",
+        "description": "Recovery is 33.3% complete with 4 mission(s) remaining for Mykolaiv.",
+        "priority": "High",
+        "category": "Recovery",
+        "expectedImpact": "Accelerated restoration of remaining infrastructure",
+        "relatedObjects": [
+          "MSN-00016",
+          "MSN-00017",
+          "MSN-00043"
+        ],
+        "sourceReference": "CTA-007"
+      }
+    ],
+    "attachments": [
+      {
+        "id": "RCV-0007-ATT-01",
+        "type": "analytics",
+        "title": "Mykolaiv City Analytics",
+        "referenceId": "CTA-007",
+        "referenceDataset": "07-analytics",
+        "description": "Source city analytics record for recovery tracking."
+      },
+      {
+        "id": "RCV-0007-ATT-M01",
+        "type": "mission",
+        "title": "Emergency Fuel Delivery - Mykolaiv",
+        "referenceId": "MSN-00015",
+        "referenceDataset": "05-missions",
+        "description": "Completed mission contributing to recovery."
+      },
+      {
+        "id": "RCV-0007-ATT-M02",
+        "type": "mission",
+        "title": "Communication Restoration - Mykolaiv",
+        "referenceId": "MSN-00045",
+        "referenceDataset": "05-missions",
+        "description": "Completed mission contributing to recovery."
+      }
+    ],
+    "generatedBy": "SVITLO Enterprise Reporting Engine v1.0.0",
+    "lastUpdated": "2026-08-07T21:50:00Z"
+  },
+  {
+    "id": "RCV-0008",
+    "reportNumber": "RCV-0008",
+    "reportVersion": "1.0.0",
+    "reportType": "Recovery Report",
+    "reportCategory": "Recovery",
+    "title": "Recovery Report — Odesa",
+    "summary": "Odesa recovery at 0.0%, 0 of 14 missions complete.",
+    "description": "Consolidated recovery status for Odesa across infrastructure, operations, energy and population dimensions.",
+    "generatedAt": "2026-08-07T21:50:00Z",
+    "reportPeriod": "Last 24 Hours",
+    "estimatedReadingTime": "2 min",
+    "status": "Generated",
+    "priority": "High",
+    "confidence": 89.4,
+    "tags": [
+      "Recovery",
+      "Infrastructure",
+      "Energy"
+    ],
+    "sourceDatasets": [
+      "05-missions",
+      "06-ai",
+      "07-analytics"
+    ],
+    "relatedObjects": {
+      "cityId": "CTY-ODE",
+      "cityAnalyticsId": "CTA-008",
+      "missions": [
+        "MSN-00001",
+        "MSN-00002",
+        "MSN-00003",
+        "MSN-00004",
+        "MSN-00037",
+        "MSN-00038",
+        "MSN-00039",
+        "MSN-00063",
+        "MSN-00064",
+        "MSN-00065",
+        "MSN-00066",
+        "MSN-00067",
+        "MSN-00068",
+        "MSN-00069"
+      ],
+      "missionGroups": [
+        "MG-001",
+        "MG-012",
+        "MG-020",
+        "MG-021"
+      ],
+      "incidents": [
+        "INC-00001",
+        "INC-00007",
+        "INC-00019",
+        "INC-00030",
+        "INC-00039",
+        "INC-00045",
+        "INC-00054"
+      ],
+      "decisions": [
+        "DEC-000001",
+        "DEC-000030",
+        "DEC-000031",
+        "DEC-000037",
+        "DEC-000043",
+        "DEC-000073",
+        "DEC-000074",
+        "DEC-000078",
+        "DEC-000086",
+        "DEC-000102",
+        "DEC-000125",
+        "DEC-000158",
+        "DEC-000174",
+        "DEC-000221",
+        "DEC-000243",
+        "DEC-000255",
+        "DEC-000271",
+        "DEC-000272",
+        "DEC-000275",
+        "DEC-000276",
+        "DEC-000287"
+      ]
+    },
+    "sections": [
+      {
+        "id": "RCV-0008-SEC-01",
+        "title": "Recovery Summary",
+        "description": "Objective, progress and current readiness of recovery operations.",
+        "content": {
+          "recoveryObjective": "Restore infrastructure and services affected by incidents in Odesa.",
+          "currentProgress": "0 of 14 missions completed",
+          "recoveryPercentage": 0.0,
+          "overallReadiness": 78.2,
+          "currentSituation": "Odesa health at 88.0%, trend Improving."
+        },
+        "importance": "critical",
+        "relatedObjects": [
+          "CTY-ODE"
+        ],
+        "visualization": {
+          "preferredChart": "Gauge",
+          "compatibleCharts": [
+            "Gauge",
+            "Progress Chart"
+          ]
+        }
+      },
+      {
+        "id": "RCV-0008-SEC-02",
+        "title": "Infrastructure Recovery",
+        "description": "Assets restored and pending across hospitals, power stations, substations and communications.",
+        "content": {
+          "assetsRestored": [],
+          "assetsPending": [
+            "SHL-ODE-02",
+            "SUB-ODE-02",
+            "HOS-ODE-05",
+            "PWR-ODE-01",
+            "WH-ODE-01",
+            "SUB-ODE-03",
+            "PWR-ODE-02",
+            "WH-ODE-01",
+            "PWR-ODE-02",
+            "HOS-ODE-03",
+            "PWR-ODE-01",
+            "PWR-ODE-01"
+          ],
+          "hospitalsRestored": 0,
+          "powerStationsRestored": 0,
+          "substationsRestored": 0,
+          "communicationRestored": null
+        },
+        "importance": "high",
+        "relatedObjects": [],
+        "visualization": {
+          "preferredChart": "Bar Chart",
+          "compatibleCharts": [
+            "Bar Chart"
+          ]
+        }
+      },
+      {
+        "id": "RCV-0008-SEC-03",
+        "title": "Operational Recovery",
+        "description": "Completed and remaining missions plus resource utilization.",
+        "content": {
+          "completedMissions": [],
+          "remainingMissions": [
+            "MSN-00001",
+            "MSN-00002",
+            "MSN-00003",
+            "MSN-00004",
+            "MSN-00037",
+            "MSN-00038",
+            "MSN-00039",
+            "MSN-00063",
+            "MSN-00064",
+            "MSN-00065",
+            "MSN-00066",
+            "MSN-00068"
+          ],
+          "resourcesUtilized": 23,
+          "recoveryEfficiency": 78.2,
+          "averageRecoveryTime": null
+        },
+        "importance": "high",
+        "relatedObjects": [
+          "MSN-00001",
+          "MSN-00002",
+          "MSN-00003",
+          "MSN-00004",
+          "MSN-00037",
+          "MSN-00038",
+          "MSN-00039",
+          "MSN-00063",
+          "MSN-00064",
+          "MSN-00065",
+          "MSN-00066",
+          "MSN-00067",
+          "MSN-00068",
+          "MSN-00069"
+        ],
+        "visualization": {
+          "preferredChart": "Stacked Bar",
+          "compatibleCharts": [
+            "Stacked Bar"
+          ]
+        }
+      },
+      {
+        "id": "RCV-0008-SEC-04",
+        "title": "Energy Recovery",
+        "description": "Energy restored and remaining deficit for this city.",
+        "content": {
+          "energyRestored": 0,
+          "remainingEnergyDeficit": 1720.5,
+          "gridStability": 88.0,
+          "generatorUsage": 2,
+          "batteryUsage": 1
+        },
+        "importance": "medium",
+        "relatedObjects": [],
+        "visualization": {
+          "preferredChart": "Line Chart",
+          "compatibleCharts": [
+            "Line Chart"
+          ]
+        }
+      },
+      {
+        "id": "RCV-0008-SEC-05",
+        "title": "Population Impact",
+        "description": "Population protected, still at risk, and medical/shelter service restoration.",
+        "content": {
+          "populationProtected": 0,
+          "populationStillAtRisk": 718342,
+          "medicalServicesRestored": 0,
+          "shelterAvailability": 78.2
+        },
+        "importance": "high",
+        "relatedObjects": [
+          "MSN-00001",
+          "MSN-00002",
+          "MSN-00003",
+          "MSN-00004",
+          "MSN-00037",
+          "MSN-00038",
+          "MSN-00039",
+          "MSN-00063",
+          "MSN-00064",
+          "MSN-00065",
+          "MSN-00066",
+          "MSN-00067",
+          "MSN-00068",
+          "MSN-00069"
+        ],
+        "visualization": {
+          "preferredChart": "Statistic Card",
+          "compatibleCharts": [
+            "Statistic Card"
+          ]
+        }
+      },
+      {
+        "id": "RCV-0008-SEC-06",
+        "title": "AI Support",
+        "description": "AI predictions and recommendations applied during recovery.",
+        "content": {
+          "predictionsUsed": [
+            "PRED-000232",
+            "PRED-000161",
+            "PRED-000202",
+            "PRED-000108",
+            "PRED-000177",
+            "PRED-000198",
+            "PRED-000170",
+            "PRED-000108",
+            "PRED-000027",
+            "PRED-000054",
+            "PRED-000117",
+            "PRED-000146",
+            "PRED-000142",
+            "PRED-000156",
+            "PRED-000063",
+            "PRED-000177",
+            "PRED-000159",
+            "PRED-000063",
+            "PRED-000202",
+            "PRED-000177",
+            "PRED-000063"
+          ],
+          "recommendationsApplied": [
+            "REC-000170",
+            "REC-000147",
+            "REC-000015",
+            "REC-000070",
+            "REC-000138",
+            "REC-000116",
+            "REC-000159",
+            "REC-000073",
+            "REC-000167",
+            "REC-000078",
+            "REC-000099",
+            "REC-000172",
+            "REC-000036",
+            "REC-000157",
+            "REC-000106",
+            "REC-000138",
+            "REC-000072",
+            "REC-000106",
+            "REC-000015",
+            "REC-000171",
+            "REC-000106"
+          ],
+          "forecastAccuracy": 90.16666666666667,
+          "decisionConfidence": 87.49047619047619
+        },
+        "importance": "medium",
+        "relatedObjects": [
+          "DEC-000001",
+          "DEC-000030",
+          "DEC-000031",
+          "DEC-000037",
+          "DEC-000043",
+          "DEC-000073",
+          "DEC-000074",
+          "DEC-000078",
+          "DEC-000086",
+          "DEC-000102",
+          "DEC-000125",
+          "DEC-000158",
+          "DEC-000174",
+          "DEC-000221",
+          "DEC-000243",
+          "DEC-000255",
+          "DEC-000271",
+          "DEC-000272",
+          "DEC-000275",
+          "DEC-000276",
+          "DEC-000287"
+        ],
+        "visualization": {
+          "preferredChart": "AI Card",
+          "compatibleCharts": [
+            "AI Card"
+          ]
+        }
+      },
+      {
+        "id": "RCV-0008-SEC-07",
+        "title": "Future Outlook",
+        "description": "Expected recovery trajectory and mission load.",
+        "content": {
+          "expectedRecovery": "Improving",
+          "expectedMissionLoad": 12,
+          "expectedInfrastructureStatus": "87.2% projected",
+          "expectedRisks": 32.4
+        },
+        "importance": "medium",
+        "relatedObjects": [
+          "CTY-ODE"
+        ],
+        "visualization": {
+          "preferredChart": "Line Chart",
+          "compatibleCharts": [
+            "Line Chart"
+          ]
+        }
+      }
+    ],
+    "recommendations": [
+      {
+        "id": "RCV-0008-REC-01",
+        "title": "Sustain recovery resourcing",
+        "description": "Recovery is 0.0% complete with 12 mission(s) remaining for Odesa.",
+        "priority": "Medium",
+        "category": "Recovery",
+        "expectedImpact": "Accelerated restoration of remaining infrastructure",
+        "relatedObjects": [
+          "MSN-00001",
+          "MSN-00002",
+          "MSN-00003"
+        ],
+        "sourceReference": "CTA-008"
+      }
+    ],
+    "attachments": [
+      {
+        "id": "RCV-0008-ATT-01",
+        "type": "analytics",
+        "title": "Odesa City Analytics",
+        "referenceId": "CTA-008",
+        "referenceDataset": "07-analytics",
+        "description": "Source city analytics record for recovery tracking."
+      }
+    ],
+    "generatedBy": "SVITLO Enterprise Reporting Engine v1.0.0",
+    "lastUpdated": "2026-08-07T21:50:00Z"
+  },
+  {
+    "id": "RCV-0009",
+    "reportNumber": "RCV-0009",
+    "reportVersion": "1.0.0",
+    "reportType": "Recovery Report",
+    "reportCategory": "Recovery",
+    "title": "Recovery Report — Sumy",
+    "summary": "Sumy recovery at 42.9%, 3 of 7 missions complete.",
+    "description": "Consolidated recovery status for Sumy across infrastructure, operations, energy and population dimensions.",
+    "generatedAt": "2026-08-07T21:50:00Z",
+    "reportPeriod": "Last 24 Hours",
+    "estimatedReadingTime": "2 min",
+    "status": "Generated",
+    "priority": "High",
+    "confidence": 89.8,
+    "tags": [
+      "Recovery",
+      "Infrastructure",
+      "Energy"
+    ],
+    "sourceDatasets": [
+      "05-missions",
+      "06-ai",
+      "07-analytics"
+    ],
+    "relatedObjects": {
+      "cityId": "CTY-SUM",
+      "cityAnalyticsId": "CTA-009",
+      "missions": [
+        "MSN-00034",
+        "MSN-00035",
+        "MSN-00036",
+        "MSN-00070",
+        "MSN-00071",
+        "MSN-00072",
+        "MSN-00073"
+      ],
+      "missionGroups": [
+        "MG-011",
+        "MG-022"
+      ],
+      "incidents": [
+        "INC-00014",
+        "INC-00018",
+        "INC-00040"
+      ],
+      "decisions": [
+        "DEC-000016",
+        "DEC-000035",
+        "DEC-000041",
+        "DEC-000058",
+        "DEC-000076",
+        "DEC-000154",
+        "DEC-000173",
+        "DEC-000195",
+        "DEC-000209",
+        "DEC-000222",
+        "DEC-000253"
+      ]
+    },
+    "sections": [
+      {
+        "id": "RCV-0009-SEC-01",
+        "title": "Recovery Summary",
+        "description": "Objective, progress and current readiness of recovery operations.",
+        "content": {
+          "recoveryObjective": "Restore infrastructure and services affected by incidents in Sumy.",
+          "currentProgress": "3 of 7 missions completed",
+          "recoveryPercentage": 42.9,
+          "overallReadiness": 81.3,
+          "currentSituation": "Sumy health at 88.2%, trend Improving."
+        },
+        "importance": "critical",
+        "relatedObjects": [
+          "CTY-SUM"
+        ],
+        "visualization": {
+          "preferredChart": "Gauge",
+          "compatibleCharts": [
+            "Gauge",
+            "Progress Chart"
+          ]
+        }
+      },
+      {
+        "id": "RCV-0009-SEC-02",
+        "title": "Infrastructure Recovery",
+        "description": "Assets restored and pending across hospitals, power stations, substations and communications.",
+        "content": {
+          "assetsRestored": [
+            "PWR-SUM-01",
+            "HOS-SUM-01"
+          ],
+          "assetsPending": [
+            "PWR-SUM-01",
+            "PWR-SUM-01"
+          ],
+          "hospitalsRestored": 1,
+          "powerStationsRestored": 3,
+          "substationsRestored": 3,
+          "communicationRestored": null
+        },
+        "importance": "high",
+        "relatedObjects": [
+          "MSN-00034",
+          "MSN-00036",
+          "MSN-00072"
+        ],
+        "visualization": {
+          "preferredChart": "Bar Chart",
+          "compatibleCharts": [
+            "Bar Chart"
+          ]
+        }
+      },
+      {
+        "id": "RCV-0009-SEC-03",
+        "title": "Operational Recovery",
+        "description": "Completed and remaining missions plus resource utilization.",
+        "content": {
+          "completedMissions": [
+            "MSN-00034",
+            "MSN-00036",
+            "MSN-00072"
+          ],
+          "remainingMissions": [
+            "MSN-00035",
+            "MSN-00073"
+          ],
+          "resourcesUtilized": 9,
+          "recoveryEfficiency": 81.3,
+          "averageRecoveryTime": 100.0
+        },
+        "importance": "high",
+        "relatedObjects": [
+          "MSN-00034",
+          "MSN-00035",
+          "MSN-00036",
+          "MSN-00070",
+          "MSN-00071",
+          "MSN-00072",
+          "MSN-00073"
+        ],
+        "visualization": {
+          "preferredChart": "Stacked Bar",
+          "compatibleCharts": [
+            "Stacked Bar"
+          ]
+        }
+      },
+      {
+        "id": "RCV-0009-SEC-04",
+        "title": "Energy Recovery",
+        "description": "Energy restored and remaining deficit for this city.",
+        "content": {
+          "energyRestored": 324.7,
+          "remainingEnergyDeficit": 172.0,
+          "gridStability": 88.2,
+          "generatorUsage": 1,
+          "batteryUsage": 1
+        },
+        "importance": "medium",
+        "relatedObjects": [
+          "MSN-00034",
+          "MSN-00036",
+          "MSN-00072"
+        ],
+        "visualization": {
+          "preferredChart": "Line Chart",
+          "compatibleCharts": [
+            "Line Chart"
+          ]
+        }
+      },
+      {
+        "id": "RCV-0009-SEC-05",
+        "title": "Population Impact",
+        "description": "Population protected, still at risk, and medical/shelter service restoration.",
+        "content": {
+          "populationProtected": 75111,
+          "populationStillAtRisk": 39471,
+          "medicalServicesRestored": 1,
+          "shelterAvailability": 81.3
+        },
+        "importance": "high",
+        "relatedObjects": [
+          "MSN-00034",
+          "MSN-00035",
+          "MSN-00036",
+          "MSN-00070",
+          "MSN-00071",
+          "MSN-00072",
+          "MSN-00073"
+        ],
+        "visualization": {
+          "preferredChart": "Statistic Card",
+          "compatibleCharts": [
+            "Statistic Card"
+          ]
+        }
+      },
+      {
+        "id": "RCV-0009-SEC-06",
+        "title": "AI Support",
+        "description": "AI predictions and recommendations applied during recovery.",
+        "content": {
+          "predictionsUsed": [
+            "PRED-000080",
+            "PRED-000048",
+            "PRED-000176",
+            "PRED-000112",
+            "PRED-000208",
+            "PRED-000216",
+            "PRED-000011",
+            "PRED-000048",
+            "PRED-000216",
+            "PRED-000011",
+            "PRED-000080"
+          ],
+          "recommendationsApplied": [
+            "REC-000128",
+            "REC-000045",
+            "REC-000117",
+            "REC-000004",
+            "REC-000079",
+            "REC-000151",
+            "REC-000027",
+            "REC-000045",
+            "REC-000151",
+            "REC-000027",
+            "REC-000128"
+          ],
+          "forecastAccuracy": 90.03636363636363,
+          "decisionConfidence": 88.53636363636363
+        },
+        "importance": "medium",
+        "relatedObjects": [
+          "DEC-000016",
+          "DEC-000035",
+          "DEC-000041",
+          "DEC-000058",
+          "DEC-000076",
+          "DEC-000154",
+          "DEC-000173",
+          "DEC-000195",
+          "DEC-000209",
+          "DEC-000222",
+          "DEC-000253"
+        ],
+        "visualization": {
+          "preferredChart": "AI Card",
+          "compatibleCharts": [
+            "AI Card"
+          ]
+        }
+      },
+      {
+        "id": "RCV-0009-SEC-07",
+        "title": "Future Outlook",
+        "description": "Expected recovery trajectory and mission load.",
+        "content": {
+          "expectedRecovery": "Improving",
+          "expectedMissionLoad": 2,
+          "expectedInfrastructureStatus": "88.4% projected",
+          "expectedRisks": 35.7
+        },
+        "importance": "medium",
+        "relatedObjects": [
+          "CTY-SUM"
+        ],
+        "visualization": {
+          "preferredChart": "Line Chart",
+          "compatibleCharts": [
+            "Line Chart"
+          ]
+        }
+      }
+    ],
+    "recommendations": [
+      {
+        "id": "RCV-0009-REC-01",
+        "title": "Sustain recovery resourcing",
+        "description": "Recovery is 42.9% complete with 2 mission(s) remaining for Sumy.",
+        "priority": "High",
+        "category": "Recovery",
+        "expectedImpact": "Accelerated restoration of remaining infrastructure",
+        "relatedObjects": [
+          "MSN-00035",
+          "MSN-00073"
+        ],
+        "sourceReference": "CTA-009"
+      }
+    ],
+    "attachments": [
+      {
+        "id": "RCV-0009-ATT-01",
+        "type": "analytics",
+        "title": "Sumy City Analytics",
+        "referenceId": "CTA-009",
+        "referenceDataset": "07-analytics",
+        "description": "Source city analytics record for recovery tracking."
+      },
+      {
+        "id": "RCV-0009-ATT-M01",
+        "type": "mission",
+        "title": "Deploy Battery Unit - Sumy",
+        "referenceId": "MSN-00034",
+        "referenceDataset": "05-missions",
+        "description": "Completed mission contributing to recovery."
+      },
+      {
+        "id": "RCV-0009-ATT-M02",
+        "type": "mission",
+        "title": "Medical Supply Delivery - Sumy",
+        "referenceId": "MSN-00036",
+        "referenceDataset": "05-missions",
+        "description": "Completed mission contributing to recovery."
+      },
+      {
+        "id": "RCV-0009-ATT-M03",
+        "type": "mission",
+        "title": "Warehouse Resupply - Sumy",
+        "referenceId": "MSN-00072",
+        "referenceDataset": "05-missions",
+        "description": "Completed mission contributing to recovery."
+      }
+    ],
+    "generatedBy": "SVITLO Enterprise Reporting Engine v1.0.0",
+    "lastUpdated": "2026-08-07T21:50:00Z"
+  },
+  {
+    "id": "RCV-0010",
+    "reportNumber": "RCV-0010",
+    "reportVersion": "1.0.0",
+    "reportType": "Recovery Report",
+    "reportCategory": "Recovery",
+    "title": "Recovery Report — Zaporizhzhia",
+    "summary": "Zaporizhzhia recovery at 12.5%, 1 of 8 missions complete.",
+    "description": "Consolidated recovery status for Zaporizhzhia across infrastructure, operations, energy and population dimensions.",
+    "generatedAt": "2026-08-07T21:50:00Z",
+    "reportPeriod": "Last 24 Hours",
+    "estimatedReadingTime": "2 min",
+    "status": "Generated",
+    "priority": "High",
+    "confidence": 89.4,
+    "tags": [
+      "Recovery",
+      "Infrastructure",
+      "Energy"
+    ],
+    "sourceDatasets": [
+      "05-missions",
+      "06-ai",
+      "07-analytics"
+    ],
+    "relatedObjects": {
+      "cityId": "CTY-ZAP",
+      "cityAnalyticsId": "CTA-010",
+      "missions": [
+        "MSN-00021",
+        "MSN-00022",
+        "MSN-00023",
+        "MSN-00024",
+        "MSN-00074",
+        "MSN-00075",
+        "MSN-00076",
+        "MSN-00077"
+      ],
+      "missionGroups": [
+        "MG-007",
+        "MG-023"
+      ],
+      "incidents": [
+        "INC-00009",
+        "INC-00015",
+        "INC-00035",
+        "INC-00051",
+        "INC-00057"
+      ],
+      "decisions": [
+        "DEC-000072",
+        "DEC-000117",
+        "DEC-000133",
+        "DEC-000205",
+        "DEC-000206",
+        "DEC-000239",
+        "DEC-000246",
+        "DEC-000286"
+      ]
+    },
+    "sections": [
+      {
+        "id": "RCV-0010-SEC-01",
+        "title": "Recovery Summary",
+        "description": "Objective, progress and current readiness of recovery operations.",
+        "content": {
+          "recoveryObjective": "Restore infrastructure and services affected by incidents in Zaporizhzhia.",
+          "currentProgress": "1 of 8 missions completed",
+          "recoveryPercentage": 12.5,
+          "overallReadiness": 73.9,
+          "currentSituation": "Zaporizhzhia health at 88.3%, trend Improving."
+        },
+        "importance": "critical",
+        "relatedObjects": [
+          "CTY-ZAP"
+        ],
+        "visualization": {
+          "preferredChart": "Gauge",
+          "compatibleCharts": [
+            "Gauge",
+            "Progress Chart"
+          ]
+        }
+      },
+      {
+        "id": "RCV-0010-SEC-02",
+        "title": "Infrastructure Recovery",
+        "description": "Assets restored and pending across hospitals, power stations, substations and communications.",
+        "content": {
+          "assetsRestored": [
+            "PWR-ZAP-01"
+          ],
+          "assetsPending": [
+            "SUB-ZAP-02",
+            "WH-ZAP-01",
+            "PWR-ZAP-02",
+            "PWR-ZAP-02"
+          ],
+          "hospitalsRestored": 0,
+          "powerStationsRestored": 0,
+          "substationsRestored": 0,
+          "communicationRestored": null
+        },
+        "importance": "high",
+        "relatedObjects": [
+          "MSN-00076"
+        ],
+        "visualization": {
+          "preferredChart": "Bar Chart",
+          "compatibleCharts": [
+            "Bar Chart"
+          ]
+        }
+      },
+      {
+        "id": "RCV-0010-SEC-03",
+        "title": "Operational Recovery",
+        "description": "Completed and remaining missions plus resource utilization.",
+        "content": {
+          "completedMissions": [
+            "MSN-00076"
+          ],
+          "remainingMissions": [
+            "MSN-00021",
+            "MSN-00022",
+            "MSN-00023",
+            "MSN-00024"
+          ],
+          "resourcesUtilized": 13,
+          "recoveryEfficiency": 73.9,
+          "averageRecoveryTime": 60.0
+        },
+        "importance": "high",
+        "relatedObjects": [
+          "MSN-00021",
+          "MSN-00022",
+          "MSN-00023",
+          "MSN-00024",
+          "MSN-00074",
+          "MSN-00075",
+          "MSN-00076",
+          "MSN-00077"
+        ],
+        "visualization": {
+          "preferredChart": "Stacked Bar",
+          "compatibleCharts": [
+            "Stacked Bar"
+          ]
+        }
+      },
+      {
+        "id": "RCV-0010-SEC-04",
+        "title": "Energy Recovery",
+        "description": "Energy restored and remaining deficit for this city.",
+        "content": {
+          "energyRestored": 14.6,
+          "remainingEnergyDeficit": 643.2,
+          "gridStability": 88.3,
+          "generatorUsage": 0,
+          "batteryUsage": 0
+        },
+        "importance": "medium",
+        "relatedObjects": [
+          "MSN-00076"
+        ],
+        "visualization": {
+          "preferredChart": "Line Chart",
+          "compatibleCharts": [
+            "Line Chart"
+          ]
+        }
+      },
+      {
+        "id": "RCV-0010-SEC-05",
+        "title": "Population Impact",
+        "description": "Population protected, still at risk, and medical/shelter service restoration.",
+        "content": {
+          "populationProtected": 3132,
+          "populationStillAtRisk": 240820,
+          "medicalServicesRestored": 0,
+          "shelterAvailability": 73.9
+        },
+        "importance": "high",
+        "relatedObjects": [
+          "MSN-00021",
+          "MSN-00022",
+          "MSN-00023",
+          "MSN-00024",
+          "MSN-00074",
+          "MSN-00075",
+          "MSN-00076",
+          "MSN-00077"
+        ],
+        "visualization": {
+          "preferredChart": "Statistic Card",
+          "compatibleCharts": [
+            "Statistic Card"
+          ]
+        }
+      },
+      {
+        "id": "RCV-0010-SEC-06",
+        "title": "AI Support",
+        "description": "AI predictions and recommendations applied during recovery.",
+        "content": {
+          "predictionsUsed": [
+            "PRED-000030",
+            "PRED-000170",
+            "PRED-000033",
+            "PRED-000087",
+            "PRED-000239",
+            "PRED-000201",
+            "PRED-000201",
+            "PRED-000230"
+          ],
+          "recommendationsApplied": [
+            "REC-000019",
+            "REC-000174",
+            "REC-000021",
+            "REC-000115",
+            "REC-000103",
+            "REC-000100",
+            "REC-000100",
+            "REC-000086"
+          ],
+          "forecastAccuracy": 92.4875,
+          "decisionConfidence": 87.375
+        },
+        "importance": "medium",
+        "relatedObjects": [
+          "DEC-000072",
+          "DEC-000117",
+          "DEC-000133",
+          "DEC-000205",
+          "DEC-000206",
+          "DEC-000239",
+          "DEC-000246",
+          "DEC-000286"
+        ],
+        "visualization": {
+          "preferredChart": "AI Card",
+          "compatibleCharts": [
+            "AI Card"
+          ]
+        }
+      },
+      {
+        "id": "RCV-0010-SEC-07",
+        "title": "Future Outlook",
+        "description": "Expected recovery trajectory and mission load.",
+        "content": {
+          "expectedRecovery": "Improving",
+          "expectedMissionLoad": 4,
+          "expectedInfrastructureStatus": "88.7% projected",
+          "expectedRisks": 39.8
+        },
+        "importance": "medium",
+        "relatedObjects": [
+          "CTY-ZAP"
+        ],
+        "visualization": {
+          "preferredChart": "Line Chart",
+          "compatibleCharts": [
+            "Line Chart"
+          ]
+        }
+      }
+    ],
+    "recommendations": [
+      {
+        "id": "RCV-0010-REC-01",
+        "title": "Sustain recovery resourcing",
+        "description": "Recovery is 12.5% complete with 4 mission(s) remaining for Zaporizhzhia.",
+        "priority": "High",
+        "category": "Recovery",
+        "expectedImpact": "Accelerated restoration of remaining infrastructure",
+        "relatedObjects": [
+          "MSN-00021",
+          "MSN-00022",
+          "MSN-00023"
+        ],
+        "sourceReference": "CTA-010"
+      }
+    ],
+    "attachments": [
+      {
+        "id": "RCV-0010-ATT-01",
+        "type": "analytics",
+        "title": "Zaporizhzhia City Analytics",
+        "referenceId": "CTA-010",
+        "referenceDataset": "07-analytics",
+        "description": "Source city analytics record for recovery tracking."
+      },
+      {
+        "id": "RCV-0010-ATT-M01",
+        "type": "mission",
+        "title": "Emergency Infrastructure Assessment - Zaporizhzhia",
+        "referenceId": "MSN-00076",
+        "referenceDataset": "05-missions",
+        "description": "Completed mission contributing to recovery."
+      }
+    ],
+    "generatedBy": "SVITLO Enterprise Reporting Engine v1.0.0",
+    "lastUpdated": "2026-08-07T21:50:00Z"
+  }
+]

@@ -1,0 +1,3313 @@
+[
+  {
+    "id": "EXI-0001",
+    "title": "Kharkiv currently has the highest incident concentration",
+    "summary": "Kharkiv currently has the highest incident concentration. Emergency coordinators should review resource allocation for Kharkiv.",
+    "insightLevel": "Operational",
+    "category": "Population Safety",
+    "priority": "Critical",
+    "severity": "critical",
+    "overallConfidence": 89.9,
+    "confidenceBreakdown": {
+      "telemetryQuality": 90.5,
+      "historicalSimilarity": 86.5,
+      "resourceAvailability": 83.9,
+      "missionSuccessPrediction": 92.4,
+      "infrastructureHealth": 96.4,
+      "overallConfidence": 89.9
+    },
+    "trend": "Recovering",
+    "generatedFrom": {
+      "telemetry": [
+        "TEL-FTR-LVI-02-01328",
+        "TEL-SUB-KHA-02-00816"
+      ],
+      "predictions": [
+        "PRED-000152"
+      ],
+      "riskAssessments": [
+        "RISK-000102",
+        "RISK-000152"
+      ],
+      "recommendations": [
+        "REC-000167"
+      ],
+      "missionGroups": [
+        "MG-023",
+        "MG-003"
+      ],
+      "decisionHistory": [
+        "DEC-000006",
+        "DEC-000145"
+      ]
+    },
+    "cityId": "CTY-KHA",
+    "affectedCities": [
+      "CTY-KHA"
+    ],
+    "affectedAssets": [
+      "RPT-KHE-01",
+      "SHL-SUM-04",
+      "GEN-KHA-02"
+    ],
+    "affectedPopulation": 100,
+    "supportingPredictions": [
+      "PRED-000152"
+    ],
+    "supportingRiskAssessments": [
+      "RISK-000102",
+      "RISK-000152"
+    ],
+    "supportingRecommendations": [
+      "REC-000167"
+    ],
+    "supportingMissionGroups": [
+      "MG-023",
+      "MG-003"
+    ],
+    "supportingTelemetry": [
+      "TEL-FTR-LVI-02-01328",
+      "TEL-SUB-KHA-02-00816"
+    ],
+    "strategicImpact": "Strengthens fuel logistics continuity for backup power operations.",
+    "recommendedExecutiveAction": "Maintain current resource allocation posture.",
+    "expectedRecoveryTimeMinutes": 420,
+    "estimatedEconomicImpact": 459112.7,
+    "estimatedEnergyRecoveredMWh": 1195.1,
+    "estimatedPopulationProtected": 100,
+    "createdAt": "2026-08-05T17:00:00Z",
+    "updatedAt": "2026-08-05T18:53:00Z"
+  },
+  {
+    "id": "EXI-0002",
+    "title": "Lviv currently has the highest incident concentration",
+    "summary": "Lviv currently has the highest incident concentration. Emergency coordinators should review resource allocation for Lviv.",
+    "insightLevel": "Operational",
+    "category": "Fuel Sustainability",
+    "priority": "Critical",
+    "severity": "critical",
+    "overallConfidence": 90.7,
+    "confidenceBreakdown": {
+      "telemetryQuality": 96.7,
+      "historicalSimilarity": 87.2,
+      "resourceAvailability": 89.6,
+      "missionSuccessPrediction": 93.9,
+      "infrastructureHealth": 86.0,
+      "overallConfidence": 90.7
+    },
+    "trend": "Stable",
+    "generatedFrom": {
+      "telemetry": [
+        "TEL-FTR-CHE-01-01341"
+      ],
+      "predictions": [
+        "PRED-000080"
+      ],
+      "riskAssessments": [
+        "RISK-000231",
+        "RISK-000157",
+        "RISK-000187"
+      ],
+      "recommendations": [
+        "REC-000129",
+        "REC-000134"
+      ],
+      "missionGroups": [
+        "MG-011"
+      ],
+      "decisionHistory": [
+        "DEC-000226"
+      ]
+    },
+    "cityId": "CTY-LVI",
+    "affectedCities": [
+      "CTY-LVI"
+    ],
+    "affectedAssets": [
+      "MG-023",
+      "PWR-DNI-01",
+      "BAT-ODE-02",
+      "GEN-DNI-03",
+      "SUB-LVI-02"
+    ],
+    "affectedPopulation": 25842,
+    "supportingPredictions": [
+      "PRED-000080"
+    ],
+    "supportingRiskAssessments": [
+      "RISK-000231",
+      "RISK-000157",
+      "RISK-000187"
+    ],
+    "supportingRecommendations": [
+      "REC-000129",
+      "REC-000134"
+    ],
+    "supportingMissionGroups": [
+      "MG-011"
+    ],
+    "supportingTelemetry": [
+      "TEL-FTR-CHE-01-01341"
+    ],
+    "strategicImpact": "Reduces population risk exposure across the affected region.",
+    "recommendedExecutiveAction": "Approve emergency fuel resupply to sustain generator operations.",
+    "expectedRecoveryTimeMinutes": 446,
+    "estimatedEconomicImpact": 382013.3,
+    "estimatedEnergyRecoveredMWh": 622.1,
+    "estimatedPopulationProtected": 25842,
+    "createdAt": "2026-08-06T04:00:00Z",
+    "updatedAt": "2026-08-06T05:10:00Z"
+  },
+  {
+    "id": "EXI-0003",
+    "title": "Repair team delayed en route to Mykolaiv Mobile Generator Unit 2",
+    "summary": "Repair team delayed en route to Mykolaiv Mobile Generator Unit 2. Immediate operator attention recommended for GEN-MYK-02.",
+    "insightLevel": "Tactical",
+    "category": "National Risk",
+    "priority": "High",
+    "severity": "informational",
+    "overallConfidence": 91.5,
+    "confidenceBreakdown": {
+      "telemetryQuality": 94.8,
+      "historicalSimilarity": 96.4,
+      "resourceAvailability": 87.8,
+      "missionSuccessPrediction": 82.9,
+      "infrastructureHealth": 95.8,
+      "overallConfidence": 91.5
+    },
+    "trend": "Improving",
+    "generatedFrom": {
+      "telemetry": [
+        "TEL-BAT-CHE-02-01238",
+        "TEL-GEN-ZAP-01-01021"
+      ],
+      "predictions": [
+        "PRED-000035",
+        "PRED-000206"
+      ],
+      "riskAssessments": [
+        "RISK-000017",
+        "RISK-000147",
+        "RISK-000047"
+      ],
+      "recommendations": [
+        "REC-000029",
+        "REC-000167"
+      ],
+      "missionGroups": [
+        "MG-018"
+      ],
+      "decisionHistory": [
+        "DEC-000254",
+        "DEC-000037"
+      ]
+    },
+    "cityId": "CTY-MYK",
+    "affectedCities": [
+      "CTY-MYK"
+    ],
+    "affectedAssets": [
+      "SHL-KYV-02",
+      "HOS-DNI-03",
+      "RPT-KHE-01",
+      "GEN-KYV-02",
+      "SUB-KYV-03"
+    ],
+    "affectedPopulation": 200,
+    "supportingPredictions": [
+      "PRED-000035",
+      "PRED-000206"
+    ],
+    "supportingRiskAssessments": [
+      "RISK-000017",
+      "RISK-000147",
+      "RISK-000047"
+    ],
+    "supportingRecommendations": [
+      "REC-000029",
+      "REC-000167"
+    ],
+    "supportingMissionGroups": [
+      "MG-018"
+    ],
+    "supportingTelemetry": [
+      "TEL-BAT-CHE-02-01238",
+      "TEL-GEN-ZAP-01-01021"
+    ],
+    "strategicImpact": "Sustains national grid stability during ongoing recovery operations.",
+    "recommendedExecutiveAction": "Approve emergency fuel resupply to sustain generator operations.",
+    "expectedRecoveryTimeMinutes": 78,
+    "estimatedEconomicImpact": 375673.5,
+    "estimatedEnergyRecoveredMWh": 558.8,
+    "estimatedPopulationProtected": 200,
+    "createdAt": "2026-08-05T15:00:00Z",
+    "updatedAt": "2026-08-05T15:19:00Z"
+  },
+  {
+    "id": "EXI-0004",
+    "title": "Population risk trending down across affected regions",
+    "summary": "Population risk trending down across affected regions. Strategic recommendation: sustain current national resource allocation posture.",
+    "insightLevel": "Strategic",
+    "category": "National Risk",
+    "priority": "Low",
+    "severity": "elevated",
+    "overallConfidence": 84.5,
+    "confidenceBreakdown": {
+      "telemetryQuality": 96.6,
+      "historicalSimilarity": 81.9,
+      "resourceAvailability": 75.2,
+      "missionSuccessPrediction": 87.4,
+      "infrastructureHealth": 81.5,
+      "overallConfidence": 84.5
+    },
+    "trend": "Improving",
+    "generatedFrom": {
+      "telemetry": [
+        "TEL-FTR-SUM-01-01346",
+        "TEL-GEN-KYV-01-00935"
+      ],
+      "predictions": [
+        "PRED-000114",
+        "PRED-000196"
+      ],
+      "riskAssessments": [
+        "RISK-000054"
+      ],
+      "recommendations": [
+        "REC-000019"
+      ],
+      "missionGroups": [
+        "MG-012",
+        "MG-007"
+      ],
+      "decisionHistory": [
+        "DEC-000152"
+      ]
+    },
+    "cityId": "CTY-KHA",
+    "affectedCities": [
+      "CTY-ZAP",
+      "CTY-SUM",
+      "CTY-ODE",
+      "CTY-KHE",
+      "CTY-KYV"
+    ],
+    "affectedAssets": [
+      "SUB-CHE-02",
+      "SHL-KYV-09"
+    ],
+    "affectedPopulation": 2506,
+    "supportingPredictions": [
+      "PRED-000114",
+      "PRED-000196"
+    ],
+    "supportingRiskAssessments": [
+      "RISK-000054"
+    ],
+    "supportingRecommendations": [
+      "REC-000019"
+    ],
+    "supportingMissionGroups": [
+      "MG-012",
+      "MG-007"
+    ],
+    "supportingTelemetry": [
+      "TEL-FTR-SUM-01-01346",
+      "TEL-GEN-KYV-01-00935"
+    ],
+    "strategicImpact": "Sustains national grid stability during ongoing recovery operations.",
+    "recommendedExecutiveAction": "Escalate to national grid operators for cross-regional load support.",
+    "expectedRecoveryTimeMinutes": 84,
+    "estimatedEconomicImpact": 326058.5,
+    "estimatedEnergyRecoveredMWh": 1024.6,
+    "estimatedPopulationProtected": 2506,
+    "createdAt": "2026-08-05T04:00:00Z",
+    "updatedAt": "2026-08-05T06:44:00Z"
+  },
+  {
+    "id": "EXI-0005",
+    "title": "Fuel logistics becoming constrained in Kyiv",
+    "summary": "Fuel logistics becoming constrained in Kyiv. Emergency coordinators should review resource allocation for Kyiv.",
+    "insightLevel": "Operational",
+    "category": "Energy Stability",
+    "priority": "High",
+    "severity": "critical",
+    "overallConfidence": 85.3,
+    "confidenceBreakdown": {
+      "telemetryQuality": 93.6,
+      "historicalSimilarity": 84.1,
+      "resourceAvailability": 77.7,
+      "missionSuccessPrediction": 86.4,
+      "infrastructureHealth": 84.9,
+      "overallConfidence": 85.3
+    },
+    "trend": "Stable",
+    "generatedFrom": {
+      "telemetry": [
+        "TEL-HOS-ODE-05-00204",
+        "TEL-FTR-ZAP-01-01312"
+      ],
+      "predictions": [
+        "PRED-000185",
+        "PRED-000138",
+        "PRED-000036"
+      ],
+      "riskAssessments": [
+        "RISK-000206",
+        "RISK-000031"
+      ],
+      "recommendations": [
+        "REC-000073"
+      ],
+      "missionGroups": [
+        "MG-016",
+        "MG-004"
+      ],
+      "decisionHistory": [
+        "DEC-000100"
+      ]
+    },
+    "cityId": "CTY-KYV",
+    "affectedCities": [
+      "CTY-KYV"
+    ],
+    "affectedAssets": [
+      "HOS-LVI-03",
+      "HOS-KHA-06",
+      "WH-LVI-01"
+    ],
+    "affectedPopulation": 100,
+    "supportingPredictions": [
+      "PRED-000185",
+      "PRED-000138",
+      "PRED-000036"
+    ],
+    "supportingRiskAssessments": [
+      "RISK-000206",
+      "RISK-000031"
+    ],
+    "supportingRecommendations": [
+      "REC-000073"
+    ],
+    "supportingMissionGroups": [
+      "MG-016",
+      "MG-004"
+    ],
+    "supportingTelemetry": [
+      "TEL-HOS-ODE-05-00204",
+      "TEL-FTR-ZAP-01-01312"
+    ],
+    "strategicImpact": "Strengthens fuel logistics continuity for backup power operations.",
+    "recommendedExecutiveAction": "Maintain current resource allocation posture.",
+    "expectedRecoveryTimeMinutes": 253,
+    "estimatedEconomicImpact": 73308.4,
+    "estimatedEnergyRecoveredMWh": 516.2,
+    "estimatedPopulationProtected": 100,
+    "createdAt": "2026-08-05T00:00:00Z",
+    "updatedAt": "2026-08-05T01:56:00Z"
+  },
+  {
+    "id": "EXI-0006",
+    "title": "Energy recovery exceeding expectations nationwide",
+    "summary": "Energy recovery exceeding expectations nationwide. Strategic recommendation: sustain current national resource allocation posture.",
+    "insightLevel": "Strategic",
+    "category": "Infrastructure Health",
+    "priority": "Medium",
+    "severity": "moderate",
+    "overallConfidence": 89.8,
+    "confidenceBreakdown": {
+      "telemetryQuality": 94.0,
+      "historicalSimilarity": 96.7,
+      "resourceAvailability": 96.6,
+      "missionSuccessPrediction": 80.6,
+      "infrastructureHealth": 80.9,
+      "overallConfidence": 89.8
+    },
+    "trend": "Degrading",
+    "generatedFrom": {
+      "telemetry": [
+        "TEL-HOS-KYV-07-00097"
+      ],
+      "predictions": [
+        "PRED-000127"
+      ],
+      "riskAssessments": [
+        "RISK-000162",
+        "RISK-000130",
+        "RISK-000129"
+      ],
+      "recommendations": [
+        "REC-000059"
+      ],
+      "missionGroups": [
+        "MG-021",
+        "MG-020"
+      ],
+      "decisionHistory": [
+        "DEC-000281"
+      ]
+    },
+    "cityId": "CTY-SUM",
+    "affectedCities": [
+      "CTY-SUM",
+      "CTY-KHA"
+    ],
+    "affectedAssets": [
+      "SUB-DNI-03",
+      "GEN-ZAP-02",
+      "PWR-LVI-01",
+      "SUB-DNI-02"
+    ],
+    "affectedPopulation": 14386,
+    "supportingPredictions": [
+      "PRED-000127"
+    ],
+    "supportingRiskAssessments": [
+      "RISK-000162",
+      "RISK-000130",
+      "RISK-000129"
+    ],
+    "supportingRecommendations": [
+      "REC-000059"
+    ],
+    "supportingMissionGroups": [
+      "MG-021",
+      "MG-020"
+    ],
+    "supportingTelemetry": [
+      "TEL-HOS-KYV-07-00097"
+    ],
+    "strategicImpact": "Sustains national grid stability during ongoing recovery operations.",
+    "recommendedExecutiveAction": "Authorize additional repair team deployment to the affected region.",
+    "expectedRecoveryTimeMinutes": 36,
+    "estimatedEconomicImpact": 482999.8,
+    "estimatedEnergyRecoveredMWh": 1114.7,
+    "estimatedPopulationProtected": 14386,
+    "createdAt": "2026-08-04T19:00:00Z",
+    "updatedAt": "2026-08-04T21:13:00Z"
+  },
+  {
+    "id": "EXI-0007",
+    "title": "Hospital resilience reached 21.0% nationally",
+    "summary": "Hospital resilience reached 21.0% nationally. Strategic recommendation: sustain current national resource allocation posture.",
+    "insightLevel": "Strategic",
+    "category": "Communication Readiness",
+    "priority": "Critical",
+    "severity": "elevated",
+    "overallConfidence": 90.7,
+    "confidenceBreakdown": {
+      "telemetryQuality": 90.3,
+      "historicalSimilarity": 90.8,
+      "resourceAvailability": 95.1,
+      "missionSuccessPrediction": 94.0,
+      "infrastructureHealth": 83.5,
+      "overallConfidence": 90.7
+    },
+    "trend": "Degrading",
+    "generatedFrom": {
+      "telemetry": [
+        "TEL-SHL-KHA-03-00408",
+        "TEL-GEN-KYV-05-00955"
+      ],
+      "predictions": [
+        "PRED-000245",
+        "PRED-000248",
+        "PRED-000170"
+      ],
+      "riskAssessments": [
+        "RISK-000078"
+      ],
+      "recommendations": [
+        "REC-000139",
+        "REC-000087",
+        "REC-000073"
+      ],
+      "missionGroups": [
+        "MG-012"
+      ],
+      "decisionHistory": [
+        "DEC-000255"
+      ]
+    },
+    "cityId": "CTY-KYV",
+    "affectedCities": [
+      "CTY-KHA",
+      "CTY-CHE"
+    ],
+    "affectedAssets": [
+      "SHL-ZAP-01",
+      "RPT-ZAP-01",
+      "HOS-KHA-06",
+      "PWR-DNI-02"
+    ],
+    "affectedPopulation": 34861,
+    "supportingPredictions": [
+      "PRED-000245",
+      "PRED-000248",
+      "PRED-000170"
+    ],
+    "supportingRiskAssessments": [
+      "RISK-000078"
+    ],
+    "supportingRecommendations": [
+      "REC-000139",
+      "REC-000087",
+      "REC-000073"
+    ],
+    "supportingMissionGroups": [
+      "MG-012"
+    ],
+    "supportingTelemetry": [
+      "TEL-SHL-KHA-03-00408",
+      "TEL-GEN-KYV-05-00955"
+    ],
+    "strategicImpact": "Strengthens fuel logistics continuity for backup power operations.",
+    "recommendedExecutiveAction": "Maintain current resource allocation posture.",
+    "expectedRecoveryTimeMinutes": 176,
+    "estimatedEconomicImpact": 90629.1,
+    "estimatedEnergyRecoveredMWh": 535.0,
+    "estimatedPopulationProtected": 34861,
+    "createdAt": "2026-08-05T00:00:00Z",
+    "updatedAt": "2026-08-05T01:42:00Z"
+  },
+  {
+    "id": "EXI-0008",
+    "title": "National grid stability improved 14.8% during the last 24 hours",
+    "summary": "National grid stability improved 14.8% during the last 24 hours. Strategic recommendation: sustain current national resource allocation posture.",
+    "insightLevel": "Strategic",
+    "category": "Fuel Sustainability",
+    "priority": "High",
+    "severity": "critical",
+    "overallConfidence": 89.9,
+    "confidenceBreakdown": {
+      "telemetryQuality": 96.4,
+      "historicalSimilarity": 89.0,
+      "resourceAvailability": 89.3,
+      "missionSuccessPrediction": 80.1,
+      "infrastructureHealth": 94.8,
+      "overallConfidence": 89.9
+    },
+    "trend": "Stable",
+    "generatedFrom": {
+      "telemetry": [
+        "TEL-PWR-DNI-01-00723",
+        "TEL-SHL-MYK-02-00603"
+      ],
+      "predictions": [
+        "PRED-000116",
+        "PRED-000034",
+        "PRED-000214"
+      ],
+      "riskAssessments": [
+        "RISK-000068"
+      ],
+      "recommendations": [
+        "REC-000175"
+      ],
+      "missionGroups": [
+        "MG-021"
+      ],
+      "decisionHistory": [
+        "DEC-000095"
+      ]
+    },
+    "cityId": "CTY-ZAP",
+    "affectedCities": [
+      "CTY-KHE",
+      "CTY-ZAP",
+      "CTY-KHA",
+      "CTY-SUM",
+      "CTY-ODE"
+    ],
+    "affectedAssets": [
+      "SHL-DNI-05",
+      "SUB-LVI-01"
+    ],
+    "affectedPopulation": 5937,
+    "supportingPredictions": [
+      "PRED-000116",
+      "PRED-000034",
+      "PRED-000214"
+    ],
+    "supportingRiskAssessments": [
+      "RISK-000068"
+    ],
+    "supportingRecommendations": [
+      "REC-000175"
+    ],
+    "supportingMissionGroups": [
+      "MG-021"
+    ],
+    "supportingTelemetry": [
+      "TEL-PWR-DNI-01-00723",
+      "TEL-SHL-MYK-02-00603"
+    ],
+    "strategicImpact": "Strengthens fuel logistics continuity for backup power operations.",
+    "recommendedExecutiveAction": "Authorize additional repair team deployment to the affected region.",
+    "expectedRecoveryTimeMinutes": 463,
+    "estimatedEconomicImpact": 248563.9,
+    "estimatedEnergyRecoveredMWh": 168.1,
+    "estimatedPopulationProtected": 5937,
+    "createdAt": "2026-08-05T20:00:00Z",
+    "updatedAt": "2026-08-05T22:21:00Z"
+  },
+  {
+    "id": "EXI-0009",
+    "title": "Population risk trending down across affected regions",
+    "summary": "Population risk trending down across affected regions. Strategic recommendation: sustain current national resource allocation posture.",
+    "insightLevel": "Strategic",
+    "category": "AI Confidence",
+    "priority": "Critical",
+    "severity": "critical",
+    "overallConfidence": 86.0,
+    "confidenceBreakdown": {
+      "telemetryQuality": 85.6,
+      "historicalSimilarity": 86.3,
+      "resourceAvailability": 90.8,
+      "missionSuccessPrediction": 78.4,
+      "infrastructureHealth": 89.1,
+      "overallConfidence": 86.0
+    },
+    "trend": "Recovering",
+    "generatedFrom": {
+      "telemetry": [
+        "TEL-SHL-KYV-04-00350"
+      ],
+      "predictions": [
+        "PRED-000143",
+        "PRED-000203",
+        "PRED-000041"
+      ],
+      "riskAssessments": [
+        "RISK-000079",
+        "RISK-000187",
+        "RISK-000055"
+      ],
+      "recommendations": [
+        "REC-000044",
+        "REC-000047"
+      ],
+      "missionGroups": [
+        "MG-019",
+        "MG-013"
+      ],
+      "decisionHistory": [
+        "DEC-000290",
+        "DEC-000136"
+      ]
+    },
+    "cityId": "CTY-ZAP",
+    "affectedCities": [
+      "CTY-ZAP",
+      "CTY-CHE"
+    ],
+    "affectedAssets": [
+      "SHL-ZAP-02",
+      "PWR-MYK-01",
+      "BAT-ODE-02",
+      "RPT-MYK-01",
+      "SHL-KYV-10"
+    ],
+    "affectedPopulation": 22796,
+    "supportingPredictions": [
+      "PRED-000143",
+      "PRED-000203",
+      "PRED-000041"
+    ],
+    "supportingRiskAssessments": [
+      "RISK-000079",
+      "RISK-000187",
+      "RISK-000055"
+    ],
+    "supportingRecommendations": [
+      "REC-000044",
+      "REC-000047"
+    ],
+    "supportingMissionGroups": [
+      "MG-019",
+      "MG-013"
+    ],
+    "supportingTelemetry": [
+      "TEL-SHL-KYV-04-00350"
+    ],
+    "strategicImpact": "Improves hospital resilience ahead of forecast weather deterioration.",
+    "recommendedExecutiveAction": "Authorize additional repair team deployment to the affected region.",
+    "expectedRecoveryTimeMinutes": 243,
+    "estimatedEconomicImpact": 347649.1,
+    "estimatedEnergyRecoveredMWh": 322.4,
+    "estimatedPopulationProtected": 22796,
+    "createdAt": "2026-08-06T05:00:00Z",
+    "updatedAt": "2026-08-06T06:08:00Z"
+  },
+  {
+    "id": "EXI-0010",
+    "title": "Kyiv currently has the highest incident concentration",
+    "summary": "Kyiv currently has the highest incident concentration. Emergency coordinators should review resource allocation for Kyiv.",
+    "insightLevel": "Operational",
+    "category": "AI Confidence",
+    "priority": "High",
+    "severity": "moderate",
+    "overallConfidence": 89.8,
+    "confidenceBreakdown": {
+      "telemetryQuality": 91.1,
+      "historicalSimilarity": 90.5,
+      "resourceAvailability": 86.8,
+      "missionSuccessPrediction": 87.3,
+      "infrastructureHealth": 93.5,
+      "overallConfidence": 89.8
+    },
+    "trend": "Recovering",
+    "generatedFrom": {
+      "telemetry": [
+        "TEL-SHL-DNI-05-00463"
+      ],
+      "predictions": [
+        "PRED-000107",
+        "PRED-000039"
+      ],
+      "riskAssessments": [
+        "RISK-000031",
+        "RISK-000199",
+        "RISK-000065"
+      ],
+      "recommendations": [
+        "REC-000087",
+        "REC-000083",
+        "REC-000030"
+      ],
+      "missionGroups": [
+        "MG-012",
+        "MG-017"
+      ],
+      "decisionHistory": [
+        "DEC-000174",
+        "DEC-000018"
+      ]
+    },
+    "cityId": "CTY-KYV",
+    "affectedCities": [
+      "CTY-KYV"
+    ],
+    "affectedAssets": [
+      "PWR-KYV-02",
+      "HOS-LVI-03",
+      "SHL-DNI-01",
+      "SHL-DNI-02",
+      "BAT-KHE-01",
+      "PWR-DNI-02"
+    ],
+    "affectedPopulation": 80814,
+    "supportingPredictions": [
+      "PRED-000107",
+      "PRED-000039"
+    ],
+    "supportingRiskAssessments": [
+      "RISK-000031",
+      "RISK-000199",
+      "RISK-000065"
+    ],
+    "supportingRecommendations": [
+      "REC-000087",
+      "REC-000083",
+      "REC-000030"
+    ],
+    "supportingMissionGroups": [
+      "MG-012",
+      "MG-017"
+    ],
+    "supportingTelemetry": [
+      "TEL-SHL-DNI-05-00463"
+    ],
+    "strategicImpact": "Sustains national grid stability during ongoing recovery operations.",
+    "recommendedExecutiveAction": "Approve emergency fuel resupply to sustain generator operations.",
+    "expectedRecoveryTimeMinutes": 381,
+    "estimatedEconomicImpact": 243803.7,
+    "estimatedEnergyRecoveredMWh": 426.2,
+    "estimatedPopulationProtected": 80814,
+    "createdAt": "2026-08-05T07:00:00Z",
+    "updatedAt": "2026-08-05T09:08:00Z"
+  },
+  {
+    "id": "EXI-0011",
+    "title": "Fuel logistics becoming constrained in Dnipro",
+    "summary": "Fuel logistics becoming constrained in Dnipro. Emergency coordinators should review resource allocation for Dnipro.",
+    "insightLevel": "Operational",
+    "category": "Energy Stability",
+    "priority": "Low",
+    "severity": "critical",
+    "overallConfidence": 90.9,
+    "confidenceBreakdown": {
+      "telemetryQuality": 93.3,
+      "historicalSimilarity": 86.3,
+      "resourceAvailability": 96.1,
+      "missionSuccessPrediction": 82.6,
+      "infrastructureHealth": 96.0,
+      "overallConfidence": 90.9
+    },
+    "trend": "Recovering",
+    "generatedFrom": {
+      "telemetry": [
+        "TEL-BAT-KHA-03-01151"
+      ],
+      "predictions": [
+        "PRED-000112",
+        "PRED-000024"
+      ],
+      "riskAssessments": [
+        "RISK-000214",
+        "RISK-000019"
+      ],
+      "recommendations": [
+        "REC-000002"
+      ],
+      "missionGroups": [
+        "MG-002",
+        "MG-022"
+      ],
+      "decisionHistory": [
+        "DEC-000136",
+        "DEC-000080"
+      ]
+    },
+    "cityId": "CTY-DNI",
+    "affectedCities": [
+      "CTY-DNI"
+    ],
+    "affectedAssets": [
+      "MG-006",
+      "HOS-DNI-05",
+      "RPT-KYV-01"
+    ],
+    "affectedPopulation": 39220,
+    "supportingPredictions": [
+      "PRED-000112",
+      "PRED-000024"
+    ],
+    "supportingRiskAssessments": [
+      "RISK-000214",
+      "RISK-000019"
+    ],
+    "supportingRecommendations": [
+      "REC-000002"
+    ],
+    "supportingMissionGroups": [
+      "MG-002",
+      "MG-022"
+    ],
+    "supportingTelemetry": [
+      "TEL-BAT-KHA-03-01151"
+    ],
+    "strategicImpact": "Sustains national grid stability during ongoing recovery operations.",
+    "recommendedExecutiveAction": "Escalate to national grid operators for cross-regional load support.",
+    "expectedRecoveryTimeMinutes": 196,
+    "estimatedEconomicImpact": 86051.8,
+    "estimatedEnergyRecoveredMWh": 1329.6,
+    "estimatedPopulationProtected": 39220,
+    "createdAt": "2026-08-05T22:00:00Z",
+    "updatedAt": "2026-08-05T22:30:00Z"
+  },
+  {
+    "id": "EXI-0012",
+    "title": "Fuel logistics becoming constrained in Kyiv",
+    "summary": "Fuel logistics becoming constrained in Kyiv. Emergency coordinators should review resource allocation for Kyiv.",
+    "insightLevel": "Operational",
+    "category": "Communication Readiness",
+    "priority": "Low",
+    "severity": "critical",
+    "overallConfidence": 93.4,
+    "confidenceBreakdown": {
+      "telemetryQuality": 98.7,
+      "historicalSimilarity": 90.7,
+      "resourceAvailability": 96.5,
+      "missionSuccessPrediction": 92.6,
+      "infrastructureHealth": 88.5,
+      "overallConfidence": 93.4
+    },
+    "trend": "Improving",
+    "generatedFrom": {
+      "telemetry": [
+        "TEL-SHL-KYV-05-00360",
+        "TEL-BAT-ODE-03-01188"
+      ],
+      "predictions": [
+        "PRED-000151"
+      ],
+      "riskAssessments": [
+        "RISK-000017",
+        "RISK-000105"
+      ],
+      "recommendations": [
+        "REC-000131",
+        "REC-000121",
+        "REC-000052"
+      ],
+      "missionGroups": [
+        "MG-013",
+        "MG-012"
+      ],
+      "decisionHistory": [
+        "DEC-000294"
+      ]
+    },
+    "cityId": "CTY-KYV",
+    "affectedCities": [
+      "CTY-KYV"
+    ],
+    "affectedAssets": [
+      "SHL-KHE-03",
+      "HOS-KHA-01",
+      "HOS-DNI-03",
+      "HOS-CHE-01",
+      "SUB-CHE-01"
+    ],
+    "affectedPopulation": 65083,
+    "supportingPredictions": [
+      "PRED-000151"
+    ],
+    "supportingRiskAssessments": [
+      "RISK-000017",
+      "RISK-000105"
+    ],
+    "supportingRecommendations": [
+      "REC-000131",
+      "REC-000121",
+      "REC-000052"
+    ],
+    "supportingMissionGroups": [
+      "MG-013",
+      "MG-012"
+    ],
+    "supportingTelemetry": [
+      "TEL-SHL-KYV-05-00360",
+      "TEL-BAT-ODE-03-01188"
+    ],
+    "strategicImpact": "Strengthens fuel logistics continuity for backup power operations.",
+    "recommendedExecutiveAction": "Approve emergency fuel resupply to sustain generator operations.",
+    "expectedRecoveryTimeMinutes": 463,
+    "estimatedEconomicImpact": 122348.8,
+    "estimatedEnergyRecoveredMWh": 1291.6,
+    "estimatedPopulationProtected": 65083,
+    "createdAt": "2026-08-05T09:00:00Z",
+    "updatedAt": "2026-08-05T12:01:00Z"
+  },
+  {
+    "id": "EXI-0013",
+    "title": "Kyiv currently has the highest incident concentration",
+    "summary": "Kyiv currently has the highest incident concentration. Emergency coordinators should review resource allocation for Kyiv.",
+    "insightLevel": "Operational",
+    "category": "Fuel Sustainability",
+    "priority": "Medium",
+    "severity": "moderate",
+    "overallConfidence": 90.0,
+    "confidenceBreakdown": {
+      "telemetryQuality": 96.7,
+      "historicalSimilarity": 92.2,
+      "resourceAvailability": 88.7,
+      "missionSuccessPrediction": 84.9,
+      "infrastructureHealth": 87.3,
+      "overallConfidence": 90.0
+    },
+    "trend": "Stable",
+    "generatedFrom": {
+      "telemetry": [
+        "TEL-GEN-LVI-02-01050"
+      ],
+      "predictions": [
+        "PRED-000005"
+      ],
+      "riskAssessments": [
+        "RISK-000083"
+      ],
+      "recommendations": [
+        "REC-000072",
+        "REC-000085",
+        "REC-000062"
+      ],
+      "missionGroups": [
+        "MG-009"
+      ],
+      "decisionHistory": [
+        "DEC-000100"
+      ]
+    },
+    "cityId": "CTY-KYV",
+    "affectedCities": [
+      "CTY-KYV"
+    ],
+    "affectedAssets": [
+      "SUB-KYV-02",
+      "SUB-DNI-03",
+      "SHL-KHE-02",
+      "SHL-ZAP-06"
+    ],
+    "affectedPopulation": 348580,
+    "supportingPredictions": [
+      "PRED-000005"
+    ],
+    "supportingRiskAssessments": [
+      "RISK-000083"
+    ],
+    "supportingRecommendations": [
+      "REC-000072",
+      "REC-000085",
+      "REC-000062"
+    ],
+    "supportingMissionGroups": [
+      "MG-009"
+    ],
+    "supportingTelemetry": [
+      "TEL-GEN-LVI-02-01050"
+    ],
+    "strategicImpact": "Improves hospital resilience ahead of forecast weather deterioration.",
+    "recommendedExecutiveAction": "Approve emergency fuel resupply to sustain generator operations.",
+    "expectedRecoveryTimeMinutes": 102,
+    "estimatedEconomicImpact": 453597.6,
+    "estimatedEnergyRecoveredMWh": 1147.5,
+    "estimatedPopulationProtected": 348580,
+    "createdAt": "2026-08-05T16:00:00Z",
+    "updatedAt": "2026-08-05T19:03:00Z"
+  },
+  {
+    "id": "EXI-0014",
+    "title": "Repair team delayed en route to Odesa Regional Power Plant 1",
+    "summary": "Repair team delayed en route to Odesa Regional Power Plant 1. Immediate operator attention recommended for PWR-ODE-01.",
+    "insightLevel": "Tactical",
+    "category": "Energy Stability",
+    "priority": "Critical",
+    "severity": "elevated",
+    "overallConfidence": 90.7,
+    "confidenceBreakdown": {
+      "telemetryQuality": 96.7,
+      "historicalSimilarity": 86.0,
+      "resourceAvailability": 93.3,
+      "missionSuccessPrediction": 94.0,
+      "infrastructureHealth": 83.4,
+      "overallConfidence": 90.7
+    },
+    "trend": "Degrading",
+    "generatedFrom": {
+      "telemetry": [
+        "TEL-SHL-CHE-03-00640"
+      ],
+      "predictions": [
+        "PRED-000211",
+        "PRED-000060"
+      ],
+      "riskAssessments": [
+        "RISK-000139",
+        "RISK-000094",
+        "RISK-000091"
+      ],
+      "recommendations": [
+        "REC-000134",
+        "REC-000052",
+        "REC-000097"
+      ],
+      "missionGroups": [
+        "MG-019",
+        "MG-016"
+      ],
+      "decisionHistory": [
+        "DEC-000175",
+        "DEC-000012"
+      ]
+    },
+    "cityId": "CTY-SUM",
+    "affectedCities": [
+      "CTY-ODE"
+    ],
+    "affectedAssets": [
+      "SHL-MYK-02",
+      "SUB-MYK-01",
+      "SHL-MYK-05",
+      "RPT-MYK-01",
+      "SUB-CHE-01",
+      "SUB-LVI-02"
+    ],
+    "affectedPopulation": 51831,
+    "supportingPredictions": [
+      "PRED-000211",
+      "PRED-000060"
+    ],
+    "supportingRiskAssessments": [
+      "RISK-000139",
+      "RISK-000094",
+      "RISK-000091"
+    ],
+    "supportingRecommendations": [
+      "REC-000134",
+      "REC-000052",
+      "REC-000097"
+    ],
+    "supportingMissionGroups": [
+      "MG-019",
+      "MG-016"
+    ],
+    "supportingTelemetry": [
+      "TEL-SHL-CHE-03-00640"
+    ],
+    "strategicImpact": "Reduces population risk exposure across the affected region.",
+    "recommendedExecutiveAction": "Authorize additional repair team deployment to the affected region.",
+    "expectedRecoveryTimeMinutes": 392,
+    "estimatedEconomicImpact": 404681.5,
+    "estimatedEnergyRecoveredMWh": 1435.4,
+    "estimatedPopulationProtected": 51831,
+    "createdAt": "2026-08-05T23:00:00Z",
+    "updatedAt": "2026-08-06T00:24:00Z"
+  },
+  {
+    "id": "EXI-0015",
+    "title": "Repair team delayed en route to Zaporizhzhia Substation 3",
+    "summary": "Repair team delayed en route to Zaporizhzhia Substation 3. Immediate operator attention recommended for SUB-ZAP-03.",
+    "insightLevel": "Tactical",
+    "category": "Communication Readiness",
+    "priority": "Low",
+    "severity": "elevated",
+    "overallConfidence": 91.2,
+    "confidenceBreakdown": {
+      "telemetryQuality": 98.5,
+      "historicalSimilarity": 84.3,
+      "resourceAvailability": 89.6,
+      "missionSuccessPrediction": 93.7,
+      "infrastructureHealth": 89.8,
+      "overallConfidence": 91.2
+    },
+    "trend": "Degrading",
+    "generatedFrom": {
+      "telemetry": [
+        "TEL-RPT-KHA-02-01382",
+        "TEL-SHL-DNI-04-00457"
+      ],
+      "predictions": [
+        "PRED-000111",
+        "PRED-000030",
+        "PRED-000165"
+      ],
+      "riskAssessments": [
+        "RISK-000038",
+        "RISK-000054"
+      ],
+      "recommendations": [
+        "REC-000005",
+        "REC-000026",
+        "REC-000009"
+      ],
+      "missionGroups": [
+        "MG-015"
+      ],
+      "decisionHistory": [
+        "DEC-000118",
+        "DEC-000192"
+      ]
+    },
+    "cityId": "CTY-KHA",
+    "affectedCities": [
+      "CTY-ZAP"
+    ],
+    "affectedAssets": [
+      "SUB-CHE-02",
+      "HOS-LVI-03",
+      "HOS-MYK-02",
+      "HOS-CHE-02",
+      "SHL-KYV-09"
+    ],
+    "affectedPopulation": 9204,
+    "supportingPredictions": [
+      "PRED-000111",
+      "PRED-000030",
+      "PRED-000165"
+    ],
+    "supportingRiskAssessments": [
+      "RISK-000038",
+      "RISK-000054"
+    ],
+    "supportingRecommendations": [
+      "REC-000005",
+      "REC-000026",
+      "REC-000009"
+    ],
+    "supportingMissionGroups": [
+      "MG-015"
+    ],
+    "supportingTelemetry": [
+      "TEL-RPT-KHA-02-01382",
+      "TEL-SHL-DNI-04-00457"
+    ],
+    "strategicImpact": "Sustains national grid stability during ongoing recovery operations.",
+    "recommendedExecutiveAction": "Maintain current resource allocation posture.",
+    "expectedRecoveryTimeMinutes": 151,
+    "estimatedEconomicImpact": 93426.1,
+    "estimatedEnergyRecoveredMWh": 298.8,
+    "estimatedPopulationProtected": 9204,
+    "createdAt": "2026-08-05T04:00:00Z",
+    "updatedAt": "2026-08-05T06:19:00Z"
+  },
+  {
+    "id": "EXI-0016",
+    "title": "Energy recovery exceeding expectations nationwide",
+    "summary": "Energy recovery exceeding expectations nationwide. Strategic recommendation: sustain current national resource allocation posture.",
+    "insightLevel": "Strategic",
+    "category": "Fuel Sustainability",
+    "priority": "High",
+    "severity": "elevated",
+    "overallConfidence": 89.2,
+    "confidenceBreakdown": {
+      "telemetryQuality": 97.1,
+      "historicalSimilarity": 85.9,
+      "resourceAvailability": 79.9,
+      "missionSuccessPrediction": 92.2,
+      "infrastructureHealth": 91.0,
+      "overallConfidence": 89.2
+    },
+    "trend": "Stable",
+    "generatedFrom": {
+      "telemetry": [
+        "TEL-HOS-MYK-03-00276"
+      ],
+      "predictions": [
+        "PRED-000133",
+        "PRED-000070"
+      ],
+      "riskAssessments": [
+        "RISK-000091"
+      ],
+      "recommendations": [
+        "REC-000178"
+      ],
+      "missionGroups": [
+        "MG-024"
+      ],
+      "decisionHistory": [
+        "DEC-000010"
+      ]
+    },
+    "cityId": "CTY-MYK",
+    "affectedCities": [
+      "CTY-KHA",
+      "CTY-KYV",
+      "CTY-SUM",
+      "CTY-LVI"
+    ],
+    "affectedAssets": [
+      "SHL-MYK-02",
+      "SUB-ODE-03"
+    ],
+    "affectedPopulation": 148407,
+    "supportingPredictions": [
+      "PRED-000133",
+      "PRED-000070"
+    ],
+    "supportingRiskAssessments": [
+      "RISK-000091"
+    ],
+    "supportingRecommendations": [
+      "REC-000178"
+    ],
+    "supportingMissionGroups": [
+      "MG-024"
+    ],
+    "supportingTelemetry": [
+      "TEL-HOS-MYK-03-00276"
+    ],
+    "strategicImpact": "Improves hospital resilience ahead of forecast weather deterioration.",
+    "recommendedExecutiveAction": "Escalate to national grid operators for cross-regional load support.",
+    "expectedRecoveryTimeMinutes": 167,
+    "estimatedEconomicImpact": 224639.1,
+    "estimatedEnergyRecoveredMWh": 675.8,
+    "estimatedPopulationProtected": 148407,
+    "createdAt": "2026-08-04T16:00:00Z",
+    "updatedAt": "2026-08-04T18:39:00Z"
+  },
+  {
+    "id": "EXI-0017",
+    "title": "Generator fuel critical on Mykolaiv Combined Heat & Power Plant 1",
+    "summary": "Generator fuel critical on Mykolaiv Combined Heat & Power Plant 1. Immediate operator attention recommended for PWR-MYK-01.",
+    "insightLevel": "Tactical",
+    "category": "Fuel Sustainability",
+    "priority": "Medium",
+    "severity": "elevated",
+    "overallConfidence": 89.6,
+    "confidenceBreakdown": {
+      "telemetryQuality": 91.4,
+      "historicalSimilarity": 87.7,
+      "resourceAvailability": 80.8,
+      "missionSuccessPrediction": 94.2,
+      "infrastructureHealth": 94.0,
+      "overallConfidence": 89.6
+    },
+    "trend": "Degrading",
+    "generatedFrom": {
+      "telemetry": [
+        "TEL-SUB-KYV-02-00792"
+      ],
+      "predictions": [
+        "PRED-000211"
+      ],
+      "riskAssessments": [
+        "RISK-000152"
+      ],
+      "recommendations": [
+        "REC-000142",
+        "REC-000106",
+        "REC-000173"
+      ],
+      "missionGroups": [
+        "MG-012",
+        "MG-014"
+      ],
+      "decisionHistory": [
+        "DEC-000063"
+      ]
+    },
+    "cityId": "CTY-LVI",
+    "affectedCities": [
+      "CTY-MYK"
+    ],
+    "affectedAssets": [
+      "RPT-CHE-01",
+      "SUB-DNI-01",
+      "GEN-KHA-02",
+      "SHL-DNI-02"
+    ],
+    "affectedPopulation": 43719,
+    "supportingPredictions": [
+      "PRED-000211"
+    ],
+    "supportingRiskAssessments": [
+      "RISK-000152"
+    ],
+    "supportingRecommendations": [
+      "REC-000142",
+      "REC-000106",
+      "REC-000173"
+    ],
+    "supportingMissionGroups": [
+      "MG-012",
+      "MG-014"
+    ],
+    "supportingTelemetry": [
+      "TEL-SUB-KYV-02-00792"
+    ],
+    "strategicImpact": "Sustains national grid stability during ongoing recovery operations.",
+    "recommendedExecutiveAction": "Approve emergency fuel resupply to sustain generator operations.",
+    "expectedRecoveryTimeMinutes": 202,
+    "estimatedEconomicImpact": 396830.6,
+    "estimatedEnergyRecoveredMWh": 1367.6,
+    "estimatedPopulationProtected": 43719,
+    "createdAt": "2026-08-05T11:00:00Z",
+    "updatedAt": "2026-08-05T11:31:00Z"
+  },
+  {
+    "id": "EXI-0018",
+    "title": "Population risk trending down across affected regions",
+    "summary": "Population risk trending down across affected regions. Strategic recommendation: sustain current national resource allocation posture.",
+    "insightLevel": "Strategic",
+    "category": "Population Safety",
+    "priority": "High",
+    "severity": "elevated",
+    "overallConfidence": 87.9,
+    "confidenceBreakdown": {
+      "telemetryQuality": 93.8,
+      "historicalSimilarity": 91.3,
+      "resourceAvailability": 86.4,
+      "missionSuccessPrediction": 82.8,
+      "infrastructureHealth": 85.0,
+      "overallConfidence": 87.9
+    },
+    "trend": "Stable",
+    "generatedFrom": {
+      "telemetry": [
+        "TEL-FTR-SUM-01-01345",
+        "TEL-SUB-ODE-01-00845"
+      ],
+      "predictions": [
+        "PRED-000151",
+        "PRED-000026"
+      ],
+      "riskAssessments": [
+        "RISK-000141"
+      ],
+      "recommendations": [
+        "REC-000096"
+      ],
+      "missionGroups": [
+        "MG-002",
+        "MG-001"
+      ],
+      "decisionHistory": [
+        "DEC-000181"
+      ]
+    },
+    "cityId": "CTY-KHA",
+    "affectedCities": [
+      "CTY-MYK",
+      "CTY-SUM",
+      "CTY-KYV",
+      "CTY-ZAP",
+      "CTY-KHA"
+    ],
+    "affectedAssets": [
+      "HOS-KHA-04",
+      "SUB-CHE-01"
+    ],
+    "affectedPopulation": 6862,
+    "supportingPredictions": [
+      "PRED-000151",
+      "PRED-000026"
+    ],
+    "supportingRiskAssessments": [
+      "RISK-000141"
+    ],
+    "supportingRecommendations": [
+      "REC-000096"
+    ],
+    "supportingMissionGroups": [
+      "MG-002",
+      "MG-001"
+    ],
+    "supportingTelemetry": [
+      "TEL-FTR-SUM-01-01345",
+      "TEL-SUB-ODE-01-00845"
+    ],
+    "strategicImpact": "Improves hospital resilience ahead of forecast weather deterioration.",
+    "recommendedExecutiveAction": "Escalate to national grid operators for cross-regional load support.",
+    "expectedRecoveryTimeMinutes": 413,
+    "estimatedEconomicImpact": 325097.3,
+    "estimatedEnergyRecoveredMWh": 1456.2,
+    "estimatedPopulationProtected": 6862,
+    "createdAt": "2026-08-04T18:00:00Z",
+    "updatedAt": "2026-08-04T18:23:00Z"
+  },
+  {
+    "id": "EXI-0019",
+    "title": "Fuel logistics becoming constrained in Dnipro",
+    "summary": "Fuel logistics becoming constrained in Dnipro. Emergency coordinators should review resource allocation for Dnipro.",
+    "insightLevel": "Operational",
+    "category": "National Risk",
+    "priority": "High",
+    "severity": "elevated",
+    "overallConfidence": 91.3,
+    "confidenceBreakdown": {
+      "telemetryQuality": 98.6,
+      "historicalSimilarity": 91.3,
+      "resourceAvailability": 89.8,
+      "missionSuccessPrediction": 90.7,
+      "infrastructureHealth": 86.0,
+      "overallConfidence": 91.3
+    },
+    "trend": "Improving",
+    "generatedFrom": {
+      "telemetry": [
+        "TEL-SUB-ZAP-02-00866",
+        "TEL-GEN-KHA-03-00977"
+      ],
+      "predictions": [
+        "PRED-000038",
+        "PRED-000152",
+        "PRED-000039"
+      ],
+      "riskAssessments": [
+        "RISK-000056"
+      ],
+      "recommendations": [
+        "REC-000004"
+      ],
+      "missionGroups": [
+        "MG-014"
+      ],
+      "decisionHistory": [
+        "DEC-000091",
+        "DEC-000159"
+      ]
+    },
+    "cityId": "CTY-DNI",
+    "affectedCities": [
+      "CTY-DNI"
+    ],
+    "affectedAssets": [
+      "SHL-SUM-03",
+      "SHL-KHA-01"
+    ],
+    "affectedPopulation": 9195,
+    "supportingPredictions": [
+      "PRED-000038",
+      "PRED-000152",
+      "PRED-000039"
+    ],
+    "supportingRiskAssessments": [
+      "RISK-000056"
+    ],
+    "supportingRecommendations": [
+      "REC-000004"
+    ],
+    "supportingMissionGroups": [
+      "MG-014"
+    ],
+    "supportingTelemetry": [
+      "TEL-SUB-ZAP-02-00866",
+      "TEL-GEN-KHA-03-00977"
+    ],
+    "strategicImpact": "Strengthens fuel logistics continuity for backup power operations.",
+    "recommendedExecutiveAction": "Maintain current resource allocation posture.",
+    "expectedRecoveryTimeMinutes": 378,
+    "estimatedEconomicImpact": 361667.0,
+    "estimatedEnergyRecoveredMWh": 410.1,
+    "estimatedPopulationProtected": 9195,
+    "createdAt": "2026-08-05T07:00:00Z",
+    "updatedAt": "2026-08-05T09:22:00Z"
+  },
+  {
+    "id": "EXI-0020",
+    "title": "Battery unit below threshold at Dnipro Clinical Hospital No.3",
+    "summary": "Battery unit below threshold at Dnipro Clinical Hospital No.3. Immediate operator attention recommended for HOS-DNI-03.",
+    "insightLevel": "Tactical",
+    "category": "AI Confidence",
+    "priority": "Critical",
+    "severity": "informational",
+    "overallConfidence": 86.9,
+    "confidenceBreakdown": {
+      "telemetryQuality": 87.9,
+      "historicalSimilarity": 84.5,
+      "resourceAvailability": 84.9,
+      "missionSuccessPrediction": 91.2,
+      "infrastructureHealth": 86.1,
+      "overallConfidence": 86.9
+    },
+    "trend": "Stable",
+    "generatedFrom": {
+      "telemetry": [
+        "TEL-SUB-ODE-01-00841"
+      ],
+      "predictions": [
+        "PRED-000196",
+        "PRED-000012",
+        "PRED-000049"
+      ],
+      "riskAssessments": [
+        "RISK-000099",
+        "RISK-000168"
+      ],
+      "recommendations": [
+        "REC-000104",
+        "REC-000146",
+        "REC-000170"
+      ],
+      "missionGroups": [
+        "MG-013"
+      ],
+      "decisionHistory": [
+        "DEC-000224"
+      ]
+    },
+    "cityId": "CTY-LVI",
+    "affectedCities": [
+      "CTY-DNI"
+    ],
+    "affectedAssets": [
+      "HOS-KHA-04",
+      "GEN-MYK-02",
+      "PWR-KHA-01",
+      "SUB-ZAP-02",
+      "SHL-SUM-01"
+    ],
+    "affectedPopulation": 64794,
+    "supportingPredictions": [
+      "PRED-000196",
+      "PRED-000012",
+      "PRED-000049"
+    ],
+    "supportingRiskAssessments": [
+      "RISK-000099",
+      "RISK-000168"
+    ],
+    "supportingRecommendations": [
+      "REC-000104",
+      "REC-000146",
+      "REC-000170"
+    ],
+    "supportingMissionGroups": [
+      "MG-013"
+    ],
+    "supportingTelemetry": [
+      "TEL-SUB-ODE-01-00841"
+    ],
+    "strategicImpact": "Reduces population risk exposure across the affected region.",
+    "recommendedExecutiveAction": "Escalate to national grid operators for cross-regional load support.",
+    "expectedRecoveryTimeMinutes": 188,
+    "estimatedEconomicImpact": 64130.8,
+    "estimatedEnergyRecoveredMWh": 250.1,
+    "estimatedPopulationProtected": 64794,
+    "createdAt": "2026-08-05T19:00:00Z",
+    "updatedAt": "2026-08-05T19:56:00Z"
+  },
+  {
+    "id": "EXI-0021",
+    "title": "National grid stability improved 12.0% during the last 24 hours",
+    "summary": "National grid stability improved 12.0% during the last 24 hours. Strategic recommendation: sustain current national resource allocation posture.",
+    "insightLevel": "Strategic",
+    "category": "Communication Readiness",
+    "priority": "High",
+    "severity": "critical",
+    "overallConfidence": 89.0,
+    "confidenceBreakdown": {
+      "telemetryQuality": 94.0,
+      "historicalSimilarity": 94.2,
+      "resourceAvailability": 88.3,
+      "missionSuccessPrediction": 87.8,
+      "infrastructureHealth": 80.8,
+      "overallConfidence": 89.0
+    },
+    "trend": "Degrading",
+    "generatedFrom": {
+      "telemetry": [
+        "TEL-SUB-KHA-03-00817"
+      ],
+      "predictions": [
+        "PRED-000040",
+        "PRED-000156",
+        "PRED-000071"
+      ],
+      "riskAssessments": [
+        "RISK-000007",
+        "RISK-000001",
+        "RISK-000172"
+      ],
+      "recommendations": [
+        "REC-000162",
+        "REC-000125",
+        "REC-000175"
+      ],
+      "missionGroups": [
+        "MG-013",
+        "MG-006"
+      ],
+      "decisionHistory": [
+        "DEC-000066",
+        "DEC-000218"
+      ]
+    },
+    "cityId": "CTY-ODE",
+    "affectedCities": [
+      "CTY-ODE",
+      "CTY-KHA",
+      "CTY-DNI",
+      "CTY-KHE",
+      "CTY-SUM"
+    ],
+    "affectedAssets": [
+      "SUB-KHA-01",
+      "HOS-KYV-07",
+      "GEN-KHA-02",
+      "SUB-LVI-01",
+      "HOS-KYV-01",
+      "GEN-SUM-02"
+    ],
+    "affectedPopulation": 14411,
+    "supportingPredictions": [
+      "PRED-000040",
+      "PRED-000156",
+      "PRED-000071"
+    ],
+    "supportingRiskAssessments": [
+      "RISK-000007",
+      "RISK-000001",
+      "RISK-000172"
+    ],
+    "supportingRecommendations": [
+      "REC-000162",
+      "REC-000125",
+      "REC-000175"
+    ],
+    "supportingMissionGroups": [
+      "MG-013",
+      "MG-006"
+    ],
+    "supportingTelemetry": [
+      "TEL-SUB-KHA-03-00817"
+    ],
+    "strategicImpact": "Reduces population risk exposure across the affected region.",
+    "recommendedExecutiveAction": "Approve emergency fuel resupply to sustain generator operations.",
+    "expectedRecoveryTimeMinutes": 261,
+    "estimatedEconomicImpact": 352864.5,
+    "estimatedEnergyRecoveredMWh": 1071.3,
+    "estimatedPopulationProtected": 14411,
+    "createdAt": "2026-08-05T16:00:00Z",
+    "updatedAt": "2026-08-05T18:08:00Z"
+  },
+  {
+    "id": "EXI-0022",
+    "title": "Generator fuel critical on Kyiv Mobile Generator Unit 1",
+    "summary": "Generator fuel critical on Kyiv Mobile Generator Unit 1. Immediate operator attention recommended for GEN-KYV-01.",
+    "insightLevel": "Tactical",
+    "category": "Fuel Sustainability",
+    "priority": "Medium",
+    "severity": "informational",
+    "overallConfidence": 89.5,
+    "confidenceBreakdown": {
+      "telemetryQuality": 85.1,
+      "historicalSimilarity": 85.7,
+      "resourceAvailability": 93.0,
+      "missionSuccessPrediction": 86.7,
+      "infrastructureHealth": 96.8,
+      "overallConfidence": 89.5
+    },
+    "trend": "Improving",
+    "generatedFrom": {
+      "telemetry": [
+        "TEL-BAT-ODE-01-01173"
+      ],
+      "predictions": [
+        "PRED-000113",
+        "PRED-000160",
+        "PRED-000008"
+      ],
+      "riskAssessments": [
+        "RISK-000114"
+      ],
+      "recommendations": [
+        "REC-000163",
+        "REC-000135"
+      ],
+      "missionGroups": [
+        "MG-011",
+        "MG-007"
+      ],
+      "decisionHistory": [
+        "DEC-000198",
+        "DEC-000039"
+      ]
+    },
+    "cityId": "CTY-KHE",
+    "affectedCities": [
+      "CTY-KYV"
+    ],
+    "affectedAssets": [
+      "PWR-SUM-01",
+      "SUB-ODE-03",
+      "PWR-ODE-02"
+    ],
+    "affectedPopulation": 99365,
+    "supportingPredictions": [
+      "PRED-000113",
+      "PRED-000160",
+      "PRED-000008"
+    ],
+    "supportingRiskAssessments": [
+      "RISK-000114"
+    ],
+    "supportingRecommendations": [
+      "REC-000163",
+      "REC-000135"
+    ],
+    "supportingMissionGroups": [
+      "MG-011",
+      "MG-007"
+    ],
+    "supportingTelemetry": [
+      "TEL-BAT-ODE-01-01173"
+    ],
+    "strategicImpact": "Sustains national grid stability during ongoing recovery operations.",
+    "recommendedExecutiveAction": "Authorize additional repair team deployment to the affected region.",
+    "expectedRecoveryTimeMinutes": 400,
+    "estimatedEconomicImpact": 224268.0,
+    "estimatedEnergyRecoveredMWh": 1465.8,
+    "estimatedPopulationProtected": 99365,
+    "createdAt": "2026-08-05T09:00:00Z",
+    "updatedAt": "2026-08-05T09:40:00Z"
+  },
+  {
+    "id": "EXI-0023",
+    "title": "Population risk trending down across affected regions",
+    "summary": "Population risk trending down across affected regions. Strategic recommendation: sustain current national resource allocation posture.",
+    "insightLevel": "Strategic",
+    "category": "National Risk",
+    "priority": "High",
+    "severity": "moderate",
+    "overallConfidence": 87.2,
+    "confidenceBreakdown": {
+      "telemetryQuality": 89.7,
+      "historicalSimilarity": 87.6,
+      "resourceAvailability": 77.3,
+      "missionSuccessPrediction": 96.3,
+      "infrastructureHealth": 84.9,
+      "overallConfidence": 87.2
+    },
+    "trend": "Degrading",
+    "generatedFrom": {
+      "telemetry": [
+        "TEL-SHL-ODE-06-00512",
+        "TEL-SHL-KHA-07-00431"
+      ],
+      "predictions": [
+        "PRED-000115",
+        "PRED-000168",
+        "PRED-000137"
+      ],
+      "riskAssessments": [
+        "RISK-000116",
+        "RISK-000110"
+      ],
+      "recommendations": [
+        "REC-000110",
+        "REC-000130"
+      ],
+      "missionGroups": [
+        "MG-023",
+        "MG-010"
+      ],
+      "decisionHistory": [
+        "DEC-000277"
+      ]
+    },
+    "cityId": "CTY-ZAP",
+    "affectedCities": [
+      "CTY-MYK",
+      "CTY-ODE",
+      "CTY-LVI",
+      "CTY-SUM",
+      "CTY-KHA"
+    ],
+    "affectedAssets": [
+      "PWR-KYV-02",
+      "PWR-KHA-02",
+      "SUB-ZAP-02",
+      "PWR-ZAP-02"
+    ],
+    "affectedPopulation": 270841,
+    "supportingPredictions": [
+      "PRED-000115",
+      "PRED-000168",
+      "PRED-000137"
+    ],
+    "supportingRiskAssessments": [
+      "RISK-000116",
+      "RISK-000110"
+    ],
+    "supportingRecommendations": [
+      "REC-000110",
+      "REC-000130"
+    ],
+    "supportingMissionGroups": [
+      "MG-023",
+      "MG-010"
+    ],
+    "supportingTelemetry": [
+      "TEL-SHL-ODE-06-00512",
+      "TEL-SHL-KHA-07-00431"
+    ],
+    "strategicImpact": "Strengthens fuel logistics continuity for backup power operations.",
+    "recommendedExecutiveAction": "Escalate to national grid operators for cross-regional load support.",
+    "expectedRecoveryTimeMinutes": 93,
+    "estimatedEconomicImpact": 466784.9,
+    "estimatedEnergyRecoveredMWh": 1325.1,
+    "estimatedPopulationProtected": 270841,
+    "createdAt": "2026-08-04T12:00:00Z",
+    "updatedAt": "2026-08-04T15:13:00Z"
+  },
+  {
+    "id": "EXI-0024",
+    "title": "Repair team delayed en route to Mykolaiv Emergency Shelter No.4",
+    "summary": "Repair team delayed en route to Mykolaiv Emergency Shelter No.4. Immediate operator attention recommended for SHL-MYK-04.",
+    "insightLevel": "Tactical",
+    "category": "Fuel Sustainability",
+    "priority": "Low",
+    "severity": "informational",
+    "overallConfidence": 88.0,
+    "confidenceBreakdown": {
+      "telemetryQuality": 88.3,
+      "historicalSimilarity": 89.9,
+      "resourceAvailability": 77.0,
+      "missionSuccessPrediction": 95.5,
+      "infrastructureHealth": 89.3,
+      "overallConfidence": 88.0
+    },
+    "trend": "Recovering",
+    "generatedFrom": {
+      "telemetry": [
+        "TEL-BAT-KHA-03-01147"
+      ],
+      "predictions": [
+        "PRED-000088"
+      ],
+      "riskAssessments": [
+        "RISK-000074",
+        "RISK-000082",
+        "RISK-000186"
+      ],
+      "recommendations": [
+        "REC-000004"
+      ],
+      "missionGroups": [
+        "MG-007"
+      ],
+      "decisionHistory": [
+        "DEC-000158",
+        "DEC-000094"
+      ]
+    },
+    "cityId": "CTY-KHA",
+    "affectedCities": [
+      "CTY-MYK"
+    ],
+    "affectedAssets": [
+      "SHL-ZAP-05",
+      "SHL-SUM-03",
+      "SHL-ODE-04",
+      "BAT-ODE-01"
+    ],
+    "affectedPopulation": 9195,
+    "supportingPredictions": [
+      "PRED-000088"
+    ],
+    "supportingRiskAssessments": [
+      "RISK-000074",
+      "RISK-000082",
+      "RISK-000186"
+    ],
+    "supportingRecommendations": [
+      "REC-000004"
+    ],
+    "supportingMissionGroups": [
+      "MG-007"
+    ],
+    "supportingTelemetry": [
+      "TEL-BAT-KHA-03-01147"
+    ],
+    "strategicImpact": "Strengthens fuel logistics continuity for backup power operations.",
+    "recommendedExecutiveAction": "Escalate to national grid operators for cross-regional load support.",
+    "expectedRecoveryTimeMinutes": 385,
+    "estimatedEconomicImpact": 39208.7,
+    "estimatedEnergyRecoveredMWh": 1162.3,
+    "estimatedPopulationProtected": 9195,
+    "createdAt": "2026-08-05T07:00:00Z",
+    "updatedAt": "2026-08-05T09:20:00Z"
+  },
+  {
+    "id": "EXI-0025",
+    "title": "Multiple mission groups in Lviv require additional repair teams",
+    "summary": "Multiple mission groups in Lviv require additional repair teams. Emergency coordinators should review resource allocation for Lviv.",
+    "insightLevel": "Operational",
+    "category": "Population Safety",
+    "priority": "Critical",
+    "severity": "moderate",
+    "overallConfidence": 93.4,
+    "confidenceBreakdown": {
+      "telemetryQuality": 95.2,
+      "historicalSimilarity": 96.8,
+      "resourceAvailability": 96.5,
+      "missionSuccessPrediction": 92.4,
+      "infrastructureHealth": 86.2,
+      "overallConfidence": 93.4
+    },
+    "trend": "Degrading",
+    "generatedFrom": {
+      "telemetry": [
+        "TEL-SUB-KYV-03-00796",
+        "TEL-SHL-DNI-03-00456"
+      ],
+      "predictions": [
+        "PRED-000023",
+        "PRED-000061"
+      ],
+      "riskAssessments": [
+        "RISK-000121",
+        "RISK-000047"
+      ],
+      "recommendations": [
+        "REC-000067"
+      ],
+      "missionGroups": [
+        "MG-004"
+      ],
+      "decisionHistory": [
+        "DEC-000298",
+        "DEC-000046"
+      ]
+    },
+    "cityId": "CTY-LVI",
+    "affectedCities": [
+      "CTY-LVI"
+    ],
+    "affectedAssets": [
+      "SUB-KYV-01",
+      "SUB-ZAP-01",
+      "SHL-KYV-02"
+    ],
+    "affectedPopulation": 79530,
+    "supportingPredictions": [
+      "PRED-000023",
+      "PRED-000061"
+    ],
+    "supportingRiskAssessments": [
+      "RISK-000121",
+      "RISK-000047"
+    ],
+    "supportingRecommendations": [
+      "REC-000067"
+    ],
+    "supportingMissionGroups": [
+      "MG-004"
+    ],
+    "supportingTelemetry": [
+      "TEL-SUB-KYV-03-00796",
+      "TEL-SHL-DNI-03-00456"
+    ],
+    "strategicImpact": "Sustains national grid stability during ongoing recovery operations.",
+    "recommendedExecutiveAction": "Approve emergency fuel resupply to sustain generator operations.",
+    "expectedRecoveryTimeMinutes": 461,
+    "estimatedEconomicImpact": 362934.3,
+    "estimatedEnergyRecoveredMWh": 1446.4,
+    "estimatedPopulationProtected": 79530,
+    "createdAt": "2026-08-06T05:00:00Z",
+    "updatedAt": "2026-08-06T05:58:00Z"
+  },
+  {
+    "id": "EXI-0026",
+    "title": "Hospital resilience reached 11.1% nationally",
+    "summary": "Hospital resilience reached 11.1% nationally. Strategic recommendation: sustain current national resource allocation posture.",
+    "insightLevel": "Strategic",
+    "category": "Fuel Sustainability",
+    "priority": "Medium",
+    "severity": "informational",
+    "overallConfidence": 91.1,
+    "confidenceBreakdown": {
+      "telemetryQuality": 96.6,
+      "historicalSimilarity": 90.8,
+      "resourceAvailability": 83.7,
+      "missionSuccessPrediction": 93.4,
+      "infrastructureHealth": 91.1,
+      "overallConfidence": 91.1
+    },
+    "trend": "Improving",
+    "generatedFrom": {
+      "telemetry": [
+        "TEL-HOS-KHA-03-00122",
+        "TEL-SHL-KHE-02-00679"
+      ],
+      "predictions": [
+        "PRED-000159",
+        "PRED-000238"
+      ],
+      "riskAssessments": [
+        "RISK-000018",
+        "RISK-000168",
+        "RISK-000016"
+      ],
+      "recommendations": [
+        "REC-000162",
+        "REC-000093",
+        "REC-000167"
+      ],
+      "missionGroups": [
+        "MG-010",
+        "MG-016"
+      ],
+      "decisionHistory": [
+        "DEC-000220"
+      ]
+    },
+    "cityId": "CTY-KYV",
+    "affectedCities": [
+      "CTY-MYK",
+      "CTY-SUM",
+      "CTY-DNI",
+      "CTY-KYV"
+    ],
+    "affectedAssets": [
+      "SUB-KHA-01",
+      "GEN-MYK-02",
+      "HOS-DNI-04",
+      "HOS-MYK-02",
+      "RPT-KHE-01",
+      "HOS-DNI-02"
+    ],
+    "affectedPopulation": 4652,
+    "supportingPredictions": [
+      "PRED-000159",
+      "PRED-000238"
+    ],
+    "supportingRiskAssessments": [
+      "RISK-000018",
+      "RISK-000168",
+      "RISK-000016"
+    ],
+    "supportingRecommendations": [
+      "REC-000162",
+      "REC-000093",
+      "REC-000167"
+    ],
+    "supportingMissionGroups": [
+      "MG-010",
+      "MG-016"
+    ],
+    "supportingTelemetry": [
+      "TEL-HOS-KHA-03-00122",
+      "TEL-SHL-KHE-02-00679"
+    ],
+    "strategicImpact": "Strengthens fuel logistics continuity for backup power operations.",
+    "recommendedExecutiveAction": "Escalate to national grid operators for cross-regional load support.",
+    "expectedRecoveryTimeMinutes": 267,
+    "estimatedEconomicImpact": 81693.0,
+    "estimatedEnergyRecoveredMWh": 598.9,
+    "estimatedPopulationProtected": 4652,
+    "createdAt": "2026-08-04T13:00:00Z",
+    "updatedAt": "2026-08-04T13:58:00Z"
+  },
+  {
+    "id": "EXI-0027",
+    "title": "Hospital resilience reached 20.2% nationally",
+    "summary": "Hospital resilience reached 20.2% nationally. Strategic recommendation: sustain current national resource allocation posture.",
+    "insightLevel": "Strategic",
+    "category": "Fuel Sustainability",
+    "priority": "Medium",
+    "severity": "moderate",
+    "overallConfidence": 87.5,
+    "confidenceBreakdown": {
+      "telemetryQuality": 89.3,
+      "historicalSimilarity": 89.7,
+      "resourceAvailability": 76.8,
+      "missionSuccessPrediction": 90.8,
+      "infrastructureHealth": 91.1,
+      "overallConfidence": 87.5
+    },
+    "trend": "Stable",
+    "generatedFrom": {
+      "telemetry": [
+        "TEL-HOS-KYV-01-00064",
+        "TEL-HOS-KHA-03-00126"
+      ],
+      "predictions": [
+        "PRED-000127"
+      ],
+      "riskAssessments": [
+        "RISK-000185",
+        "RISK-000091",
+        "RISK-000214"
+      ],
+      "recommendations": [
+        "REC-000180",
+        "REC-000094",
+        "REC-000024"
+      ],
+      "missionGroups": [
+        "MG-008",
+        "MG-003"
+      ],
+      "decisionHistory": [
+        "DEC-000214",
+        "DEC-000297"
+      ]
+    },
+    "cityId": "CTY-ZAP",
+    "affectedCities": [
+      "CTY-MYK",
+      "CTY-ZAP",
+      "CTY-ODE",
+      "CTY-KHA"
+    ],
+    "affectedAssets": [
+      "BAT-DNI-03",
+      "SHL-MYK-02",
+      "HOS-LVI-04",
+      "HOS-ZAP-01",
+      "SUB-ZAP-01",
+      "MG-006"
+    ],
+    "affectedPopulation": 9216,
+    "supportingPredictions": [
+      "PRED-000127"
+    ],
+    "supportingRiskAssessments": [
+      "RISK-000185",
+      "RISK-000091",
+      "RISK-000214"
+    ],
+    "supportingRecommendations": [
+      "REC-000180",
+      "REC-000094",
+      "REC-000024"
+    ],
+    "supportingMissionGroups": [
+      "MG-008",
+      "MG-003"
+    ],
+    "supportingTelemetry": [
+      "TEL-HOS-KYV-01-00064",
+      "TEL-HOS-KHA-03-00126"
+    ],
+    "strategicImpact": "Reduces population risk exposure across the affected region.",
+    "recommendedExecutiveAction": "Escalate to national grid operators for cross-regional load support.",
+    "expectedRecoveryTimeMinutes": 32,
+    "estimatedEconomicImpact": 308858.7,
+    "estimatedEnergyRecoveredMWh": 130.7,
+    "estimatedPopulationProtected": 9216,
+    "createdAt": "2026-08-05T17:00:00Z",
+    "updatedAt": "2026-08-05T17:52:00Z"
+  },
+  {
+    "id": "EXI-0028",
+    "title": "Energy recovery exceeding expectations nationwide",
+    "summary": "Energy recovery exceeding expectations nationwide. Strategic recommendation: sustain current national resource allocation posture.",
+    "insightLevel": "Strategic",
+    "category": "Communication Readiness",
+    "priority": "Medium",
+    "severity": "elevated",
+    "overallConfidence": 91.6,
+    "confidenceBreakdown": {
+      "telemetryQuality": 91.9,
+      "historicalSimilarity": 89.2,
+      "resourceAvailability": 94.9,
+      "missionSuccessPrediction": 91.5,
+      "infrastructureHealth": 90.7,
+      "overallConfidence": 91.6
+    },
+    "trend": "Degrading",
+    "generatedFrom": {
+      "telemetry": [
+        "TEL-HOS-SUM-02-00304",
+        "TEL-CTY-ZAP-00028"
+      ],
+      "predictions": [
+        "PRED-000053"
+      ],
+      "riskAssessments": [
+        "RISK-000162",
+        "RISK-000073"
+      ],
+      "recommendations": [
+        "REC-000138",
+        "REC-000106"
+      ],
+      "missionGroups": [
+        "MG-008"
+      ],
+      "decisionHistory": [
+        "DEC-000144"
+      ]
+    },
+    "cityId": "CTY-MYK",
+    "affectedCities": [
+      "CTY-KYV",
+      "CTY-CHE",
+      "CTY-LVI",
+      "CTY-KHA"
+    ],
+    "affectedAssets": [
+      "GEN-ZAP-02",
+      "SHL-ODE-03",
+      "PWR-KHA-01",
+      "SHL-DNI-02"
+    ],
+    "affectedPopulation": 54290,
+    "supportingPredictions": [
+      "PRED-000053"
+    ],
+    "supportingRiskAssessments": [
+      "RISK-000162",
+      "RISK-000073"
+    ],
+    "supportingRecommendations": [
+      "REC-000138",
+      "REC-000106"
+    ],
+    "supportingMissionGroups": [
+      "MG-008"
+    ],
+    "supportingTelemetry": [
+      "TEL-HOS-SUM-02-00304",
+      "TEL-CTY-ZAP-00028"
+    ],
+    "strategicImpact": "Strengthens fuel logistics continuity for backup power operations.",
+    "recommendedExecutiveAction": "Approve emergency fuel resupply to sustain generator operations.",
+    "expectedRecoveryTimeMinutes": 452,
+    "estimatedEconomicImpact": 426390.9,
+    "estimatedEnergyRecoveredMWh": 886.9,
+    "estimatedPopulationProtected": 54290,
+    "createdAt": "2026-08-05T07:00:00Z",
+    "updatedAt": "2026-08-05T07:39:00Z"
+  },
+  {
+    "id": "EXI-0029",
+    "title": "Kherson currently has the highest incident concentration",
+    "summary": "Kherson currently has the highest incident concentration. Emergency coordinators should review resource allocation for Kherson.",
+    "insightLevel": "Operational",
+    "category": "Mission Effectiveness",
+    "priority": "Medium",
+    "severity": "elevated",
+    "overallConfidence": 88.2,
+    "confidenceBreakdown": {
+      "telemetryQuality": 96.1,
+      "historicalSimilarity": 88.8,
+      "resourceAvailability": 77.9,
+      "missionSuccessPrediction": 94.6,
+      "infrastructureHealth": 83.6,
+      "overallConfidence": 88.2
+    },
+    "trend": "Improving",
+    "generatedFrom": {
+      "telemetry": [
+        "TEL-HOS-KHA-01-00110",
+        "TEL-GEN-CHE-02-01080"
+      ],
+      "predictions": [
+        "PRED-000145",
+        "PRED-000160"
+      ],
+      "riskAssessments": [
+        "RISK-000037",
+        "RISK-000166"
+      ],
+      "recommendations": [
+        "REC-000045",
+        "REC-000135"
+      ],
+      "missionGroups": [
+        "MG-012",
+        "MG-016"
+      ],
+      "decisionHistory": [
+        "DEC-000128"
+      ]
+    },
+    "cityId": "CTY-KHE",
+    "affectedCities": [
+      "CTY-KHE"
+    ],
+    "affectedAssets": [
+      "PWR-MYK-01",
+      "GEN-LVI-03",
+      "SUB-ODE-03",
+      "HOS-CHE-01"
+    ],
+    "affectedPopulation": 46005,
+    "supportingPredictions": [
+      "PRED-000145",
+      "PRED-000160"
+    ],
+    "supportingRiskAssessments": [
+      "RISK-000037",
+      "RISK-000166"
+    ],
+    "supportingRecommendations": [
+      "REC-000045",
+      "REC-000135"
+    ],
+    "supportingMissionGroups": [
+      "MG-012",
+      "MG-016"
+    ],
+    "supportingTelemetry": [
+      "TEL-HOS-KHA-01-00110",
+      "TEL-GEN-CHE-02-01080"
+    ],
+    "strategicImpact": "Strengthens fuel logistics continuity for backup power operations.",
+    "recommendedExecutiveAction": "Approve emergency fuel resupply to sustain generator operations.",
+    "expectedRecoveryTimeMinutes": 307,
+    "estimatedEconomicImpact": 160417.2,
+    "estimatedEnergyRecoveredMWh": 1399.0,
+    "estimatedPopulationProtected": 46005,
+    "createdAt": "2026-08-05T13:00:00Z",
+    "updatedAt": "2026-08-05T16:10:00Z"
+  },
+  {
+    "id": "EXI-0030",
+    "title": "Multiple mission groups in Lviv require additional repair teams",
+    "summary": "Multiple mission groups in Lviv require additional repair teams. Emergency coordinators should review resource allocation for Lviv.",
+    "insightLevel": "Operational",
+    "category": "Communication Readiness",
+    "priority": "High",
+    "severity": "elevated",
+    "overallConfidence": 87.4,
+    "confidenceBreakdown": {
+      "telemetryQuality": 86.0,
+      "historicalSimilarity": 86.1,
+      "resourceAvailability": 85.0,
+      "missionSuccessPrediction": 96.9,
+      "infrastructureHealth": 82.8,
+      "overallConfidence": 87.4
+    },
+    "trend": "Improving",
+    "generatedFrom": {
+      "telemetry": [
+        "TEL-FTR-LVI-01-01324",
+        "TEL-BAT-ZAP-01-01192"
+      ],
+      "predictions": [
+        "PRED-000196",
+        "PRED-000147",
+        "PRED-000076"
+      ],
+      "riskAssessments": [
+        "RISK-000093",
+        "RISK-000009"
+      ],
+      "recommendations": [
+        "REC-000054"
+      ],
+      "missionGroups": [
+        "MG-005"
+      ],
+      "decisionHistory": [
+        "DEC-000010",
+        "DEC-000023"
+      ]
+    },
+    "cityId": "CTY-LVI",
+    "affectedCities": [
+      "CTY-LVI"
+    ],
+    "affectedAssets": [
+      "SHL-MYK-04",
+      "SUB-MYK-02",
+      "HOS-KHA-01"
+    ],
+    "affectedPopulation": 3431,
+    "supportingPredictions": [
+      "PRED-000196",
+      "PRED-000147",
+      "PRED-000076"
+    ],
+    "supportingRiskAssessments": [
+      "RISK-000093",
+      "RISK-000009"
+    ],
+    "supportingRecommendations": [
+      "REC-000054"
+    ],
+    "supportingMissionGroups": [
+      "MG-005"
+    ],
+    "supportingTelemetry": [
+      "TEL-FTR-LVI-01-01324",
+      "TEL-BAT-ZAP-01-01192"
+    ],
+    "strategicImpact": "Improves hospital resilience ahead of forecast weather deterioration.",
+    "recommendedExecutiveAction": "Escalate to national grid operators for cross-regional load support.",
+    "expectedRecoveryTimeMinutes": 305,
+    "estimatedEconomicImpact": 475080.5,
+    "estimatedEnergyRecoveredMWh": 758.5,
+    "estimatedPopulationProtected": 3431,
+    "createdAt": "2026-08-05T15:00:00Z",
+    "updatedAt": "2026-08-05T17:15:00Z"
+  },
+  {
+    "id": "EXI-0031",
+    "title": "Hospital resilience reached 7.3% nationally",
+    "summary": "Hospital resilience reached 7.3% nationally. Strategic recommendation: sustain current national resource allocation posture.",
+    "insightLevel": "Strategic",
+    "category": "Fuel Sustainability",
+    "priority": "Critical",
+    "severity": "critical",
+    "overallConfidence": 85.7,
+    "confidenceBreakdown": {
+      "telemetryQuality": 90.8,
+      "historicalSimilarity": 95.4,
+      "resourceAvailability": 79.1,
+      "missionSuccessPrediction": 81.1,
+      "infrastructureHealth": 82.3,
+      "overallConfidence": 85.7
+    },
+    "trend": "Degrading",
+    "generatedFrom": {
+      "telemetry": [
+        "TEL-FTR-CHE-01-01341",
+        "TEL-CTY-MYK-00039"
+      ],
+      "predictions": [
+        "PRED-000072",
+        "PRED-000161"
+      ],
+      "riskAssessments": [
+        "RISK-000148"
+      ],
+      "recommendations": [
+        "REC-000129",
+        "REC-000170",
+        "REC-000007"
+      ],
+      "missionGroups": [
+        "MG-024",
+        "MG-004"
+      ],
+      "decisionHistory": [
+        "DEC-000256",
+        "DEC-000047"
+      ]
+    },
+    "cityId": "CTY-DNI",
+    "affectedCities": [
+      "CTY-MYK",
+      "CTY-ODE",
+      "CTY-LVI",
+      "CTY-ZAP"
+    ],
+    "affectedAssets": [
+      "SUB-DNI-03",
+      "GEN-KYV-03",
+      "SUB-ZAP-02",
+      "PWR-DNI-01"
+    ],
+    "affectedPopulation": 52259,
+    "supportingPredictions": [
+      "PRED-000072",
+      "PRED-000161"
+    ],
+    "supportingRiskAssessments": [
+      "RISK-000148"
+    ],
+    "supportingRecommendations": [
+      "REC-000129",
+      "REC-000170",
+      "REC-000007"
+    ],
+    "supportingMissionGroups": [
+      "MG-024",
+      "MG-004"
+    ],
+    "supportingTelemetry": [
+      "TEL-FTR-CHE-01-01341",
+      "TEL-CTY-MYK-00039"
+    ],
+    "strategicImpact": "Reduces population risk exposure across the affected region.",
+    "recommendedExecutiveAction": "Maintain current resource allocation posture.",
+    "expectedRecoveryTimeMinutes": 136,
+    "estimatedEconomicImpact": 136879.6,
+    "estimatedEnergyRecoveredMWh": 1022.3,
+    "estimatedPopulationProtected": 52259,
+    "createdAt": "2026-08-04T12:00:00Z",
+    "updatedAt": "2026-08-04T13:17:00Z"
+  },
+  {
+    "id": "EXI-0032",
+    "title": "Repair team delayed en route to Kharkiv Heating Point Shelter No.6",
+    "summary": "Repair team delayed en route to Kharkiv Heating Point Shelter No.6. Immediate operator attention recommended for SHL-KHA-06.",
+    "insightLevel": "Tactical",
+    "category": "Recovery Progress",
+    "priority": "High",
+    "severity": "elevated",
+    "overallConfidence": 86.1,
+    "confidenceBreakdown": {
+      "telemetryQuality": 88.8,
+      "historicalSimilarity": 95.7,
+      "resourceAvailability": 75.6,
+      "missionSuccessPrediction": 86.7,
+      "infrastructureHealth": 83.9,
+      "overallConfidence": 86.1
+    },
+    "trend": "Stable",
+    "generatedFrom": {
+      "telemetry": [
+        "TEL-GEN-KHA-01-00966"
+      ],
+      "predictions": [
+        "PRED-000045"
+      ],
+      "riskAssessments": [
+        "RISK-000131",
+        "RISK-000184",
+        "RISK-000188"
+      ],
+      "recommendations": [
+        "REC-000120"
+      ],
+      "missionGroups": [
+        "MG-005",
+        "MG-016"
+      ],
+      "decisionHistory": [
+        "DEC-000003",
+        "DEC-000163"
+      ]
+    },
+    "cityId": "CTY-CHE",
+    "affectedCities": [
+      "CTY-KHA"
+    ],
+    "affectedAssets": [
+      "BAT-ODE-03",
+      "BAT-DNI-02",
+      "SUB-ODE-01",
+      "SUB-KHE-01"
+    ],
+    "affectedPopulation": 2768,
+    "supportingPredictions": [
+      "PRED-000045"
+    ],
+    "supportingRiskAssessments": [
+      "RISK-000131",
+      "RISK-000184",
+      "RISK-000188"
+    ],
+    "supportingRecommendations": [
+      "REC-000120"
+    ],
+    "supportingMissionGroups": [
+      "MG-005",
+      "MG-016"
+    ],
+    "supportingTelemetry": [
+      "TEL-GEN-KHA-01-00966"
+    ],
+    "strategicImpact": "Sustains national grid stability during ongoing recovery operations.",
+    "recommendedExecutiveAction": "Authorize additional repair team deployment to the affected region.",
+    "expectedRecoveryTimeMinutes": 132,
+    "estimatedEconomicImpact": 265242.5,
+    "estimatedEnergyRecoveredMWh": 641.0,
+    "estimatedPopulationProtected": 2768,
+    "createdAt": "2026-08-05T12:00:00Z",
+    "updatedAt": "2026-08-05T14:28:00Z"
+  },
+  {
+    "id": "EXI-0033",
+    "title": "Multiple mission groups in Odesa require additional repair teams",
+    "summary": "Multiple mission groups in Odesa require additional repair teams. Emergency coordinators should review resource allocation for Odesa.",
+    "insightLevel": "Operational",
+    "category": "Communication Readiness",
+    "priority": "High",
+    "severity": "critical",
+    "overallConfidence": 91.6,
+    "confidenceBreakdown": {
+      "telemetryQuality": 88.3,
+      "historicalSimilarity": 95.3,
+      "resourceAvailability": 89.9,
+      "missionSuccessPrediction": 91.2,
+      "infrastructureHealth": 93.2,
+      "overallConfidence": 91.6
+    },
+    "trend": "Degrading",
+    "generatedFrom": {
+      "telemetry": [
+        "TEL-SHL-CHE-01-00626"
+      ],
+      "predictions": [
+        "PRED-000137",
+        "PRED-000132",
+        "PRED-000094"
+      ],
+      "riskAssessments": [
+        "RISK-000068"
+      ],
+      "recommendations": [
+        "REC-000046"
+      ],
+      "missionGroups": [
+        "MG-003"
+      ],
+      "decisionHistory": [
+        "DEC-000058",
+        "DEC-000015"
+      ]
+    },
+    "cityId": "CTY-ODE",
+    "affectedCities": [
+      "CTY-ODE"
+    ],
+    "affectedAssets": [
+      "SHL-DNI-05",
+      "HOS-KYV-08"
+    ],
+    "affectedPopulation": 16814,
+    "supportingPredictions": [
+      "PRED-000137",
+      "PRED-000132",
+      "PRED-000094"
+    ],
+    "supportingRiskAssessments": [
+      "RISK-000068"
+    ],
+    "supportingRecommendations": [
+      "REC-000046"
+    ],
+    "supportingMissionGroups": [
+      "MG-003"
+    ],
+    "supportingTelemetry": [
+      "TEL-SHL-CHE-01-00626"
+    ],
+    "strategicImpact": "Improves hospital resilience ahead of forecast weather deterioration.",
+    "recommendedExecutiveAction": "Authorize additional repair team deployment to the affected region.",
+    "expectedRecoveryTimeMinutes": 322,
+    "estimatedEconomicImpact": 113894.0,
+    "estimatedEnergyRecoveredMWh": 205.8,
+    "estimatedPopulationProtected": 16814,
+    "createdAt": "2026-08-05T19:00:00Z",
+    "updatedAt": "2026-08-05T22:07:00Z"
+  },
+  {
+    "id": "EXI-0034",
+    "title": "Fuel logistics becoming constrained in Chernihiv",
+    "summary": "Fuel logistics becoming constrained in Chernihiv. Emergency coordinators should review resource allocation for Chernihiv.",
+    "insightLevel": "Operational",
+    "category": "AI Confidence",
+    "priority": "High",
+    "severity": "critical",
+    "overallConfidence": 89.3,
+    "confidenceBreakdown": {
+      "telemetryQuality": 98.5,
+      "historicalSimilarity": 87.8,
+      "resourceAvailability": 77.9,
+      "missionSuccessPrediction": 92.2,
+      "infrastructureHealth": 90.1,
+      "overallConfidence": 89.3
+    },
+    "trend": "Degrading",
+    "generatedFrom": {
+      "telemetry": [
+        "TEL-HOS-KYV-05-00085"
+      ],
+      "predictions": [
+        "PRED-000103"
+      ],
+      "riskAssessments": [
+        "RISK-000037"
+      ],
+      "recommendations": [
+        "REC-000109"
+      ],
+      "missionGroups": [
+        "MG-012"
+      ],
+      "decisionHistory": [
+        "DEC-000145"
+      ]
+    },
+    "cityId": "CTY-CHE",
+    "affectedCities": [
+      "CTY-CHE"
+    ],
+    "affectedAssets": [
+      "HOS-CHE-01",
+      "GEN-KYV-04"
+    ],
+    "affectedPopulation": 2202,
+    "supportingPredictions": [
+      "PRED-000103"
+    ],
+    "supportingRiskAssessments": [
+      "RISK-000037"
+    ],
+    "supportingRecommendations": [
+      "REC-000109"
+    ],
+    "supportingMissionGroups": [
+      "MG-012"
+    ],
+    "supportingTelemetry": [
+      "TEL-HOS-KYV-05-00085"
+    ],
+    "strategicImpact": "Sustains national grid stability during ongoing recovery operations.",
+    "recommendedExecutiveAction": "Approve emergency fuel resupply to sustain generator operations.",
+    "expectedRecoveryTimeMinutes": 242,
+    "estimatedEconomicImpact": 286108.5,
+    "estimatedEnergyRecoveredMWh": 704.9,
+    "estimatedPopulationProtected": 2202,
+    "createdAt": "2026-08-05T07:00:00Z",
+    "updatedAt": "2026-08-05T08:47:00Z"
+  },
+  {
+    "id": "EXI-0035",
+    "title": "Kherson currently has the highest incident concentration",
+    "summary": "Kherson currently has the highest incident concentration. Emergency coordinators should review resource allocation for Kherson.",
+    "insightLevel": "Operational",
+    "category": "Infrastructure Health",
+    "priority": "Critical",
+    "severity": "elevated",
+    "overallConfidence": 87.8,
+    "confidenceBreakdown": {
+      "telemetryQuality": 96.4,
+      "historicalSimilarity": 95.6,
+      "resourceAvailability": 79.5,
+      "missionSuccessPrediction": 81.4,
+      "infrastructureHealth": 85.9,
+      "overallConfidence": 87.8
+    },
+    "trend": "Stable",
+    "generatedFrom": {
+      "telemetry": [
+        "TEL-SUB-DNI-01-00824",
+        "TEL-SHL-KHA-01-00395"
+      ],
+      "predictions": [
+        "PRED-000023",
+        "PRED-000139"
+      ],
+      "riskAssessments": [
+        "RISK-000210",
+        "RISK-000154",
+        "RISK-000088"
+      ],
+      "recommendations": [
+        "REC-000036",
+        "REC-000103"
+      ],
+      "missionGroups": [
+        "MG-005"
+      ],
+      "decisionHistory": [
+        "DEC-000264"
+      ]
+    },
+    "cityId": "CTY-KHE",
+    "affectedCities": [
+      "CTY-KHE"
+    ],
+    "affectedAssets": [
+      "GEN-KYV-04",
+      "GEN-KHA-04",
+      "SHL-LVI-05",
+      "HOS-SUM-03",
+      "MG-002"
+    ],
+    "affectedPopulation": 76809,
+    "supportingPredictions": [
+      "PRED-000023",
+      "PRED-000139"
+    ],
+    "supportingRiskAssessments": [
+      "RISK-000210",
+      "RISK-000154",
+      "RISK-000088"
+    ],
+    "supportingRecommendations": [
+      "REC-000036",
+      "REC-000103"
+    ],
+    "supportingMissionGroups": [
+      "MG-005"
+    ],
+    "supportingTelemetry": [
+      "TEL-SUB-DNI-01-00824",
+      "TEL-SHL-KHA-01-00395"
+    ],
+    "strategicImpact": "Sustains national grid stability during ongoing recovery operations.",
+    "recommendedExecutiveAction": "Approve emergency fuel resupply to sustain generator operations.",
+    "expectedRecoveryTimeMinutes": 276,
+    "estimatedEconomicImpact": 157413.6,
+    "estimatedEnergyRecoveredMWh": 1429.5,
+    "estimatedPopulationProtected": 76809,
+    "createdAt": "2026-08-06T02:00:00Z",
+    "updatedAt": "2026-08-06T04:15:00Z"
+  },
+  {
+    "id": "EXI-0036",
+    "title": "Fuel logistics becoming constrained in Odesa",
+    "summary": "Fuel logistics becoming constrained in Odesa. Emergency coordinators should review resource allocation for Odesa.",
+    "insightLevel": "Operational",
+    "category": "Mission Effectiveness",
+    "priority": "Critical",
+    "severity": "critical",
+    "overallConfidence": 89.4,
+    "confidenceBreakdown": {
+      "telemetryQuality": 85.1,
+      "historicalSimilarity": 88.2,
+      "resourceAvailability": 95.3,
+      "missionSuccessPrediction": 84.9,
+      "infrastructureHealth": 93.4,
+      "overallConfidence": 89.4
+    },
+    "trend": "Degrading",
+    "generatedFrom": {
+      "telemetry": [
+        "TEL-WH-CHE-01-01512",
+        "TEL-FTR-ZAP-02-01317"
+      ],
+      "predictions": [
+        "PRED-000106",
+        "PRED-000197"
+      ],
+      "riskAssessments": [
+        "RISK-000209"
+      ],
+      "recommendations": [
+        "REC-000081",
+        "REC-000149"
+      ],
+      "missionGroups": [
+        "MG-006"
+      ],
+      "decisionHistory": [
+        "DEC-000080"
+      ]
+    },
+    "cityId": "CTY-ODE",
+    "affectedCities": [
+      "CTY-ODE"
+    ],
+    "affectedAssets": [
+      "MG-001",
+      "HOS-DNI-04",
+      "HOS-KHE-02"
+    ],
+    "affectedPopulation": 17316,
+    "supportingPredictions": [
+      "PRED-000106",
+      "PRED-000197"
+    ],
+    "supportingRiskAssessments": [
+      "RISK-000209"
+    ],
+    "supportingRecommendations": [
+      "REC-000081",
+      "REC-000149"
+    ],
+    "supportingMissionGroups": [
+      "MG-006"
+    ],
+    "supportingTelemetry": [
+      "TEL-WH-CHE-01-01512",
+      "TEL-FTR-ZAP-02-01317"
+    ],
+    "strategicImpact": "Reduces population risk exposure across the affected region.",
+    "recommendedExecutiveAction": "Escalate to national grid operators for cross-regional load support.",
+    "expectedRecoveryTimeMinutes": 461,
+    "estimatedEconomicImpact": 493707.3,
+    "estimatedEnergyRecoveredMWh": 94.4,
+    "estimatedPopulationProtected": 17316,
+    "createdAt": "2026-08-05T06:00:00Z",
+    "updatedAt": "2026-08-05T08:26:00Z"
+  },
+  {
+    "id": "EXI-0037",
+    "title": "Hospital backup power active at Zaporizhzhia Civil Protection Shelter No.2",
+    "summary": "Hospital backup power active at Zaporizhzhia Civil Protection Shelter No.2. Immediate operator attention recommended for SHL-ZAP-02.",
+    "insightLevel": "Tactical",
+    "category": "Communication Readiness",
+    "priority": "High",
+    "severity": "critical",
+    "overallConfidence": 88.9,
+    "confidenceBreakdown": {
+      "telemetryQuality": 96.9,
+      "historicalSimilarity": 80.3,
+      "resourceAvailability": 84.8,
+      "missionSuccessPrediction": 89.4,
+      "infrastructureHealth": 93.2,
+      "overallConfidence": 88.9
+    },
+    "trend": "Improving",
+    "generatedFrom": {
+      "telemetry": [
+        "TEL-BAT-ZAP-01-01192",
+        "TEL-HOS-ODE-03-00187"
+      ],
+      "predictions": [
+        "PRED-000025"
+      ],
+      "riskAssessments": [
+        "RISK-000066",
+        "RISK-000175",
+        "RISK-000158"
+      ],
+      "recommendations": [
+        "REC-000014"
+      ],
+      "missionGroups": [
+        "MG-005",
+        "MG-017"
+      ],
+      "decisionHistory": [
+        "DEC-000061",
+        "DEC-000263"
+      ]
+    },
+    "cityId": "CTY-SUM",
+    "affectedCities": [
+      "CTY-ZAP"
+    ],
+    "affectedAssets": [
+      "PWR-ODE-01",
+      "SHL-DNI-03",
+      "BAT-KYV-01",
+      "GEN-ODE-01"
+    ],
+    "affectedPopulation": 42649,
+    "supportingPredictions": [
+      "PRED-000025"
+    ],
+    "supportingRiskAssessments": [
+      "RISK-000066",
+      "RISK-000175",
+      "RISK-000158"
+    ],
+    "supportingRecommendations": [
+      "REC-000014"
+    ],
+    "supportingMissionGroups": [
+      "MG-005",
+      "MG-017"
+    ],
+    "supportingTelemetry": [
+      "TEL-BAT-ZAP-01-01192",
+      "TEL-HOS-ODE-03-00187"
+    ],
+    "strategicImpact": "Strengthens fuel logistics continuity for backup power operations.",
+    "recommendedExecutiveAction": "Authorize additional repair team deployment to the affected region.",
+    "expectedRecoveryTimeMinutes": 93,
+    "estimatedEconomicImpact": 256334.6,
+    "estimatedEnergyRecoveredMWh": 629.3,
+    "estimatedPopulationProtected": 42649,
+    "createdAt": "2026-08-06T11:00:00Z",
+    "updatedAt": "2026-08-06T12:24:00Z"
+  },
+  {
+    "id": "EXI-0038",
+    "title": "Energy recovery exceeding expectations nationwide",
+    "summary": "Energy recovery exceeding expectations nationwide. Strategic recommendation: sustain current national resource allocation posture.",
+    "insightLevel": "Strategic",
+    "category": "Mission Effectiveness",
+    "priority": "Medium",
+    "severity": "elevated",
+    "overallConfidence": 87.1,
+    "confidenceBreakdown": {
+      "telemetryQuality": 88.1,
+      "historicalSimilarity": 87.3,
+      "resourceAvailability": 79.8,
+      "missionSuccessPrediction": 93.1,
+      "infrastructureHealth": 87.4,
+      "overallConfidence": 87.1
+    },
+    "trend": "Stable",
+    "generatedFrom": {
+      "telemetry": [
+        "TEL-HOS-DNI-03-00159",
+        "TEL-SUB-KYV-02-00790"
+      ],
+      "predictions": [
+        "PRED-000051",
+        "PRED-000005",
+        "PRED-000021"
+      ],
+      "riskAssessments": [
+        "RISK-000127",
+        "RISK-000148",
+        "RISK-000169"
+      ],
+      "recommendations": [
+        "REC-000149",
+        "REC-000172",
+        "REC-000029"
+      ],
+      "missionGroups": [
+        "MG-017"
+      ],
+      "decisionHistory": [
+        "DEC-000142",
+        "DEC-000162"
+      ]
+    },
+    "cityId": "CTY-CHE",
+    "affectedCities": [
+      "CTY-KHA",
+      "CTY-MYK",
+      "CTY-ODE",
+      "CTY-SUM"
+    ],
+    "affectedAssets": [
+      "GEN-KYV-03",
+      "SHL-DNI-05",
+      "SUB-KHA-03",
+      "GEN-CHE-01",
+      "SUB-KYV-03",
+      "HOS-DNI-04"
+    ],
+    "affectedPopulation": 33312,
+    "supportingPredictions": [
+      "PRED-000051",
+      "PRED-000005",
+      "PRED-000021"
+    ],
+    "supportingRiskAssessments": [
+      "RISK-000127",
+      "RISK-000148",
+      "RISK-000169"
+    ],
+    "supportingRecommendations": [
+      "REC-000149",
+      "REC-000172",
+      "REC-000029"
+    ],
+    "supportingMissionGroups": [
+      "MG-017"
+    ],
+    "supportingTelemetry": [
+      "TEL-HOS-DNI-03-00159",
+      "TEL-SUB-KYV-02-00790"
+    ],
+    "strategicImpact": "Sustains national grid stability during ongoing recovery operations.",
+    "recommendedExecutiveAction": "Escalate to national grid operators for cross-regional load support.",
+    "expectedRecoveryTimeMinutes": 185,
+    "estimatedEconomicImpact": 297106.8,
+    "estimatedEnergyRecoveredMWh": 1373.0,
+    "estimatedPopulationProtected": 33312,
+    "createdAt": "2026-08-06T04:00:00Z",
+    "updatedAt": "2026-08-06T07:07:00Z"
+  },
+  {
+    "id": "EXI-0039",
+    "title": "Hospital resilience reached 14.8% nationally",
+    "summary": "Hospital resilience reached 14.8% nationally. Strategic recommendation: sustain current national resource allocation posture.",
+    "insightLevel": "Strategic",
+    "category": "Recovery Progress",
+    "priority": "High",
+    "severity": "informational",
+    "overallConfidence": 88.1,
+    "confidenceBreakdown": {
+      "telemetryQuality": 88.6,
+      "historicalSimilarity": 87.1,
+      "resourceAvailability": 88.4,
+      "missionSuccessPrediction": 92.1,
+      "infrastructureHealth": 84.4,
+      "overallConfidence": 88.1
+    },
+    "trend": "Improving",
+    "generatedFrom": {
+      "telemetry": [
+        "TEL-SHL-KHE-01-00675"
+      ],
+      "predictions": [
+        "PRED-000164",
+        "PRED-000019",
+        "PRED-000134"
+      ],
+      "riskAssessments": [
+        "RISK-000183",
+        "RISK-000050",
+        "RISK-000070"
+      ],
+      "recommendations": [
+        "REC-000179",
+        "REC-000011"
+      ],
+      "missionGroups": [
+        "MG-020",
+        "MG-015"
+      ],
+      "decisionHistory": [
+        "DEC-000146",
+        "DEC-000267"
+      ]
+    },
+    "cityId": "CTY-KYV",
+    "affectedCities": [
+      "CTY-CHE",
+      "CTY-ZAP",
+      "CTY-MYK",
+      "CTY-KHA",
+      "CTY-LVI"
+    ],
+    "affectedAssets": [
+      "BAT-DNI-01",
+      "SHL-KYV-05",
+      "HOS-SUM-01",
+      "SHL-DNI-07",
+      "RPT-KYV-01"
+    ],
+    "affectedPopulation": 63354,
+    "supportingPredictions": [
+      "PRED-000164",
+      "PRED-000019",
+      "PRED-000134"
+    ],
+    "supportingRiskAssessments": [
+      "RISK-000183",
+      "RISK-000050",
+      "RISK-000070"
+    ],
+    "supportingRecommendations": [
+      "REC-000179",
+      "REC-000011"
+    ],
+    "supportingMissionGroups": [
+      "MG-020",
+      "MG-015"
+    ],
+    "supportingTelemetry": [
+      "TEL-SHL-KHE-01-00675"
+    ],
+    "strategicImpact": "Reduces population risk exposure across the affected region.",
+    "recommendedExecutiveAction": "Authorize additional repair team deployment to the affected region.",
+    "expectedRecoveryTimeMinutes": 93,
+    "estimatedEconomicImpact": 416074.6,
+    "estimatedEnergyRecoveredMWh": 1070.1,
+    "estimatedPopulationProtected": 63354,
+    "createdAt": "2026-08-06T09:00:00Z",
+    "updatedAt": "2026-08-06T11:48:00Z"
+  },
+  {
+    "id": "EXI-0040",
+    "title": "Multiple mission groups in Kharkiv require additional repair teams",
+    "summary": "Multiple mission groups in Kharkiv require additional repair teams. Emergency coordinators should review resource allocation for Kharkiv.",
+    "insightLevel": "Operational",
+    "category": "AI Confidence",
+    "priority": "Low",
+    "severity": "informational",
+    "overallConfidence": 89.9,
+    "confidenceBreakdown": {
+      "telemetryQuality": 95.6,
+      "historicalSimilarity": 88.8,
+      "resourceAvailability": 84.4,
+      "missionSuccessPrediction": 91.7,
+      "infrastructureHealth": 88.9,
+      "overallConfidence": 89.9
+    },
+    "trend": "Improving",
+    "generatedFrom": {
+      "telemetry": [
+        "TEL-GEN-LVI-01-01042"
+      ],
+      "predictions": [
+        "PRED-000166"
+      ],
+      "riskAssessments": [
+        "RISK-000103",
+        "RISK-000004",
+        "RISK-000221"
+      ],
+      "recommendations": [
+        "REC-000031"
+      ],
+      "missionGroups": [
+        "MG-022"
+      ],
+      "decisionHistory": [
+        "DEC-000072",
+        "DEC-000107"
+      ]
+    },
+    "cityId": "CTY-KHA",
+    "affectedCities": [
+      "CTY-KHA"
+    ],
+    "affectedAssets": [
+      "MG-013",
+      "HOS-KYV-04",
+      "SHL-KHE-01",
+      "HOS-KYV-08"
+    ],
+    "affectedPopulation": 129115,
+    "supportingPredictions": [
+      "PRED-000166"
+    ],
+    "supportingRiskAssessments": [
+      "RISK-000103",
+      "RISK-000004",
+      "RISK-000221"
+    ],
+    "supportingRecommendations": [
+      "REC-000031"
+    ],
+    "supportingMissionGroups": [
+      "MG-022"
+    ],
+    "supportingTelemetry": [
+      "TEL-GEN-LVI-01-01042"
+    ],
+    "strategicImpact": "Sustains national grid stability during ongoing recovery operations.",
+    "recommendedExecutiveAction": "Authorize additional repair team deployment to the affected region.",
+    "expectedRecoveryTimeMinutes": 112,
+    "estimatedEconomicImpact": 119902.5,
+    "estimatedEnergyRecoveredMWh": 487.0,
+    "estimatedPopulationProtected": 129115,
+    "createdAt": "2026-08-04T21:00:00Z",
+    "updatedAt": "2026-08-04T23:16:00Z"
+  }
+]

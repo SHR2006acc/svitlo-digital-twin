@@ -1,0 +1,2483 @@
+[
+  {
+    "id": "PB-001",
+    "missionTypeId": "MT-001",
+    "name": "Deploy Generator SOP",
+    "description": "Standard operating procedure defining how field teams execute a Deploy Generator mission.",
+    "estimatedDurationMinutes": 135,
+    "requiredResources": [
+      "Generator"
+    ],
+    "requiredPersonnel": 7,
+    "requiredSkills": [
+      "Electrical Systems"
+    ],
+    "requiredEquipment": [
+      "Generator"
+    ],
+    "riskLevel": "high",
+    "priority": "Critical",
+    "steps": [
+      {
+        "stepNumber": 1,
+        "title": "Confirm generator availability and fuel level",
+        "description": "Confirm generator availability and fuel level as part of the standard operating procedure.",
+        "estimatedDurationMinutes": 10,
+        "requiredRole": "Operator",
+        "requiredEquipment": [
+          "Generator"
+        ],
+        "verificationRequired": false
+      },
+      {
+        "stepNumber": 2,
+        "title": "Load generator onto transport vehicle",
+        "description": "Load generator onto transport vehicle as part of the standard operating procedure.",
+        "estimatedDurationMinutes": 10,
+        "requiredRole": "Team Lead",
+        "requiredEquipment": [
+          "Generator"
+        ],
+        "verificationRequired": false
+      },
+      {
+        "stepNumber": 3,
+        "title": "Transport generator to destination",
+        "description": "Transport generator to destination as part of the standard operating procedure.",
+        "estimatedDurationMinutes": 30,
+        "requiredRole": "Operator",
+        "requiredEquipment": [
+          "Generator"
+        ],
+        "verificationRequired": true
+      },
+      {
+        "stepNumber": 4,
+        "title": "Position and secure generator on site",
+        "description": "Position and secure generator on site as part of the standard operating procedure.",
+        "estimatedDurationMinutes": 30,
+        "requiredRole": "Engineer",
+        "requiredEquipment": [
+          "Generator"
+        ],
+        "verificationRequired": false
+      },
+      {
+        "stepNumber": 5,
+        "title": "Connect generator to facility power bus",
+        "description": "Connect generator to facility power bus as part of the standard operating procedure.",
+        "estimatedDurationMinutes": 30,
+        "requiredRole": "Engineer",
+        "requiredEquipment": [
+          "Generator"
+        ],
+        "verificationRequired": false
+      },
+      {
+        "stepNumber": 6,
+        "title": "Activate generator and verify output",
+        "description": "Activate generator and verify output as part of the standard operating procedure.",
+        "estimatedDurationMinutes": 15,
+        "requiredRole": "Team Lead",
+        "requiredEquipment": [
+          "Generator"
+        ],
+        "verificationRequired": true
+      },
+      {
+        "stepNumber": 7,
+        "title": "Monitor load for 15 minutes",
+        "description": "Monitor load for 15 minutes as part of the standard operating procedure.",
+        "estimatedDurationMinutes": 10,
+        "requiredRole": "Engineer",
+        "requiredEquipment": [
+          "Generator"
+        ],
+        "verificationRequired": true
+      }
+    ],
+    "verificationChecklist": [
+      "Resource dispatched and confirmed on site",
+      "Safety perimeter established",
+      "Target system status verified post-operation",
+      "Telemetry confirms expected recovery"
+    ],
+    "completionCriteria": "Mission is complete when deploy generator has been executed and target asset telemetry confirms restored/stable status.",
+    "fallbackProcedure": "If primary deploy generator procedure fails, escalate to backup resource and notify Mission Control for re-routing.",
+    "safetyGuidelines": [
+      "Maintain PPE compliance at all times",
+      "Coordinate with Mission Control before energizing any circuit",
+      "Halt operations immediately if unsafe conditions are detected"
+    ]
+  },
+  {
+    "id": "PB-002",
+    "missionTypeId": "MT-002",
+    "name": "Deploy Battery Unit SOP",
+    "description": "Standard operating procedure defining how field teams execute a Deploy Battery Unit mission.",
+    "estimatedDurationMinutes": 70,
+    "requiredResources": [
+      "Battery Unit"
+    ],
+    "requiredPersonnel": 7,
+    "requiredSkills": [
+      "Power Storage Systems"
+    ],
+    "requiredEquipment": [
+      "Battery Unit"
+    ],
+    "riskLevel": "medium",
+    "priority": "High",
+    "steps": [
+      {
+        "stepNumber": 1,
+        "title": "Verify battery unit charge level",
+        "description": "Verify battery unit charge level as part of the standard operating procedure.",
+        "estimatedDurationMinutes": 5,
+        "requiredRole": "Field Technician",
+        "requiredEquipment": [
+          "Battery Unit"
+        ],
+        "verificationRequired": false
+      },
+      {
+        "stepNumber": 2,
+        "title": "Transport battery unit to site",
+        "description": "Transport battery unit to site as part of the standard operating procedure.",
+        "estimatedDurationMinutes": 5,
+        "requiredRole": "Team Lead",
+        "requiredEquipment": [
+          "Battery Unit"
+        ],
+        "verificationRequired": false
+      },
+      {
+        "stepNumber": 3,
+        "title": "Install and connect battery unit",
+        "description": "Install and connect battery unit as part of the standard operating procedure.",
+        "estimatedDurationMinutes": 10,
+        "requiredRole": "Engineer",
+        "requiredEquipment": [
+          "Battery Unit"
+        ],
+        "verificationRequired": true
+      },
+      {
+        "stepNumber": 4,
+        "title": "Calibrate battery management system",
+        "description": "Calibrate battery management system as part of the standard operating procedure.",
+        "estimatedDurationMinutes": 30,
+        "requiredRole": "Field Technician",
+        "requiredEquipment": [
+          "Battery Unit"
+        ],
+        "verificationRequired": false
+      },
+      {
+        "stepNumber": 5,
+        "title": "Verify sustained output",
+        "description": "Verify sustained output as part of the standard operating procedure.",
+        "estimatedDurationMinutes": 20,
+        "requiredRole": "Engineer",
+        "requiredEquipment": [
+          "Battery Unit"
+        ],
+        "verificationRequired": true
+      }
+    ],
+    "verificationChecklist": [
+      "Resource dispatched and confirmed on site",
+      "Safety perimeter established",
+      "Target system status verified post-operation",
+      "Telemetry confirms expected recovery"
+    ],
+    "completionCriteria": "Mission is complete when deploy battery unit has been executed and target asset telemetry confirms restored/stable status.",
+    "fallbackProcedure": "If primary deploy battery unit procedure fails, escalate to backup resource and notify Mission Control for re-routing.",
+    "safetyGuidelines": [
+      "Maintain PPE compliance at all times",
+      "Coordinate with Mission Control before energizing any circuit",
+      "Halt operations immediately if unsafe conditions are detected"
+    ]
+  },
+  {
+    "id": "PB-003",
+    "missionTypeId": "MT-003",
+    "name": "Dispatch Fuel Truck SOP",
+    "description": "Standard operating procedure defining how field teams execute a Dispatch Fuel Truck mission.",
+    "estimatedDurationMinutes": 135,
+    "requiredResources": [
+      "Fuel Truck"
+    ],
+    "requiredPersonnel": 6,
+    "requiredSkills": [
+      "Hazmat Handling",
+      "Logistics"
+    ],
+    "requiredEquipment": [
+      "Fuel Truck"
+    ],
+    "riskLevel": "medium",
+    "priority": "High",
+    "steps": [
+      {
+        "stepNumber": 1,
+        "title": "Verify fuel truck load and manifest",
+        "description": "Verify fuel truck load and manifest as part of the standard operating procedure.",
+        "estimatedDurationMinutes": 30,
+        "requiredRole": "Engineer",
+        "requiredEquipment": [
+          "Fuel Truck"
+        ],
+        "verificationRequired": false
+      },
+      {
+        "stepNumber": 2,
+        "title": "Dispatch fuel truck to destination",
+        "description": "Dispatch fuel truck to destination as part of the standard operating procedure.",
+        "estimatedDurationMinutes": 30,
+        "requiredRole": "Operator",
+        "requiredEquipment": [
+          "Fuel Truck"
+        ],
+        "verificationRequired": false
+      },
+      {
+        "stepNumber": 3,
+        "title": "Travel to destination asset",
+        "description": "Travel to destination asset as part of the standard operating procedure.",
+        "estimatedDurationMinutes": 30,
+        "requiredRole": "Field Technician",
+        "requiredEquipment": [
+          "Fuel Truck"
+        ],
+        "verificationRequired": true
+      },
+      {
+        "stepNumber": 4,
+        "title": "Connect fuel line to generator/tank",
+        "description": "Connect fuel line to generator/tank as part of the standard operating procedure.",
+        "estimatedDurationMinutes": 5,
+        "requiredRole": "Operator",
+        "requiredEquipment": [
+          "Fuel Truck"
+        ],
+        "verificationRequired": false
+      },
+      {
+        "stepNumber": 5,
+        "title": "Transfer fuel and log volume",
+        "description": "Transfer fuel and log volume as part of the standard operating procedure.",
+        "estimatedDurationMinutes": 15,
+        "requiredRole": "Field Technician",
+        "requiredEquipment": [
+          "Fuel Truck"
+        ],
+        "verificationRequired": false
+      },
+      {
+        "stepNumber": 6,
+        "title": "Disconnect and verify seal",
+        "description": "Disconnect and verify seal as part of the standard operating procedure.",
+        "estimatedDurationMinutes": 15,
+        "requiredRole": "Engineer",
+        "requiredEquipment": [
+          "Fuel Truck"
+        ],
+        "verificationRequired": true
+      },
+      {
+        "stepNumber": 7,
+        "title": "Return truck to warehouse",
+        "description": "Return truck to warehouse as part of the standard operating procedure.",
+        "estimatedDurationMinutes": 10,
+        "requiredRole": "Engineer",
+        "requiredEquipment": [
+          "Fuel Truck"
+        ],
+        "verificationRequired": true
+      }
+    ],
+    "verificationChecklist": [
+      "Resource dispatched and confirmed on site",
+      "Safety perimeter established",
+      "Target system status verified post-operation",
+      "Telemetry confirms expected recovery"
+    ],
+    "completionCriteria": "Mission is complete when dispatch fuel truck has been executed and target asset telemetry confirms restored/stable status.",
+    "fallbackProcedure": "If primary dispatch fuel truck procedure fails, escalate to backup resource and notify Mission Control for re-routing.",
+    "safetyGuidelines": [
+      "Maintain PPE compliance at all times",
+      "Coordinate with Mission Control before energizing any circuit",
+      "Halt operations immediately if unsafe conditions are detected"
+    ]
+  },
+  {
+    "id": "PB-004",
+    "missionTypeId": "MT-004",
+    "name": "Dispatch Repair Team SOP",
+    "description": "Standard operating procedure defining how field teams execute a Dispatch Repair Team mission.",
+    "estimatedDurationMinutes": 100,
+    "requiredResources": [
+      "Repair Team"
+    ],
+    "requiredPersonnel": 2,
+    "requiredSkills": [
+      "Structural Repair"
+    ],
+    "requiredEquipment": [
+      "Repair Team"
+    ],
+    "riskLevel": "medium",
+    "priority": "High",
+    "steps": [
+      {
+        "stepNumber": 1,
+        "title": "Assemble repair team and equipment",
+        "description": "Assemble repair team and equipment as part of the standard operating procedure.",
+        "estimatedDurationMinutes": 5,
+        "requiredRole": "Operator",
+        "requiredEquipment": [
+          "Repair Team"
+        ],
+        "verificationRequired": false
+      },
+      {
+        "stepNumber": 2,
+        "title": "Travel to incident site",
+        "description": "Travel to incident site as part of the standard operating procedure.",
+        "estimatedDurationMinutes": 30,
+        "requiredRole": "Team Lead",
+        "requiredEquipment": [
+          "Repair Team"
+        ],
+        "verificationRequired": false
+      },
+      {
+        "stepNumber": 3,
+        "title": "Conduct on-site hazard assessment",
+        "description": "Conduct on-site hazard assessment as part of the standard operating procedure.",
+        "estimatedDurationMinutes": 30,
+        "requiredRole": "Field Technician",
+        "requiredEquipment": [
+          "Repair Team"
+        ],
+        "verificationRequired": true
+      },
+      {
+        "stepNumber": 4,
+        "title": "Perform repair procedure",
+        "description": "Perform repair procedure as part of the standard operating procedure.",
+        "estimatedDurationMinutes": 15,
+        "requiredRole": "Team Lead",
+        "requiredEquipment": [
+          "Repair Team"
+        ],
+        "verificationRequired": false
+      },
+      {
+        "stepNumber": 5,
+        "title": "Test repaired system",
+        "description": "Test repaired system as part of the standard operating procedure.",
+        "estimatedDurationMinutes": 10,
+        "requiredRole": "Operator",
+        "requiredEquipment": [
+          "Repair Team"
+        ],
+        "verificationRequired": false
+      },
+      {
+        "stepNumber": 6,
+        "title": "Document repair and close work order",
+        "description": "Document repair and close work order as part of the standard operating procedure.",
+        "estimatedDurationMinutes": 10,
+        "requiredRole": "Field Technician",
+        "requiredEquipment": [
+          "Repair Team"
+        ],
+        "verificationRequired": true
+      }
+    ],
+    "verificationChecklist": [
+      "Resource dispatched and confirmed on site",
+      "Safety perimeter established",
+      "Target system status verified post-operation",
+      "Telemetry confirms expected recovery"
+    ],
+    "completionCriteria": "Mission is complete when dispatch repair team has been executed and target asset telemetry confirms restored/stable status.",
+    "fallbackProcedure": "If primary dispatch repair team procedure fails, escalate to backup resource and notify Mission Control for re-routing.",
+    "safetyGuidelines": [
+      "Maintain PPE compliance at all times",
+      "Coordinate with Mission Control before energizing any circuit",
+      "Halt operations immediately if unsafe conditions are detected"
+    ]
+  },
+  {
+    "id": "PB-005",
+    "missionTypeId": "MT-005",
+    "name": "Repair Power Station SOP",
+    "description": "Standard operating procedure defining how field teams execute a Repair Power Station mission.",
+    "estimatedDurationMinutes": 105,
+    "requiredResources": [
+      "Repair Team",
+      "Engineering Vehicle"
+    ],
+    "requiredPersonnel": 6,
+    "requiredSkills": [
+      "High Voltage Systems",
+      "Turbine Repair"
+    ],
+    "requiredEquipment": [
+      "Repair Team",
+      "Engineering Vehicle"
+    ],
+    "riskLevel": "high",
+    "priority": "Critical",
+    "steps": [
+      {
+        "stepNumber": 1,
+        "title": "Assemble repair team and equipment",
+        "description": "Assemble repair team and equipment as part of the standard operating procedure.",
+        "estimatedDurationMinutes": 30,
+        "requiredRole": "Operator",
+        "requiredEquipment": [
+          "Repair Team",
+          "Engineering Vehicle"
+        ],
+        "verificationRequired": false
+      },
+      {
+        "stepNumber": 2,
+        "title": "Travel to incident site",
+        "description": "Travel to incident site as part of the standard operating procedure.",
+        "estimatedDurationMinutes": 20,
+        "requiredRole": "Field Technician",
+        "requiredEquipment": [
+          "Repair Team",
+          "Engineering Vehicle"
+        ],
+        "verificationRequired": false
+      },
+      {
+        "stepNumber": 3,
+        "title": "Conduct on-site hazard assessment",
+        "description": "Conduct on-site hazard assessment as part of the standard operating procedure.",
+        "estimatedDurationMinutes": 5,
+        "requiredRole": "Operator",
+        "requiredEquipment": [
+          "Repair Team",
+          "Engineering Vehicle"
+        ],
+        "verificationRequired": true
+      },
+      {
+        "stepNumber": 4,
+        "title": "Perform repair procedure",
+        "description": "Perform repair procedure as part of the standard operating procedure.",
+        "estimatedDurationMinutes": 15,
+        "requiredRole": "Team Lead",
+        "requiredEquipment": [
+          "Repair Team",
+          "Engineering Vehicle"
+        ],
+        "verificationRequired": false
+      },
+      {
+        "stepNumber": 5,
+        "title": "Test repaired system",
+        "description": "Test repaired system as part of the standard operating procedure.",
+        "estimatedDurationMinutes": 5,
+        "requiredRole": "Team Lead",
+        "requiredEquipment": [
+          "Repair Team",
+          "Engineering Vehicle"
+        ],
+        "verificationRequired": false
+      },
+      {
+        "stepNumber": 6,
+        "title": "Document repair and close work order",
+        "description": "Document repair and close work order as part of the standard operating procedure.",
+        "estimatedDurationMinutes": 30,
+        "requiredRole": "Field Technician",
+        "requiredEquipment": [
+          "Repair Team",
+          "Engineering Vehicle"
+        ],
+        "verificationRequired": true
+      }
+    ],
+    "verificationChecklist": [
+      "Resource dispatched and confirmed on site",
+      "Safety perimeter established",
+      "Target system status verified post-operation",
+      "Telemetry confirms expected recovery"
+    ],
+    "completionCriteria": "Mission is complete when repair power station has been executed and target asset telemetry confirms restored/stable status.",
+    "fallbackProcedure": "If primary repair power station procedure fails, escalate to backup resource and notify Mission Control for re-routing.",
+    "safetyGuidelines": [
+      "Maintain PPE compliance at all times",
+      "Coordinate with Mission Control before energizing any circuit",
+      "Halt operations immediately if unsafe conditions are detected"
+    ]
+  },
+  {
+    "id": "PB-006",
+    "missionTypeId": "MT-006",
+    "name": "Repair Substation SOP",
+    "description": "Standard operating procedure defining how field teams execute a Repair Substation mission.",
+    "estimatedDurationMinutes": 75,
+    "requiredResources": [
+      "Repair Team",
+      "Engineering Vehicle"
+    ],
+    "requiredPersonnel": 7,
+    "requiredSkills": [
+      "High Voltage Systems"
+    ],
+    "requiredEquipment": [
+      "Repair Team",
+      "Engineering Vehicle"
+    ],
+    "riskLevel": "high",
+    "priority": "Critical",
+    "steps": [
+      {
+        "stepNumber": 1,
+        "title": "Assemble repair team and equipment",
+        "description": "Assemble repair team and equipment as part of the standard operating procedure.",
+        "estimatedDurationMinutes": 5,
+        "requiredRole": "Engineer",
+        "requiredEquipment": [
+          "Repair Team",
+          "Engineering Vehicle"
+        ],
+        "verificationRequired": false
+      },
+      {
+        "stepNumber": 2,
+        "title": "Travel to incident site",
+        "description": "Travel to incident site as part of the standard operating procedure.",
+        "estimatedDurationMinutes": 5,
+        "requiredRole": "Team Lead",
+        "requiredEquipment": [
+          "Repair Team",
+          "Engineering Vehicle"
+        ],
+        "verificationRequired": false
+      },
+      {
+        "stepNumber": 3,
+        "title": "Conduct on-site hazard assessment",
+        "description": "Conduct on-site hazard assessment as part of the standard operating procedure.",
+        "estimatedDurationMinutes": 10,
+        "requiredRole": "Engineer",
+        "requiredEquipment": [
+          "Repair Team",
+          "Engineering Vehicle"
+        ],
+        "verificationRequired": true
+      },
+      {
+        "stepNumber": 4,
+        "title": "Perform repair procedure",
+        "description": "Perform repair procedure as part of the standard operating procedure.",
+        "estimatedDurationMinutes": 30,
+        "requiredRole": "Team Lead",
+        "requiredEquipment": [
+          "Repair Team",
+          "Engineering Vehicle"
+        ],
+        "verificationRequired": false
+      },
+      {
+        "stepNumber": 5,
+        "title": "Test repaired system",
+        "description": "Test repaired system as part of the standard operating procedure.",
+        "estimatedDurationMinutes": 15,
+        "requiredRole": "Engineer",
+        "requiredEquipment": [
+          "Repair Team",
+          "Engineering Vehicle"
+        ],
+        "verificationRequired": false
+      },
+      {
+        "stepNumber": 6,
+        "title": "Document repair and close work order",
+        "description": "Document repair and close work order as part of the standard operating procedure.",
+        "estimatedDurationMinutes": 10,
+        "requiredRole": "Team Lead",
+        "requiredEquipment": [
+          "Repair Team",
+          "Engineering Vehicle"
+        ],
+        "verificationRequired": true
+      }
+    ],
+    "verificationChecklist": [
+      "Resource dispatched and confirmed on site",
+      "Safety perimeter established",
+      "Target system status verified post-operation",
+      "Telemetry confirms expected recovery"
+    ],
+    "completionCriteria": "Mission is complete when repair substation has been executed and target asset telemetry confirms restored/stable status.",
+    "fallbackProcedure": "If primary repair substation procedure fails, escalate to backup resource and notify Mission Control for re-routing.",
+    "safetyGuidelines": [
+      "Maintain PPE compliance at all times",
+      "Coordinate with Mission Control before energizing any circuit",
+      "Halt operations immediately if unsafe conditions are detected"
+    ]
+  },
+  {
+    "id": "PB-007",
+    "missionTypeId": "MT-007",
+    "name": "Restore Communication Tower SOP",
+    "description": "Standard operating procedure defining how field teams execute a Restore Communication Tower mission.",
+    "estimatedDurationMinutes": 75,
+    "requiredResources": [
+      "Communication Vehicle",
+      "Repair Team"
+    ],
+    "requiredPersonnel": 4,
+    "requiredSkills": [
+      "Telecom Systems"
+    ],
+    "requiredEquipment": [
+      "Communication Vehicle",
+      "Repair Team"
+    ],
+    "riskLevel": "medium",
+    "priority": "Medium",
+    "steps": [
+      {
+        "stepNumber": 1,
+        "title": "Assess situation and confirm scope",
+        "description": "Assess situation and confirm scope as part of the standard operating procedure.",
+        "estimatedDurationMinutes": 15,
+        "requiredRole": "Engineer",
+        "requiredEquipment": [
+          "Communication Vehicle",
+          "Repair Team"
+        ],
+        "verificationRequired": false
+      },
+      {
+        "stepNumber": 2,
+        "title": "Mobilize required resources",
+        "description": "Mobilize required resources as part of the standard operating procedure.",
+        "estimatedDurationMinutes": 15,
+        "requiredRole": "Engineer",
+        "requiredEquipment": [
+          "Communication Vehicle",
+          "Repair Team"
+        ],
+        "verificationRequired": false
+      },
+      {
+        "stepNumber": 3,
+        "title": "Travel to destination",
+        "description": "Travel to destination as part of the standard operating procedure.",
+        "estimatedDurationMinutes": 30,
+        "requiredRole": "Engineer",
+        "requiredEquipment": [
+          "Communication Vehicle",
+          "Repair Team"
+        ],
+        "verificationRequired": true
+      },
+      {
+        "stepNumber": 4,
+        "title": "Execute operational procedure",
+        "description": "Execute operational procedure as part of the standard operating procedure.",
+        "estimatedDurationMinutes": 5,
+        "requiredRole": "Team Lead",
+        "requiredEquipment": [
+          "Communication Vehicle",
+          "Repair Team"
+        ],
+        "verificationRequired": false
+      },
+      {
+        "stepNumber": 5,
+        "title": "Verify outcome and report results",
+        "description": "Verify outcome and report results as part of the standard operating procedure.",
+        "estimatedDurationMinutes": 10,
+        "requiredRole": "Field Technician",
+        "requiredEquipment": [
+          "Communication Vehicle",
+          "Repair Team"
+        ],
+        "verificationRequired": true
+      }
+    ],
+    "verificationChecklist": [
+      "Resource dispatched and confirmed on site",
+      "Safety perimeter established",
+      "Target system status verified post-operation",
+      "Telemetry confirms expected recovery"
+    ],
+    "completionCriteria": "Mission is complete when restore communication tower has been executed and target asset telemetry confirms restored/stable status.",
+    "fallbackProcedure": "If primary restore communication tower procedure fails, escalate to backup resource and notify Mission Control for re-routing.",
+    "safetyGuidelines": [
+      "Maintain PPE compliance at all times",
+      "Coordinate with Mission Control before energizing any circuit",
+      "Halt operations immediately if unsafe conditions are detected"
+    ]
+  },
+  {
+    "id": "PB-008",
+    "missionTypeId": "MT-008",
+    "name": "Inspect Infrastructure SOP",
+    "description": "Standard operating procedure defining how field teams execute a Inspect Infrastructure mission.",
+    "estimatedDurationMinutes": 85,
+    "requiredResources": [
+      "Engineering Vehicle"
+    ],
+    "requiredPersonnel": 7,
+    "requiredSkills": [
+      "Structural Assessment"
+    ],
+    "requiredEquipment": [
+      "Engineering Vehicle"
+    ],
+    "riskLevel": "medium",
+    "priority": "Medium",
+    "steps": [
+      {
+        "stepNumber": 1,
+        "title": "Assess situation and confirm scope",
+        "description": "Assess situation and confirm scope as part of the standard operating procedure.",
+        "estimatedDurationMinutes": 15,
+        "requiredRole": "Field Technician",
+        "requiredEquipment": [
+          "Engineering Vehicle"
+        ],
+        "verificationRequired": false
+      },
+      {
+        "stepNumber": 2,
+        "title": "Mobilize required resources",
+        "description": "Mobilize required resources as part of the standard operating procedure.",
+        "estimatedDurationMinutes": 30,
+        "requiredRole": "Team Lead",
+        "requiredEquipment": [
+          "Engineering Vehicle"
+        ],
+        "verificationRequired": false
+      },
+      {
+        "stepNumber": 3,
+        "title": "Travel to destination",
+        "description": "Travel to destination as part of the standard operating procedure.",
+        "estimatedDurationMinutes": 30,
+        "requiredRole": "Team Lead",
+        "requiredEquipment": [
+          "Engineering Vehicle"
+        ],
+        "verificationRequired": true
+      },
+      {
+        "stepNumber": 4,
+        "title": "Execute operational procedure",
+        "description": "Execute operational procedure as part of the standard operating procedure.",
+        "estimatedDurationMinutes": 5,
+        "requiredRole": "Field Technician",
+        "requiredEquipment": [
+          "Engineering Vehicle"
+        ],
+        "verificationRequired": false
+      },
+      {
+        "stepNumber": 5,
+        "title": "Verify outcome and report results",
+        "description": "Verify outcome and report results as part of the standard operating procedure.",
+        "estimatedDurationMinutes": 5,
+        "requiredRole": "Team Lead",
+        "requiredEquipment": [
+          "Engineering Vehicle"
+        ],
+        "verificationRequired": true
+      }
+    ],
+    "verificationChecklist": [
+      "Resource dispatched and confirmed on site",
+      "Safety perimeter established",
+      "Target system status verified post-operation",
+      "Telemetry confirms expected recovery"
+    ],
+    "completionCriteria": "Mission is complete when inspect infrastructure has been executed and target asset telemetry confirms restored/stable status.",
+    "fallbackProcedure": "If primary inspect infrastructure procedure fails, escalate to backup resource and notify Mission Control for re-routing.",
+    "safetyGuidelines": [
+      "Maintain PPE compliance at all times",
+      "Coordinate with Mission Control before energizing any circuit",
+      "Halt operations immediately if unsafe conditions are detected"
+    ]
+  },
+  {
+    "id": "PB-009",
+    "missionTypeId": "MT-009",
+    "name": "Hospital Support SOP",
+    "description": "Standard operating procedure defining how field teams execute a Hospital Support mission.",
+    "estimatedDurationMinutes": 75,
+    "requiredResources": [
+      "Medical Unit",
+      "Generator"
+    ],
+    "requiredPersonnel": 3,
+    "requiredSkills": [
+      "Medical Logistics"
+    ],
+    "requiredEquipment": [
+      "Medical Unit",
+      "Generator"
+    ],
+    "riskLevel": "high",
+    "priority": "Critical",
+    "steps": [
+      {
+        "stepNumber": 1,
+        "title": "Assess situation and confirm scope",
+        "description": "Assess situation and confirm scope as part of the standard operating procedure.",
+        "estimatedDurationMinutes": 5,
+        "requiredRole": "Field Technician",
+        "requiredEquipment": [
+          "Medical Unit",
+          "Generator"
+        ],
+        "verificationRequired": false
+      },
+      {
+        "stepNumber": 2,
+        "title": "Mobilize required resources",
+        "description": "Mobilize required resources as part of the standard operating procedure.",
+        "estimatedDurationMinutes": 15,
+        "requiredRole": "Field Technician",
+        "requiredEquipment": [
+          "Medical Unit",
+          "Generator"
+        ],
+        "verificationRequired": false
+      },
+      {
+        "stepNumber": 3,
+        "title": "Travel to destination",
+        "description": "Travel to destination as part of the standard operating procedure.",
+        "estimatedDurationMinutes": 30,
+        "requiredRole": "Team Lead",
+        "requiredEquipment": [
+          "Medical Unit",
+          "Generator"
+        ],
+        "verificationRequired": true
+      },
+      {
+        "stepNumber": 4,
+        "title": "Execute operational procedure",
+        "description": "Execute operational procedure as part of the standard operating procedure.",
+        "estimatedDurationMinutes": 15,
+        "requiredRole": "Engineer",
+        "requiredEquipment": [
+          "Medical Unit",
+          "Generator"
+        ],
+        "verificationRequired": false
+      },
+      {
+        "stepNumber": 5,
+        "title": "Verify outcome and report results",
+        "description": "Verify outcome and report results as part of the standard operating procedure.",
+        "estimatedDurationMinutes": 10,
+        "requiredRole": "Team Lead",
+        "requiredEquipment": [
+          "Medical Unit",
+          "Generator"
+        ],
+        "verificationRequired": true
+      }
+    ],
+    "verificationChecklist": [
+      "Resource dispatched and confirmed on site",
+      "Safety perimeter established",
+      "Target system status verified post-operation",
+      "Telemetry confirms expected recovery"
+    ],
+    "completionCriteria": "Mission is complete when hospital support has been executed and target asset telemetry confirms restored/stable status.",
+    "fallbackProcedure": "If primary hospital support procedure fails, escalate to backup resource and notify Mission Control for re-routing.",
+    "safetyGuidelines": [
+      "Maintain PPE compliance at all times",
+      "Coordinate with Mission Control before energizing any circuit",
+      "Halt operations immediately if unsafe conditions are detected"
+    ]
+  },
+  {
+    "id": "PB-010",
+    "missionTypeId": "MT-010",
+    "name": "Shelter Support SOP",
+    "description": "Standard operating procedure defining how field teams execute a Shelter Support mission.",
+    "estimatedDurationMinutes": 85,
+    "requiredResources": [
+      "Warehouse",
+      "Battery Unit"
+    ],
+    "requiredPersonnel": 2,
+    "requiredSkills": [
+      "Emergency Logistics"
+    ],
+    "requiredEquipment": [
+      "Warehouse",
+      "Battery Unit"
+    ],
+    "riskLevel": "medium",
+    "priority": "Medium",
+    "steps": [
+      {
+        "stepNumber": 1,
+        "title": "Assess situation and confirm scope",
+        "description": "Assess situation and confirm scope as part of the standard operating procedure.",
+        "estimatedDurationMinutes": 30,
+        "requiredRole": "Engineer",
+        "requiredEquipment": [
+          "Warehouse",
+          "Battery Unit"
+        ],
+        "verificationRequired": false
+      },
+      {
+        "stepNumber": 2,
+        "title": "Mobilize required resources",
+        "description": "Mobilize required resources as part of the standard operating procedure.",
+        "estimatedDurationMinutes": 10,
+        "requiredRole": "Engineer",
+        "requiredEquipment": [
+          "Warehouse",
+          "Battery Unit"
+        ],
+        "verificationRequired": false
+      },
+      {
+        "stepNumber": 3,
+        "title": "Travel to destination",
+        "description": "Travel to destination as part of the standard operating procedure.",
+        "estimatedDurationMinutes": 20,
+        "requiredRole": "Team Lead",
+        "requiredEquipment": [
+          "Warehouse",
+          "Battery Unit"
+        ],
+        "verificationRequired": true
+      },
+      {
+        "stepNumber": 4,
+        "title": "Execute operational procedure",
+        "description": "Execute operational procedure as part of the standard operating procedure.",
+        "estimatedDurationMinutes": 5,
+        "requiredRole": "Field Technician",
+        "requiredEquipment": [
+          "Warehouse",
+          "Battery Unit"
+        ],
+        "verificationRequired": false
+      },
+      {
+        "stepNumber": 5,
+        "title": "Verify outcome and report results",
+        "description": "Verify outcome and report results as part of the standard operating procedure.",
+        "estimatedDurationMinutes": 20,
+        "requiredRole": "Operator",
+        "requiredEquipment": [
+          "Warehouse",
+          "Battery Unit"
+        ],
+        "verificationRequired": true
+      }
+    ],
+    "verificationChecklist": [
+      "Resource dispatched and confirmed on site",
+      "Safety perimeter established",
+      "Target system status verified post-operation",
+      "Telemetry confirms expected recovery"
+    ],
+    "completionCriteria": "Mission is complete when shelter support has been executed and target asset telemetry confirms restored/stable status.",
+    "fallbackProcedure": "If primary shelter support procedure fails, escalate to backup resource and notify Mission Control for re-routing.",
+    "safetyGuidelines": [
+      "Maintain PPE compliance at all times",
+      "Coordinate with Mission Control before energizing any circuit",
+      "Halt operations immediately if unsafe conditions are detected"
+    ]
+  },
+  {
+    "id": "PB-011",
+    "missionTypeId": "MT-011",
+    "name": "Emergency Fuel Delivery SOP",
+    "description": "Standard operating procedure defining how field teams execute a Emergency Fuel Delivery mission.",
+    "estimatedDurationMinutes": 110,
+    "requiredResources": [
+      "Fuel Truck"
+    ],
+    "requiredPersonnel": 4,
+    "requiredSkills": [
+      "Hazmat Handling"
+    ],
+    "requiredEquipment": [
+      "Fuel Truck"
+    ],
+    "riskLevel": "high",
+    "priority": "Critical",
+    "steps": [
+      {
+        "stepNumber": 1,
+        "title": "Verify fuel truck load and manifest",
+        "description": "Verify fuel truck load and manifest as part of the standard operating procedure.",
+        "estimatedDurationMinutes": 20,
+        "requiredRole": "Engineer",
+        "requiredEquipment": [
+          "Fuel Truck"
+        ],
+        "verificationRequired": false
+      },
+      {
+        "stepNumber": 2,
+        "title": "Dispatch fuel truck to destination",
+        "description": "Dispatch fuel truck to destination as part of the standard operating procedure.",
+        "estimatedDurationMinutes": 20,
+        "requiredRole": "Field Technician",
+        "requiredEquipment": [
+          "Fuel Truck"
+        ],
+        "verificationRequired": false
+      },
+      {
+        "stepNumber": 3,
+        "title": "Travel to destination asset",
+        "description": "Travel to destination asset as part of the standard operating procedure.",
+        "estimatedDurationMinutes": 5,
+        "requiredRole": "Field Technician",
+        "requiredEquipment": [
+          "Fuel Truck"
+        ],
+        "verificationRequired": true
+      },
+      {
+        "stepNumber": 4,
+        "title": "Connect fuel line to generator/tank",
+        "description": "Connect fuel line to generator/tank as part of the standard operating procedure.",
+        "estimatedDurationMinutes": 20,
+        "requiredRole": "Operator",
+        "requiredEquipment": [
+          "Fuel Truck"
+        ],
+        "verificationRequired": false
+      },
+      {
+        "stepNumber": 5,
+        "title": "Transfer fuel and log volume",
+        "description": "Transfer fuel and log volume as part of the standard operating procedure.",
+        "estimatedDurationMinutes": 5,
+        "requiredRole": "Team Lead",
+        "requiredEquipment": [
+          "Fuel Truck"
+        ],
+        "verificationRequired": false
+      },
+      {
+        "stepNumber": 6,
+        "title": "Disconnect and verify seal",
+        "description": "Disconnect and verify seal as part of the standard operating procedure.",
+        "estimatedDurationMinutes": 10,
+        "requiredRole": "Team Lead",
+        "requiredEquipment": [
+          "Fuel Truck"
+        ],
+        "verificationRequired": true
+      },
+      {
+        "stepNumber": 7,
+        "title": "Return truck to warehouse",
+        "description": "Return truck to warehouse as part of the standard operating procedure.",
+        "estimatedDurationMinutes": 30,
+        "requiredRole": "Engineer",
+        "requiredEquipment": [
+          "Fuel Truck"
+        ],
+        "verificationRequired": true
+      }
+    ],
+    "verificationChecklist": [
+      "Resource dispatched and confirmed on site",
+      "Safety perimeter established",
+      "Target system status verified post-operation",
+      "Telemetry confirms expected recovery"
+    ],
+    "completionCriteria": "Mission is complete when emergency fuel delivery has been executed and target asset telemetry confirms restored/stable status.",
+    "fallbackProcedure": "If primary emergency fuel delivery procedure fails, escalate to backup resource and notify Mission Control for re-routing.",
+    "safetyGuidelines": [
+      "Maintain PPE compliance at all times",
+      "Coordinate with Mission Control before energizing any circuit",
+      "Halt operations immediately if unsafe conditions are detected"
+    ]
+  },
+  {
+    "id": "PB-012",
+    "missionTypeId": "MT-012",
+    "name": "Battery Replacement SOP",
+    "description": "Standard operating procedure defining how field teams execute a Battery Replacement mission.",
+    "estimatedDurationMinutes": 75,
+    "requiredResources": [
+      "Battery Unit"
+    ],
+    "requiredPersonnel": 2,
+    "requiredSkills": [
+      "Power Storage Systems"
+    ],
+    "requiredEquipment": [
+      "Battery Unit"
+    ],
+    "riskLevel": "medium",
+    "priority": "Medium",
+    "steps": [
+      {
+        "stepNumber": 1,
+        "title": "Verify battery unit charge level",
+        "description": "Verify battery unit charge level as part of the standard operating procedure.",
+        "estimatedDurationMinutes": 10,
+        "requiredRole": "Engineer",
+        "requiredEquipment": [
+          "Battery Unit"
+        ],
+        "verificationRequired": false
+      },
+      {
+        "stepNumber": 2,
+        "title": "Transport battery unit to site",
+        "description": "Transport battery unit to site as part of the standard operating procedure.",
+        "estimatedDurationMinutes": 10,
+        "requiredRole": "Operator",
+        "requiredEquipment": [
+          "Battery Unit"
+        ],
+        "verificationRequired": false
+      },
+      {
+        "stepNumber": 3,
+        "title": "Install and connect battery unit",
+        "description": "Install and connect battery unit as part of the standard operating procedure.",
+        "estimatedDurationMinutes": 20,
+        "requiredRole": "Team Lead",
+        "requiredEquipment": [
+          "Battery Unit"
+        ],
+        "verificationRequired": true
+      },
+      {
+        "stepNumber": 4,
+        "title": "Calibrate battery management system",
+        "description": "Calibrate battery management system as part of the standard operating procedure.",
+        "estimatedDurationMinutes": 5,
+        "requiredRole": "Engineer",
+        "requiredEquipment": [
+          "Battery Unit"
+        ],
+        "verificationRequired": false
+      },
+      {
+        "stepNumber": 5,
+        "title": "Verify sustained output",
+        "description": "Verify sustained output as part of the standard operating procedure.",
+        "estimatedDurationMinutes": 30,
+        "requiredRole": "Field Technician",
+        "requiredEquipment": [
+          "Battery Unit"
+        ],
+        "verificationRequired": true
+      }
+    ],
+    "verificationChecklist": [
+      "Resource dispatched and confirmed on site",
+      "Safety perimeter established",
+      "Target system status verified post-operation",
+      "Telemetry confirms expected recovery"
+    ],
+    "completionCriteria": "Mission is complete when battery replacement has been executed and target asset telemetry confirms restored/stable status.",
+    "fallbackProcedure": "If primary battery replacement procedure fails, escalate to backup resource and notify Mission Control for re-routing.",
+    "safetyGuidelines": [
+      "Maintain PPE compliance at all times",
+      "Coordinate with Mission Control before energizing any circuit",
+      "Halt operations immediately if unsafe conditions are detected"
+    ]
+  },
+  {
+    "id": "PB-013",
+    "missionTypeId": "MT-013",
+    "name": "Generator Maintenance SOP",
+    "description": "Standard operating procedure defining how field teams execute a Generator Maintenance mission.",
+    "estimatedDurationMinutes": 75,
+    "requiredResources": [
+      "Generator",
+      "Repair Team"
+    ],
+    "requiredPersonnel": 8,
+    "requiredSkills": [
+      "Mechanical Maintenance"
+    ],
+    "requiredEquipment": [
+      "Generator",
+      "Repair Team"
+    ],
+    "riskLevel": "low",
+    "priority": "Low",
+    "steps": [
+      {
+        "stepNumber": 1,
+        "title": "Confirm generator availability and fuel level",
+        "description": "Confirm generator availability and fuel level as part of the standard operating procedure.",
+        "estimatedDurationMinutes": 5,
+        "requiredRole": "Field Technician",
+        "requiredEquipment": [
+          "Generator",
+          "Repair Team"
+        ],
+        "verificationRequired": false
+      },
+      {
+        "stepNumber": 2,
+        "title": "Load generator onto transport vehicle",
+        "description": "Load generator onto transport vehicle as part of the standard operating procedure.",
+        "estimatedDurationMinutes": 5,
+        "requiredRole": "Team Lead",
+        "requiredEquipment": [
+          "Generator",
+          "Repair Team"
+        ],
+        "verificationRequired": false
+      },
+      {
+        "stepNumber": 3,
+        "title": "Transport generator to destination",
+        "description": "Transport generator to destination as part of the standard operating procedure.",
+        "estimatedDurationMinutes": 10,
+        "requiredRole": "Engineer",
+        "requiredEquipment": [
+          "Generator",
+          "Repair Team"
+        ],
+        "verificationRequired": true
+      },
+      {
+        "stepNumber": 4,
+        "title": "Position and secure generator on site",
+        "description": "Position and secure generator on site as part of the standard operating procedure.",
+        "estimatedDurationMinutes": 20,
+        "requiredRole": "Engineer",
+        "requiredEquipment": [
+          "Generator",
+          "Repair Team"
+        ],
+        "verificationRequired": false
+      },
+      {
+        "stepNumber": 5,
+        "title": "Connect generator to facility power bus",
+        "description": "Connect generator to facility power bus as part of the standard operating procedure.",
+        "estimatedDurationMinutes": 10,
+        "requiredRole": "Engineer",
+        "requiredEquipment": [
+          "Generator",
+          "Repair Team"
+        ],
+        "verificationRequired": false
+      },
+      {
+        "stepNumber": 6,
+        "title": "Activate generator and verify output",
+        "description": "Activate generator and verify output as part of the standard operating procedure.",
+        "estimatedDurationMinutes": 5,
+        "requiredRole": "Team Lead",
+        "requiredEquipment": [
+          "Generator",
+          "Repair Team"
+        ],
+        "verificationRequired": true
+      },
+      {
+        "stepNumber": 7,
+        "title": "Monitor load for 15 minutes",
+        "description": "Monitor load for 15 minutes as part of the standard operating procedure.",
+        "estimatedDurationMinutes": 20,
+        "requiredRole": "Field Technician",
+        "requiredEquipment": [
+          "Generator",
+          "Repair Team"
+        ],
+        "verificationRequired": true
+      }
+    ],
+    "verificationChecklist": [
+      "Resource dispatched and confirmed on site",
+      "Safety perimeter established",
+      "Target system status verified post-operation",
+      "Telemetry confirms expected recovery"
+    ],
+    "completionCriteria": "Mission is complete when generator maintenance has been executed and target asset telemetry confirms restored/stable status.",
+    "fallbackProcedure": "If primary generator maintenance procedure fails, escalate to backup resource and notify Mission Control for re-routing.",
+    "safetyGuidelines": [
+      "Maintain PPE compliance at all times",
+      "Coordinate with Mission Control before energizing any circuit",
+      "Halt operations immediately if unsafe conditions are detected"
+    ]
+  },
+  {
+    "id": "PB-014",
+    "missionTypeId": "MT-014",
+    "name": "Emergency Inspection SOP",
+    "description": "Standard operating procedure defining how field teams execute a Emergency Inspection mission.",
+    "estimatedDurationMinutes": 85,
+    "requiredResources": [
+      "Engineering Vehicle",
+      "Inspection Drone"
+    ],
+    "requiredPersonnel": 2,
+    "requiredSkills": [
+      "Structural Assessment"
+    ],
+    "requiredEquipment": [
+      "Engineering Vehicle",
+      "Inspection Drone"
+    ],
+    "riskLevel": "medium",
+    "priority": "High",
+    "steps": [
+      {
+        "stepNumber": 1,
+        "title": "Assess situation and confirm scope",
+        "description": "Assess situation and confirm scope as part of the standard operating procedure.",
+        "estimatedDurationMinutes": 20,
+        "requiredRole": "Operator",
+        "requiredEquipment": [
+          "Engineering Vehicle",
+          "Inspection Drone"
+        ],
+        "verificationRequired": false
+      },
+      {
+        "stepNumber": 2,
+        "title": "Mobilize required resources",
+        "description": "Mobilize required resources as part of the standard operating procedure.",
+        "estimatedDurationMinutes": 20,
+        "requiredRole": "Operator",
+        "requiredEquipment": [
+          "Engineering Vehicle",
+          "Inspection Drone"
+        ],
+        "verificationRequired": false
+      },
+      {
+        "stepNumber": 3,
+        "title": "Travel to destination",
+        "description": "Travel to destination as part of the standard operating procedure.",
+        "estimatedDurationMinutes": 20,
+        "requiredRole": "Engineer",
+        "requiredEquipment": [
+          "Engineering Vehicle",
+          "Inspection Drone"
+        ],
+        "verificationRequired": true
+      },
+      {
+        "stepNumber": 4,
+        "title": "Execute operational procedure",
+        "description": "Execute operational procedure as part of the standard operating procedure.",
+        "estimatedDurationMinutes": 10,
+        "requiredRole": "Team Lead",
+        "requiredEquipment": [
+          "Engineering Vehicle",
+          "Inspection Drone"
+        ],
+        "verificationRequired": false
+      },
+      {
+        "stepNumber": 5,
+        "title": "Verify outcome and report results",
+        "description": "Verify outcome and report results as part of the standard operating procedure.",
+        "estimatedDurationMinutes": 15,
+        "requiredRole": "Team Lead",
+        "requiredEquipment": [
+          "Engineering Vehicle",
+          "Inspection Drone"
+        ],
+        "verificationRequired": true
+      }
+    ],
+    "verificationChecklist": [
+      "Resource dispatched and confirmed on site",
+      "Safety perimeter established",
+      "Target system status verified post-operation",
+      "Telemetry confirms expected recovery"
+    ],
+    "completionCriteria": "Mission is complete when emergency inspection has been executed and target asset telemetry confirms restored/stable status.",
+    "fallbackProcedure": "If primary emergency inspection procedure fails, escalate to backup resource and notify Mission Control for re-routing.",
+    "safetyGuidelines": [
+      "Maintain PPE compliance at all times",
+      "Coordinate with Mission Control before energizing any circuit",
+      "Halt operations immediately if unsafe conditions are detected"
+    ]
+  },
+  {
+    "id": "PB-015",
+    "missionTypeId": "MT-015",
+    "name": "Water Restoration SOP",
+    "description": "Standard operating procedure defining how field teams execute a Water Restoration mission.",
+    "estimatedDurationMinutes": 70,
+    "requiredResources": [
+      "Repair Team",
+      "Engineering Vehicle"
+    ],
+    "requiredPersonnel": 4,
+    "requiredSkills": [
+      "Utility Systems"
+    ],
+    "requiredEquipment": [
+      "Repair Team",
+      "Engineering Vehicle"
+    ],
+    "riskLevel": "medium",
+    "priority": "High",
+    "steps": [
+      {
+        "stepNumber": 1,
+        "title": "Assemble repair team and equipment",
+        "description": "Assemble repair team and equipment as part of the standard operating procedure.",
+        "estimatedDurationMinutes": 5,
+        "requiredRole": "Field Technician",
+        "requiredEquipment": [
+          "Repair Team",
+          "Engineering Vehicle"
+        ],
+        "verificationRequired": false
+      },
+      {
+        "stepNumber": 2,
+        "title": "Travel to incident site",
+        "description": "Travel to incident site as part of the standard operating procedure.",
+        "estimatedDurationMinutes": 15,
+        "requiredRole": "Field Technician",
+        "requiredEquipment": [
+          "Repair Team",
+          "Engineering Vehicle"
+        ],
+        "verificationRequired": false
+      },
+      {
+        "stepNumber": 3,
+        "title": "Conduct on-site hazard assessment",
+        "description": "Conduct on-site hazard assessment as part of the standard operating procedure.",
+        "estimatedDurationMinutes": 5,
+        "requiredRole": "Engineer",
+        "requiredEquipment": [
+          "Repair Team",
+          "Engineering Vehicle"
+        ],
+        "verificationRequired": true
+      },
+      {
+        "stepNumber": 4,
+        "title": "Perform repair procedure",
+        "description": "Perform repair procedure as part of the standard operating procedure.",
+        "estimatedDurationMinutes": 30,
+        "requiredRole": "Team Lead",
+        "requiredEquipment": [
+          "Repair Team",
+          "Engineering Vehicle"
+        ],
+        "verificationRequired": false
+      },
+      {
+        "stepNumber": 5,
+        "title": "Test repaired system",
+        "description": "Test repaired system as part of the standard operating procedure.",
+        "estimatedDurationMinutes": 5,
+        "requiredRole": "Field Technician",
+        "requiredEquipment": [
+          "Repair Team",
+          "Engineering Vehicle"
+        ],
+        "verificationRequired": false
+      },
+      {
+        "stepNumber": 6,
+        "title": "Document repair and close work order",
+        "description": "Document repair and close work order as part of the standard operating procedure.",
+        "estimatedDurationMinutes": 10,
+        "requiredRole": "Field Technician",
+        "requiredEquipment": [
+          "Repair Team",
+          "Engineering Vehicle"
+        ],
+        "verificationRequired": true
+      }
+    ],
+    "verificationChecklist": [
+      "Resource dispatched and confirmed on site",
+      "Safety perimeter established",
+      "Target system status verified post-operation",
+      "Telemetry confirms expected recovery"
+    ],
+    "completionCriteria": "Mission is complete when water restoration has been executed and target asset telemetry confirms restored/stable status.",
+    "fallbackProcedure": "If primary water restoration procedure fails, escalate to backup resource and notify Mission Control for re-routing.",
+    "safetyGuidelines": [
+      "Maintain PPE compliance at all times",
+      "Coordinate with Mission Control before energizing any circuit",
+      "Halt operations immediately if unsafe conditions are detected"
+    ]
+  },
+  {
+    "id": "PB-016",
+    "missionTypeId": "MT-016",
+    "name": "Medical Supply Delivery SOP",
+    "description": "Standard operating procedure defining how field teams execute a Medical Supply Delivery mission.",
+    "estimatedDurationMinutes": 105,
+    "requiredResources": [
+      "Medical Unit",
+      "Warehouse"
+    ],
+    "requiredPersonnel": 2,
+    "requiredSkills": [
+      "Medical Logistics"
+    ],
+    "requiredEquipment": [
+      "Medical Unit",
+      "Warehouse"
+    ],
+    "riskLevel": "medium",
+    "priority": "High",
+    "steps": [
+      {
+        "stepNumber": 1,
+        "title": "Assess situation and confirm scope",
+        "description": "Assess situation and confirm scope as part of the standard operating procedure.",
+        "estimatedDurationMinutes": 30,
+        "requiredRole": "Field Technician",
+        "requiredEquipment": [
+          "Medical Unit",
+          "Warehouse"
+        ],
+        "verificationRequired": false
+      },
+      {
+        "stepNumber": 2,
+        "title": "Mobilize required resources",
+        "description": "Mobilize required resources as part of the standard operating procedure.",
+        "estimatedDurationMinutes": 10,
+        "requiredRole": "Engineer",
+        "requiredEquipment": [
+          "Medical Unit",
+          "Warehouse"
+        ],
+        "verificationRequired": false
+      },
+      {
+        "stepNumber": 3,
+        "title": "Travel to destination",
+        "description": "Travel to destination as part of the standard operating procedure.",
+        "estimatedDurationMinutes": 5,
+        "requiredRole": "Team Lead",
+        "requiredEquipment": [
+          "Medical Unit",
+          "Warehouse"
+        ],
+        "verificationRequired": true
+      },
+      {
+        "stepNumber": 4,
+        "title": "Execute operational procedure",
+        "description": "Execute operational procedure as part of the standard operating procedure.",
+        "estimatedDurationMinutes": 30,
+        "requiredRole": "Field Technician",
+        "requiredEquipment": [
+          "Medical Unit",
+          "Warehouse"
+        ],
+        "verificationRequired": false
+      },
+      {
+        "stepNumber": 5,
+        "title": "Verify outcome and report results",
+        "description": "Verify outcome and report results as part of the standard operating procedure.",
+        "estimatedDurationMinutes": 30,
+        "requiredRole": "Field Technician",
+        "requiredEquipment": [
+          "Medical Unit",
+          "Warehouse"
+        ],
+        "verificationRequired": true
+      }
+    ],
+    "verificationChecklist": [
+      "Resource dispatched and confirmed on site",
+      "Safety perimeter established",
+      "Target system status verified post-operation",
+      "Telemetry confirms expected recovery"
+    ],
+    "completionCriteria": "Mission is complete when medical supply delivery has been executed and target asset telemetry confirms restored/stable status.",
+    "fallbackProcedure": "If primary medical supply delivery procedure fails, escalate to backup resource and notify Mission Control for re-routing.",
+    "safetyGuidelines": [
+      "Maintain PPE compliance at all times",
+      "Coordinate with Mission Control before energizing any circuit",
+      "Halt operations immediately if unsafe conditions are detected"
+    ]
+  },
+  {
+    "id": "PB-017",
+    "missionTypeId": "MT-017",
+    "name": "Communication Restoration SOP",
+    "description": "Standard operating procedure defining how field teams execute a Communication Restoration mission.",
+    "estimatedDurationMinutes": 75,
+    "requiredResources": [
+      "Communication Vehicle",
+      "Repair Team"
+    ],
+    "requiredPersonnel": 8,
+    "requiredSkills": [
+      "Telecom Systems"
+    ],
+    "requiredEquipment": [
+      "Communication Vehicle",
+      "Repair Team"
+    ],
+    "riskLevel": "medium",
+    "priority": "High",
+    "steps": [
+      {
+        "stepNumber": 1,
+        "title": "Assess situation and confirm scope",
+        "description": "Assess situation and confirm scope as part of the standard operating procedure.",
+        "estimatedDurationMinutes": 20,
+        "requiredRole": "Operator",
+        "requiredEquipment": [
+          "Communication Vehicle",
+          "Repair Team"
+        ],
+        "verificationRequired": false
+      },
+      {
+        "stepNumber": 2,
+        "title": "Mobilize required resources",
+        "description": "Mobilize required resources as part of the standard operating procedure.",
+        "estimatedDurationMinutes": 15,
+        "requiredRole": "Team Lead",
+        "requiredEquipment": [
+          "Communication Vehicle",
+          "Repair Team"
+        ],
+        "verificationRequired": false
+      },
+      {
+        "stepNumber": 3,
+        "title": "Travel to destination",
+        "description": "Travel to destination as part of the standard operating procedure.",
+        "estimatedDurationMinutes": 15,
+        "requiredRole": "Team Lead",
+        "requiredEquipment": [
+          "Communication Vehicle",
+          "Repair Team"
+        ],
+        "verificationRequired": true
+      },
+      {
+        "stepNumber": 4,
+        "title": "Execute operational procedure",
+        "description": "Execute operational procedure as part of the standard operating procedure.",
+        "estimatedDurationMinutes": 15,
+        "requiredRole": "Engineer",
+        "requiredEquipment": [
+          "Communication Vehicle",
+          "Repair Team"
+        ],
+        "verificationRequired": false
+      },
+      {
+        "stepNumber": 5,
+        "title": "Verify outcome and report results",
+        "description": "Verify outcome and report results as part of the standard operating procedure.",
+        "estimatedDurationMinutes": 10,
+        "requiredRole": "Operator",
+        "requiredEquipment": [
+          "Communication Vehicle",
+          "Repair Team"
+        ],
+        "verificationRequired": true
+      }
+    ],
+    "verificationChecklist": [
+      "Resource dispatched and confirmed on site",
+      "Safety perimeter established",
+      "Target system status verified post-operation",
+      "Telemetry confirms expected recovery"
+    ],
+    "completionCriteria": "Mission is complete when communication restoration has been executed and target asset telemetry confirms restored/stable status.",
+    "fallbackProcedure": "If primary communication restoration procedure fails, escalate to backup resource and notify Mission Control for re-routing.",
+    "safetyGuidelines": [
+      "Maintain PPE compliance at all times",
+      "Coordinate with Mission Control before energizing any circuit",
+      "Halt operations immediately if unsafe conditions are detected"
+    ]
+  },
+  {
+    "id": "PB-018",
+    "missionTypeId": "MT-018",
+    "name": "Warehouse Resupply SOP",
+    "description": "Standard operating procedure defining how field teams execute a Warehouse Resupply mission.",
+    "estimatedDurationMinutes": 80,
+    "requiredResources": [
+      "Warehouse",
+      "Fuel Truck"
+    ],
+    "requiredPersonnel": 3,
+    "requiredSkills": [
+      "Inventory Management"
+    ],
+    "requiredEquipment": [
+      "Warehouse",
+      "Fuel Truck"
+    ],
+    "riskLevel": "low",
+    "priority": "Low",
+    "steps": [
+      {
+        "stepNumber": 1,
+        "title": "Assess situation and confirm scope",
+        "description": "Assess situation and confirm scope as part of the standard operating procedure.",
+        "estimatedDurationMinutes": 20,
+        "requiredRole": "Operator",
+        "requiredEquipment": [
+          "Warehouse",
+          "Fuel Truck"
+        ],
+        "verificationRequired": false
+      },
+      {
+        "stepNumber": 2,
+        "title": "Mobilize required resources",
+        "description": "Mobilize required resources as part of the standard operating procedure.",
+        "estimatedDurationMinutes": 5,
+        "requiredRole": "Field Technician",
+        "requiredEquipment": [
+          "Warehouse",
+          "Fuel Truck"
+        ],
+        "verificationRequired": false
+      },
+      {
+        "stepNumber": 3,
+        "title": "Travel to destination",
+        "description": "Travel to destination as part of the standard operating procedure.",
+        "estimatedDurationMinutes": 20,
+        "requiredRole": "Field Technician",
+        "requiredEquipment": [
+          "Warehouse",
+          "Fuel Truck"
+        ],
+        "verificationRequired": true
+      },
+      {
+        "stepNumber": 4,
+        "title": "Execute operational procedure",
+        "description": "Execute operational procedure as part of the standard operating procedure.",
+        "estimatedDurationMinutes": 5,
+        "requiredRole": "Team Lead",
+        "requiredEquipment": [
+          "Warehouse",
+          "Fuel Truck"
+        ],
+        "verificationRequired": false
+      },
+      {
+        "stepNumber": 5,
+        "title": "Verify outcome and report results",
+        "description": "Verify outcome and report results as part of the standard operating procedure.",
+        "estimatedDurationMinutes": 30,
+        "requiredRole": "Operator",
+        "requiredEquipment": [
+          "Warehouse",
+          "Fuel Truck"
+        ],
+        "verificationRequired": true
+      }
+    ],
+    "verificationChecklist": [
+      "Resource dispatched and confirmed on site",
+      "Safety perimeter established",
+      "Target system status verified post-operation",
+      "Telemetry confirms expected recovery"
+    ],
+    "completionCriteria": "Mission is complete when warehouse resupply has been executed and target asset telemetry confirms restored/stable status.",
+    "fallbackProcedure": "If primary warehouse resupply procedure fails, escalate to backup resource and notify Mission Control for re-routing.",
+    "safetyGuidelines": [
+      "Maintain PPE compliance at all times",
+      "Coordinate with Mission Control before energizing any circuit",
+      "Halt operations immediately if unsafe conditions are detected"
+    ]
+  },
+  {
+    "id": "PB-019",
+    "missionTypeId": "MT-019",
+    "name": "Drone Inspection SOP",
+    "description": "Standard operating procedure defining how field teams execute a Drone Inspection mission.",
+    "estimatedDurationMinutes": 70,
+    "requiredResources": [
+      "Inspection Drone"
+    ],
+    "requiredPersonnel": 7,
+    "requiredSkills": [
+      "Aerial Survey"
+    ],
+    "requiredEquipment": [
+      "Inspection Drone"
+    ],
+    "riskLevel": "low",
+    "priority": "Low",
+    "steps": [
+      {
+        "stepNumber": 1,
+        "title": "Assess situation and confirm scope",
+        "description": "Assess situation and confirm scope as part of the standard operating procedure.",
+        "estimatedDurationMinutes": 10,
+        "requiredRole": "Operator",
+        "requiredEquipment": [
+          "Inspection Drone"
+        ],
+        "verificationRequired": false
+      },
+      {
+        "stepNumber": 2,
+        "title": "Mobilize required resources",
+        "description": "Mobilize required resources as part of the standard operating procedure.",
+        "estimatedDurationMinutes": 5,
+        "requiredRole": "Team Lead",
+        "requiredEquipment": [
+          "Inspection Drone"
+        ],
+        "verificationRequired": false
+      },
+      {
+        "stepNumber": 3,
+        "title": "Travel to destination",
+        "description": "Travel to destination as part of the standard operating procedure.",
+        "estimatedDurationMinutes": 15,
+        "requiredRole": "Operator",
+        "requiredEquipment": [
+          "Inspection Drone"
+        ],
+        "verificationRequired": true
+      },
+      {
+        "stepNumber": 4,
+        "title": "Execute operational procedure",
+        "description": "Execute operational procedure as part of the standard operating procedure.",
+        "estimatedDurationMinutes": 10,
+        "requiredRole": "Engineer",
+        "requiredEquipment": [
+          "Inspection Drone"
+        ],
+        "verificationRequired": false
+      },
+      {
+        "stepNumber": 5,
+        "title": "Verify outcome and report results",
+        "description": "Verify outcome and report results as part of the standard operating procedure.",
+        "estimatedDurationMinutes": 30,
+        "requiredRole": "Operator",
+        "requiredEquipment": [
+          "Inspection Drone"
+        ],
+        "verificationRequired": true
+      }
+    ],
+    "verificationChecklist": [
+      "Resource dispatched and confirmed on site",
+      "Safety perimeter established",
+      "Target system status verified post-operation",
+      "Telemetry confirms expected recovery"
+    ],
+    "completionCriteria": "Mission is complete when drone inspection has been executed and target asset telemetry confirms restored/stable status.",
+    "fallbackProcedure": "If primary drone inspection procedure fails, escalate to backup resource and notify Mission Control for re-routing.",
+    "safetyGuidelines": [
+      "Maintain PPE compliance at all times",
+      "Coordinate with Mission Control before energizing any circuit",
+      "Halt operations immediately if unsafe conditions are detected"
+    ]
+  },
+  {
+    "id": "PB-020",
+    "missionTypeId": "MT-020",
+    "name": "Cyber Incident Investigation SOP",
+    "description": "Standard operating procedure defining how field teams execute a Cyber Incident Investigation mission.",
+    "estimatedDurationMinutes": 85,
+    "requiredResources": [
+      "Mobile Command Vehicle"
+    ],
+    "requiredPersonnel": 6,
+    "requiredSkills": [
+      "Cybersecurity"
+    ],
+    "requiredEquipment": [
+      "Mobile Command Vehicle"
+    ],
+    "riskLevel": "medium",
+    "priority": "High",
+    "steps": [
+      {
+        "stepNumber": 1,
+        "title": "Assess situation and confirm scope",
+        "description": "Assess situation and confirm scope as part of the standard operating procedure.",
+        "estimatedDurationMinutes": 30,
+        "requiredRole": "Field Technician",
+        "requiredEquipment": [
+          "Mobile Command Vehicle"
+        ],
+        "verificationRequired": false
+      },
+      {
+        "stepNumber": 2,
+        "title": "Mobilize required resources",
+        "description": "Mobilize required resources as part of the standard operating procedure.",
+        "estimatedDurationMinutes": 30,
+        "requiredRole": "Operator",
+        "requiredEquipment": [
+          "Mobile Command Vehicle"
+        ],
+        "verificationRequired": false
+      },
+      {
+        "stepNumber": 3,
+        "title": "Travel to destination",
+        "description": "Travel to destination as part of the standard operating procedure.",
+        "estimatedDurationMinutes": 5,
+        "requiredRole": "Team Lead",
+        "requiredEquipment": [
+          "Mobile Command Vehicle"
+        ],
+        "verificationRequired": true
+      },
+      {
+        "stepNumber": 4,
+        "title": "Execute operational procedure",
+        "description": "Execute operational procedure as part of the standard operating procedure.",
+        "estimatedDurationMinutes": 15,
+        "requiredRole": "Field Technician",
+        "requiredEquipment": [
+          "Mobile Command Vehicle"
+        ],
+        "verificationRequired": false
+      },
+      {
+        "stepNumber": 5,
+        "title": "Verify outcome and report results",
+        "description": "Verify outcome and report results as part of the standard operating procedure.",
+        "estimatedDurationMinutes": 5,
+        "requiredRole": "Team Lead",
+        "requiredEquipment": [
+          "Mobile Command Vehicle"
+        ],
+        "verificationRequired": true
+      }
+    ],
+    "verificationChecklist": [
+      "Resource dispatched and confirmed on site",
+      "Safety perimeter established",
+      "Target system status verified post-operation",
+      "Telemetry confirms expected recovery"
+    ],
+    "completionCriteria": "Mission is complete when cyber incident investigation has been executed and target asset telemetry confirms restored/stable status.",
+    "fallbackProcedure": "If primary cyber incident investigation procedure fails, escalate to backup resource and notify Mission Control for re-routing.",
+    "safetyGuidelines": [
+      "Maintain PPE compliance at all times",
+      "Coordinate with Mission Control before energizing any circuit",
+      "Halt operations immediately if unsafe conditions are detected"
+    ]
+  },
+  {
+    "id": "PB-021",
+    "missionTypeId": "MT-021",
+    "name": "Grid Load Redistribution SOP",
+    "description": "Standard operating procedure defining how field teams execute a Grid Load Redistribution mission.",
+    "estimatedDurationMinutes": 95,
+    "requiredResources": [
+      "Repair Team",
+      "Engineering Vehicle"
+    ],
+    "requiredPersonnel": 4,
+    "requiredSkills": [
+      "Grid Operations"
+    ],
+    "requiredEquipment": [
+      "Repair Team",
+      "Engineering Vehicle"
+    ],
+    "riskLevel": "high",
+    "priority": "Critical",
+    "steps": [
+      {
+        "stepNumber": 1,
+        "title": "Assemble repair team and equipment",
+        "description": "Assemble repair team and equipment as part of the standard operating procedure.",
+        "estimatedDurationMinutes": 15,
+        "requiredRole": "Operator",
+        "requiredEquipment": [
+          "Repair Team",
+          "Engineering Vehicle"
+        ],
+        "verificationRequired": false
+      },
+      {
+        "stepNumber": 2,
+        "title": "Travel to incident site",
+        "description": "Travel to incident site as part of the standard operating procedure.",
+        "estimatedDurationMinutes": 30,
+        "requiredRole": "Team Lead",
+        "requiredEquipment": [
+          "Repair Team",
+          "Engineering Vehicle"
+        ],
+        "verificationRequired": false
+      },
+      {
+        "stepNumber": 3,
+        "title": "Conduct on-site hazard assessment",
+        "description": "Conduct on-site hazard assessment as part of the standard operating procedure.",
+        "estimatedDurationMinutes": 15,
+        "requiredRole": "Team Lead",
+        "requiredEquipment": [
+          "Repair Team",
+          "Engineering Vehicle"
+        ],
+        "verificationRequired": true
+      },
+      {
+        "stepNumber": 4,
+        "title": "Perform repair procedure",
+        "description": "Perform repair procedure as part of the standard operating procedure.",
+        "estimatedDurationMinutes": 15,
+        "requiredRole": "Engineer",
+        "requiredEquipment": [
+          "Repair Team",
+          "Engineering Vehicle"
+        ],
+        "verificationRequired": false
+      },
+      {
+        "stepNumber": 5,
+        "title": "Test repaired system",
+        "description": "Test repaired system as part of the standard operating procedure.",
+        "estimatedDurationMinutes": 15,
+        "requiredRole": "Field Technician",
+        "requiredEquipment": [
+          "Repair Team",
+          "Engineering Vehicle"
+        ],
+        "verificationRequired": false
+      },
+      {
+        "stepNumber": 6,
+        "title": "Document repair and close work order",
+        "description": "Document repair and close work order as part of the standard operating procedure.",
+        "estimatedDurationMinutes": 5,
+        "requiredRole": "Engineer",
+        "requiredEquipment": [
+          "Repair Team",
+          "Engineering Vehicle"
+        ],
+        "verificationRequired": true
+      }
+    ],
+    "verificationChecklist": [
+      "Resource dispatched and confirmed on site",
+      "Safety perimeter established",
+      "Target system status verified post-operation",
+      "Telemetry confirms expected recovery"
+    ],
+    "completionCriteria": "Mission is complete when grid load redistribution has been executed and target asset telemetry confirms restored/stable status.",
+    "fallbackProcedure": "If primary grid load redistribution procedure fails, escalate to backup resource and notify Mission Control for re-routing.",
+    "safetyGuidelines": [
+      "Maintain PPE compliance at all times",
+      "Coordinate with Mission Control before energizing any circuit",
+      "Halt operations immediately if unsafe conditions are detected"
+    ]
+  },
+  {
+    "id": "PB-022",
+    "missionTypeId": "MT-022",
+    "name": "Evacuation Support SOP",
+    "description": "Standard operating procedure defining how field teams execute a Evacuation Support mission.",
+    "estimatedDurationMinutes": 70,
+    "requiredResources": [
+      "Mobile Command Vehicle",
+      "Medical Unit"
+    ],
+    "requiredPersonnel": 8,
+    "requiredSkills": [
+      "Crowd Management"
+    ],
+    "requiredEquipment": [
+      "Mobile Command Vehicle",
+      "Medical Unit"
+    ],
+    "riskLevel": "high",
+    "priority": "Critical",
+    "steps": [
+      {
+        "stepNumber": 1,
+        "title": "Assess situation and confirm scope",
+        "description": "Assess situation and confirm scope as part of the standard operating procedure.",
+        "estimatedDurationMinutes": 15,
+        "requiredRole": "Field Technician",
+        "requiredEquipment": [
+          "Mobile Command Vehicle",
+          "Medical Unit"
+        ],
+        "verificationRequired": false
+      },
+      {
+        "stepNumber": 2,
+        "title": "Mobilize required resources",
+        "description": "Mobilize required resources as part of the standard operating procedure.",
+        "estimatedDurationMinutes": 5,
+        "requiredRole": "Operator",
+        "requiredEquipment": [
+          "Mobile Command Vehicle",
+          "Medical Unit"
+        ],
+        "verificationRequired": false
+      },
+      {
+        "stepNumber": 3,
+        "title": "Travel to destination",
+        "description": "Travel to destination as part of the standard operating procedure.",
+        "estimatedDurationMinutes": 10,
+        "requiredRole": "Operator",
+        "requiredEquipment": [
+          "Mobile Command Vehicle",
+          "Medical Unit"
+        ],
+        "verificationRequired": true
+      },
+      {
+        "stepNumber": 4,
+        "title": "Execute operational procedure",
+        "description": "Execute operational procedure as part of the standard operating procedure.",
+        "estimatedDurationMinutes": 10,
+        "requiredRole": "Engineer",
+        "requiredEquipment": [
+          "Mobile Command Vehicle",
+          "Medical Unit"
+        ],
+        "verificationRequired": false
+      },
+      {
+        "stepNumber": 5,
+        "title": "Verify outcome and report results",
+        "description": "Verify outcome and report results as part of the standard operating procedure.",
+        "estimatedDurationMinutes": 30,
+        "requiredRole": "Engineer",
+        "requiredEquipment": [
+          "Mobile Command Vehicle",
+          "Medical Unit"
+        ],
+        "verificationRequired": true
+      }
+    ],
+    "verificationChecklist": [
+      "Resource dispatched and confirmed on site",
+      "Safety perimeter established",
+      "Target system status verified post-operation",
+      "Telemetry confirms expected recovery"
+    ],
+    "completionCriteria": "Mission is complete when evacuation support has been executed and target asset telemetry confirms restored/stable status.",
+    "fallbackProcedure": "If primary evacuation support procedure fails, escalate to backup resource and notify Mission Control for re-routing.",
+    "safetyGuidelines": [
+      "Maintain PPE compliance at all times",
+      "Coordinate with Mission Control before energizing any circuit",
+      "Halt operations immediately if unsafe conditions are detected"
+    ]
+  },
+  {
+    "id": "PB-023",
+    "missionTypeId": "MT-023",
+    "name": "Road Clearance SOP",
+    "description": "Standard operating procedure defining how field teams execute a Road Clearance mission.",
+    "estimatedDurationMinutes": 80,
+    "requiredResources": [
+      "Engineering Vehicle",
+      "Repair Team"
+    ],
+    "requiredPersonnel": 8,
+    "requiredSkills": [
+      "Heavy Equipment Operation"
+    ],
+    "requiredEquipment": [
+      "Engineering Vehicle",
+      "Repair Team"
+    ],
+    "riskLevel": "medium",
+    "priority": "Medium",
+    "steps": [
+      {
+        "stepNumber": 1,
+        "title": "Assess situation and confirm scope",
+        "description": "Assess situation and confirm scope as part of the standard operating procedure.",
+        "estimatedDurationMinutes": 30,
+        "requiredRole": "Field Technician",
+        "requiredEquipment": [
+          "Engineering Vehicle",
+          "Repair Team"
+        ],
+        "verificationRequired": false
+      },
+      {
+        "stepNumber": 2,
+        "title": "Mobilize required resources",
+        "description": "Mobilize required resources as part of the standard operating procedure.",
+        "estimatedDurationMinutes": 5,
+        "requiredRole": "Field Technician",
+        "requiredEquipment": [
+          "Engineering Vehicle",
+          "Repair Team"
+        ],
+        "verificationRequired": false
+      },
+      {
+        "stepNumber": 3,
+        "title": "Travel to destination",
+        "description": "Travel to destination as part of the standard operating procedure.",
+        "estimatedDurationMinutes": 10,
+        "requiredRole": "Field Technician",
+        "requiredEquipment": [
+          "Engineering Vehicle",
+          "Repair Team"
+        ],
+        "verificationRequired": true
+      },
+      {
+        "stepNumber": 4,
+        "title": "Execute operational procedure",
+        "description": "Execute operational procedure as part of the standard operating procedure.",
+        "estimatedDurationMinutes": 15,
+        "requiredRole": "Team Lead",
+        "requiredEquipment": [
+          "Engineering Vehicle",
+          "Repair Team"
+        ],
+        "verificationRequired": false
+      },
+      {
+        "stepNumber": 5,
+        "title": "Verify outcome and report results",
+        "description": "Verify outcome and report results as part of the standard operating procedure.",
+        "estimatedDurationMinutes": 20,
+        "requiredRole": "Team Lead",
+        "requiredEquipment": [
+          "Engineering Vehicle",
+          "Repair Team"
+        ],
+        "verificationRequired": true
+      }
+    ],
+    "verificationChecklist": [
+      "Resource dispatched and confirmed on site",
+      "Safety perimeter established",
+      "Target system status verified post-operation",
+      "Telemetry confirms expected recovery"
+    ],
+    "completionCriteria": "Mission is complete when road clearance has been executed and target asset telemetry confirms restored/stable status.",
+    "fallbackProcedure": "If primary road clearance procedure fails, escalate to backup resource and notify Mission Control for re-routing.",
+    "safetyGuidelines": [
+      "Maintain PPE compliance at all times",
+      "Coordinate with Mission Control before energizing any circuit",
+      "Halt operations immediately if unsafe conditions are detected"
+    ]
+  },
+  {
+    "id": "PB-024",
+    "missionTypeId": "MT-024",
+    "name": "Mobile Command Deployment SOP",
+    "description": "Standard operating procedure defining how field teams execute a Mobile Command Deployment mission.",
+    "estimatedDurationMinutes": 60,
+    "requiredResources": [
+      "Mobile Command Vehicle"
+    ],
+    "requiredPersonnel": 3,
+    "requiredSkills": [
+      "Incident Command"
+    ],
+    "requiredEquipment": [
+      "Mobile Command Vehicle"
+    ],
+    "riskLevel": "medium",
+    "priority": "Medium",
+    "steps": [
+      {
+        "stepNumber": 1,
+        "title": "Assess situation and confirm scope",
+        "description": "Assess situation and confirm scope as part of the standard operating procedure.",
+        "estimatedDurationMinutes": 5,
+        "requiredRole": "Operator",
+        "requiredEquipment": [
+          "Mobile Command Vehicle"
+        ],
+        "verificationRequired": false
+      },
+      {
+        "stepNumber": 2,
+        "title": "Mobilize required resources",
+        "description": "Mobilize required resources as part of the standard operating procedure.",
+        "estimatedDurationMinutes": 15,
+        "requiredRole": "Field Technician",
+        "requiredEquipment": [
+          "Mobile Command Vehicle"
+        ],
+        "verificationRequired": false
+      },
+      {
+        "stepNumber": 3,
+        "title": "Travel to destination",
+        "description": "Travel to destination as part of the standard operating procedure.",
+        "estimatedDurationMinutes": 15,
+        "requiredRole": "Team Lead",
+        "requiredEquipment": [
+          "Mobile Command Vehicle"
+        ],
+        "verificationRequired": true
+      },
+      {
+        "stepNumber": 4,
+        "title": "Execute operational procedure",
+        "description": "Execute operational procedure as part of the standard operating procedure.",
+        "estimatedDurationMinutes": 10,
+        "requiredRole": "Field Technician",
+        "requiredEquipment": [
+          "Mobile Command Vehicle"
+        ],
+        "verificationRequired": false
+      },
+      {
+        "stepNumber": 5,
+        "title": "Verify outcome and report results",
+        "description": "Verify outcome and report results as part of the standard operating procedure.",
+        "estimatedDurationMinutes": 15,
+        "requiredRole": "Engineer",
+        "requiredEquipment": [
+          "Mobile Command Vehicle"
+        ],
+        "verificationRequired": true
+      }
+    ],
+    "verificationChecklist": [
+      "Resource dispatched and confirmed on site",
+      "Safety perimeter established",
+      "Target system status verified post-operation",
+      "Telemetry confirms expected recovery"
+    ],
+    "completionCriteria": "Mission is complete when mobile command deployment has been executed and target asset telemetry confirms restored/stable status.",
+    "fallbackProcedure": "If primary mobile command deployment procedure fails, escalate to backup resource and notify Mission Control for re-routing.",
+    "safetyGuidelines": [
+      "Maintain PPE compliance at all times",
+      "Coordinate with Mission Control before energizing any circuit",
+      "Halt operations immediately if unsafe conditions are detected"
+    ]
+  },
+  {
+    "id": "PB-025",
+    "missionTypeId": "MT-025",
+    "name": "Emergency Infrastructure Assessment SOP",
+    "description": "Standard operating procedure defining how field teams execute a Emergency Infrastructure Assessment mission.",
+    "estimatedDurationMinutes": 70,
+    "requiredResources": [
+      "Engineering Vehicle",
+      "Inspection Drone"
+    ],
+    "requiredPersonnel": 5,
+    "requiredSkills": [
+      "Structural Assessment"
+    ],
+    "requiredEquipment": [
+      "Engineering Vehicle",
+      "Inspection Drone"
+    ],
+    "riskLevel": "medium",
+    "priority": "High",
+    "steps": [
+      {
+        "stepNumber": 1,
+        "title": "Assess situation and confirm scope",
+        "description": "Assess situation and confirm scope as part of the standard operating procedure.",
+        "estimatedDurationMinutes": 30,
+        "requiredRole": "Team Lead",
+        "requiredEquipment": [
+          "Engineering Vehicle",
+          "Inspection Drone"
+        ],
+        "verificationRequired": false
+      },
+      {
+        "stepNumber": 2,
+        "title": "Mobilize required resources",
+        "description": "Mobilize required resources as part of the standard operating procedure.",
+        "estimatedDurationMinutes": 10,
+        "requiredRole": "Team Lead",
+        "requiredEquipment": [
+          "Engineering Vehicle",
+          "Inspection Drone"
+        ],
+        "verificationRequired": false
+      },
+      {
+        "stepNumber": 3,
+        "title": "Travel to destination",
+        "description": "Travel to destination as part of the standard operating procedure.",
+        "estimatedDurationMinutes": 10,
+        "requiredRole": "Engineer",
+        "requiredEquipment": [
+          "Engineering Vehicle",
+          "Inspection Drone"
+        ],
+        "verificationRequired": true
+      },
+      {
+        "stepNumber": 4,
+        "title": "Execute operational procedure",
+        "description": "Execute operational procedure as part of the standard operating procedure.",
+        "estimatedDurationMinutes": 5,
+        "requiredRole": "Team Lead",
+        "requiredEquipment": [
+          "Engineering Vehicle",
+          "Inspection Drone"
+        ],
+        "verificationRequired": false
+      },
+      {
+        "stepNumber": 5,
+        "title": "Verify outcome and report results",
+        "description": "Verify outcome and report results as part of the standard operating procedure.",
+        "estimatedDurationMinutes": 15,
+        "requiredRole": "Engineer",
+        "requiredEquipment": [
+          "Engineering Vehicle",
+          "Inspection Drone"
+        ],
+        "verificationRequired": true
+      }
+    ],
+    "verificationChecklist": [
+      "Resource dispatched and confirmed on site",
+      "Safety perimeter established",
+      "Target system status verified post-operation",
+      "Telemetry confirms expected recovery"
+    ],
+    "completionCriteria": "Mission is complete when emergency infrastructure assessment has been executed and target asset telemetry confirms restored/stable status.",
+    "fallbackProcedure": "If primary emergency infrastructure assessment procedure fails, escalate to backup resource and notify Mission Control for re-routing.",
+    "safetyGuidelines": [
+      "Maintain PPE compliance at all times",
+      "Coordinate with Mission Control before energizing any circuit",
+      "Halt operations immediately if unsafe conditions are detected"
+    ]
+  }
+]

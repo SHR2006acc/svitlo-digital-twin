@@ -1,0 +1,1405 @@
+[
+  {
+    "id": "MSA-001",
+    "missionCategory": "Battery Deployment",
+    "description": "Aggregated operational analytics for Battery Deployment missions across all monitored cities.",
+    "totalMissions": 5,
+    "activeMissions": 3,
+    "completedMissions": 2,
+    "failedMissions": 0,
+    "cancelledMissions": 0,
+    "pendingMissions": 0,
+    "successRate": 100.0,
+    "completionRate": 40.0,
+    "failureRate": 0.0,
+    "averageDurationMinutes": 60.0,
+    "averageResponseTimeMinutes": 20.0,
+    "averageRecoveryTimeMinutes": 78.0,
+    "averageTravelDistanceKm": 4.2,
+    "averageFuelConsumptionLiters": 2.02,
+    "averageOperationalCost": 12453.37,
+    "averagePersonnelAssigned": 9.3,
+    "averageConfidence": 85.8,
+    "averageRiskReduction": 44.2,
+    "populationProtected": 167587,
+    "energyRestoredMWh": 733.8,
+    "economicImpactAvoided": 68859.17,
+    "overallConfidence": 85.8,
+    "resourceUtilization": {
+      "Battery Unit": 5
+    },
+    "benchmark": 80.0,
+    "target": 90.0,
+    "status": "Excellent",
+    "trend": "Improving",
+    "change24Hours": -0.9,
+    "change7Days": -3.9,
+    "change30Days": 8.2,
+    "history": [
+      {
+        "timestamp": "2026-08-06T23:00:00Z",
+        "value": 97.4
+      },
+      {
+        "timestamp": "2026-08-07T01:00:00Z",
+        "value": 96.9
+      },
+      {
+        "timestamp": "2026-08-07T03:00:00Z",
+        "value": 96.0
+      },
+      {
+        "timestamp": "2026-08-07T05:00:00Z",
+        "value": 97.2
+      },
+      {
+        "timestamp": "2026-08-07T07:00:00Z",
+        "value": 100.0
+      },
+      {
+        "timestamp": "2026-08-07T09:00:00Z",
+        "value": 98.4
+      },
+      {
+        "timestamp": "2026-08-07T11:00:00Z",
+        "value": 96.5
+      },
+      {
+        "timestamp": "2026-08-07T13:00:00Z",
+        "value": 97.2
+      },
+      {
+        "timestamp": "2026-08-07T15:00:00Z",
+        "value": 98.9
+      },
+      {
+        "timestamp": "2026-08-07T17:00:00Z",
+        "value": 99.0
+      },
+      {
+        "timestamp": "2026-08-07T19:00:00Z",
+        "value": 99.6
+      },
+      {
+        "timestamp": "2026-08-07T21:00:00Z",
+        "value": 100.0
+      }
+    ],
+    "sourceDatasets": [
+      "05-missions",
+      "06-ai"
+    ],
+    "visualization": {
+      "preferredChart": "Bar Chart",
+      "compatibleCharts": [
+        "Bar Chart",
+        "Mission Charts",
+        "Mission Timeline",
+        "Mission Comparison",
+        "Mission KPIs",
+        "Mission Leaderboards",
+        "Operational Dashboard"
+      ],
+      "colorThresholds": {
+        "critical": 40,
+        "watch": 65,
+        "onTarget": 80,
+        "excellent": 92
+      },
+      "dashboardCompatibility": [
+        "Executive Dashboard",
+        "Operational Dashboard",
+        "Digital Twin Overview"
+      ]
+    },
+    "displayPriority": 1,
+    "lastUpdated": "2026-08-07T21:00:00Z"
+  },
+  {
+    "id": "MSA-002",
+    "missionCategory": "Communication Recovery",
+    "description": "Aggregated operational analytics for Communication Recovery missions across all monitored cities.",
+    "totalMissions": 5,
+    "activeMissions": 4,
+    "completedMissions": 1,
+    "failedMissions": 0,
+    "cancelledMissions": 0,
+    "pendingMissions": 0,
+    "successRate": 100.0,
+    "completionRate": 20.0,
+    "failureRate": 0.0,
+    "averageDurationMinutes": 75.0,
+    "averageResponseTimeMinutes": 20.0,
+    "averageRecoveryTimeMinutes": 72.0,
+    "averageTravelDistanceKm": 5.1,
+    "averageFuelConsumptionLiters": 2.06,
+    "averageOperationalCost": 19829.09,
+    "averagePersonnelAssigned": 11.0,
+    "averageConfidence": 86.7,
+    "averageRiskReduction": 43.6,
+    "populationProtected": 175356,
+    "energyRestoredMWh": 692.4,
+    "economicImpactAvoided": 68947.96,
+    "overallConfidence": 86.7,
+    "resourceUtilization": {
+      "Communication Vehicle": 5,
+      "Repair Team": 5
+    },
+    "benchmark": 80.0,
+    "target": 90.0,
+    "status": "Excellent",
+    "trend": "Improving",
+    "change24Hours": -1.1,
+    "change7Days": -3.2,
+    "change30Days": -7.5,
+    "history": [
+      {
+        "timestamp": "2026-08-06T23:00:00Z",
+        "value": 97.0
+      },
+      {
+        "timestamp": "2026-08-07T01:00:00Z",
+        "value": 97.4
+      },
+      {
+        "timestamp": "2026-08-07T03:00:00Z",
+        "value": 97.4
+      },
+      {
+        "timestamp": "2026-08-07T05:00:00Z",
+        "value": 98.7
+      },
+      {
+        "timestamp": "2026-08-07T07:00:00Z",
+        "value": 98.8
+      },
+      {
+        "timestamp": "2026-08-07T09:00:00Z",
+        "value": 100.0
+      },
+      {
+        "timestamp": "2026-08-07T11:00:00Z",
+        "value": 100.0
+      },
+      {
+        "timestamp": "2026-08-07T13:00:00Z",
+        "value": 99.8
+      },
+      {
+        "timestamp": "2026-08-07T15:00:00Z",
+        "value": 99.7
+      },
+      {
+        "timestamp": "2026-08-07T17:00:00Z",
+        "value": 97.6
+      },
+      {
+        "timestamp": "2026-08-07T19:00:00Z",
+        "value": 99.3
+      },
+      {
+        "timestamp": "2026-08-07T21:00:00Z",
+        "value": 100.0
+      }
+    ],
+    "sourceDatasets": [
+      "05-missions",
+      "06-ai"
+    ],
+    "visualization": {
+      "preferredChart": "Bar Chart",
+      "compatibleCharts": [
+        "Bar Chart",
+        "Mission Charts",
+        "Mission Timeline",
+        "Mission Comparison",
+        "Mission KPIs",
+        "Mission Leaderboards",
+        "Operational Dashboard"
+      ],
+      "colorThresholds": {
+        "critical": 40,
+        "watch": 65,
+        "onTarget": 80,
+        "excellent": 92
+      },
+      "dashboardCompatibility": [
+        "Executive Dashboard",
+        "Operational Dashboard",
+        "Digital Twin Overview"
+      ]
+    },
+    "displayPriority": 2,
+    "lastUpdated": "2026-08-07T21:00:00Z"
+  },
+  {
+    "id": "MSA-003",
+    "missionCategory": "Cyber Response",
+    "description": "Aggregated operational analytics for Cyber Response missions across all monitored cities.",
+    "totalMissions": 4,
+    "activeMissions": 0,
+    "completedMissions": 0,
+    "failedMissions": 0,
+    "cancelledMissions": 0,
+    "pendingMissions": 4,
+    "successRate": 0.0,
+    "completionRate": 0.0,
+    "failureRate": 0.0,
+    "averageDurationMinutes": 120.0,
+    "averageResponseTimeMinutes": 10.0,
+    "averageRecoveryTimeMinutes": 120.0,
+    "averageTravelDistanceKm": 5.0,
+    "averageFuelConsumptionLiters": 2.18,
+    "averageOperationalCost": 27216.62,
+    "averagePersonnelAssigned": 5.3,
+    "averageConfidence": 87.1,
+    "averageRiskReduction": 42.4,
+    "populationProtected": 265286,
+    "energyRestoredMWh": 501.4,
+    "economicImpactAvoided": 52175.91,
+    "overallConfidence": 87.1,
+    "resourceUtilization": {
+      "Mobile Command Vehicle": 4
+    },
+    "benchmark": 80.0,
+    "target": 90.0,
+    "status": "Critical",
+    "trend": "Declining",
+    "change24Hours": 1.8,
+    "change7Days": -3.0,
+    "change30Days": -3.0,
+    "history": [
+      {
+        "timestamp": "2026-08-06T23:00:00Z",
+        "value": 4.1
+      },
+      {
+        "timestamp": "2026-08-07T01:00:00Z",
+        "value": 2.4
+      },
+      {
+        "timestamp": "2026-08-07T03:00:00Z",
+        "value": 1.2
+      },
+      {
+        "timestamp": "2026-08-07T05:00:00Z",
+        "value": 1.9
+      },
+      {
+        "timestamp": "2026-08-07T07:00:00Z",
+        "value": 2.0
+      },
+      {
+        "timestamp": "2026-08-07T09:00:00Z",
+        "value": 2.9
+      },
+      {
+        "timestamp": "2026-08-07T11:00:00Z",
+        "value": 2.7
+      },
+      {
+        "timestamp": "2026-08-07T13:00:00Z",
+        "value": 0.0
+      },
+      {
+        "timestamp": "2026-08-07T15:00:00Z",
+        "value": 0.0
+      },
+      {
+        "timestamp": "2026-08-07T17:00:00Z",
+        "value": 1.0
+      },
+      {
+        "timestamp": "2026-08-07T19:00:00Z",
+        "value": 0.0
+      },
+      {
+        "timestamp": "2026-08-07T21:00:00Z",
+        "value": 0.0
+      }
+    ],
+    "sourceDatasets": [
+      "05-missions",
+      "06-ai"
+    ],
+    "visualization": {
+      "preferredChart": "Bar Chart",
+      "compatibleCharts": [
+        "Bar Chart",
+        "Mission Charts",
+        "Mission Timeline",
+        "Mission Comparison",
+        "Mission KPIs",
+        "Mission Leaderboards",
+        "Operational Dashboard"
+      ],
+      "colorThresholds": {
+        "critical": 40,
+        "watch": 65,
+        "onTarget": 80,
+        "excellent": 92
+      },
+      "dashboardCompatibility": [
+        "Executive Dashboard",
+        "Operational Dashboard",
+        "Digital Twin Overview"
+      ]
+    },
+    "displayPriority": 3,
+    "lastUpdated": "2026-08-07T21:00:00Z"
+  },
+  {
+    "id": "MSA-004",
+    "missionCategory": "Emergency Logistics",
+    "description": "Aggregated operational analytics for Emergency Logistics missions across all monitored cities.",
+    "totalMissions": 3,
+    "activeMissions": 0,
+    "completedMissions": 1,
+    "failedMissions": 0,
+    "cancelledMissions": 2,
+    "pendingMissions": 0,
+    "successRate": 33.3,
+    "completionRate": 33.3,
+    "failureRate": 66.7,
+    "averageDurationMinutes": 60.0,
+    "averageResponseTimeMinutes": 20.0,
+    "averageRecoveryTimeMinutes": 60.0,
+    "averageTravelDistanceKm": 5.0,
+    "averageFuelConsumptionLiters": 2.6,
+    "averageOperationalCost": 16492.33,
+    "averagePersonnelAssigned": 7.1,
+    "averageConfidence": 77.8,
+    "averageRiskReduction": 49.7,
+    "populationProtected": 20020,
+    "energyRestoredMWh": 47.8,
+    "economicImpactAvoided": 4556.45,
+    "overallConfidence": 77.8,
+    "resourceUtilization": {
+      "Warehouse": 3,
+      "Fuel Truck": 3
+    },
+    "benchmark": 80.0,
+    "target": 90.0,
+    "status": "Critical",
+    "trend": "Declining",
+    "change24Hours": 0.3,
+    "change7Days": -3.9,
+    "change30Days": -3.9,
+    "history": [
+      {
+        "timestamp": "2026-08-06T23:00:00Z",
+        "value": 34.6
+      },
+      {
+        "timestamp": "2026-08-07T01:00:00Z",
+        "value": 34.8
+      },
+      {
+        "timestamp": "2026-08-07T03:00:00Z",
+        "value": 32.2
+      },
+      {
+        "timestamp": "2026-08-07T05:00:00Z",
+        "value": 32.5
+      },
+      {
+        "timestamp": "2026-08-07T07:00:00Z",
+        "value": 33.5
+      },
+      {
+        "timestamp": "2026-08-07T09:00:00Z",
+        "value": 34.3
+      },
+      {
+        "timestamp": "2026-08-07T11:00:00Z",
+        "value": 33.6
+      },
+      {
+        "timestamp": "2026-08-07T13:00:00Z",
+        "value": 36.4
+      },
+      {
+        "timestamp": "2026-08-07T15:00:00Z",
+        "value": 37.5
+      },
+      {
+        "timestamp": "2026-08-07T17:00:00Z",
+        "value": 37.2
+      },
+      {
+        "timestamp": "2026-08-07T19:00:00Z",
+        "value": 34.6
+      },
+      {
+        "timestamp": "2026-08-07T21:00:00Z",
+        "value": 33.3
+      }
+    ],
+    "sourceDatasets": [
+      "05-missions",
+      "06-ai"
+    ],
+    "visualization": {
+      "preferredChart": "Bar Chart",
+      "compatibleCharts": [
+        "Bar Chart",
+        "Mission Charts",
+        "Mission Timeline",
+        "Mission Comparison",
+        "Mission KPIs",
+        "Mission Leaderboards",
+        "Operational Dashboard"
+      ],
+      "colorThresholds": {
+        "critical": 40,
+        "watch": 65,
+        "onTarget": 80,
+        "excellent": 92
+      },
+      "dashboardCompatibility": [
+        "Executive Dashboard",
+        "Operational Dashboard",
+        "Digital Twin Overview"
+      ]
+    },
+    "displayPriority": 4,
+    "lastUpdated": "2026-08-07T21:00:00Z"
+  },
+  {
+    "id": "MSA-005",
+    "missionCategory": "Fuel Delivery",
+    "description": "Aggregated operational analytics for Fuel Delivery missions across all monitored cities.",
+    "totalMissions": 3,
+    "activeMissions": 2,
+    "completedMissions": 1,
+    "failedMissions": 0,
+    "cancelledMissions": 0,
+    "pendingMissions": 0,
+    "successRate": 100.0,
+    "completionRate": 33.3,
+    "failureRate": 0.0,
+    "averageDurationMinutes": 180.0,
+    "averageResponseTimeMinutes": 20.0,
+    "averageRecoveryTimeMinutes": 180.0,
+    "averageTravelDistanceKm": 3.8,
+    "averageFuelConsumptionLiters": 1.62,
+    "averageOperationalCost": 15430.21,
+    "averagePersonnelAssigned": 11.6,
+    "averageConfidence": 92.6,
+    "averageRiskReduction": 43.8,
+    "populationProtected": 94246,
+    "energyRestoredMWh": 781.4,
+    "economicImpactAvoided": 82601.24,
+    "overallConfidence": 92.6,
+    "resourceUtilization": {
+      "Fuel Truck": 3
+    },
+    "benchmark": 80.0,
+    "target": 90.0,
+    "status": "Excellent",
+    "trend": "Improving",
+    "change24Hours": 1.1,
+    "change7Days": -2.7,
+    "change30Days": 4.1,
+    "history": [
+      {
+        "timestamp": "2026-08-06T23:00:00Z",
+        "value": 97.8
+      },
+      {
+        "timestamp": "2026-08-07T01:00:00Z",
+        "value": 99.1
+      },
+      {
+        "timestamp": "2026-08-07T03:00:00Z",
+        "value": 100.0
+      },
+      {
+        "timestamp": "2026-08-07T05:00:00Z",
+        "value": 99.1
+      },
+      {
+        "timestamp": "2026-08-07T07:00:00Z",
+        "value": 100.0
+      },
+      {
+        "timestamp": "2026-08-07T09:00:00Z",
+        "value": 99.6
+      },
+      {
+        "timestamp": "2026-08-07T11:00:00Z",
+        "value": 100.0
+      },
+      {
+        "timestamp": "2026-08-07T13:00:00Z",
+        "value": 100.0
+      },
+      {
+        "timestamp": "2026-08-07T15:00:00Z",
+        "value": 98.9
+      },
+      {
+        "timestamp": "2026-08-07T17:00:00Z",
+        "value": 96.7
+      },
+      {
+        "timestamp": "2026-08-07T19:00:00Z",
+        "value": 98.8
+      },
+      {
+        "timestamp": "2026-08-07T21:00:00Z",
+        "value": 100.0
+      }
+    ],
+    "sourceDatasets": [
+      "05-missions",
+      "06-ai"
+    ],
+    "visualization": {
+      "preferredChart": "Bar Chart",
+      "compatibleCharts": [
+        "Bar Chart",
+        "Mission Charts",
+        "Mission Timeline",
+        "Mission Comparison",
+        "Mission KPIs",
+        "Mission Leaderboards",
+        "Operational Dashboard"
+      ],
+      "colorThresholds": {
+        "critical": 40,
+        "watch": 65,
+        "onTarget": 80,
+        "excellent": 92
+      },
+      "dashboardCompatibility": [
+        "Executive Dashboard",
+        "Operational Dashboard",
+        "Digital Twin Overview"
+      ]
+    },
+    "displayPriority": 5,
+    "lastUpdated": "2026-08-07T21:00:00Z"
+  },
+  {
+    "id": "MSA-006",
+    "missionCategory": "Generator Deployment",
+    "description": "Aggregated operational analytics for Generator Deployment missions across all monitored cities.",
+    "totalMissions": 7,
+    "activeMissions": 3,
+    "completedMissions": 1,
+    "failedMissions": 0,
+    "cancelledMissions": 1,
+    "pendingMissions": 2,
+    "successRate": 50.0,
+    "completionRate": 14.3,
+    "failureRate": 14.3,
+    "averageDurationMinutes": 150.0,
+    "averageResponseTimeMinutes": 20.0,
+    "averageRecoveryTimeMinutes": 105.0,
+    "averageTravelDistanceKm": 3.8,
+    "averageFuelConsumptionLiters": 1.87,
+    "averageOperationalCost": 13658.37,
+    "averagePersonnelAssigned": 11.8,
+    "averageConfidence": 84.7,
+    "averageRiskReduction": 43.7,
+    "populationProtected": 291467,
+    "energyRestoredMWh": 1041.1,
+    "economicImpactAvoided": 123220.56,
+    "overallConfidence": 84.7,
+    "resourceUtilization": {
+      "Generator": 7,
+      "Repair Team": 3
+    },
+    "benchmark": 80.0,
+    "target": 90.0,
+    "status": "Critical",
+    "trend": "Declining",
+    "change24Hours": -1.2,
+    "change7Days": -4.3,
+    "change30Days": -4.1,
+    "history": [
+      {
+        "timestamp": "2026-08-06T23:00:00Z",
+        "value": 50.1
+      },
+      {
+        "timestamp": "2026-08-07T01:00:00Z",
+        "value": 50.1
+      },
+      {
+        "timestamp": "2026-08-07T03:00:00Z",
+        "value": 50.5
+      },
+      {
+        "timestamp": "2026-08-07T05:00:00Z",
+        "value": 49.0
+      },
+      {
+        "timestamp": "2026-08-07T07:00:00Z",
+        "value": 47.1
+      },
+      {
+        "timestamp": "2026-08-07T09:00:00Z",
+        "value": 46.4
+      },
+      {
+        "timestamp": "2026-08-07T11:00:00Z",
+        "value": 48.8
+      },
+      {
+        "timestamp": "2026-08-07T13:00:00Z",
+        "value": 50.0
+      },
+      {
+        "timestamp": "2026-08-07T15:00:00Z",
+        "value": 49.3
+      },
+      {
+        "timestamp": "2026-08-07T17:00:00Z",
+        "value": 48.4
+      },
+      {
+        "timestamp": "2026-08-07T19:00:00Z",
+        "value": 49.2
+      },
+      {
+        "timestamp": "2026-08-07T21:00:00Z",
+        "value": 50.0
+      }
+    ],
+    "sourceDatasets": [
+      "05-missions",
+      "06-ai"
+    ],
+    "visualization": {
+      "preferredChart": "Bar Chart",
+      "compatibleCharts": [
+        "Bar Chart",
+        "Mission Charts",
+        "Mission Timeline",
+        "Mission Comparison",
+        "Mission KPIs",
+        "Mission Leaderboards",
+        "Operational Dashboard"
+      ],
+      "colorThresholds": {
+        "critical": 40,
+        "watch": 65,
+        "onTarget": 80,
+        "excellent": 92
+      },
+      "dashboardCompatibility": [
+        "Executive Dashboard",
+        "Operational Dashboard",
+        "Digital Twin Overview"
+      ]
+    },
+    "displayPriority": 6,
+    "lastUpdated": "2026-08-07T21:00:00Z"
+  },
+  {
+    "id": "MSA-007",
+    "missionCategory": "Infrastructure Inspection",
+    "description": "Aggregated operational analytics for Infrastructure Inspection missions across all monitored cities.",
+    "totalMissions": 22,
+    "activeMissions": 5,
+    "completedMissions": 5,
+    "failedMissions": 0,
+    "cancelledMissions": 5,
+    "pendingMissions": 7,
+    "successRate": 50.0,
+    "completionRate": 22.7,
+    "failureRate": 22.7,
+    "averageDurationMinutes": 144.0,
+    "averageResponseTimeMinutes": 20.0,
+    "averageRecoveryTimeMinutes": 118.6,
+    "averageTravelDistanceKm": 3.8,
+    "averageFuelConsumptionLiters": 1.78,
+    "averageOperationalCost": 30509.66,
+    "averagePersonnelAssigned": 8.2,
+    "averageConfidence": 82.6,
+    "averageRiskReduction": 48.0,
+    "populationProtected": 847316,
+    "energyRestoredMWh": 1226.3,
+    "economicImpactAvoided": 111820.61,
+    "overallConfidence": 82.6,
+    "resourceUtilization": {
+      "Engineering Vehicle": 19,
+      "Inspection Drone": 10,
+      "Repair Team": 5
+    },
+    "benchmark": 80.0,
+    "target": 90.0,
+    "status": "Critical",
+    "trend": "Declining",
+    "change24Hours": -0.3,
+    "change7Days": 3.3,
+    "change30Days": -0.5,
+    "history": [
+      {
+        "timestamp": "2026-08-06T23:00:00Z",
+        "value": 53.5
+      },
+      {
+        "timestamp": "2026-08-07T01:00:00Z",
+        "value": 52.5
+      },
+      {
+        "timestamp": "2026-08-07T03:00:00Z",
+        "value": 53.7
+      },
+      {
+        "timestamp": "2026-08-07T05:00:00Z",
+        "value": 53.2
+      },
+      {
+        "timestamp": "2026-08-07T07:00:00Z",
+        "value": 52.3
+      },
+      {
+        "timestamp": "2026-08-07T09:00:00Z",
+        "value": 52.3
+      },
+      {
+        "timestamp": "2026-08-07T11:00:00Z",
+        "value": 49.8
+      },
+      {
+        "timestamp": "2026-08-07T13:00:00Z",
+        "value": 49.8
+      },
+      {
+        "timestamp": "2026-08-07T15:00:00Z",
+        "value": 49.7
+      },
+      {
+        "timestamp": "2026-08-07T17:00:00Z",
+        "value": 48.6
+      },
+      {
+        "timestamp": "2026-08-07T19:00:00Z",
+        "value": 47.9
+      },
+      {
+        "timestamp": "2026-08-07T21:00:00Z",
+        "value": 50.0
+      }
+    ],
+    "sourceDatasets": [
+      "05-missions",
+      "06-ai"
+    ],
+    "visualization": {
+      "preferredChart": "Bar Chart",
+      "compatibleCharts": [
+        "Bar Chart",
+        "Mission Charts",
+        "Mission Timeline",
+        "Mission Comparison",
+        "Mission KPIs",
+        "Mission Leaderboards",
+        "Operational Dashboard"
+      ],
+      "colorThresholds": {
+        "critical": 40,
+        "watch": 65,
+        "onTarget": 80,
+        "excellent": 92
+      },
+      "dashboardCompatibility": [
+        "Executive Dashboard",
+        "Operational Dashboard",
+        "Digital Twin Overview"
+      ]
+    },
+    "displayPriority": 7,
+    "lastUpdated": "2026-08-07T21:00:00Z"
+  },
+  {
+    "id": "MSA-008",
+    "missionCategory": "Medical Support",
+    "description": "Aggregated operational analytics for Medical Support missions across all monitored cities.",
+    "totalMissions": 6,
+    "activeMissions": 4,
+    "completedMissions": 1,
+    "failedMissions": 0,
+    "cancelledMissions": 0,
+    "pendingMissions": 1,
+    "successRate": 100.0,
+    "completionRate": 16.7,
+    "failureRate": 0.0,
+    "averageDurationMinutes": 180.0,
+    "averageResponseTimeMinutes": 20.0,
+    "averageRecoveryTimeMinutes": 127.5,
+    "averageTravelDistanceKm": 3.4,
+    "averageFuelConsumptionLiters": 1.55,
+    "averageOperationalCost": 11840.91,
+    "averagePersonnelAssigned": 7.4,
+    "averageConfidence": 90.7,
+    "averageRiskReduction": 42.2,
+    "populationProtected": 399901,
+    "energyRestoredMWh": 1399.3,
+    "economicImpactAvoided": 153243.81,
+    "overallConfidence": 90.7,
+    "resourceUtilization": {
+      "Medical Unit": 6,
+      "Generator": 3,
+      "Warehouse": 3
+    },
+    "benchmark": 80.0,
+    "target": 90.0,
+    "status": "Excellent",
+    "trend": "Improving",
+    "change24Hours": 1.2,
+    "change7Days": -4.1,
+    "change30Days": -0.3,
+    "history": [
+      {
+        "timestamp": "2026-08-06T23:00:00Z",
+        "value": 99.8
+      },
+      {
+        "timestamp": "2026-08-07T01:00:00Z",
+        "value": 100.0
+      },
+      {
+        "timestamp": "2026-08-07T03:00:00Z",
+        "value": 99.5
+      },
+      {
+        "timestamp": "2026-08-07T05:00:00Z",
+        "value": 98.7
+      },
+      {
+        "timestamp": "2026-08-07T07:00:00Z",
+        "value": 100.0
+      },
+      {
+        "timestamp": "2026-08-07T09:00:00Z",
+        "value": 100.0
+      },
+      {
+        "timestamp": "2026-08-07T11:00:00Z",
+        "value": 99.1
+      },
+      {
+        "timestamp": "2026-08-07T13:00:00Z",
+        "value": 100.0
+      },
+      {
+        "timestamp": "2026-08-07T15:00:00Z",
+        "value": 99.1
+      },
+      {
+        "timestamp": "2026-08-07T17:00:00Z",
+        "value": 99.1
+      },
+      {
+        "timestamp": "2026-08-07T19:00:00Z",
+        "value": 98.6
+      },
+      {
+        "timestamp": "2026-08-07T21:00:00Z",
+        "value": 100.0
+      }
+    ],
+    "sourceDatasets": [
+      "05-missions",
+      "06-ai"
+    ],
+    "visualization": {
+      "preferredChart": "Bar Chart",
+      "compatibleCharts": [
+        "Bar Chart",
+        "Mission Charts",
+        "Mission Timeline",
+        "Mission Comparison",
+        "Mission KPIs",
+        "Mission Leaderboards",
+        "Operational Dashboard"
+      ],
+      "colorThresholds": {
+        "critical": 40,
+        "watch": 65,
+        "onTarget": 80,
+        "excellent": 92
+      },
+      "dashboardCompatibility": [
+        "Executive Dashboard",
+        "Operational Dashboard",
+        "Digital Twin Overview"
+      ]
+    },
+    "displayPriority": 8,
+    "lastUpdated": "2026-08-07T21:00:00Z"
+  },
+  {
+    "id": "MSA-009",
+    "missionCategory": "Population Evacuation",
+    "description": "Aggregated operational analytics for Population Evacuation missions across all monitored cities.",
+    "totalMissions": 7,
+    "activeMissions": 5,
+    "completedMissions": 1,
+    "failedMissions": 0,
+    "cancelledMissions": 0,
+    "pendingMissions": 1,
+    "successRate": 100.0,
+    "completionRate": 14.3,
+    "failureRate": 0.0,
+    "averageDurationMinutes": 45.0,
+    "averageResponseTimeMinutes": 20.0,
+    "averageRecoveryTimeMinutes": 90.0,
+    "averageTravelDistanceKm": 3.8,
+    "averageFuelConsumptionLiters": 1.9,
+    "averageOperationalCost": 9275.03,
+    "averagePersonnelAssigned": 4.3,
+    "averageConfidence": 86.9,
+    "averageRiskReduction": 46.5,
+    "populationProtected": 334102,
+    "energyRestoredMWh": 996.4,
+    "economicImpactAvoided": 119027.22,
+    "overallConfidence": 86.9,
+    "resourceUtilization": {
+      "Mobile Command Vehicle": 3,
+      "Medical Unit": 3,
+      "Warehouse": 4,
+      "Battery Unit": 4
+    },
+    "benchmark": 80.0,
+    "target": 90.0,
+    "status": "Excellent",
+    "trend": "Improving",
+    "change24Hours": -1.5,
+    "change7Days": -3.1,
+    "change30Days": 4.3,
+    "history": [
+      {
+        "timestamp": "2026-08-06T23:00:00Z",
+        "value": 99.1
+      },
+      {
+        "timestamp": "2026-08-07T01:00:00Z",
+        "value": 97.8
+      },
+      {
+        "timestamp": "2026-08-07T03:00:00Z",
+        "value": 99.8
+      },
+      {
+        "timestamp": "2026-08-07T05:00:00Z",
+        "value": 98.2
+      },
+      {
+        "timestamp": "2026-08-07T07:00:00Z",
+        "value": 97.6
+      },
+      {
+        "timestamp": "2026-08-07T09:00:00Z",
+        "value": 96.0
+      },
+      {
+        "timestamp": "2026-08-07T11:00:00Z",
+        "value": 95.7
+      },
+      {
+        "timestamp": "2026-08-07T13:00:00Z",
+        "value": 97.9
+      },
+      {
+        "timestamp": "2026-08-07T15:00:00Z",
+        "value": 99.0
+      },
+      {
+        "timestamp": "2026-08-07T17:00:00Z",
+        "value": 100.0
+      },
+      {
+        "timestamp": "2026-08-07T19:00:00Z",
+        "value": 100.0
+      },
+      {
+        "timestamp": "2026-08-07T21:00:00Z",
+        "value": 100.0
+      }
+    ],
+    "sourceDatasets": [
+      "05-missions",
+      "06-ai"
+    ],
+    "visualization": {
+      "preferredChart": "Bar Chart",
+      "compatibleCharts": [
+        "Bar Chart",
+        "Mission Charts",
+        "Mission Timeline",
+        "Mission Comparison",
+        "Mission KPIs",
+        "Mission Leaderboards",
+        "Operational Dashboard"
+      ],
+      "colorThresholds": {
+        "critical": 40,
+        "watch": 65,
+        "onTarget": 80,
+        "excellent": 92
+      },
+      "dashboardCompatibility": [
+        "Executive Dashboard",
+        "Operational Dashboard",
+        "Digital Twin Overview"
+      ]
+    },
+    "displayPriority": 9,
+    "lastUpdated": "2026-08-07T21:00:00Z"
+  },
+  {
+    "id": "MSA-010",
+    "missionCategory": "Power Restoration",
+    "description": "Aggregated operational analytics for Power Restoration missions across all monitored cities.",
+    "totalMissions": 13,
+    "activeMissions": 11,
+    "completedMissions": 2,
+    "failedMissions": 0,
+    "cancelledMissions": 0,
+    "pendingMissions": 0,
+    "successRate": 100.0,
+    "completionRate": 15.4,
+    "failureRate": 0.0,
+    "averageDurationMinutes": 60.0,
+    "averageResponseTimeMinutes": 20.0,
+    "averageRecoveryTimeMinutes": 69.2,
+    "averageTravelDistanceKm": 4.6,
+    "averageFuelConsumptionLiters": 1.71,
+    "averageOperationalCost": 17149.63,
+    "averagePersonnelAssigned": 11.8,
+    "averageConfidence": 93.1,
+    "averageRiskReduction": 42.4,
+    "populationProtected": 863620,
+    "energyRestoredMWh": 2938.7,
+    "economicImpactAvoided": 317598.4,
+    "overallConfidence": 93.1,
+    "resourceUtilization": {
+      "Repair Team": 13,
+      "Engineering Vehicle": 13
+    },
+    "benchmark": 80.0,
+    "target": 90.0,
+    "status": "Excellent",
+    "trend": "Improving",
+    "change24Hours": 0.5,
+    "change7Days": 1.3,
+    "change30Days": -6.5,
+    "history": [
+      {
+        "timestamp": "2026-08-06T23:00:00Z",
+        "value": 100.0
+      },
+      {
+        "timestamp": "2026-08-07T01:00:00Z",
+        "value": 99.8
+      },
+      {
+        "timestamp": "2026-08-07T03:00:00Z",
+        "value": 100.0
+      },
+      {
+        "timestamp": "2026-08-07T05:00:00Z",
+        "value": 99.6
+      },
+      {
+        "timestamp": "2026-08-07T07:00:00Z",
+        "value": 100.0
+      },
+      {
+        "timestamp": "2026-08-07T09:00:00Z",
+        "value": 100.0
+      },
+      {
+        "timestamp": "2026-08-07T11:00:00Z",
+        "value": 100.0
+      },
+      {
+        "timestamp": "2026-08-07T13:00:00Z",
+        "value": 99.8
+      },
+      {
+        "timestamp": "2026-08-07T15:00:00Z",
+        "value": 100.0
+      },
+      {
+        "timestamp": "2026-08-07T17:00:00Z",
+        "value": 100.0
+      },
+      {
+        "timestamp": "2026-08-07T19:00:00Z",
+        "value": 100.0
+      },
+      {
+        "timestamp": "2026-08-07T21:00:00Z",
+        "value": 100.0
+      }
+    ],
+    "sourceDatasets": [
+      "05-missions",
+      "06-ai"
+    ],
+    "visualization": {
+      "preferredChart": "Bar Chart",
+      "compatibleCharts": [
+        "Bar Chart",
+        "Mission Charts",
+        "Mission Timeline",
+        "Mission Comparison",
+        "Mission KPIs",
+        "Mission Leaderboards",
+        "Operational Dashboard"
+      ],
+      "colorThresholds": {
+        "critical": 40,
+        "watch": 65,
+        "onTarget": 80,
+        "excellent": 92
+      },
+      "dashboardCompatibility": [
+        "Executive Dashboard",
+        "Operational Dashboard",
+        "Digital Twin Overview"
+      ]
+    },
+    "displayPriority": 10,
+    "lastUpdated": "2026-08-07T21:00:00Z"
+  },
+  {
+    "id": "MSA-011",
+    "missionCategory": "Preventive Maintenance",
+    "description": "Aggregated operational analytics for Preventive Maintenance missions across all monitored cities.",
+    "totalMissions": 4,
+    "activeMissions": 3,
+    "completedMissions": 1,
+    "failedMissions": 0,
+    "cancelledMissions": 0,
+    "pendingMissions": 0,
+    "successRate": 100.0,
+    "completionRate": 25.0,
+    "failureRate": 0.0,
+    "averageDurationMinutes": 90.0,
+    "averageResponseTimeMinutes": 20.0,
+    "averageRecoveryTimeMinutes": 90.0,
+    "averageTravelDistanceKm": 5.0,
+    "averageFuelConsumptionLiters": 2.41,
+    "averageOperationalCost": 12343.51,
+    "averagePersonnelAssigned": 10.8,
+    "averageConfidence": 81.2,
+    "averageRiskReduction": 49.0,
+    "populationProtected": 109237,
+    "energyRestoredMWh": 210.9,
+    "economicImpactAvoided": 21941.7,
+    "overallConfidence": 81.2,
+    "resourceUtilization": {
+      "Mobile Command Vehicle": 4
+    },
+    "benchmark": 80.0,
+    "target": 90.0,
+    "status": "Excellent",
+    "trend": "Improving",
+    "change24Hours": -1.7,
+    "change7Days": 1.8,
+    "change30Days": 1.9,
+    "history": [
+      {
+        "timestamp": "2026-08-06T23:00:00Z",
+        "value": 91.0
+      },
+      {
+        "timestamp": "2026-08-07T01:00:00Z",
+        "value": 92.0
+      },
+      {
+        "timestamp": "2026-08-07T03:00:00Z",
+        "value": 93.4
+      },
+      {
+        "timestamp": "2026-08-07T05:00:00Z",
+        "value": 92.9
+      },
+      {
+        "timestamp": "2026-08-07T07:00:00Z",
+        "value": 94.7
+      },
+      {
+        "timestamp": "2026-08-07T09:00:00Z",
+        "value": 94.9
+      },
+      {
+        "timestamp": "2026-08-07T11:00:00Z",
+        "value": 93.7
+      },
+      {
+        "timestamp": "2026-08-07T13:00:00Z",
+        "value": 95.8
+      },
+      {
+        "timestamp": "2026-08-07T15:00:00Z",
+        "value": 94.6
+      },
+      {
+        "timestamp": "2026-08-07T17:00:00Z",
+        "value": 96.9
+      },
+      {
+        "timestamp": "2026-08-07T19:00:00Z",
+        "value": 99.6
+      },
+      {
+        "timestamp": "2026-08-07T21:00:00Z",
+        "value": 100.0
+      }
+    ],
+    "sourceDatasets": [
+      "05-missions",
+      "06-ai"
+    ],
+    "visualization": {
+      "preferredChart": "Bar Chart",
+      "compatibleCharts": [
+        "Bar Chart",
+        "Mission Charts",
+        "Mission Timeline",
+        "Mission Comparison",
+        "Mission KPIs",
+        "Mission Leaderboards",
+        "Operational Dashboard"
+      ],
+      "colorThresholds": {
+        "critical": 40,
+        "watch": 65,
+        "onTarget": 80,
+        "excellent": 92
+      },
+      "dashboardCompatibility": [
+        "Executive Dashboard",
+        "Operational Dashboard",
+        "Digital Twin Overview"
+      ]
+    },
+    "displayPriority": 11,
+    "lastUpdated": "2026-08-07T21:00:00Z"
+  },
+  {
+    "id": "MSA-012",
+    "missionCategory": "Repair",
+    "description": "Aggregated operational analytics for Repair missions across all monitored cities.",
+    "totalMissions": 1,
+    "activeMissions": 0,
+    "completedMissions": 0,
+    "failedMissions": 0,
+    "cancelledMissions": 0,
+    "pendingMissions": 1,
+    "successRate": 0.0,
+    "completionRate": 0.0,
+    "failureRate": 0.0,
+    "averageDurationMinutes": 120.0,
+    "averageResponseTimeMinutes": 10.0,
+    "averageRecoveryTimeMinutes": 120.0,
+    "averageTravelDistanceKm": 7.5,
+    "averageFuelConsumptionLiters": 4.14,
+    "averageOperationalCost": 18587.83,
+    "averagePersonnelAssigned": 8.9,
+    "averageConfidence": 87.1,
+    "averageRiskReduction": 44.0,
+    "populationProtected": 82448,
+    "energyRestoredMWh": 92.3,
+    "economicImpactAvoided": 11953.64,
+    "overallConfidence": 87.1,
+    "resourceUtilization": {
+      "Repair Team": 1
+    },
+    "benchmark": 80.0,
+    "target": 90.0,
+    "status": "Critical",
+    "trend": "Declining",
+    "change24Hours": 0.8,
+    "change7Days": -3.6,
+    "change30Days": 5.2,
+    "history": [
+      {
+        "timestamp": "2026-08-06T23:00:00Z",
+        "value": 2.7
+      },
+      {
+        "timestamp": "2026-08-07T01:00:00Z",
+        "value": 1.7
+      },
+      {
+        "timestamp": "2026-08-07T03:00:00Z",
+        "value": 2.0
+      },
+      {
+        "timestamp": "2026-08-07T05:00:00Z",
+        "value": 2.4
+      },
+      {
+        "timestamp": "2026-08-07T07:00:00Z",
+        "value": 2.7
+      },
+      {
+        "timestamp": "2026-08-07T09:00:00Z",
+        "value": 2.1
+      },
+      {
+        "timestamp": "2026-08-07T11:00:00Z",
+        "value": 3.6
+      },
+      {
+        "timestamp": "2026-08-07T13:00:00Z",
+        "value": 1.2
+      },
+      {
+        "timestamp": "2026-08-07T15:00:00Z",
+        "value": 1.9
+      },
+      {
+        "timestamp": "2026-08-07T17:00:00Z",
+        "value": 1.0
+      },
+      {
+        "timestamp": "2026-08-07T19:00:00Z",
+        "value": 2.0
+      },
+      {
+        "timestamp": "2026-08-07T21:00:00Z",
+        "value": 0.0
+      }
+    ],
+    "sourceDatasets": [
+      "05-missions",
+      "06-ai"
+    ],
+    "visualization": {
+      "preferredChart": "Bar Chart",
+      "compatibleCharts": [
+        "Bar Chart",
+        "Mission Charts",
+        "Mission Timeline",
+        "Mission Comparison",
+        "Mission KPIs",
+        "Mission Leaderboards",
+        "Operational Dashboard"
+      ],
+      "colorThresholds": {
+        "critical": 40,
+        "watch": 65,
+        "onTarget": 80,
+        "excellent": 92
+      },
+      "dashboardCompatibility": [
+        "Executive Dashboard",
+        "Operational Dashboard",
+        "Digital Twin Overview"
+      ]
+    },
+    "displayPriority": 12,
+    "lastUpdated": "2026-08-07T21:00:00Z"
+  }
+]

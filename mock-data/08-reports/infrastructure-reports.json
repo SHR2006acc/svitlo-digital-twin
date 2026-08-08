@@ -1,0 +1,4129 @@
+[
+  {
+    "id": "INR-0001",
+    "reportNumber": "INR-0001",
+    "reportVersion": "1.0.0",
+    "reportType": "Infrastructure Report",
+    "reportCategory": "Infrastructure",
+    "assetType": "Hospitals",
+    "title": "Infrastructure Report — Hospitals",
+    "summary": "Hospitals category health at 88.2%, 40/45 assets operational.",
+    "description": "Consolidated infrastructure status report for the Hospitals asset category, aggregating health, availability, risk and recovery data.",
+    "generatedAt": "2026-08-07T21:50:00Z",
+    "reportPeriod": "Last 24 Hours",
+    "estimatedReadingTime": "2 min",
+    "status": "Generated",
+    "priority": "High",
+    "confidence": 89.9,
+    "tags": [
+      "Infrastructure",
+      "Power Grid",
+      "Hospital"
+    ],
+    "sourceDatasets": [
+      "01-infrastructure",
+      "04-alerts",
+      "05-missions",
+      "07-analytics"
+    ],
+    "relatedObjects": {
+      "infrastructureAnalyticsId": "INF-001",
+      "assets": [
+        "HOS-KYV-01",
+        "HOS-KYV-02",
+        "HOS-KYV-03",
+        "HOS-KYV-04",
+        "HOS-KYV-05",
+        "HOS-KYV-06",
+        "HOS-KYV-07",
+        "HOS-KYV-08",
+        "HOS-KHA-01",
+        "HOS-KHA-02",
+        "HOS-KHA-03",
+        "HOS-KHA-04",
+        "HOS-KHA-05",
+        "HOS-KHA-06",
+        "HOS-DNI-01",
+        "HOS-DNI-02",
+        "HOS-DNI-03",
+        "HOS-DNI-04",
+        "HOS-DNI-05",
+        "HOS-ODE-01",
+        "HOS-ODE-02",
+        "HOS-ODE-03",
+        "HOS-ODE-04",
+        "HOS-ODE-05",
+        "HOS-ZAP-01",
+        "HOS-ZAP-02",
+        "HOS-ZAP-03",
+        "HOS-ZAP-04",
+        "HOS-LVI-01",
+        "HOS-LVI-02",
+        "HOS-LVI-03",
+        "HOS-LVI-04",
+        "HOS-LVI-05",
+        "HOS-MYK-01",
+        "HOS-MYK-02",
+        "HOS-MYK-03",
+        "HOS-CHE-01",
+        "HOS-CHE-02",
+        "HOS-CHE-03",
+        "HOS-SUM-01",
+        "HOS-SUM-02",
+        "HOS-SUM-03",
+        "HOS-KHE-01",
+        "HOS-KHE-02",
+        "HOS-KHE-03"
+      ],
+      "incidents": [
+        "INC-00001",
+        "INC-00002",
+        "INC-00003",
+        "INC-00004",
+        "INC-00005",
+        "INC-00006",
+        "INC-00007",
+        "INC-00008",
+        "INC-00009",
+        "INC-00010",
+        "INC-00011",
+        "INC-00012",
+        "INC-00013",
+        "INC-00014",
+        "INC-00015",
+        "INC-00016",
+        "INC-00017",
+        "INC-00018",
+        "INC-00019",
+        "INC-00020",
+        "INC-00021",
+        "INC-00022",
+        "INC-00023",
+        "INC-00024",
+        "INC-00025",
+        "INC-00026",
+        "INC-00027",
+        "INC-00028",
+        "INC-00029",
+        "INC-00030",
+        "INC-00031",
+        "INC-00032",
+        "INC-00033",
+        "INC-00035",
+        "INC-00036",
+        "INC-00037",
+        "INC-00039",
+        "INC-00040",
+        "INC-00043",
+        "INC-00044",
+        "INC-00046",
+        "INC-00047",
+        "INC-00048",
+        "INC-00050",
+        "INC-00051",
+        "INC-00052",
+        "INC-00056"
+      ],
+      "alerts": [
+        "ALR-00001",
+        "ALR-00003",
+        "ALR-00005",
+        "ALR-00009",
+        "ALR-00013",
+        "ALR-00016",
+        "ALR-00017",
+        "ALR-00023",
+        "ALR-00028",
+        "ALR-00031",
+        "ALR-00036",
+        "ALR-00039",
+        "ALR-00042",
+        "ALR-00043",
+        "ALR-00047"
+      ],
+      "missions": [
+        "MSN-00001",
+        "MSN-00002",
+        "MSN-00003",
+        "MSN-00004",
+        "MSN-00005",
+        "MSN-00006",
+        "MSN-00007",
+        "MSN-00008",
+        "MSN-00009",
+        "MSN-00010",
+        "MSN-00011",
+        "MSN-00012",
+        "MSN-00013",
+        "MSN-00014",
+        "MSN-00015",
+        "MSN-00016",
+        "MSN-00017",
+        "MSN-00018",
+        "MSN-00019",
+        "MSN-00020",
+        "MSN-00021",
+        "MSN-00022",
+        "MSN-00023",
+        "MSN-00024",
+        "MSN-00025",
+        "MSN-00026",
+        "MSN-00027",
+        "MSN-00028",
+        "MSN-00029",
+        "MSN-00030",
+        "MSN-00031",
+        "MSN-00032",
+        "MSN-00033",
+        "MSN-00034",
+        "MSN-00035",
+        "MSN-00036",
+        "MSN-00037",
+        "MSN-00038",
+        "MSN-00039",
+        "MSN-00040",
+        "MSN-00041",
+        "MSN-00042",
+        "MSN-00043",
+        "MSN-00044",
+        "MSN-00045",
+        "MSN-00046",
+        "MSN-00047",
+        "MSN-00048",
+        "MSN-00049",
+        "MSN-00050",
+        "MSN-00051",
+        "MSN-00052",
+        "MSN-00053",
+        "MSN-00054",
+        "MSN-00055",
+        "MSN-00056",
+        "MSN-00060",
+        "MSN-00061",
+        "MSN-00062",
+        "MSN-00065",
+        "MSN-00066",
+        "MSN-00067",
+        "MSN-00068",
+        "MSN-00069",
+        "MSN-00070",
+        "MSN-00071",
+        "MSN-00072",
+        "MSN-00073",
+        "MSN-00074",
+        "MSN-00075",
+        "MSN-00076",
+        "MSN-00077"
+      ]
+    },
+    "sections": [
+      {
+        "id": "INR-0001-SEC-01",
+        "title": "Executive Summary",
+        "description": "Overall health, readiness and risk posture for Hospitals nationwide.",
+        "content": {
+          "overallHealth": "88.2%",
+          "operationalReadiness": "85.6%",
+          "currentAvailability": "85.6%",
+          "riskLevel": "High",
+          "businessImpact": "45 total assets, 6 designated critical",
+          "currentStatus": "Improving"
+        },
+        "importance": "critical",
+        "relatedObjects": [
+          "INF-001"
+        ],
+        "visualization": {
+          "preferredChart": "Gauge",
+          "compatibleCharts": [
+            "Gauge",
+            "KPI Card"
+          ]
+        }
+      },
+      {
+        "id": "INR-0001-SEC-02",
+        "title": "Operational Status",
+        "description": "Breakdown of asset operational states.",
+        "content": {
+          "totalAssets": 45,
+          "operationalAssets": 40,
+          "offlineAssets": 5,
+          "criticalAssets": 6,
+          "damagedAssets": 5,
+          "assetsUnderMaintenance": null
+        },
+        "importance": "high",
+        "relatedObjects": [
+          "HOS-KYV-01",
+          "HOS-KYV-02",
+          "HOS-KYV-03",
+          "HOS-KYV-04",
+          "HOS-KYV-05",
+          "HOS-KYV-06",
+          "HOS-KYV-07",
+          "HOS-KYV-08",
+          "HOS-KHA-01",
+          "HOS-KHA-02",
+          "HOS-KHA-03",
+          "HOS-KHA-04",
+          "HOS-KHA-05",
+          "HOS-KHA-06",
+          "HOS-DNI-01",
+          "HOS-DNI-02",
+          "HOS-DNI-03",
+          "HOS-DNI-04",
+          "HOS-DNI-05",
+          "HOS-ODE-01",
+          "HOS-ODE-02",
+          "HOS-ODE-03",
+          "HOS-ODE-04",
+          "HOS-ODE-05",
+          "HOS-ZAP-01",
+          "HOS-ZAP-02",
+          "HOS-ZAP-03",
+          "HOS-ZAP-04",
+          "HOS-LVI-01",
+          "HOS-LVI-02",
+          "HOS-LVI-03",
+          "HOS-LVI-04",
+          "HOS-LVI-05",
+          "HOS-MYK-01",
+          "HOS-MYK-02",
+          "HOS-MYK-03",
+          "HOS-CHE-01",
+          "HOS-CHE-02",
+          "HOS-CHE-03",
+          "HOS-SUM-01",
+          "HOS-SUM-02",
+          "HOS-SUM-03",
+          "HOS-KHE-01",
+          "HOS-KHE-02",
+          "HOS-KHE-03"
+        ],
+        "visualization": {
+          "preferredChart": "Stacked Bar",
+          "compatibleCharts": [
+            "Stacked Bar",
+            "Donut Chart"
+          ]
+        }
+      },
+      {
+        "id": "INR-0001-SEC-03",
+        "title": "Performance Summary",
+        "description": "Availability, reliability, health, and utilization metrics.",
+        "content": {
+          "availability": 85.6,
+          "reliability": 89.9,
+          "health": 88.2,
+          "utilization": 55.6,
+          "recoveryProgress": 0.7,
+          "maintenanceStatus": "Improving"
+        },
+        "importance": "medium",
+        "relatedObjects": [
+          "INF-001"
+        ],
+        "visualization": {
+          "preferredChart": "Line Chart",
+          "compatibleCharts": [
+            "Line Chart",
+            "Trend Card"
+          ]
+        }
+      },
+      {
+        "id": "INR-0001-SEC-04",
+        "title": "Impact",
+        "description": "Population, energy, operational and business impact of this asset category.",
+        "content": {
+          "populationImpact": 3821248,
+          "energyImpact": "Benchmark 80.0% / target 90.0%",
+          "operationalImpact": "72 mission(s) touching this asset category",
+          "communicationImpact": "N/A",
+          "businessImpact": "6 critical assets in category"
+        },
+        "importance": "medium",
+        "relatedObjects": [
+          "MSN-00001",
+          "MSN-00002",
+          "MSN-00003",
+          "MSN-00004",
+          "MSN-00005",
+          "MSN-00006",
+          "MSN-00007",
+          "MSN-00008",
+          "MSN-00009",
+          "MSN-00010",
+          "MSN-00011",
+          "MSN-00012",
+          "MSN-00013",
+          "MSN-00014",
+          "MSN-00015",
+          "MSN-00016",
+          "MSN-00017",
+          "MSN-00018",
+          "MSN-00019",
+          "MSN-00020",
+          "MSN-00021",
+          "MSN-00022",
+          "MSN-00023",
+          "MSN-00024",
+          "MSN-00025",
+          "MSN-00026",
+          "MSN-00027",
+          "MSN-00028",
+          "MSN-00029",
+          "MSN-00030",
+          "MSN-00031",
+          "MSN-00032",
+          "MSN-00033",
+          "MSN-00034",
+          "MSN-00035",
+          "MSN-00036",
+          "MSN-00037",
+          "MSN-00038",
+          "MSN-00039",
+          "MSN-00040",
+          "MSN-00041",
+          "MSN-00042",
+          "MSN-00043",
+          "MSN-00044",
+          "MSN-00045",
+          "MSN-00046",
+          "MSN-00047",
+          "MSN-00048",
+          "MSN-00049",
+          "MSN-00050",
+          "MSN-00051",
+          "MSN-00052",
+          "MSN-00053",
+          "MSN-00054",
+          "MSN-00055",
+          "MSN-00056",
+          "MSN-00060",
+          "MSN-00061",
+          "MSN-00062",
+          "MSN-00065",
+          "MSN-00066",
+          "MSN-00067",
+          "MSN-00068",
+          "MSN-00069",
+          "MSN-00070",
+          "MSN-00071",
+          "MSN-00072",
+          "MSN-00073",
+          "MSN-00074",
+          "MSN-00075",
+          "MSN-00076",
+          "MSN-00077"
+        ],
+        "visualization": {
+          "preferredChart": "Radar Chart",
+          "compatibleCharts": [
+            "Radar Chart"
+          ]
+        }
+      },
+      {
+        "id": "INR-0001-SEC-05",
+        "title": "Current Issues",
+        "description": "Critical failures, maintenance needs, and constraints affecting this category.",
+        "content": {
+          "criticalFailures": [
+            "INC-00001",
+            "INC-00002",
+            "INC-00003",
+            "INC-00004",
+            "INC-00005",
+            "INC-00006",
+            "INC-00007",
+            "INC-00008",
+            "INC-00009",
+            "INC-00010",
+            "INC-00011",
+            "INC-00012",
+            "INC-00013",
+            "INC-00014",
+            "INC-00015",
+            "INC-00016",
+            "INC-00017",
+            "INC-00018",
+            "INC-00019",
+            "INC-00020",
+            "INC-00021",
+            "INC-00022",
+            "INC-00023",
+            "INC-00024",
+            "INC-00025",
+            "INC-00026",
+            "INC-00027",
+            "INC-00028",
+            "INC-00029",
+            "INC-00030",
+            "INC-00031",
+            "INC-00032",
+            "INC-00033",
+            "INC-00035",
+            "INC-00036",
+            "INC-00037",
+            "INC-00039",
+            "INC-00040",
+            "INC-00043",
+            "INC-00044",
+            "INC-00046",
+            "INC-00047",
+            "INC-00048",
+            "INC-00050",
+            "INC-00051",
+            "INC-00052",
+            "INC-00056"
+          ],
+          "maintenanceRequired": [
+            "HOS-KYV-03",
+            "HOS-DNI-02",
+            "HOS-DNI-04",
+            "HOS-ODE-02",
+            "HOS-MYK-01"
+          ],
+          "highRiskAssets": [
+            "HOS-KYV-01",
+            "HOS-KYV-03",
+            "HOS-KYV-08",
+            "HOS-KHA-01",
+            "HOS-KHA-03",
+            "HOS-KHA-04",
+            "HOS-DNI-02",
+            "HOS-DNI-05",
+            "HOS-ODE-04",
+            "HOS-ODE-05",
+            "HOS-ZAP-01",
+            "HOS-ZAP-04",
+            "HOS-LVI-03",
+            "HOS-LVI-04",
+            "HOS-MYK-01",
+            "HOS-CHE-01",
+            "HOS-KHE-01",
+            "HOS-KHE-02"
+          ],
+          "capacityConstraints": "Normal",
+          "operationalBottlenecks": "None significant"
+        },
+        "importance": "high",
+        "relatedObjects": [
+          "INC-00001",
+          "INC-00002",
+          "INC-00003",
+          "INC-00004",
+          "INC-00005",
+          "INC-00006",
+          "INC-00007",
+          "INC-00008",
+          "INC-00009",
+          "INC-00010",
+          "INC-00011",
+          "INC-00012",
+          "INC-00013",
+          "INC-00014",
+          "INC-00015",
+          "INC-00016",
+          "INC-00017",
+          "INC-00018",
+          "INC-00019",
+          "INC-00020",
+          "INC-00021",
+          "INC-00022",
+          "INC-00023",
+          "INC-00024",
+          "INC-00025",
+          "INC-00026",
+          "INC-00027",
+          "INC-00028",
+          "INC-00029",
+          "INC-00030",
+          "INC-00031",
+          "INC-00032",
+          "INC-00033",
+          "INC-00035",
+          "INC-00036",
+          "INC-00037",
+          "INC-00039",
+          "INC-00040",
+          "INC-00043",
+          "INC-00044",
+          "INC-00046",
+          "INC-00047",
+          "INC-00048",
+          "INC-00050",
+          "INC-00051",
+          "INC-00052",
+          "INC-00056"
+        ],
+        "visualization": {
+          "preferredChart": "Alert Card",
+          "compatibleCharts": [
+            "Alert Card"
+          ]
+        }
+      },
+      {
+        "id": "INR-0001-SEC-06",
+        "title": "Recovery Status",
+        "description": "Assets restored, awaiting repair, and recovery confidence.",
+        "content": {
+          "assetsRestored": [
+            "HOS-LVI-03",
+            "HOS-MYK-01",
+            "HOS-SUM-01"
+          ],
+          "assetsAwaitingRepair": [
+            "HOS-KYV-03",
+            "HOS-DNI-02",
+            "HOS-DNI-04",
+            "HOS-ODE-02",
+            "HOS-MYK-01"
+          ],
+          "estimatedRecoveryTime": null,
+          "recoveryConfidence": 89.9
+        },
+        "importance": "medium",
+        "relatedObjects": [
+          "INF-001"
+        ],
+        "visualization": {
+          "preferredChart": "Gauge",
+          "compatibleCharts": [
+            "Gauge"
+          ]
+        }
+      }
+    ],
+    "recommendations": [
+      {
+        "id": "INR-0001-REC-01",
+        "title": "Maintain current maintenance cadence for Hospitals",
+        "description": "Category trend is 'Improving' with +0.7 change over 24 hours against a benchmark of 80.0%.",
+        "priority": "High",
+        "category": "Infrastructure",
+        "expectedImpact": "Support movement toward target of 90.0%",
+        "relatedObjects": [
+          "INF-001"
+        ],
+        "sourceReference": "INF-001"
+      }
+    ],
+    "attachments": [
+      {
+        "id": "INR-0001-ATT-01",
+        "type": "analytics",
+        "title": "Hospitals Infrastructure Analytics",
+        "referenceId": "INF-001",
+        "referenceDataset": "07-analytics",
+        "description": "Source infrastructure analytics record."
+      },
+      {
+        "id": "INR-0001-ATT-I01",
+        "type": "incident",
+        "title": "Incident INC-00001",
+        "referenceId": "INC-00001",
+        "referenceDataset": "04-alerts",
+        "description": "Incident affecting this infrastructure category."
+      },
+      {
+        "id": "INR-0001-ATT-I02",
+        "type": "incident",
+        "title": "Incident INC-00002",
+        "referenceId": "INC-00002",
+        "referenceDataset": "04-alerts",
+        "description": "Incident affecting this infrastructure category."
+      },
+      {
+        "id": "INR-0001-ATT-I03",
+        "type": "incident",
+        "title": "Incident INC-00003",
+        "referenceId": "INC-00003",
+        "referenceDataset": "04-alerts",
+        "description": "Incident affecting this infrastructure category."
+      }
+    ],
+    "generatedBy": "SVITLO Enterprise Reporting Engine v1.0.0",
+    "lastUpdated": "2026-08-07T21:50:00Z"
+  },
+  {
+    "id": "INR-0002",
+    "reportNumber": "INR-0002",
+    "reportVersion": "1.0.0",
+    "reportType": "Infrastructure Report",
+    "reportCategory": "Infrastructure",
+    "assetType": "Shelters",
+    "title": "Infrastructure Report — Shelters",
+    "summary": "Shelters category health at 88.9%, 54/61 assets operational.",
+    "description": "Consolidated infrastructure status report for the Shelters asset category, aggregating health, availability, risk and recovery data.",
+    "generatedAt": "2026-08-07T21:50:00Z",
+    "reportPeriod": "Last 24 Hours",
+    "estimatedReadingTime": "2 min",
+    "status": "Generated",
+    "priority": "Medium",
+    "confidence": 89.3,
+    "tags": [
+      "Infrastructure",
+      "Power Grid"
+    ],
+    "sourceDatasets": [
+      "01-infrastructure",
+      "04-alerts",
+      "05-missions",
+      "07-analytics"
+    ],
+    "relatedObjects": {
+      "infrastructureAnalyticsId": "INF-002",
+      "assets": [
+        "SHL-KYV-01",
+        "SHL-KYV-02",
+        "SHL-KYV-03",
+        "SHL-KYV-04",
+        "SHL-KYV-05",
+        "SHL-KYV-06",
+        "SHL-KYV-07",
+        "SHL-KYV-08",
+        "SHL-KYV-09",
+        "SHL-KYV-10",
+        "SHL-KHA-01",
+        "SHL-KHA-02",
+        "SHL-KHA-03",
+        "SHL-KHA-04",
+        "SHL-KHA-05",
+        "SHL-KHA-06",
+        "SHL-KHA-07",
+        "SHL-KHA-08",
+        "SHL-DNI-01",
+        "SHL-DNI-02",
+        "SHL-DNI-03",
+        "SHL-DNI-04",
+        "SHL-DNI-05",
+        "SHL-DNI-06",
+        "SHL-DNI-07",
+        "SHL-ODE-01",
+        "SHL-ODE-02",
+        "SHL-ODE-03",
+        "SHL-ODE-04",
+        "SHL-ODE-05",
+        "SHL-ODE-06",
+        "SHL-ODE-07",
+        "SHL-ZAP-01",
+        "SHL-ZAP-02",
+        "SHL-ZAP-03",
+        "SHL-ZAP-04",
+        "SHL-ZAP-05",
+        "SHL-ZAP-06",
+        "SHL-LVI-01",
+        "SHL-LVI-02",
+        "SHL-LVI-03",
+        "SHL-LVI-04",
+        "SHL-LVI-05",
+        "SHL-LVI-06",
+        "SHL-MYK-01",
+        "SHL-MYK-02",
+        "SHL-MYK-03",
+        "SHL-MYK-04",
+        "SHL-MYK-05",
+        "SHL-CHE-01",
+        "SHL-CHE-02",
+        "SHL-CHE-03",
+        "SHL-CHE-04",
+        "SHL-SUM-01",
+        "SHL-SUM-02",
+        "SHL-SUM-03",
+        "SHL-SUM-04",
+        "SHL-KHE-01",
+        "SHL-KHE-02",
+        "SHL-KHE-03",
+        "SHL-KHE-04"
+      ],
+      "incidents": [
+        "INC-00007",
+        "INC-00010",
+        "INC-00011",
+        "INC-00012",
+        "INC-00013",
+        "INC-00015",
+        "INC-00016",
+        "INC-00017",
+        "INC-00018",
+        "INC-00022",
+        "INC-00028",
+        "INC-00032",
+        "INC-00034",
+        "INC-00036",
+        "INC-00037",
+        "INC-00040",
+        "INC-00042",
+        "INC-00043",
+        "INC-00044",
+        "INC-00045",
+        "INC-00049",
+        "INC-00051",
+        "INC-00052",
+        "INC-00053",
+        "INC-00054",
+        "INC-00055",
+        "INC-00056",
+        "INC-00057",
+        "INC-00058"
+      ],
+      "alerts": [
+        "ALR-00030",
+        "ALR-00041",
+        "ALR-00046",
+        "ALR-00049",
+        "ALR-00053",
+        "ALR-00061",
+        "ALR-00066",
+        "ALR-00071",
+        "ALR-00074",
+        "ALR-00091",
+        "ALR-00116",
+        "ALR-00132",
+        "ALR-00140",
+        "ALR-00147",
+        "ALR-00148"
+      ],
+      "missions": [
+        "MSN-00001",
+        "MSN-00009",
+        "MSN-00016",
+        "MSN-00018",
+        "MSN-00019",
+        "MSN-00020",
+        "MSN-00025",
+        "MSN-00026",
+        "MSN-00027",
+        "MSN-00028",
+        "MSN-00029",
+        "MSN-00030",
+        "MSN-00031",
+        "MSN-00032",
+        "MSN-00033",
+        "MSN-00046",
+        "MSN-00052",
+        "MSN-00054",
+        "MSN-00055",
+        "MSN-00056",
+        "MSN-00057",
+        "MSN-00058",
+        "MSN-00059",
+        "MSN-00060",
+        "MSN-00061",
+        "MSN-00062",
+        "MSN-00063",
+        "MSN-00064",
+        "MSN-00065",
+        "MSN-00070",
+        "MSN-00071",
+        "MSN-00072",
+        "MSN-00073",
+        "MSN-00074",
+        "MSN-00075",
+        "MSN-00076",
+        "MSN-00077",
+        "MSN-00078",
+        "MSN-00079",
+        "MSN-00080"
+      ]
+    },
+    "sections": [
+      {
+        "id": "INR-0002-SEC-01",
+        "title": "Executive Summary",
+        "description": "Overall health, readiness and risk posture for Shelters nationwide.",
+        "content": {
+          "overallHealth": "88.9%",
+          "operationalReadiness": "86.2%",
+          "currentAvailability": "86.2%",
+          "riskLevel": "Moderate",
+          "businessImpact": "61 total assets, 7 designated critical",
+          "currentStatus": "Improving"
+        },
+        "importance": "critical",
+        "relatedObjects": [
+          "INF-002"
+        ],
+        "visualization": {
+          "preferredChart": "Gauge",
+          "compatibleCharts": [
+            "Gauge",
+            "KPI Card"
+          ]
+        }
+      },
+      {
+        "id": "INR-0002-SEC-02",
+        "title": "Operational Status",
+        "description": "Breakdown of asset operational states.",
+        "content": {
+          "totalAssets": 61,
+          "operationalAssets": 54,
+          "offlineAssets": 7,
+          "criticalAssets": 7,
+          "damagedAssets": 12,
+          "assetsUnderMaintenance": null
+        },
+        "importance": "high",
+        "relatedObjects": [
+          "SHL-KYV-01",
+          "SHL-KYV-02",
+          "SHL-KYV-03",
+          "SHL-KYV-04",
+          "SHL-KYV-05",
+          "SHL-KYV-06",
+          "SHL-KYV-07",
+          "SHL-KYV-08",
+          "SHL-KYV-09",
+          "SHL-KYV-10",
+          "SHL-KHA-01",
+          "SHL-KHA-02",
+          "SHL-KHA-03",
+          "SHL-KHA-04",
+          "SHL-KHA-05",
+          "SHL-KHA-06",
+          "SHL-KHA-07",
+          "SHL-KHA-08",
+          "SHL-DNI-01",
+          "SHL-DNI-02",
+          "SHL-DNI-03",
+          "SHL-DNI-04",
+          "SHL-DNI-05",
+          "SHL-DNI-06",
+          "SHL-DNI-07",
+          "SHL-ODE-01",
+          "SHL-ODE-02",
+          "SHL-ODE-03",
+          "SHL-ODE-04",
+          "SHL-ODE-05",
+          "SHL-ODE-06",
+          "SHL-ODE-07",
+          "SHL-ZAP-01",
+          "SHL-ZAP-02",
+          "SHL-ZAP-03",
+          "SHL-ZAP-04",
+          "SHL-ZAP-05",
+          "SHL-ZAP-06",
+          "SHL-LVI-01",
+          "SHL-LVI-02",
+          "SHL-LVI-03",
+          "SHL-LVI-04",
+          "SHL-LVI-05",
+          "SHL-LVI-06",
+          "SHL-MYK-01",
+          "SHL-MYK-02",
+          "SHL-MYK-03",
+          "SHL-MYK-04",
+          "SHL-MYK-05",
+          "SHL-CHE-01",
+          "SHL-CHE-02",
+          "SHL-CHE-03",
+          "SHL-CHE-04",
+          "SHL-SUM-01",
+          "SHL-SUM-02",
+          "SHL-SUM-03",
+          "SHL-SUM-04",
+          "SHL-KHE-01",
+          "SHL-KHE-02",
+          "SHL-KHE-03",
+          "SHL-KHE-04"
+        ],
+        "visualization": {
+          "preferredChart": "Stacked Bar",
+          "compatibleCharts": [
+            "Stacked Bar",
+            "Donut Chart"
+          ]
+        }
+      },
+      {
+        "id": "INR-0002-SEC-03",
+        "title": "Performance Summary",
+        "description": "Availability, reliability, health, and utilization metrics.",
+        "content": {
+          "availability": 86.2,
+          "reliability": 89.3,
+          "health": 88.9,
+          "utilization": 41.0,
+          "recoveryProgress": 0.3,
+          "maintenanceStatus": "Improving"
+        },
+        "importance": "medium",
+        "relatedObjects": [
+          "INF-002"
+        ],
+        "visualization": {
+          "preferredChart": "Line Chart",
+          "compatibleCharts": [
+            "Line Chart",
+            "Trend Card"
+          ]
+        }
+      },
+      {
+        "id": "INR-0002-SEC-04",
+        "title": "Impact",
+        "description": "Population, energy, operational and business impact of this asset category.",
+        "content": {
+          "populationImpact": 13720,
+          "energyImpact": "Benchmark 80.0% / target 90.0%",
+          "operationalImpact": "40 mission(s) touching this asset category",
+          "communicationImpact": "N/A",
+          "businessImpact": "7 critical assets in category"
+        },
+        "importance": "medium",
+        "relatedObjects": [
+          "MSN-00001",
+          "MSN-00009",
+          "MSN-00016",
+          "MSN-00018",
+          "MSN-00019",
+          "MSN-00020",
+          "MSN-00025",
+          "MSN-00026",
+          "MSN-00027",
+          "MSN-00028",
+          "MSN-00029",
+          "MSN-00030",
+          "MSN-00031",
+          "MSN-00032",
+          "MSN-00033",
+          "MSN-00046",
+          "MSN-00052",
+          "MSN-00054",
+          "MSN-00055",
+          "MSN-00056",
+          "MSN-00057",
+          "MSN-00058",
+          "MSN-00059",
+          "MSN-00060",
+          "MSN-00061",
+          "MSN-00062",
+          "MSN-00063",
+          "MSN-00064",
+          "MSN-00065",
+          "MSN-00070",
+          "MSN-00071",
+          "MSN-00072",
+          "MSN-00073",
+          "MSN-00074",
+          "MSN-00075",
+          "MSN-00076",
+          "MSN-00077",
+          "MSN-00078",
+          "MSN-00079",
+          "MSN-00080"
+        ],
+        "visualization": {
+          "preferredChart": "Radar Chart",
+          "compatibleCharts": [
+            "Radar Chart"
+          ]
+        }
+      },
+      {
+        "id": "INR-0002-SEC-05",
+        "title": "Current Issues",
+        "description": "Critical failures, maintenance needs, and constraints affecting this category.",
+        "content": {
+          "criticalFailures": [
+            "INC-00007",
+            "INC-00010",
+            "INC-00011",
+            "INC-00012",
+            "INC-00013",
+            "INC-00015",
+            "INC-00016",
+            "INC-00017",
+            "INC-00018",
+            "INC-00022",
+            "INC-00028",
+            "INC-00032",
+            "INC-00034",
+            "INC-00036",
+            "INC-00037",
+            "INC-00040",
+            "INC-00042",
+            "INC-00043",
+            "INC-00044",
+            "INC-00045",
+            "INC-00049",
+            "INC-00051",
+            "INC-00052",
+            "INC-00053",
+            "INC-00054",
+            "INC-00055",
+            "INC-00056",
+            "INC-00057",
+            "INC-00058"
+          ],
+          "maintenanceRequired": [
+            "SHL-KYV-02",
+            "SHL-KYV-05",
+            "SHL-KYV-06",
+            "SHL-KYV-08",
+            "SHL-ODE-03",
+            "SHL-ODE-05",
+            "SHL-ZAP-01",
+            "SHL-LVI-04",
+            "SHL-LVI-05",
+            "SHL-MYK-05",
+            "SHL-CHE-02",
+            "SHL-SUM-02"
+          ],
+          "highRiskAssets": [
+            "SHL-KYV-02",
+            "SHL-KYV-05",
+            "SHL-KYV-07",
+            "SHL-KHA-04",
+            "SHL-KHA-08",
+            "SHL-DNI-01",
+            "SHL-DNI-05",
+            "SHL-DNI-07",
+            "SHL-ZAP-02",
+            "SHL-ZAP-05",
+            "SHL-LVI-03",
+            "SHL-LVI-06",
+            "SHL-CHE-02",
+            "SHL-SUM-03",
+            "SHL-SUM-04",
+            "SHL-KHE-01",
+            "SHL-KHE-03",
+            "SHL-KHE-04"
+          ],
+          "capacityConstraints": "Normal",
+          "operationalBottlenecks": "None significant"
+        },
+        "importance": "high",
+        "relatedObjects": [
+          "INC-00007",
+          "INC-00010",
+          "INC-00011",
+          "INC-00012",
+          "INC-00013",
+          "INC-00015",
+          "INC-00016",
+          "INC-00017",
+          "INC-00018",
+          "INC-00022",
+          "INC-00028",
+          "INC-00032",
+          "INC-00034",
+          "INC-00036",
+          "INC-00037",
+          "INC-00040",
+          "INC-00042",
+          "INC-00043",
+          "INC-00044",
+          "INC-00045",
+          "INC-00049",
+          "INC-00051",
+          "INC-00052",
+          "INC-00053",
+          "INC-00054",
+          "INC-00055",
+          "INC-00056",
+          "INC-00057",
+          "INC-00058"
+        ],
+        "visualization": {
+          "preferredChart": "Alert Card",
+          "compatibleCharts": [
+            "Alert Card"
+          ]
+        }
+      },
+      {
+        "id": "INR-0002-SEC-06",
+        "title": "Recovery Status",
+        "description": "Assets restored, awaiting repair, and recovery confidence.",
+        "content": {
+          "assetsRestored": [
+            "SHL-CHE-03"
+          ],
+          "assetsAwaitingRepair": [
+            "SHL-KYV-02",
+            "SHL-KYV-05",
+            "SHL-KYV-06",
+            "SHL-KYV-08",
+            "SHL-ODE-03",
+            "SHL-ODE-05",
+            "SHL-ZAP-01",
+            "SHL-LVI-04",
+            "SHL-LVI-05",
+            "SHL-MYK-05",
+            "SHL-CHE-02",
+            "SHL-SUM-02"
+          ],
+          "estimatedRecoveryTime": null,
+          "recoveryConfidence": 89.3
+        },
+        "importance": "medium",
+        "relatedObjects": [
+          "INF-002"
+        ],
+        "visualization": {
+          "preferredChart": "Gauge",
+          "compatibleCharts": [
+            "Gauge"
+          ]
+        }
+      }
+    ],
+    "recommendations": [
+      {
+        "id": "INR-0002-REC-01",
+        "title": "Maintain current maintenance cadence for Shelters",
+        "description": "Category trend is 'Improving' with +0.3 change over 24 hours against a benchmark of 80.0%.",
+        "priority": "Medium",
+        "category": "Infrastructure",
+        "expectedImpact": "Support movement toward target of 90.0%",
+        "relatedObjects": [
+          "INF-002"
+        ],
+        "sourceReference": "INF-002"
+      }
+    ],
+    "attachments": [
+      {
+        "id": "INR-0002-ATT-01",
+        "type": "analytics",
+        "title": "Shelters Infrastructure Analytics",
+        "referenceId": "INF-002",
+        "referenceDataset": "07-analytics",
+        "description": "Source infrastructure analytics record."
+      },
+      {
+        "id": "INR-0002-ATT-I01",
+        "type": "incident",
+        "title": "Incident INC-00007",
+        "referenceId": "INC-00007",
+        "referenceDataset": "04-alerts",
+        "description": "Incident affecting this infrastructure category."
+      },
+      {
+        "id": "INR-0002-ATT-I02",
+        "type": "incident",
+        "title": "Incident INC-00010",
+        "referenceId": "INC-00010",
+        "referenceDataset": "04-alerts",
+        "description": "Incident affecting this infrastructure category."
+      },
+      {
+        "id": "INR-0002-ATT-I03",
+        "type": "incident",
+        "title": "Incident INC-00011",
+        "referenceId": "INC-00011",
+        "referenceDataset": "04-alerts",
+        "description": "Incident affecting this infrastructure category."
+      }
+    ],
+    "generatedBy": "SVITLO Enterprise Reporting Engine v1.0.0",
+    "lastUpdated": "2026-08-07T21:50:00Z"
+  },
+  {
+    "id": "INR-0003",
+    "reportNumber": "INR-0003",
+    "reportVersion": "1.0.0",
+    "reportType": "Infrastructure Report",
+    "reportCategory": "Infrastructure",
+    "assetType": "Power Stations",
+    "title": "Infrastructure Report — Power Stations",
+    "summary": "Power Stations category health at 88.0%, 12/14 assets operational.",
+    "description": "Consolidated infrastructure status report for the Power Stations asset category, aggregating health, availability, risk and recovery data.",
+    "generatedAt": "2026-08-07T21:50:00Z",
+    "reportPeriod": "Last 24 Hours",
+    "estimatedReadingTime": "2 min",
+    "status": "Generated",
+    "priority": "Medium",
+    "confidence": 89.6,
+    "tags": [
+      "Infrastructure",
+      "Power Grid"
+    ],
+    "sourceDatasets": [
+      "01-infrastructure",
+      "04-alerts",
+      "05-missions",
+      "07-analytics"
+    ],
+    "relatedObjects": {
+      "infrastructureAnalyticsId": "INF-003",
+      "assets": [
+        "PWR-KYV-01",
+        "PWR-KYV-02",
+        "PWR-KHA-01",
+        "PWR-KHA-02",
+        "PWR-DNI-01",
+        "PWR-DNI-02",
+        "PWR-ODE-01",
+        "PWR-ODE-02",
+        "PWR-ZAP-01",
+        "PWR-ZAP-02",
+        "PWR-LVI-01",
+        "PWR-MYK-01",
+        "PWR-CHE-01",
+        "PWR-SUM-01"
+      ],
+      "incidents": [
+        "INC-00001",
+        "INC-00006",
+        "INC-00014",
+        "INC-00018",
+        "INC-00019",
+        "INC-00020",
+        "INC-00021",
+        "INC-00022",
+        "INC-00026",
+        "INC-00027",
+        "INC-00028",
+        "INC-00031",
+        "INC-00032",
+        "INC-00037",
+        "INC-00039",
+        "INC-00040"
+      ],
+      "alerts": [
+        "ALR-00004",
+        "ALR-00021",
+        "ALR-00055",
+        "ALR-00075",
+        "ALR-00076",
+        "ALR-00080",
+        "ALR-00084",
+        "ALR-00088",
+        "ALR-00105",
+        "ALR-00109",
+        "ALR-00113",
+        "ALR-00125",
+        "ALR-00129",
+        "ALR-00149",
+        "ALR-00157"
+      ],
+      "missions": [
+        "MSN-00001",
+        "MSN-00002",
+        "MSN-00003",
+        "MSN-00004",
+        "MSN-00006",
+        "MSN-00012",
+        "MSN-00013",
+        "MSN-00014",
+        "MSN-00023",
+        "MSN-00024",
+        "MSN-00028",
+        "MSN-00030",
+        "MSN-00032",
+        "MSN-00033",
+        "MSN-00034",
+        "MSN-00035",
+        "MSN-00036",
+        "MSN-00037",
+        "MSN-00038",
+        "MSN-00039",
+        "MSN-00040",
+        "MSN-00041",
+        "MSN-00042",
+        "MSN-00043",
+        "MSN-00044",
+        "MSN-00045",
+        "MSN-00048",
+        "MSN-00049",
+        "MSN-00050",
+        "MSN-00051",
+        "MSN-00052",
+        "MSN-00053",
+        "MSN-00054",
+        "MSN-00055",
+        "MSN-00056",
+        "MSN-00057",
+        "MSN-00058",
+        "MSN-00064",
+        "MSN-00066",
+        "MSN-00067",
+        "MSN-00068",
+        "MSN-00069",
+        "MSN-00070",
+        "MSN-00071",
+        "MSN-00072",
+        "MSN-00073",
+        "MSN-00074",
+        "MSN-00075",
+        "MSN-00076",
+        "MSN-00078",
+        "MSN-00079",
+        "MSN-00080"
+      ]
+    },
+    "sections": [
+      {
+        "id": "INR-0003-SEC-01",
+        "title": "Executive Summary",
+        "description": "Overall health, readiness and risk posture for Power Stations nationwide.",
+        "content": {
+          "overallHealth": "88.0%",
+          "operationalReadiness": "85.4%",
+          "currentAvailability": "85.4%",
+          "riskLevel": "Moderate",
+          "businessImpact": "14 total assets, 2 designated critical",
+          "currentStatus": "Improving"
+        },
+        "importance": "critical",
+        "relatedObjects": [
+          "INF-003"
+        ],
+        "visualization": {
+          "preferredChart": "Gauge",
+          "compatibleCharts": [
+            "Gauge",
+            "KPI Card"
+          ]
+        }
+      },
+      {
+        "id": "INR-0003-SEC-02",
+        "title": "Operational Status",
+        "description": "Breakdown of asset operational states.",
+        "content": {
+          "totalAssets": 14,
+          "operationalAssets": 12,
+          "offlineAssets": 2,
+          "criticalAssets": 2,
+          "damagedAssets": 4,
+          "assetsUnderMaintenance": null
+        },
+        "importance": "high",
+        "relatedObjects": [
+          "PWR-KYV-01",
+          "PWR-KYV-02",
+          "PWR-KHA-01",
+          "PWR-KHA-02",
+          "PWR-DNI-01",
+          "PWR-DNI-02",
+          "PWR-ODE-01",
+          "PWR-ODE-02",
+          "PWR-ZAP-01",
+          "PWR-ZAP-02",
+          "PWR-LVI-01",
+          "PWR-MYK-01",
+          "PWR-CHE-01",
+          "PWR-SUM-01"
+        ],
+        "visualization": {
+          "preferredChart": "Stacked Bar",
+          "compatibleCharts": [
+            "Stacked Bar",
+            "Donut Chart"
+          ]
+        }
+      },
+      {
+        "id": "INR-0003-SEC-03",
+        "title": "Performance Summary",
+        "description": "Availability, reliability, health, and utilization metrics.",
+        "content": {
+          "availability": 85.4,
+          "reliability": 89.6,
+          "health": 88.0,
+          "utilization": 71.7,
+          "recoveryProgress": -0.6,
+          "maintenanceStatus": "Improving"
+        },
+        "importance": "medium",
+        "relatedObjects": [
+          "INF-003"
+        ],
+        "visualization": {
+          "preferredChart": "Line Chart",
+          "compatibleCharts": [
+            "Line Chart",
+            "Trend Card"
+          ]
+        }
+      },
+      {
+        "id": "INR-0003-SEC-04",
+        "title": "Impact",
+        "description": "Population, energy, operational and business impact of this asset category.",
+        "content": {
+          "populationImpact": 6212764,
+          "energyImpact": "Benchmark 80.0% / target 90.0%",
+          "operationalImpact": "52 mission(s) touching this asset category",
+          "communicationImpact": "N/A",
+          "businessImpact": "2 critical assets in category"
+        },
+        "importance": "medium",
+        "relatedObjects": [
+          "MSN-00001",
+          "MSN-00002",
+          "MSN-00003",
+          "MSN-00004",
+          "MSN-00006",
+          "MSN-00012",
+          "MSN-00013",
+          "MSN-00014",
+          "MSN-00023",
+          "MSN-00024",
+          "MSN-00028",
+          "MSN-00030",
+          "MSN-00032",
+          "MSN-00033",
+          "MSN-00034",
+          "MSN-00035",
+          "MSN-00036",
+          "MSN-00037",
+          "MSN-00038",
+          "MSN-00039",
+          "MSN-00040",
+          "MSN-00041",
+          "MSN-00042",
+          "MSN-00043",
+          "MSN-00044",
+          "MSN-00045",
+          "MSN-00048",
+          "MSN-00049",
+          "MSN-00050",
+          "MSN-00051",
+          "MSN-00052",
+          "MSN-00053",
+          "MSN-00054",
+          "MSN-00055",
+          "MSN-00056",
+          "MSN-00057",
+          "MSN-00058",
+          "MSN-00064",
+          "MSN-00066",
+          "MSN-00067",
+          "MSN-00068",
+          "MSN-00069",
+          "MSN-00070",
+          "MSN-00071",
+          "MSN-00072",
+          "MSN-00073",
+          "MSN-00074",
+          "MSN-00075",
+          "MSN-00076",
+          "MSN-00078",
+          "MSN-00079",
+          "MSN-00080"
+        ],
+        "visualization": {
+          "preferredChart": "Radar Chart",
+          "compatibleCharts": [
+            "Radar Chart"
+          ]
+        }
+      },
+      {
+        "id": "INR-0003-SEC-05",
+        "title": "Current Issues",
+        "description": "Critical failures, maintenance needs, and constraints affecting this category.",
+        "content": {
+          "criticalFailures": [
+            "INC-00001",
+            "INC-00006",
+            "INC-00014",
+            "INC-00018",
+            "INC-00019",
+            "INC-00020",
+            "INC-00021",
+            "INC-00022",
+            "INC-00026",
+            "INC-00027",
+            "INC-00028",
+            "INC-00031",
+            "INC-00032",
+            "INC-00037",
+            "INC-00039",
+            "INC-00040"
+          ],
+          "maintenanceRequired": [
+            "PWR-KHA-01",
+            "PWR-ZAP-02",
+            "PWR-LVI-01",
+            "PWR-MYK-01"
+          ],
+          "highRiskAssets": [
+            "PWR-KHA-02",
+            "PWR-LVI-01"
+          ],
+          "capacityConstraints": "Normal",
+          "operationalBottlenecks": "None significant"
+        },
+        "importance": "high",
+        "relatedObjects": [
+          "INC-00001",
+          "INC-00006",
+          "INC-00014",
+          "INC-00018",
+          "INC-00019",
+          "INC-00020",
+          "INC-00021",
+          "INC-00022",
+          "INC-00026",
+          "INC-00027",
+          "INC-00028",
+          "INC-00031",
+          "INC-00032",
+          "INC-00037",
+          "INC-00039",
+          "INC-00040"
+        ],
+        "visualization": {
+          "preferredChart": "Alert Card",
+          "compatibleCharts": [
+            "Alert Card"
+          ]
+        }
+      },
+      {
+        "id": "INR-0003-SEC-06",
+        "title": "Recovery Status",
+        "description": "Assets restored, awaiting repair, and recovery confidence.",
+        "content": {
+          "assetsRestored": [
+            "PWR-CHE-01",
+            "PWR-SUM-01",
+            "PWR-LVI-01",
+            "PWR-MYK-01",
+            "PWR-DNI-01",
+            "PWR-KYV-02",
+            "PWR-ZAP-01",
+            "PWR-DNI-01"
+          ],
+          "assetsAwaitingRepair": [
+            "PWR-KHA-01",
+            "PWR-ZAP-02",
+            "PWR-LVI-01",
+            "PWR-MYK-01"
+          ],
+          "estimatedRecoveryTime": null,
+          "recoveryConfidence": 89.6
+        },
+        "importance": "medium",
+        "relatedObjects": [
+          "INF-003"
+        ],
+        "visualization": {
+          "preferredChart": "Gauge",
+          "compatibleCharts": [
+            "Gauge"
+          ]
+        }
+      }
+    ],
+    "recommendations": [
+      {
+        "id": "INR-0003-REC-01",
+        "title": "Maintain current maintenance cadence for Power Stations",
+        "description": "Category trend is 'Improving' with -0.6 change over 24 hours against a benchmark of 80.0%.",
+        "priority": "Medium",
+        "category": "Infrastructure",
+        "expectedImpact": "Support movement toward target of 90.0%",
+        "relatedObjects": [
+          "INF-003"
+        ],
+        "sourceReference": "INF-003"
+      }
+    ],
+    "attachments": [
+      {
+        "id": "INR-0003-ATT-01",
+        "type": "analytics",
+        "title": "Power Stations Infrastructure Analytics",
+        "referenceId": "INF-003",
+        "referenceDataset": "07-analytics",
+        "description": "Source infrastructure analytics record."
+      },
+      {
+        "id": "INR-0003-ATT-I01",
+        "type": "incident",
+        "title": "Incident INC-00001",
+        "referenceId": "INC-00001",
+        "referenceDataset": "04-alerts",
+        "description": "Incident affecting this infrastructure category."
+      },
+      {
+        "id": "INR-0003-ATT-I02",
+        "type": "incident",
+        "title": "Incident INC-00006",
+        "referenceId": "INC-00006",
+        "referenceDataset": "04-alerts",
+        "description": "Incident affecting this infrastructure category."
+      },
+      {
+        "id": "INR-0003-ATT-I03",
+        "type": "incident",
+        "title": "Incident INC-00014",
+        "referenceId": "INC-00014",
+        "referenceDataset": "04-alerts",
+        "description": "Incident affecting this infrastructure category."
+      }
+    ],
+    "generatedBy": "SVITLO Enterprise Reporting Engine v1.0.0",
+    "lastUpdated": "2026-08-07T21:50:00Z"
+  },
+  {
+    "id": "INR-0004",
+    "reportNumber": "INR-0004",
+    "reportVersion": "1.0.0",
+    "reportType": "Infrastructure Report",
+    "reportCategory": "Infrastructure",
+    "assetType": "Substations",
+    "title": "Infrastructure Report — Substations",
+    "summary": "Substations category health at 88.5%, 22/25 assets operational.",
+    "description": "Consolidated infrastructure status report for the Substations asset category, aggregating health, availability, risk and recovery data.",
+    "generatedAt": "2026-08-07T21:50:00Z",
+    "reportPeriod": "Last 24 Hours",
+    "estimatedReadingTime": "2 min",
+    "status": "Generated",
+    "priority": "High",
+    "confidence": 89.8,
+    "tags": [
+      "Infrastructure",
+      "Power Grid"
+    ],
+    "sourceDatasets": [
+      "01-infrastructure",
+      "04-alerts",
+      "05-missions",
+      "07-analytics"
+    ],
+    "relatedObjects": {
+      "infrastructureAnalyticsId": "INF-004",
+      "assets": [
+        "SUB-KYV-01",
+        "SUB-KYV-02",
+        "SUB-KYV-03",
+        "SUB-KYV-04",
+        "SUB-KHA-01",
+        "SUB-KHA-02",
+        "SUB-KHA-03",
+        "SUB-DNI-01",
+        "SUB-DNI-02",
+        "SUB-DNI-03",
+        "SUB-ODE-01",
+        "SUB-ODE-02",
+        "SUB-ODE-03",
+        "SUB-ZAP-01",
+        "SUB-ZAP-02",
+        "SUB-ZAP-03",
+        "SUB-LVI-01",
+        "SUB-LVI-02",
+        "SUB-MYK-01",
+        "SUB-MYK-02",
+        "SUB-CHE-01",
+        "SUB-CHE-02",
+        "SUB-SUM-01",
+        "SUB-SUM-02",
+        "SUB-KHE-01"
+      ],
+      "incidents": [
+        "INC-00006",
+        "INC-00007",
+        "INC-00009",
+        "INC-00013",
+        "INC-00014",
+        "INC-00015",
+        "INC-00016",
+        "INC-00018",
+        "INC-00019",
+        "INC-00020",
+        "INC-00021",
+        "INC-00022",
+        "INC-00023",
+        "INC-00024",
+        "INC-00025",
+        "INC-00026",
+        "INC-00028",
+        "INC-00029",
+        "INC-00030",
+        "INC-00032",
+        "INC-00034",
+        "INC-00035",
+        "INC-00036",
+        "INC-00038",
+        "INC-00039",
+        "INC-00040",
+        "INC-00041"
+      ],
+      "alerts": [
+        "ALR-00022",
+        "ALR-00027",
+        "ALR-00035",
+        "ALR-00038",
+        "ALR-00051",
+        "ALR-00054",
+        "ALR-00056",
+        "ALR-00062",
+        "ALR-00064",
+        "ALR-00072",
+        "ALR-00077",
+        "ALR-00081",
+        "ALR-00085",
+        "ALR-00089",
+        "ALR-00092"
+      ],
+      "missions": [
+        "MSN-00002",
+        "MSN-00008",
+        "MSN-00011",
+        "MSN-00012",
+        "MSN-00013",
+        "MSN-00014",
+        "MSN-00020",
+        "MSN-00021",
+        "MSN-00022",
+        "MSN-00023",
+        "MSN-00024",
+        "MSN-00026",
+        "MSN-00029",
+        "MSN-00031",
+        "MSN-00032",
+        "MSN-00033",
+        "MSN-00034",
+        "MSN-00035",
+        "MSN-00036",
+        "MSN-00037",
+        "MSN-00038",
+        "MSN-00039",
+        "MSN-00040",
+        "MSN-00041",
+        "MSN-00042",
+        "MSN-00043",
+        "MSN-00044",
+        "MSN-00045",
+        "MSN-00046",
+        "MSN-00047",
+        "MSN-00048",
+        "MSN-00049",
+        "MSN-00050",
+        "MSN-00051",
+        "MSN-00052",
+        "MSN-00053",
+        "MSN-00054",
+        "MSN-00055",
+        "MSN-00056",
+        "MSN-00057",
+        "MSN-00058",
+        "MSN-00059",
+        "MSN-00066",
+        "MSN-00067",
+        "MSN-00068",
+        "MSN-00069",
+        "MSN-00070",
+        "MSN-00071",
+        "MSN-00072",
+        "MSN-00073"
+      ]
+    },
+    "sections": [
+      {
+        "id": "INR-0004-SEC-01",
+        "title": "Executive Summary",
+        "description": "Overall health, readiness and risk posture for Substations nationwide.",
+        "content": {
+          "overallHealth": "88.5%",
+          "operationalReadiness": "85.8%",
+          "currentAvailability": "85.8%",
+          "riskLevel": "High",
+          "businessImpact": "25 total assets, 4 designated critical",
+          "currentStatus": "Improving"
+        },
+        "importance": "critical",
+        "relatedObjects": [
+          "INF-004"
+        ],
+        "visualization": {
+          "preferredChart": "Gauge",
+          "compatibleCharts": [
+            "Gauge",
+            "KPI Card"
+          ]
+        }
+      },
+      {
+        "id": "INR-0004-SEC-02",
+        "title": "Operational Status",
+        "description": "Breakdown of asset operational states.",
+        "content": {
+          "totalAssets": 25,
+          "operationalAssets": 22,
+          "offlineAssets": 3,
+          "criticalAssets": 4,
+          "damagedAssets": 3,
+          "assetsUnderMaintenance": null
+        },
+        "importance": "high",
+        "relatedObjects": [
+          "SUB-KYV-01",
+          "SUB-KYV-02",
+          "SUB-KYV-03",
+          "SUB-KYV-04",
+          "SUB-KHA-01",
+          "SUB-KHA-02",
+          "SUB-KHA-03",
+          "SUB-DNI-01",
+          "SUB-DNI-02",
+          "SUB-DNI-03",
+          "SUB-ODE-01",
+          "SUB-ODE-02",
+          "SUB-ODE-03",
+          "SUB-ZAP-01",
+          "SUB-ZAP-02",
+          "SUB-ZAP-03",
+          "SUB-LVI-01",
+          "SUB-LVI-02",
+          "SUB-MYK-01",
+          "SUB-MYK-02",
+          "SUB-CHE-01",
+          "SUB-CHE-02",
+          "SUB-SUM-01",
+          "SUB-SUM-02",
+          "SUB-KHE-01"
+        ],
+        "visualization": {
+          "preferredChart": "Stacked Bar",
+          "compatibleCharts": [
+            "Stacked Bar",
+            "Donut Chart"
+          ]
+        }
+      },
+      {
+        "id": "INR-0004-SEC-03",
+        "title": "Performance Summary",
+        "description": "Availability, reliability, health, and utilization metrics.",
+        "content": {
+          "availability": 85.8,
+          "reliability": 89.8,
+          "health": 88.5,
+          "utilization": 51.6,
+          "recoveryProgress": -1.3,
+          "maintenanceStatus": "Improving"
+        },
+        "importance": "medium",
+        "relatedObjects": [
+          "INF-004"
+        ],
+        "visualization": {
+          "preferredChart": "Line Chart",
+          "compatibleCharts": [
+            "Line Chart",
+            "Trend Card"
+          ]
+        }
+      },
+      {
+        "id": "INR-0004-SEC-04",
+        "title": "Impact",
+        "description": "Population, energy, operational and business impact of this asset category.",
+        "content": {
+          "populationImpact": 4007657,
+          "energyImpact": "Benchmark 80.0% / target 90.0%",
+          "operationalImpact": "50 mission(s) touching this asset category",
+          "communicationImpact": "N/A",
+          "businessImpact": "4 critical assets in category"
+        },
+        "importance": "medium",
+        "relatedObjects": [
+          "MSN-00002",
+          "MSN-00008",
+          "MSN-00011",
+          "MSN-00012",
+          "MSN-00013",
+          "MSN-00014",
+          "MSN-00020",
+          "MSN-00021",
+          "MSN-00022",
+          "MSN-00023",
+          "MSN-00024",
+          "MSN-00026",
+          "MSN-00029",
+          "MSN-00031",
+          "MSN-00032",
+          "MSN-00033",
+          "MSN-00034",
+          "MSN-00035",
+          "MSN-00036",
+          "MSN-00037",
+          "MSN-00038",
+          "MSN-00039",
+          "MSN-00040",
+          "MSN-00041",
+          "MSN-00042",
+          "MSN-00043",
+          "MSN-00044",
+          "MSN-00045",
+          "MSN-00046",
+          "MSN-00047",
+          "MSN-00048",
+          "MSN-00049",
+          "MSN-00050",
+          "MSN-00051",
+          "MSN-00052",
+          "MSN-00053",
+          "MSN-00054",
+          "MSN-00055",
+          "MSN-00056",
+          "MSN-00057",
+          "MSN-00058",
+          "MSN-00059",
+          "MSN-00066",
+          "MSN-00067",
+          "MSN-00068",
+          "MSN-00069",
+          "MSN-00070",
+          "MSN-00071",
+          "MSN-00072",
+          "MSN-00073"
+        ],
+        "visualization": {
+          "preferredChart": "Radar Chart",
+          "compatibleCharts": [
+            "Radar Chart"
+          ]
+        }
+      },
+      {
+        "id": "INR-0004-SEC-05",
+        "title": "Current Issues",
+        "description": "Critical failures, maintenance needs, and constraints affecting this category.",
+        "content": {
+          "criticalFailures": [
+            "INC-00006",
+            "INC-00007",
+            "INC-00009",
+            "INC-00013",
+            "INC-00014",
+            "INC-00015",
+            "INC-00016",
+            "INC-00018",
+            "INC-00019",
+            "INC-00020",
+            "INC-00021",
+            "INC-00022",
+            "INC-00023",
+            "INC-00024",
+            "INC-00025",
+            "INC-00026",
+            "INC-00028",
+            "INC-00029",
+            "INC-00030",
+            "INC-00032",
+            "INC-00034",
+            "INC-00035",
+            "INC-00036",
+            "INC-00038",
+            "INC-00039",
+            "INC-00040",
+            "INC-00041"
+          ],
+          "maintenanceRequired": [
+            "SUB-KHA-01",
+            "SUB-KHA-03",
+            "SUB-KHE-01"
+          ],
+          "highRiskAssets": [
+            "SUB-KHA-01",
+            "SUB-KHA-03",
+            "SUB-DNI-01",
+            "SUB-DNI-02",
+            "SUB-DNI-03",
+            "SUB-ZAP-02",
+            "SUB-LVI-02",
+            "SUB-MYK-02",
+            "SUB-CHE-01",
+            "SUB-CHE-02",
+            "SUB-SUM-01"
+          ],
+          "capacityConstraints": "Normal",
+          "operationalBottlenecks": "None significant"
+        },
+        "importance": "high",
+        "relatedObjects": [
+          "INC-00006",
+          "INC-00007",
+          "INC-00009",
+          "INC-00013",
+          "INC-00014",
+          "INC-00015",
+          "INC-00016",
+          "INC-00018",
+          "INC-00019",
+          "INC-00020",
+          "INC-00021",
+          "INC-00022",
+          "INC-00023",
+          "INC-00024",
+          "INC-00025",
+          "INC-00026",
+          "INC-00028",
+          "INC-00029",
+          "INC-00030",
+          "INC-00032",
+          "INC-00034",
+          "INC-00035",
+          "INC-00036",
+          "INC-00038",
+          "INC-00039",
+          "INC-00040",
+          "INC-00041"
+        ],
+        "visualization": {
+          "preferredChart": "Alert Card",
+          "compatibleCharts": [
+            "Alert Card"
+          ]
+        }
+      },
+      {
+        "id": "INR-0004-SEC-06",
+        "title": "Recovery Status",
+        "description": "Assets restored, awaiting repair, and recovery confidence.",
+        "content": {
+          "assetsRestored": [
+            "SUB-DNI-03",
+            "SUB-LVI-02"
+          ],
+          "assetsAwaitingRepair": [
+            "SUB-KHA-01",
+            "SUB-KHA-03",
+            "SUB-KHE-01"
+          ],
+          "estimatedRecoveryTime": null,
+          "recoveryConfidence": 89.8
+        },
+        "importance": "medium",
+        "relatedObjects": [
+          "INF-004"
+        ],
+        "visualization": {
+          "preferredChart": "Gauge",
+          "compatibleCharts": [
+            "Gauge"
+          ]
+        }
+      }
+    ],
+    "recommendations": [
+      {
+        "id": "INR-0004-REC-01",
+        "title": "Maintain current maintenance cadence for Substations",
+        "description": "Category trend is 'Improving' with -1.3 change over 24 hours against a benchmark of 80.0%.",
+        "priority": "High",
+        "category": "Infrastructure",
+        "expectedImpact": "Support movement toward target of 90.0%",
+        "relatedObjects": [
+          "INF-004"
+        ],
+        "sourceReference": "INF-004"
+      }
+    ],
+    "attachments": [
+      {
+        "id": "INR-0004-ATT-01",
+        "type": "analytics",
+        "title": "Substations Infrastructure Analytics",
+        "referenceId": "INF-004",
+        "referenceDataset": "07-analytics",
+        "description": "Source infrastructure analytics record."
+      },
+      {
+        "id": "INR-0004-ATT-I01",
+        "type": "incident",
+        "title": "Incident INC-00006",
+        "referenceId": "INC-00006",
+        "referenceDataset": "04-alerts",
+        "description": "Incident affecting this infrastructure category."
+      },
+      {
+        "id": "INR-0004-ATT-I02",
+        "type": "incident",
+        "title": "Incident INC-00007",
+        "referenceId": "INC-00007",
+        "referenceDataset": "04-alerts",
+        "description": "Incident affecting this infrastructure category."
+      },
+      {
+        "id": "INR-0004-ATT-I03",
+        "type": "incident",
+        "title": "Incident INC-00009",
+        "referenceId": "INC-00009",
+        "referenceDataset": "04-alerts",
+        "description": "Incident affecting this infrastructure category."
+      }
+    ],
+    "generatedBy": "SVITLO Enterprise Reporting Engine v1.0.0",
+    "lastUpdated": "2026-08-07T21:50:00Z"
+  },
+  {
+    "id": "INR-0005",
+    "reportNumber": "INR-0005",
+    "reportVersion": "1.0.0",
+    "reportType": "Infrastructure Report",
+    "reportCategory": "Infrastructure",
+    "assetType": "Warehouses",
+    "title": "Infrastructure Report — Warehouses",
+    "summary": "Warehouses category health at 89.0%, 8/9 assets operational.",
+    "description": "Consolidated infrastructure status report for the Warehouses asset category, aggregating health, availability, risk and recovery data.",
+    "generatedAt": "2026-08-07T21:50:00Z",
+    "reportPeriod": "Last 24 Hours",
+    "estimatedReadingTime": "2 min",
+    "status": "Generated",
+    "priority": "Medium",
+    "confidence": 89.3,
+    "tags": [
+      "Infrastructure",
+      "Power Grid"
+    ],
+    "sourceDatasets": [
+      "01-infrastructure",
+      "04-alerts",
+      "05-missions",
+      "07-analytics"
+    ],
+    "relatedObjects": {
+      "infrastructureAnalyticsId": "INF-005",
+      "assets": [
+        "WH-KYV-01",
+        "WH-KYV-02",
+        "WH-KHA-01",
+        "WH-DNI-01",
+        "WH-ODE-01",
+        "WH-ZAP-01",
+        "WH-LVI-01",
+        "WH-MYK-01",
+        "WH-CHE-01"
+      ],
+      "incidents": [
+        "INC-00017",
+        "INC-00033",
+        "INC-00041",
+        "INC-00042"
+      ],
+      "alerts": [
+        "ALR-00068",
+        "ALR-00133",
+        "ALR-00165",
+        "ALR-00167",
+        "ALR-00168"
+      ],
+      "missions": [
+        "MSN-00022",
+        "MSN-00037",
+        "MSN-00040",
+        "MSN-00044",
+        "MSN-00047",
+        "MSN-00055",
+        "MSN-00063",
+        "MSN-00067",
+        "MSN-00077"
+      ]
+    },
+    "sections": [
+      {
+        "id": "INR-0005-SEC-01",
+        "title": "Executive Summary",
+        "description": "Overall health, readiness and risk posture for Warehouses nationwide.",
+        "content": {
+          "overallHealth": "89.0%",
+          "operationalReadiness": "86.4%",
+          "currentAvailability": "86.4%",
+          "riskLevel": "Low",
+          "businessImpact": "9 total assets, 1 designated critical",
+          "currentStatus": "Improving"
+        },
+        "importance": "critical",
+        "relatedObjects": [
+          "INF-005"
+        ],
+        "visualization": {
+          "preferredChart": "Gauge",
+          "compatibleCharts": [
+            "Gauge",
+            "KPI Card"
+          ]
+        }
+      },
+      {
+        "id": "INR-0005-SEC-02",
+        "title": "Operational Status",
+        "description": "Breakdown of asset operational states.",
+        "content": {
+          "totalAssets": 9,
+          "operationalAssets": 8,
+          "offlineAssets": 1,
+          "criticalAssets": 1,
+          "damagedAssets": 4,
+          "assetsUnderMaintenance": null
+        },
+        "importance": "high",
+        "relatedObjects": [
+          "WH-KYV-01",
+          "WH-KYV-02",
+          "WH-KHA-01",
+          "WH-DNI-01",
+          "WH-ODE-01",
+          "WH-ZAP-01",
+          "WH-LVI-01",
+          "WH-MYK-01",
+          "WH-CHE-01"
+        ],
+        "visualization": {
+          "preferredChart": "Stacked Bar",
+          "compatibleCharts": [
+            "Stacked Bar",
+            "Donut Chart"
+          ]
+        }
+      },
+      {
+        "id": "INR-0005-SEC-03",
+        "title": "Performance Summary",
+        "description": "Availability, reliability, health, and utilization metrics.",
+        "content": {
+          "availability": 86.4,
+          "reliability": 89.3,
+          "health": 89.0,
+          "utilization": 75.7,
+          "recoveryProgress": 0.0,
+          "maintenanceStatus": "Improving"
+        },
+        "importance": "medium",
+        "relatedObjects": [
+          "INF-005"
+        ],
+        "visualization": {
+          "preferredChart": "Line Chart",
+          "compatibleCharts": [
+            "Line Chart",
+            "Trend Card"
+          ]
+        }
+      },
+      {
+        "id": "INR-0005-SEC-04",
+        "title": "Impact",
+        "description": "Population, energy, operational and business impact of this asset category.",
+        "content": {
+          "populationImpact": 0,
+          "energyImpact": "Benchmark 80.0% / target 90.0%",
+          "operationalImpact": "9 mission(s) touching this asset category",
+          "communicationImpact": "N/A",
+          "businessImpact": "1 critical assets in category"
+        },
+        "importance": "medium",
+        "relatedObjects": [
+          "MSN-00022",
+          "MSN-00037",
+          "MSN-00040",
+          "MSN-00044",
+          "MSN-00047",
+          "MSN-00055",
+          "MSN-00063",
+          "MSN-00067",
+          "MSN-00077"
+        ],
+        "visualization": {
+          "preferredChart": "Radar Chart",
+          "compatibleCharts": [
+            "Radar Chart"
+          ]
+        }
+      },
+      {
+        "id": "INR-0005-SEC-05",
+        "title": "Current Issues",
+        "description": "Critical failures, maintenance needs, and constraints affecting this category.",
+        "content": {
+          "criticalFailures": [
+            "INC-00017",
+            "INC-00033",
+            "INC-00041",
+            "INC-00042"
+          ],
+          "maintenanceRequired": [
+            "WH-KYV-01",
+            "WH-KHA-01",
+            "WH-ODE-01",
+            "WH-MYK-01"
+          ],
+          "highRiskAssets": [],
+          "capacityConstraints": "Normal",
+          "operationalBottlenecks": "None significant"
+        },
+        "importance": "high",
+        "relatedObjects": [
+          "INC-00017",
+          "INC-00033",
+          "INC-00041",
+          "INC-00042"
+        ],
+        "visualization": {
+          "preferredChart": "Alert Card",
+          "compatibleCharts": [
+            "Alert Card"
+          ]
+        }
+      },
+      {
+        "id": "INR-0005-SEC-06",
+        "title": "Recovery Status",
+        "description": "Assets restored, awaiting repair, and recovery confidence.",
+        "content": {
+          "assetsRestored": [
+            "WH-DNI-01"
+          ],
+          "assetsAwaitingRepair": [
+            "WH-KYV-01",
+            "WH-KHA-01",
+            "WH-ODE-01",
+            "WH-MYK-01"
+          ],
+          "estimatedRecoveryTime": null,
+          "recoveryConfidence": 89.3
+        },
+        "importance": "medium",
+        "relatedObjects": [
+          "INF-005"
+        ],
+        "visualization": {
+          "preferredChart": "Gauge",
+          "compatibleCharts": [
+            "Gauge"
+          ]
+        }
+      }
+    ],
+    "recommendations": [
+      {
+        "id": "INR-0005-REC-01",
+        "title": "Maintain current maintenance cadence for Warehouses",
+        "description": "Category trend is 'Improving' with +0.0 change over 24 hours against a benchmark of 80.0%.",
+        "priority": "Medium",
+        "category": "Infrastructure",
+        "expectedImpact": "Support movement toward target of 90.0%",
+        "relatedObjects": [
+          "INF-005"
+        ],
+        "sourceReference": "INF-005"
+      }
+    ],
+    "attachments": [
+      {
+        "id": "INR-0005-ATT-01",
+        "type": "analytics",
+        "title": "Warehouses Infrastructure Analytics",
+        "referenceId": "INF-005",
+        "referenceDataset": "07-analytics",
+        "description": "Source infrastructure analytics record."
+      },
+      {
+        "id": "INR-0005-ATT-I01",
+        "type": "incident",
+        "title": "Incident INC-00017",
+        "referenceId": "INC-00017",
+        "referenceDataset": "04-alerts",
+        "description": "Incident affecting this infrastructure category."
+      },
+      {
+        "id": "INR-0005-ATT-I02",
+        "type": "incident",
+        "title": "Incident INC-00033",
+        "referenceId": "INC-00033",
+        "referenceDataset": "04-alerts",
+        "description": "Incident affecting this infrastructure category."
+      },
+      {
+        "id": "INR-0005-ATT-I03",
+        "type": "incident",
+        "title": "Incident INC-00041",
+        "referenceId": "INC-00041",
+        "referenceDataset": "04-alerts",
+        "description": "Incident affecting this infrastructure category."
+      }
+    ],
+    "generatedBy": "SVITLO Enterprise Reporting Engine v1.0.0",
+    "lastUpdated": "2026-08-07T21:50:00Z"
+  },
+  {
+    "id": "INR-0006",
+    "reportNumber": "INR-0006",
+    "reportVersion": "1.0.0",
+    "reportType": "Infrastructure Report",
+    "reportCategory": "Infrastructure",
+    "assetType": "Generators",
+    "title": "Infrastructure Report — Generators",
+    "summary": "Generators category health at 88.7%, 26/29 assets operational.",
+    "description": "Consolidated infrastructure status report for the Generators asset category, aggregating health, availability, risk and recovery data.",
+    "generatedAt": "2026-08-07T21:50:00Z",
+    "reportPeriod": "Last 24 Hours",
+    "estimatedReadingTime": "2 min",
+    "status": "Generated",
+    "priority": "Medium",
+    "confidence": 89.9,
+    "tags": [
+      "Infrastructure",
+      "Power Grid"
+    ],
+    "sourceDatasets": [
+      "01-infrastructure",
+      "04-alerts",
+      "05-missions",
+      "07-analytics"
+    ],
+    "relatedObjects": {
+      "infrastructureAnalyticsId": "INF-006",
+      "assets": [
+        "GEN-KYV-01",
+        "GEN-KYV-02",
+        "GEN-KYV-03",
+        "GEN-KYV-04",
+        "GEN-KYV-05",
+        "GEN-KHA-01",
+        "GEN-KHA-02",
+        "GEN-KHA-03",
+        "GEN-KHA-04",
+        "GEN-DNI-01",
+        "GEN-DNI-02",
+        "GEN-DNI-03",
+        "GEN-ODE-01",
+        "GEN-ODE-02",
+        "GEN-ODE-03",
+        "GEN-ZAP-01",
+        "GEN-ZAP-02",
+        "GEN-ZAP-03",
+        "GEN-LVI-01",
+        "GEN-LVI-02",
+        "GEN-LVI-03",
+        "GEN-MYK-01",
+        "GEN-MYK-02",
+        "GEN-CHE-01",
+        "GEN-CHE-02",
+        "GEN-SUM-01",
+        "GEN-SUM-02",
+        "GEN-KHE-01",
+        "GEN-KHE-02"
+      ],
+      "incidents": [
+        "INC-00001",
+        "INC-00002",
+        "INC-00003",
+        "INC-00004",
+        "INC-00005",
+        "INC-00006",
+        "INC-00007",
+        "INC-00008",
+        "INC-00010",
+        "INC-00011",
+        "INC-00012",
+        "INC-00014",
+        "INC-00017",
+        "INC-00019",
+        "INC-00020",
+        "INC-00021",
+        "INC-00023",
+        "INC-00024",
+        "INC-00025",
+        "INC-00026",
+        "INC-00029",
+        "INC-00030",
+        "INC-00031",
+        "INC-00039",
+        "INC-00043",
+        "INC-00045",
+        "INC-00046",
+        "INC-00048"
+      ],
+      "alerts": [
+        "ALR-00002",
+        "ALR-00006",
+        "ALR-00010",
+        "ALR-00014",
+        "ALR-00018",
+        "ALR-00024",
+        "ALR-00029",
+        "ALR-00032",
+        "ALR-00034",
+        "ALR-00040",
+        "ALR-00044",
+        "ALR-00048",
+        "ALR-00058",
+        "ALR-00069",
+        "ALR-00079"
+      ],
+      "missions": [
+        "MSN-00001",
+        "MSN-00002",
+        "MSN-00003",
+        "MSN-00004",
+        "MSN-00005",
+        "MSN-00006",
+        "MSN-00007",
+        "MSN-00008",
+        "MSN-00009",
+        "MSN-00010",
+        "MSN-00011",
+        "MSN-00012",
+        "MSN-00013",
+        "MSN-00014",
+        "MSN-00015",
+        "MSN-00016",
+        "MSN-00017",
+        "MSN-00018",
+        "MSN-00019",
+        "MSN-00020",
+        "MSN-00025",
+        "MSN-00026",
+        "MSN-00027",
+        "MSN-00028",
+        "MSN-00029",
+        "MSN-00030",
+        "MSN-00034",
+        "MSN-00035",
+        "MSN-00036",
+        "MSN-00037",
+        "MSN-00038",
+        "MSN-00039",
+        "MSN-00040",
+        "MSN-00041",
+        "MSN-00042",
+        "MSN-00043",
+        "MSN-00044",
+        "MSN-00045",
+        "MSN-00046",
+        "MSN-00047",
+        "MSN-00048",
+        "MSN-00049",
+        "MSN-00050",
+        "MSN-00051",
+        "MSN-00052",
+        "MSN-00053",
+        "MSN-00060",
+        "MSN-00061",
+        "MSN-00062",
+        "MSN-00063",
+        "MSN-00064",
+        "MSN-00065",
+        "MSN-00066",
+        "MSN-00067",
+        "MSN-00068",
+        "MSN-00069"
+      ]
+    },
+    "sections": [
+      {
+        "id": "INR-0006-SEC-01",
+        "title": "Executive Summary",
+        "description": "Overall health, readiness and risk posture for Generators nationwide.",
+        "content": {
+          "overallHealth": "88.7%",
+          "operationalReadiness": "86.0%",
+          "currentAvailability": "86.0%",
+          "riskLevel": "Moderate",
+          "businessImpact": "29 total assets, 3 designated critical",
+          "currentStatus": "Improving"
+        },
+        "importance": "critical",
+        "relatedObjects": [
+          "INF-006"
+        ],
+        "visualization": {
+          "preferredChart": "Gauge",
+          "compatibleCharts": [
+            "Gauge",
+            "KPI Card"
+          ]
+        }
+      },
+      {
+        "id": "INR-0006-SEC-02",
+        "title": "Operational Status",
+        "description": "Breakdown of asset operational states.",
+        "content": {
+          "totalAssets": 29,
+          "operationalAssets": 26,
+          "offlineAssets": 3,
+          "criticalAssets": 3,
+          "damagedAssets": 0,
+          "assetsUnderMaintenance": null
+        },
+        "importance": "high",
+        "relatedObjects": [
+          "GEN-KYV-01",
+          "GEN-KYV-02",
+          "GEN-KYV-03",
+          "GEN-KYV-04",
+          "GEN-KYV-05",
+          "GEN-KHA-01",
+          "GEN-KHA-02",
+          "GEN-KHA-03",
+          "GEN-KHA-04",
+          "GEN-DNI-01",
+          "GEN-DNI-02",
+          "GEN-DNI-03",
+          "GEN-ODE-01",
+          "GEN-ODE-02",
+          "GEN-ODE-03",
+          "GEN-ZAP-01",
+          "GEN-ZAP-02",
+          "GEN-ZAP-03",
+          "GEN-LVI-01",
+          "GEN-LVI-02",
+          "GEN-LVI-03",
+          "GEN-MYK-01",
+          "GEN-MYK-02",
+          "GEN-CHE-01",
+          "GEN-CHE-02",
+          "GEN-SUM-01",
+          "GEN-SUM-02",
+          "GEN-KHE-01",
+          "GEN-KHE-02"
+        ],
+        "visualization": {
+          "preferredChart": "Stacked Bar",
+          "compatibleCharts": [
+            "Stacked Bar",
+            "Donut Chart"
+          ]
+        }
+      },
+      {
+        "id": "INR-0006-SEC-03",
+        "title": "Performance Summary",
+        "description": "Availability, reliability, health, and utilization metrics.",
+        "content": {
+          "availability": 86.0,
+          "reliability": 89.9,
+          "health": 88.7,
+          "utilization": 79.8,
+          "recoveryProgress": 1.4,
+          "maintenanceStatus": "Improving"
+        },
+        "importance": "medium",
+        "relatedObjects": [
+          "INF-006"
+        ],
+        "visualization": {
+          "preferredChart": "Line Chart",
+          "compatibleCharts": [
+            "Line Chart",
+            "Trend Card"
+          ]
+        }
+      },
+      {
+        "id": "INR-0006-SEC-04",
+        "title": "Impact",
+        "description": "Population, energy, operational and business impact of this asset category.",
+        "content": {
+          "populationImpact": 0,
+          "energyImpact": "Benchmark 80.0% / target 90.0%",
+          "operationalImpact": "56 mission(s) touching this asset category",
+          "communicationImpact": "N/A",
+          "businessImpact": "3 critical assets in category"
+        },
+        "importance": "medium",
+        "relatedObjects": [
+          "MSN-00001",
+          "MSN-00002",
+          "MSN-00003",
+          "MSN-00004",
+          "MSN-00005",
+          "MSN-00006",
+          "MSN-00007",
+          "MSN-00008",
+          "MSN-00009",
+          "MSN-00010",
+          "MSN-00011",
+          "MSN-00012",
+          "MSN-00013",
+          "MSN-00014",
+          "MSN-00015",
+          "MSN-00016",
+          "MSN-00017",
+          "MSN-00018",
+          "MSN-00019",
+          "MSN-00020",
+          "MSN-00025",
+          "MSN-00026",
+          "MSN-00027",
+          "MSN-00028",
+          "MSN-00029",
+          "MSN-00030",
+          "MSN-00034",
+          "MSN-00035",
+          "MSN-00036",
+          "MSN-00037",
+          "MSN-00038",
+          "MSN-00039",
+          "MSN-00040",
+          "MSN-00041",
+          "MSN-00042",
+          "MSN-00043",
+          "MSN-00044",
+          "MSN-00045",
+          "MSN-00046",
+          "MSN-00047",
+          "MSN-00048",
+          "MSN-00049",
+          "MSN-00050",
+          "MSN-00051",
+          "MSN-00052",
+          "MSN-00053",
+          "MSN-00060",
+          "MSN-00061",
+          "MSN-00062",
+          "MSN-00063",
+          "MSN-00064",
+          "MSN-00065",
+          "MSN-00066",
+          "MSN-00067",
+          "MSN-00068",
+          "MSN-00069"
+        ],
+        "visualization": {
+          "preferredChart": "Radar Chart",
+          "compatibleCharts": [
+            "Radar Chart"
+          ]
+        }
+      },
+      {
+        "id": "INR-0006-SEC-05",
+        "title": "Current Issues",
+        "description": "Critical failures, maintenance needs, and constraints affecting this category.",
+        "content": {
+          "criticalFailures": [
+            "INC-00001",
+            "INC-00002",
+            "INC-00003",
+            "INC-00004",
+            "INC-00005",
+            "INC-00006",
+            "INC-00007",
+            "INC-00008",
+            "INC-00010",
+            "INC-00011",
+            "INC-00012",
+            "INC-00014",
+            "INC-00017",
+            "INC-00019",
+            "INC-00020",
+            "INC-00021",
+            "INC-00023",
+            "INC-00024",
+            "INC-00025",
+            "INC-00026",
+            "INC-00029",
+            "INC-00030",
+            "INC-00031",
+            "INC-00039",
+            "INC-00043",
+            "INC-00045",
+            "INC-00046",
+            "INC-00048"
+          ],
+          "maintenanceRequired": [],
+          "highRiskAssets": [
+            "GEN-DNI-01",
+            "GEN-ODE-03",
+            "GEN-MYK-01"
+          ],
+          "capacityConstraints": "Normal",
+          "operationalBottlenecks": "None significant"
+        },
+        "importance": "high",
+        "relatedObjects": [
+          "INC-00001",
+          "INC-00002",
+          "INC-00003",
+          "INC-00004",
+          "INC-00005",
+          "INC-00006",
+          "INC-00007",
+          "INC-00008",
+          "INC-00010",
+          "INC-00011",
+          "INC-00012",
+          "INC-00014",
+          "INC-00017",
+          "INC-00019",
+          "INC-00020",
+          "INC-00021",
+          "INC-00023",
+          "INC-00024",
+          "INC-00025",
+          "INC-00026",
+          "INC-00029",
+          "INC-00030",
+          "INC-00031",
+          "INC-00039",
+          "INC-00043",
+          "INC-00045",
+          "INC-00046",
+          "INC-00048"
+        ],
+        "visualization": {
+          "preferredChart": "Alert Card",
+          "compatibleCharts": [
+            "Alert Card"
+          ]
+        }
+      },
+      {
+        "id": "INR-0006-SEC-06",
+        "title": "Recovery Status",
+        "description": "Assets restored, awaiting repair, and recovery confidence.",
+        "content": {
+          "assetsRestored": [],
+          "assetsAwaitingRepair": [],
+          "estimatedRecoveryTime": null,
+          "recoveryConfidence": 89.9
+        },
+        "importance": "medium",
+        "relatedObjects": [
+          "INF-006"
+        ],
+        "visualization": {
+          "preferredChart": "Gauge",
+          "compatibleCharts": [
+            "Gauge"
+          ]
+        }
+      }
+    ],
+    "recommendations": [
+      {
+        "id": "INR-0006-REC-01",
+        "title": "Maintain current maintenance cadence for Generators",
+        "description": "Category trend is 'Improving' with +1.4 change over 24 hours against a benchmark of 80.0%.",
+        "priority": "Medium",
+        "category": "Infrastructure",
+        "expectedImpact": "Support movement toward target of 90.0%",
+        "relatedObjects": [
+          "INF-006"
+        ],
+        "sourceReference": "INF-006"
+      }
+    ],
+    "attachments": [
+      {
+        "id": "INR-0006-ATT-01",
+        "type": "analytics",
+        "title": "Generators Infrastructure Analytics",
+        "referenceId": "INF-006",
+        "referenceDataset": "07-analytics",
+        "description": "Source infrastructure analytics record."
+      },
+      {
+        "id": "INR-0006-ATT-I01",
+        "type": "incident",
+        "title": "Incident INC-00001",
+        "referenceId": "INC-00001",
+        "referenceDataset": "04-alerts",
+        "description": "Incident affecting this infrastructure category."
+      },
+      {
+        "id": "INR-0006-ATT-I02",
+        "type": "incident",
+        "title": "Incident INC-00002",
+        "referenceId": "INC-00002",
+        "referenceDataset": "04-alerts",
+        "description": "Incident affecting this infrastructure category."
+      },
+      {
+        "id": "INR-0006-ATT-I03",
+        "type": "incident",
+        "title": "Incident INC-00003",
+        "referenceId": "INC-00003",
+        "referenceDataset": "04-alerts",
+        "description": "Incident affecting this infrastructure category."
+      }
+    ],
+    "generatedBy": "SVITLO Enterprise Reporting Engine v1.0.0",
+    "lastUpdated": "2026-08-07T21:50:00Z"
+  },
+  {
+    "id": "INR-0007",
+    "reportNumber": "INR-0007",
+    "reportVersion": "1.0.0",
+    "reportType": "Infrastructure Report",
+    "reportCategory": "Infrastructure",
+    "assetType": "Battery Units",
+    "title": "Infrastructure Report — Battery Units",
+    "summary": "Battery Units category health at 88.1%, 22/25 assets operational.",
+    "description": "Consolidated infrastructure status report for the Battery Units asset category, aggregating health, availability, risk and recovery data.",
+    "generatedAt": "2026-08-07T21:50:00Z",
+    "reportPeriod": "Last 24 Hours",
+    "estimatedReadingTime": "2 min",
+    "status": "Generated",
+    "priority": "Medium",
+    "confidence": 88.7,
+    "tags": [
+      "Infrastructure",
+      "Power Grid"
+    ],
+    "sourceDatasets": [
+      "01-infrastructure",
+      "04-alerts",
+      "05-missions",
+      "07-analytics"
+    ],
+    "relatedObjects": {
+      "infrastructureAnalyticsId": "INF-007",
+      "assets": [
+        "BAT-KYV-01",
+        "BAT-KYV-02",
+        "BAT-KYV-03",
+        "BAT-KYV-04",
+        "BAT-KYV-05",
+        "BAT-KHA-01",
+        "BAT-KHA-02",
+        "BAT-KHA-03",
+        "BAT-DNI-01",
+        "BAT-DNI-02",
+        "BAT-DNI-03",
+        "BAT-ODE-01",
+        "BAT-ODE-02",
+        "BAT-ODE-03",
+        "BAT-ZAP-01",
+        "BAT-ZAP-02",
+        "BAT-LVI-01",
+        "BAT-LVI-02",
+        "BAT-LVI-03",
+        "BAT-MYK-01",
+        "BAT-MYK-02",
+        "BAT-CHE-01",
+        "BAT-CHE-02",
+        "BAT-SUM-01",
+        "BAT-KHE-01"
+      ],
+      "incidents": [
+        "INC-00003",
+        "INC-00011",
+        "INC-00012",
+        "INC-00016",
+        "INC-00023",
+        "INC-00027",
+        "INC-00029",
+        "INC-00030",
+        "INC-00031",
+        "INC-00033",
+        "INC-00034",
+        "INC-00035",
+        "INC-00037",
+        "INC-00038",
+        "INC-00042",
+        "INC-00044",
+        "INC-00045",
+        "INC-00046",
+        "INC-00047",
+        "INC-00049",
+        "INC-00052",
+        "INC-00053",
+        "INC-00054"
+      ],
+      "alerts": [
+        "ALR-00012",
+        "ALR-00045",
+        "ALR-00050",
+        "ALR-00067",
+        "ALR-00095",
+        "ALR-00111",
+        "ALR-00112",
+        "ALR-00120",
+        "ALR-00124",
+        "ALR-00128",
+        "ALR-00135",
+        "ALR-00136",
+        "ALR-00138",
+        "ALR-00143",
+        "ALR-00150"
+      ],
+      "missions": [
+        "MSN-00018",
+        "MSN-00019",
+        "MSN-00020",
+        "MSN-00028",
+        "MSN-00029",
+        "MSN-00030",
+        "MSN-00057",
+        "MSN-00058",
+        "MSN-00059",
+        "MSN-00063",
+        "MSN-00064",
+        "MSN-00065",
+        "MSN-00078",
+        "MSN-00079",
+        "MSN-00080"
+      ]
+    },
+    "sections": [
+      {
+        "id": "INR-0007-SEC-01",
+        "title": "Executive Summary",
+        "description": "Overall health, readiness and risk posture for Battery Units nationwide.",
+        "content": {
+          "overallHealth": "88.1%",
+          "operationalReadiness": "85.4%",
+          "currentAvailability": "85.4%",
+          "riskLevel": "Moderate",
+          "businessImpact": "25 total assets, 3 designated critical",
+          "currentStatus": "Improving"
+        },
+        "importance": "critical",
+        "relatedObjects": [
+          "INF-007"
+        ],
+        "visualization": {
+          "preferredChart": "Gauge",
+          "compatibleCharts": [
+            "Gauge",
+            "KPI Card"
+          ]
+        }
+      },
+      {
+        "id": "INR-0007-SEC-02",
+        "title": "Operational Status",
+        "description": "Breakdown of asset operational states.",
+        "content": {
+          "totalAssets": 25,
+          "operationalAssets": 22,
+          "offlineAssets": 3,
+          "criticalAssets": 3,
+          "damagedAssets": 5,
+          "assetsUnderMaintenance": null
+        },
+        "importance": "high",
+        "relatedObjects": [
+          "BAT-KYV-01",
+          "BAT-KYV-02",
+          "BAT-KYV-03",
+          "BAT-KYV-04",
+          "BAT-KYV-05",
+          "BAT-KHA-01",
+          "BAT-KHA-02",
+          "BAT-KHA-03",
+          "BAT-DNI-01",
+          "BAT-DNI-02",
+          "BAT-DNI-03",
+          "BAT-ODE-01",
+          "BAT-ODE-02",
+          "BAT-ODE-03",
+          "BAT-ZAP-01",
+          "BAT-ZAP-02",
+          "BAT-LVI-01",
+          "BAT-LVI-02",
+          "BAT-LVI-03",
+          "BAT-MYK-01",
+          "BAT-MYK-02",
+          "BAT-CHE-01",
+          "BAT-CHE-02",
+          "BAT-SUM-01",
+          "BAT-KHE-01"
+        ],
+        "visualization": {
+          "preferredChart": "Stacked Bar",
+          "compatibleCharts": [
+            "Stacked Bar",
+            "Donut Chart"
+          ]
+        }
+      },
+      {
+        "id": "INR-0007-SEC-03",
+        "title": "Performance Summary",
+        "description": "Availability, reliability, health, and utilization metrics.",
+        "content": {
+          "availability": 85.4,
+          "reliability": 88.7,
+          "health": 88.1,
+          "utilization": 75.8,
+          "recoveryProgress": -0.8,
+          "maintenanceStatus": "Improving"
+        },
+        "importance": "medium",
+        "relatedObjects": [
+          "INF-007"
+        ],
+        "visualization": {
+          "preferredChart": "Line Chart",
+          "compatibleCharts": [
+            "Line Chart",
+            "Trend Card"
+          ]
+        }
+      },
+      {
+        "id": "INR-0007-SEC-04",
+        "title": "Impact",
+        "description": "Population, energy, operational and business impact of this asset category.",
+        "content": {
+          "populationImpact": 0,
+          "energyImpact": "Benchmark 80.0% / target 90.0%",
+          "operationalImpact": "15 mission(s) touching this asset category",
+          "communicationImpact": "N/A",
+          "businessImpact": "3 critical assets in category"
+        },
+        "importance": "medium",
+        "relatedObjects": [
+          "MSN-00018",
+          "MSN-00019",
+          "MSN-00020",
+          "MSN-00028",
+          "MSN-00029",
+          "MSN-00030",
+          "MSN-00057",
+          "MSN-00058",
+          "MSN-00059",
+          "MSN-00063",
+          "MSN-00064",
+          "MSN-00065",
+          "MSN-00078",
+          "MSN-00079",
+          "MSN-00080"
+        ],
+        "visualization": {
+          "preferredChart": "Radar Chart",
+          "compatibleCharts": [
+            "Radar Chart"
+          ]
+        }
+      },
+      {
+        "id": "INR-0007-SEC-05",
+        "title": "Current Issues",
+        "description": "Critical failures, maintenance needs, and constraints affecting this category.",
+        "content": {
+          "criticalFailures": [
+            "INC-00003",
+            "INC-00011",
+            "INC-00012",
+            "INC-00016",
+            "INC-00023",
+            "INC-00027",
+            "INC-00029",
+            "INC-00030",
+            "INC-00031",
+            "INC-00033",
+            "INC-00034",
+            "INC-00035",
+            "INC-00037",
+            "INC-00038",
+            "INC-00042",
+            "INC-00044",
+            "INC-00045",
+            "INC-00046",
+            "INC-00047",
+            "INC-00049",
+            "INC-00052",
+            "INC-00053",
+            "INC-00054"
+          ],
+          "maintenanceRequired": [
+            "BAT-KYV-01",
+            "BAT-KHA-03",
+            "BAT-DNI-01",
+            "BAT-ODE-02",
+            "BAT-CHE-01"
+          ],
+          "highRiskAssets": [
+            "BAT-ODE-02",
+            "BAT-LVI-03"
+          ],
+          "capacityConstraints": "Normal",
+          "operationalBottlenecks": "None significant"
+        },
+        "importance": "high",
+        "relatedObjects": [
+          "INC-00003",
+          "INC-00011",
+          "INC-00012",
+          "INC-00016",
+          "INC-00023",
+          "INC-00027",
+          "INC-00029",
+          "INC-00030",
+          "INC-00031",
+          "INC-00033",
+          "INC-00034",
+          "INC-00035",
+          "INC-00037",
+          "INC-00038",
+          "INC-00042",
+          "INC-00044",
+          "INC-00045",
+          "INC-00046",
+          "INC-00047",
+          "INC-00049",
+          "INC-00052",
+          "INC-00053",
+          "INC-00054"
+        ],
+        "visualization": {
+          "preferredChart": "Alert Card",
+          "compatibleCharts": [
+            "Alert Card"
+          ]
+        }
+      },
+      {
+        "id": "INR-0007-SEC-06",
+        "title": "Recovery Status",
+        "description": "Assets restored, awaiting repair, and recovery confidence.",
+        "content": {
+          "assetsRestored": [],
+          "assetsAwaitingRepair": [
+            "BAT-KYV-01",
+            "BAT-KHA-03",
+            "BAT-DNI-01",
+            "BAT-ODE-02",
+            "BAT-CHE-01"
+          ],
+          "estimatedRecoveryTime": null,
+          "recoveryConfidence": 88.7
+        },
+        "importance": "medium",
+        "relatedObjects": [
+          "INF-007"
+        ],
+        "visualization": {
+          "preferredChart": "Gauge",
+          "compatibleCharts": [
+            "Gauge"
+          ]
+        }
+      }
+    ],
+    "recommendations": [
+      {
+        "id": "INR-0007-REC-01",
+        "title": "Maintain current maintenance cadence for Battery Units",
+        "description": "Category trend is 'Improving' with -0.8 change over 24 hours against a benchmark of 80.0%.",
+        "priority": "Medium",
+        "category": "Infrastructure",
+        "expectedImpact": "Support movement toward target of 90.0%",
+        "relatedObjects": [
+          "INF-007"
+        ],
+        "sourceReference": "INF-007"
+      }
+    ],
+    "attachments": [
+      {
+        "id": "INR-0007-ATT-01",
+        "type": "analytics",
+        "title": "Battery Units Infrastructure Analytics",
+        "referenceId": "INF-007",
+        "referenceDataset": "07-analytics",
+        "description": "Source infrastructure analytics record."
+      },
+      {
+        "id": "INR-0007-ATT-I01",
+        "type": "incident",
+        "title": "Incident INC-00003",
+        "referenceId": "INC-00003",
+        "referenceDataset": "04-alerts",
+        "description": "Incident affecting this infrastructure category."
+      },
+      {
+        "id": "INR-0007-ATT-I02",
+        "type": "incident",
+        "title": "Incident INC-00011",
+        "referenceId": "INC-00011",
+        "referenceDataset": "04-alerts",
+        "description": "Incident affecting this infrastructure category."
+      },
+      {
+        "id": "INR-0007-ATT-I03",
+        "type": "incident",
+        "title": "Incident INC-00012",
+        "referenceId": "INC-00012",
+        "referenceDataset": "04-alerts",
+        "description": "Incident affecting this infrastructure category."
+      }
+    ],
+    "generatedBy": "SVITLO Enterprise Reporting Engine v1.0.0",
+    "lastUpdated": "2026-08-07T21:50:00Z"
+  },
+  {
+    "id": "INR-0008",
+    "reportNumber": "INR-0008",
+    "reportVersion": "1.0.0",
+    "reportType": "Infrastructure Report",
+    "reportCategory": "Infrastructure",
+    "assetType": "Communication Towers",
+    "title": "Infrastructure Report — Communication Towers",
+    "summary": "Communication Towers category health at 80.3%, 16/20 assets operational.",
+    "description": "Consolidated infrastructure status report for the Communication Towers asset category, aggregating health, availability, risk and recovery data.",
+    "generatedAt": "2026-08-07T21:50:00Z",
+    "reportPeriod": "Last 24 Hours",
+    "estimatedReadingTime": "2 min",
+    "status": "Generated",
+    "priority": "High",
+    "confidence": 80.3,
+    "tags": [
+      "Infrastructure",
+      "Power Grid"
+    ],
+    "sourceDatasets": [
+      "01-infrastructure",
+      "04-alerts",
+      "05-missions",
+      "07-analytics"
+    ],
+    "relatedObjects": {
+      "infrastructureAnalyticsId": "INF-008",
+      "assets": [],
+      "incidents": [],
+      "alerts": [],
+      "missions": []
+    },
+    "sections": [
+      {
+        "id": "INR-0008-SEC-01",
+        "title": "Executive Summary",
+        "description": "Overall health, readiness and risk posture for Communication Towers nationwide.",
+        "content": {
+          "overallHealth": "80.3%",
+          "operationalReadiness": "77.9%",
+          "currentAvailability": "77.9%",
+          "riskLevel": "High",
+          "businessImpact": "20 total assets, 4 designated critical",
+          "currentStatus": "Stable"
+        },
+        "importance": "critical",
+        "relatedObjects": [
+          "INF-008"
+        ],
+        "visualization": {
+          "preferredChart": "Gauge",
+          "compatibleCharts": [
+            "Gauge",
+            "KPI Card"
+          ]
+        }
+      },
+      {
+        "id": "INR-0008-SEC-02",
+        "title": "Operational Status",
+        "description": "Breakdown of asset operational states.",
+        "content": {
+          "totalAssets": 20,
+          "operationalAssets": 16,
+          "offlineAssets": 4,
+          "criticalAssets": 4,
+          "damagedAssets": 0,
+          "assetsUnderMaintenance": null
+        },
+        "importance": "high",
+        "relatedObjects": [],
+        "visualization": {
+          "preferredChart": "Stacked Bar",
+          "compatibleCharts": [
+            "Stacked Bar",
+            "Donut Chart"
+          ]
+        }
+      },
+      {
+        "id": "INR-0008-SEC-03",
+        "title": "Performance Summary",
+        "description": "Availability, reliability, health, and utilization metrics.",
+        "content": {
+          "availability": 77.9,
+          "reliability": 80.3,
+          "health": 80.3,
+          "utilization": 68.0,
+          "recoveryProgress": -1.2,
+          "maintenanceStatus": "Stable"
+        },
+        "importance": "medium",
+        "relatedObjects": [
+          "INF-008"
+        ],
+        "visualization": {
+          "preferredChart": "Line Chart",
+          "compatibleCharts": [
+            "Line Chart",
+            "Trend Card"
+          ]
+        }
+      },
+      {
+        "id": "INR-0008-SEC-04",
+        "title": "Impact",
+        "description": "Population, energy, operational and business impact of this asset category.",
+        "content": {
+          "populationImpact": null,
+          "energyImpact": "Benchmark 80.0% / target 90.0%",
+          "operationalImpact": "0 mission(s) touching this asset category",
+          "communicationImpact": "Category tracked via aggregate analytics only",
+          "businessImpact": "4 critical assets in category"
+        },
+        "importance": "medium",
+        "relatedObjects": [],
+        "visualization": {
+          "preferredChart": "Radar Chart",
+          "compatibleCharts": [
+            "Radar Chart"
+          ]
+        }
+      },
+      {
+        "id": "INR-0008-SEC-05",
+        "title": "Current Issues",
+        "description": "Critical failures, maintenance needs, and constraints affecting this category.",
+        "content": {
+          "criticalFailures": [],
+          "maintenanceRequired": [],
+          "highRiskAssets": [],
+          "capacityConstraints": "Normal",
+          "operationalBottlenecks": "Reduced availability observed"
+        },
+        "importance": "high",
+        "relatedObjects": [],
+        "visualization": {
+          "preferredChart": "Alert Card",
+          "compatibleCharts": [
+            "Alert Card"
+          ]
+        }
+      },
+      {
+        "id": "INR-0008-SEC-06",
+        "title": "Recovery Status",
+        "description": "Assets restored, awaiting repair, and recovery confidence.",
+        "content": {
+          "assetsRestored": [],
+          "assetsAwaitingRepair": [],
+          "estimatedRecoveryTime": null,
+          "recoveryConfidence": 80.3
+        },
+        "importance": "medium",
+        "relatedObjects": [
+          "INF-008"
+        ],
+        "visualization": {
+          "preferredChart": "Gauge",
+          "compatibleCharts": [
+            "Gauge"
+          ]
+        }
+      }
+    ],
+    "recommendations": [
+      {
+        "id": "INR-0008-REC-01",
+        "title": "Prioritize maintenance for Communication Towers",
+        "description": "Category trend is 'Stable' with -1.2 change over 24 hours against a benchmark of 80.0%.",
+        "priority": "High",
+        "category": "Infrastructure",
+        "expectedImpact": "Support movement toward target of 90.0%",
+        "relatedObjects": [
+          "INF-008"
+        ],
+        "sourceReference": "INF-008"
+      }
+    ],
+    "attachments": [
+      {
+        "id": "INR-0008-ATT-01",
+        "type": "analytics",
+        "title": "Communication Towers Infrastructure Analytics",
+        "referenceId": "INF-008",
+        "referenceDataset": "07-analytics",
+        "description": "Source infrastructure analytics record."
+      }
+    ],
+    "generatedBy": "SVITLO Enterprise Reporting Engine v1.0.0",
+    "lastUpdated": "2026-08-07T21:50:00Z"
+  },
+  {
+    "id": "INR-0009",
+    "reportNumber": "INR-0009",
+    "reportVersion": "1.0.0",
+    "reportType": "Infrastructure Report",
+    "reportCategory": "Infrastructure",
+    "assetType": "Fuel Depots",
+    "title": "Infrastructure Report — Fuel Depots",
+    "summary": "Fuel Depots category health at 0.0%, 0/0 assets operational.",
+    "description": "Consolidated infrastructure status report for the Fuel Depots asset category, aggregating health, availability, risk and recovery data.",
+    "generatedAt": "2026-08-07T21:50:00Z",
+    "reportPeriod": "Last 24 Hours",
+    "estimatedReadingTime": "2 min",
+    "status": "Generated",
+    "priority": "Medium",
+    "confidence": 0.0,
+    "tags": [
+      "Infrastructure",
+      "Power Grid"
+    ],
+    "sourceDatasets": [
+      "01-infrastructure",
+      "04-alerts",
+      "05-missions",
+      "07-analytics"
+    ],
+    "relatedObjects": {
+      "infrastructureAnalyticsId": "INF-009",
+      "assets": [],
+      "incidents": [],
+      "alerts": [],
+      "missions": []
+    },
+    "sections": [
+      {
+        "id": "INR-0009-SEC-01",
+        "title": "Executive Summary",
+        "description": "Overall health, readiness and risk posture for Fuel Depots nationwide.",
+        "content": {
+          "overallHealth": "0.0%",
+          "operationalReadiness": "0.0%",
+          "currentAvailability": "0.0%",
+          "riskLevel": "Low",
+          "businessImpact": "0 total assets, 0 designated critical",
+          "currentStatus": "No Data"
+        },
+        "importance": "critical",
+        "relatedObjects": [
+          "INF-009"
+        ],
+        "visualization": {
+          "preferredChart": "Gauge",
+          "compatibleCharts": [
+            "Gauge",
+            "KPI Card"
+          ]
+        }
+      },
+      {
+        "id": "INR-0009-SEC-02",
+        "title": "Operational Status",
+        "description": "Breakdown of asset operational states.",
+        "content": {
+          "totalAssets": 0,
+          "operationalAssets": 0,
+          "offlineAssets": 0,
+          "criticalAssets": 0,
+          "damagedAssets": 0,
+          "assetsUnderMaintenance": null
+        },
+        "importance": "high",
+        "relatedObjects": [],
+        "visualization": {
+          "preferredChart": "Stacked Bar",
+          "compatibleCharts": [
+            "Stacked Bar",
+            "Donut Chart"
+          ]
+        }
+      },
+      {
+        "id": "INR-0009-SEC-03",
+        "title": "Performance Summary",
+        "description": "Availability, reliability, health, and utilization metrics.",
+        "content": {
+          "availability": 0.0,
+          "reliability": 0.0,
+          "health": 0.0,
+          "utilization": 0.0,
+          "recoveryProgress": 1.0,
+          "maintenanceStatus": "No Data"
+        },
+        "importance": "medium",
+        "relatedObjects": [
+          "INF-009"
+        ],
+        "visualization": {
+          "preferredChart": "Line Chart",
+          "compatibleCharts": [
+            "Line Chart",
+            "Trend Card"
+          ]
+        }
+      },
+      {
+        "id": "INR-0009-SEC-04",
+        "title": "Impact",
+        "description": "Population, energy, operational and business impact of this asset category.",
+        "content": {
+          "populationImpact": null,
+          "energyImpact": "Benchmark 80.0% / target 90.0%",
+          "operationalImpact": "0 mission(s) touching this asset category",
+          "communicationImpact": "N/A",
+          "businessImpact": "0 critical assets in category"
+        },
+        "importance": "medium",
+        "relatedObjects": [],
+        "visualization": {
+          "preferredChart": "Radar Chart",
+          "compatibleCharts": [
+            "Radar Chart"
+          ]
+        }
+      },
+      {
+        "id": "INR-0009-SEC-05",
+        "title": "Current Issues",
+        "description": "Critical failures, maintenance needs, and constraints affecting this category.",
+        "content": {
+          "criticalFailures": [],
+          "maintenanceRequired": [],
+          "highRiskAssets": [],
+          "capacityConstraints": "Normal",
+          "operationalBottlenecks": "Reduced availability observed"
+        },
+        "importance": "high",
+        "relatedObjects": [],
+        "visualization": {
+          "preferredChart": "Alert Card",
+          "compatibleCharts": [
+            "Alert Card"
+          ]
+        }
+      },
+      {
+        "id": "INR-0009-SEC-06",
+        "title": "Recovery Status",
+        "description": "Assets restored, awaiting repair, and recovery confidence.",
+        "content": {
+          "assetsRestored": [],
+          "assetsAwaitingRepair": [],
+          "estimatedRecoveryTime": null,
+          "recoveryConfidence": 0.0
+        },
+        "importance": "medium",
+        "relatedObjects": [
+          "INF-009"
+        ],
+        "visualization": {
+          "preferredChart": "Gauge",
+          "compatibleCharts": [
+            "Gauge"
+          ]
+        }
+      }
+    ],
+    "recommendations": [
+      {
+        "id": "INR-0009-REC-01",
+        "title": "Prioritize maintenance for Fuel Depots",
+        "description": "Category trend is 'No Data' with +1.0 change over 24 hours against a benchmark of 80.0%.",
+        "priority": "Medium",
+        "category": "Infrastructure",
+        "expectedImpact": "Support movement toward target of 90.0%",
+        "relatedObjects": [
+          "INF-009"
+        ],
+        "sourceReference": "INF-009"
+      }
+    ],
+    "attachments": [
+      {
+        "id": "INR-0009-ATT-01",
+        "type": "analytics",
+        "title": "Fuel Depots Infrastructure Analytics",
+        "referenceId": "INF-009",
+        "referenceDataset": "07-analytics",
+        "description": "Source infrastructure analytics record."
+      }
+    ],
+    "generatedBy": "SVITLO Enterprise Reporting Engine v1.0.0",
+    "lastUpdated": "2026-08-07T21:50:00Z"
+  },
+  {
+    "id": "INR-0010",
+    "reportNumber": "INR-0010",
+    "reportVersion": "1.0.0",
+    "reportType": "Infrastructure Report",
+    "reportCategory": "Infrastructure",
+    "assetType": "Road Network",
+    "title": "Infrastructure Report — Road Network",
+    "summary": "Road Network category health at 0.0%, 0/0 assets operational.",
+    "description": "Consolidated infrastructure status report for the Road Network asset category, aggregating health, availability, risk and recovery data.",
+    "generatedAt": "2026-08-07T21:50:00Z",
+    "reportPeriod": "Last 24 Hours",
+    "estimatedReadingTime": "2 min",
+    "status": "Generated",
+    "priority": "Medium",
+    "confidence": 0.0,
+    "tags": [
+      "Infrastructure",
+      "Power Grid"
+    ],
+    "sourceDatasets": [
+      "01-infrastructure",
+      "04-alerts",
+      "05-missions",
+      "07-analytics"
+    ],
+    "relatedObjects": {
+      "infrastructureAnalyticsId": "INF-010",
+      "assets": [],
+      "incidents": [],
+      "alerts": [],
+      "missions": []
+    },
+    "sections": [
+      {
+        "id": "INR-0010-SEC-01",
+        "title": "Executive Summary",
+        "description": "Overall health, readiness and risk posture for Road Network nationwide.",
+        "content": {
+          "overallHealth": "0.0%",
+          "operationalReadiness": "0.0%",
+          "currentAvailability": "0.0%",
+          "riskLevel": "Low",
+          "businessImpact": "0 total assets, 0 designated critical",
+          "currentStatus": "No Data"
+        },
+        "importance": "critical",
+        "relatedObjects": [
+          "INF-010"
+        ],
+        "visualization": {
+          "preferredChart": "Gauge",
+          "compatibleCharts": [
+            "Gauge",
+            "KPI Card"
+          ]
+        }
+      },
+      {
+        "id": "INR-0010-SEC-02",
+        "title": "Operational Status",
+        "description": "Breakdown of asset operational states.",
+        "content": {
+          "totalAssets": 0,
+          "operationalAssets": 0,
+          "offlineAssets": 0,
+          "criticalAssets": 0,
+          "damagedAssets": 0,
+          "assetsUnderMaintenance": null
+        },
+        "importance": "high",
+        "relatedObjects": [],
+        "visualization": {
+          "preferredChart": "Stacked Bar",
+          "compatibleCharts": [
+            "Stacked Bar",
+            "Donut Chart"
+          ]
+        }
+      },
+      {
+        "id": "INR-0010-SEC-03",
+        "title": "Performance Summary",
+        "description": "Availability, reliability, health, and utilization metrics.",
+        "content": {
+          "availability": 0.0,
+          "reliability": 0.0,
+          "health": 0.0,
+          "utilization": 0.0,
+          "recoveryProgress": -0.5,
+          "maintenanceStatus": "No Data"
+        },
+        "importance": "medium",
+        "relatedObjects": [
+          "INF-010"
+        ],
+        "visualization": {
+          "preferredChart": "Line Chart",
+          "compatibleCharts": [
+            "Line Chart",
+            "Trend Card"
+          ]
+        }
+      },
+      {
+        "id": "INR-0010-SEC-04",
+        "title": "Impact",
+        "description": "Population, energy, operational and business impact of this asset category.",
+        "content": {
+          "populationImpact": null,
+          "energyImpact": "Benchmark 80.0% / target 90.0%",
+          "operationalImpact": "0 mission(s) touching this asset category",
+          "communicationImpact": "N/A",
+          "businessImpact": "0 critical assets in category"
+        },
+        "importance": "medium",
+        "relatedObjects": [],
+        "visualization": {
+          "preferredChart": "Radar Chart",
+          "compatibleCharts": [
+            "Radar Chart"
+          ]
+        }
+      },
+      {
+        "id": "INR-0010-SEC-05",
+        "title": "Current Issues",
+        "description": "Critical failures, maintenance needs, and constraints affecting this category.",
+        "content": {
+          "criticalFailures": [],
+          "maintenanceRequired": [],
+          "highRiskAssets": [],
+          "capacityConstraints": "Normal",
+          "operationalBottlenecks": "Reduced availability observed"
+        },
+        "importance": "high",
+        "relatedObjects": [],
+        "visualization": {
+          "preferredChart": "Alert Card",
+          "compatibleCharts": [
+            "Alert Card"
+          ]
+        }
+      },
+      {
+        "id": "INR-0010-SEC-06",
+        "title": "Recovery Status",
+        "description": "Assets restored, awaiting repair, and recovery confidence.",
+        "content": {
+          "assetsRestored": [],
+          "assetsAwaitingRepair": [],
+          "estimatedRecoveryTime": null,
+          "recoveryConfidence": 0.0
+        },
+        "importance": "medium",
+        "relatedObjects": [
+          "INF-010"
+        ],
+        "visualization": {
+          "preferredChart": "Gauge",
+          "compatibleCharts": [
+            "Gauge"
+          ]
+        }
+      }
+    ],
+    "recommendations": [
+      {
+        "id": "INR-0010-REC-01",
+        "title": "Prioritize maintenance for Road Network",
+        "description": "Category trend is 'No Data' with -0.5 change over 24 hours against a benchmark of 80.0%.",
+        "priority": "Medium",
+        "category": "Infrastructure",
+        "expectedImpact": "Support movement toward target of 90.0%",
+        "relatedObjects": [
+          "INF-010"
+        ],
+        "sourceReference": "INF-010"
+      }
+    ],
+    "attachments": [
+      {
+        "id": "INR-0010-ATT-01",
+        "type": "analytics",
+        "title": "Road Network Infrastructure Analytics",
+        "referenceId": "INF-010",
+        "referenceDataset": "07-analytics",
+        "description": "Source infrastructure analytics record."
+      }
+    ],
+    "generatedBy": "SVITLO Enterprise Reporting Engine v1.0.0",
+    "lastUpdated": "2026-08-07T21:50:00Z"
+  },
+  {
+    "id": "INR-0011",
+    "reportNumber": "INR-0011",
+    "reportVersion": "1.0.0",
+    "reportType": "Infrastructure Report",
+    "reportCategory": "Infrastructure",
+    "assetType": "Bridge Network",
+    "title": "Infrastructure Report — Bridge Network",
+    "summary": "Bridge Network category health at 0.0%, 0/0 assets operational.",
+    "description": "Consolidated infrastructure status report for the Bridge Network asset category, aggregating health, availability, risk and recovery data.",
+    "generatedAt": "2026-08-07T21:50:00Z",
+    "reportPeriod": "Last 24 Hours",
+    "estimatedReadingTime": "2 min",
+    "status": "Generated",
+    "priority": "Medium",
+    "confidence": 0.0,
+    "tags": [
+      "Infrastructure",
+      "Power Grid"
+    ],
+    "sourceDatasets": [
+      "01-infrastructure",
+      "04-alerts",
+      "05-missions",
+      "07-analytics"
+    ],
+    "relatedObjects": {
+      "infrastructureAnalyticsId": "INF-011",
+      "assets": [],
+      "incidents": [],
+      "alerts": [],
+      "missions": []
+    },
+    "sections": [
+      {
+        "id": "INR-0011-SEC-01",
+        "title": "Executive Summary",
+        "description": "Overall health, readiness and risk posture for Bridge Network nationwide.",
+        "content": {
+          "overallHealth": "0.0%",
+          "operationalReadiness": "0.0%",
+          "currentAvailability": "0.0%",
+          "riskLevel": "Low",
+          "businessImpact": "0 total assets, 0 designated critical",
+          "currentStatus": "No Data"
+        },
+        "importance": "critical",
+        "relatedObjects": [
+          "INF-011"
+        ],
+        "visualization": {
+          "preferredChart": "Gauge",
+          "compatibleCharts": [
+            "Gauge",
+            "KPI Card"
+          ]
+        }
+      },
+      {
+        "id": "INR-0011-SEC-02",
+        "title": "Operational Status",
+        "description": "Breakdown of asset operational states.",
+        "content": {
+          "totalAssets": 0,
+          "operationalAssets": 0,
+          "offlineAssets": 0,
+          "criticalAssets": 0,
+          "damagedAssets": 0,
+          "assetsUnderMaintenance": null
+        },
+        "importance": "high",
+        "relatedObjects": [],
+        "visualization": {
+          "preferredChart": "Stacked Bar",
+          "compatibleCharts": [
+            "Stacked Bar",
+            "Donut Chart"
+          ]
+        }
+      },
+      {
+        "id": "INR-0011-SEC-03",
+        "title": "Performance Summary",
+        "description": "Availability, reliability, health, and utilization metrics.",
+        "content": {
+          "availability": 0.0,
+          "reliability": 0.0,
+          "health": 0.0,
+          "utilization": 0.0,
+          "recoveryProgress": -0.7,
+          "maintenanceStatus": "No Data"
+        },
+        "importance": "medium",
+        "relatedObjects": [
+          "INF-011"
+        ],
+        "visualization": {
+          "preferredChart": "Line Chart",
+          "compatibleCharts": [
+            "Line Chart",
+            "Trend Card"
+          ]
+        }
+      },
+      {
+        "id": "INR-0011-SEC-04",
+        "title": "Impact",
+        "description": "Population, energy, operational and business impact of this asset category.",
+        "content": {
+          "populationImpact": null,
+          "energyImpact": "Benchmark 80.0% / target 90.0%",
+          "operationalImpact": "0 mission(s) touching this asset category",
+          "communicationImpact": "N/A",
+          "businessImpact": "0 critical assets in category"
+        },
+        "importance": "medium",
+        "relatedObjects": [],
+        "visualization": {
+          "preferredChart": "Radar Chart",
+          "compatibleCharts": [
+            "Radar Chart"
+          ]
+        }
+      },
+      {
+        "id": "INR-0011-SEC-05",
+        "title": "Current Issues",
+        "description": "Critical failures, maintenance needs, and constraints affecting this category.",
+        "content": {
+          "criticalFailures": [],
+          "maintenanceRequired": [],
+          "highRiskAssets": [],
+          "capacityConstraints": "Normal",
+          "operationalBottlenecks": "Reduced availability observed"
+        },
+        "importance": "high",
+        "relatedObjects": [],
+        "visualization": {
+          "preferredChart": "Alert Card",
+          "compatibleCharts": [
+            "Alert Card"
+          ]
+        }
+      },
+      {
+        "id": "INR-0011-SEC-06",
+        "title": "Recovery Status",
+        "description": "Assets restored, awaiting repair, and recovery confidence.",
+        "content": {
+          "assetsRestored": [],
+          "assetsAwaitingRepair": [],
+          "estimatedRecoveryTime": null,
+          "recoveryConfidence": 0.0
+        },
+        "importance": "medium",
+        "relatedObjects": [
+          "INF-011"
+        ],
+        "visualization": {
+          "preferredChart": "Gauge",
+          "compatibleCharts": [
+            "Gauge"
+          ]
+        }
+      }
+    ],
+    "recommendations": [
+      {
+        "id": "INR-0011-REC-01",
+        "title": "Prioritize maintenance for Bridge Network",
+        "description": "Category trend is 'No Data' with -0.7 change over 24 hours against a benchmark of 80.0%.",
+        "priority": "Medium",
+        "category": "Infrastructure",
+        "expectedImpact": "Support movement toward target of 90.0%",
+        "relatedObjects": [
+          "INF-011"
+        ],
+        "sourceReference": "INF-011"
+      }
+    ],
+    "attachments": [
+      {
+        "id": "INR-0011-ATT-01",
+        "type": "analytics",
+        "title": "Bridge Network Infrastructure Analytics",
+        "referenceId": "INF-011",
+        "referenceDataset": "07-analytics",
+        "description": "Source infrastructure analytics record."
+      }
+    ],
+    "generatedBy": "SVITLO Enterprise Reporting Engine v1.0.0",
+    "lastUpdated": "2026-08-07T21:50:00Z"
+  }
+]

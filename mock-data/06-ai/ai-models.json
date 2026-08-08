@@ -1,0 +1,744 @@
+[
+  {
+    "id": "AIM-001",
+    "name": "Incident Analyzer",
+    "description": "Correlates telemetry anomalies, alert cascades and historical incident patterns to identify root causes and classify incident severity in real time.",
+    "category": "Infrastructure Analysis",
+    "purpose": "Diagnose the root cause and scope of an emerging incident from cascading telemetry and alert signals.",
+    "version": "4.3.7",
+    "status": "Active",
+    "supportedIncidentTypes": [
+      "Power Station Failure",
+      "Severe Weather Power Disruption",
+      "Warehouse Fuel Shortage Cascade"
+    ],
+    "supportedMissionTypes": [
+      "Dispatch Repair Team",
+      "Drone Inspection",
+      "Emergency Infrastructure Assessment",
+      "Emergency Inspection",
+      "Inspect Infrastructure",
+      "Repair Power Station"
+    ],
+    "supportedAssetTypes": [
+      "hospital",
+      "substation",
+      "powerStation",
+      "shelter",
+      "city"
+    ],
+    "inputDatasets": [
+      "03-telemetry/Telemetry.json",
+      "03-telemetry/telemetry-rules.json",
+      "04-alerts/alerts.json",
+      "04-alerts/incidents.json",
+      "05-missions/missions.json",
+      "05-missions/mission-groups.json"
+    ],
+    "outputDatasets": [
+      "06-ai/predictions.json",
+      "06-ai/risk-assessments.json",
+      "06-ai/recommendations.json"
+    ],
+    "confidenceRange": {
+      "min": 80.0,
+      "max": 94.3
+    },
+    "averageExecutionTimeMilliseconds": 926,
+    "averageMemoryUsageMB": 465,
+    "averageCpuUsage": 21.2,
+    "createdAt": "2025-12-16T12:00:00Z",
+    "updatedAt": "2026-07-19T12:00:00Z"
+  },
+  {
+    "id": "AIM-002",
+    "name": "Threat Assessment Engine",
+    "description": "Continuously scores active threats against critical infrastructure using telemetry, weather and cyber signal inputs.",
+    "category": "Risk Assessment",
+    "purpose": "Quantify the immediate threat level facing an asset, city or mission group.",
+    "version": "2.0.6",
+    "status": "Active",
+    "supportedIncidentTypes": [
+      "Power Station Failure",
+      "Severe Weather Power Disruption",
+      "Warehouse Fuel Shortage Cascade"
+    ],
+    "supportedMissionTypes": [
+      "Cyber Incident Investigation",
+      "Drone Inspection",
+      "Emergency Infrastructure Assessment",
+      "Emergency Inspection",
+      "Inspect Infrastructure"
+    ],
+    "supportedAssetTypes": [
+      "hospital",
+      "substation",
+      "powerStation",
+      "warehouse",
+      "city"
+    ],
+    "inputDatasets": [
+      "03-telemetry/Telemetry.json",
+      "03-telemetry/telemetry-rules.json",
+      "04-alerts/alerts.json",
+      "04-alerts/incidents.json",
+      "05-missions/missions.json",
+      "05-missions/mission-groups.json"
+    ],
+    "outputDatasets": [
+      "06-ai/predictions.json",
+      "06-ai/risk-assessments.json",
+      "06-ai/recommendations.json"
+    ],
+    "confidenceRange": {
+      "min": 83.1,
+      "max": 97.5
+    },
+    "averageExecutionTimeMilliseconds": 473,
+    "averageMemoryUsageMB": 643,
+    "averageCpuUsage": 39.5,
+    "createdAt": "2026-01-26T12:00:00Z",
+    "updatedAt": "2026-07-27T12:00:00Z"
+  },
+  {
+    "id": "AIM-003",
+    "name": "Infrastructure Health Predictor",
+    "description": "Forecasts the future operational health of substations, power stations and grid assets based on load trends and maintenance history.",
+    "category": "Prediction",
+    "purpose": "Predict infrastructure health degradation before failure occurs.",
+    "version": "2.4.2",
+    "status": "Active",
+    "supportedIncidentTypes": [
+      "Power Station Failure",
+      "Severe Weather Power Disruption",
+      "Warehouse Fuel Shortage Cascade"
+    ],
+    "supportedMissionTypes": [
+      "Deploy Generator",
+      "Dispatch Repair Team",
+      "Generator Maintenance",
+      "Grid Load Redistribution",
+      "Repair Power Station",
+      "Repair Substation"
+    ],
+    "supportedAssetTypes": [
+      "substation",
+      "powerStation",
+      "generator",
+      "batteryUnit"
+    ],
+    "inputDatasets": [
+      "03-telemetry/Telemetry.json",
+      "03-telemetry/telemetry-rules.json",
+      "04-alerts/alerts.json",
+      "04-alerts/incidents.json",
+      "05-missions/missions.json",
+      "05-missions/mission-groups.json"
+    ],
+    "outputDatasets": [
+      "06-ai/predictions.json",
+      "06-ai/risk-assessments.json",
+      "06-ai/recommendations.json"
+    ],
+    "confidenceRange": {
+      "min": 83.9,
+      "max": 95.3
+    },
+    "averageExecutionTimeMilliseconds": 344,
+    "averageMemoryUsageMB": 985,
+    "averageCpuUsage": 43.6,
+    "createdAt": "2025-12-10T12:00:00Z",
+    "updatedAt": "2026-07-19T12:00:00Z"
+  },
+  {
+    "id": "AIM-004",
+    "name": "Mission Planner",
+    "description": "Generates optimal multi-mission response sequences for coordinated infrastructure recovery.",
+    "category": "Mission Planning",
+    "purpose": "Plan the sequence, resources and timing of missions required to resolve an incident.",
+    "version": "3.2.3",
+    "status": "Active",
+    "supportedIncidentTypes": [
+      "Power Station Failure",
+      "Severe Weather Power Disruption",
+      "Warehouse Fuel Shortage Cascade"
+    ],
+    "supportedMissionTypes": [
+      "Deploy Generator",
+      "Evacuation Support",
+      "Generator Maintenance",
+      "Grid Load Redistribution",
+      "Hospital Support",
+      "Medical Supply Delivery"
+    ],
+    "supportedAssetTypes": [
+      "repairTeam",
+      "generator",
+      "batteryUnit",
+      "fuelTruck"
+    ],
+    "inputDatasets": [
+      "03-telemetry/Telemetry.json",
+      "03-telemetry/telemetry-rules.json",
+      "04-alerts/alerts.json",
+      "04-alerts/incidents.json",
+      "05-missions/missions.json",
+      "05-missions/mission-groups.json"
+    ],
+    "outputDatasets": [
+      "06-ai/predictions.json",
+      "06-ai/risk-assessments.json",
+      "06-ai/recommendations.json"
+    ],
+    "confidenceRange": {
+      "min": 80.7,
+      "max": 95.8
+    },
+    "averageExecutionTimeMilliseconds": 278,
+    "averageMemoryUsageMB": 166,
+    "averageCpuUsage": 18.7,
+    "createdAt": "2026-03-22T12:00:00Z",
+    "updatedAt": "2026-07-31T12:00:00Z"
+  },
+  {
+    "id": "AIM-005",
+    "name": "Mission Optimizer",
+    "description": "Re-optimizes in-flight mission groups against changing resource availability, travel time and priority shifts.",
+    "category": "Optimization",
+    "purpose": "Continuously optimize active mission execution for fastest recovery and lowest cost.",
+    "version": "2.7.1",
+    "status": "Active",
+    "supportedIncidentTypes": [
+      "Power Station Failure",
+      "Severe Weather Power Disruption",
+      "Warehouse Fuel Shortage Cascade"
+    ],
+    "supportedMissionTypes": [
+      "Deploy Generator",
+      "Dispatch Fuel Truck",
+      "Emergency Fuel Delivery",
+      "Generator Maintenance",
+      "Grid Load Redistribution",
+      "Road Clearance"
+    ],
+    "supportedAssetTypes": [
+      "repairTeam",
+      "generator",
+      "batteryUnit",
+      "fuelTruck"
+    ],
+    "inputDatasets": [
+      "03-telemetry/Telemetry.json",
+      "03-telemetry/telemetry-rules.json",
+      "04-alerts/alerts.json",
+      "04-alerts/incidents.json",
+      "05-missions/missions.json",
+      "05-missions/mission-groups.json"
+    ],
+    "outputDatasets": [
+      "06-ai/predictions.json",
+      "06-ai/risk-assessments.json",
+      "06-ai/recommendations.json"
+    ],
+    "confidenceRange": {
+      "min": 82.7,
+      "max": 96.6
+    },
+    "averageExecutionTimeMilliseconds": 865,
+    "averageMemoryUsageMB": 286,
+    "averageCpuUsage": 11.9,
+    "createdAt": "2026-02-21T12:00:00Z",
+    "updatedAt": "2026-07-23T12:00:00Z"
+  },
+  {
+    "id": "AIM-006",
+    "name": "Recovery Planner",
+    "description": "Builds phased infrastructure recovery roadmaps balancing population impact, energy loss and resource constraints.",
+    "category": "Recovery Planning",
+    "purpose": "Plan the sequence of recovery actions required to restore full infrastructure service.",
+    "version": "4.4.8",
+    "status": "Active",
+    "supportedIncidentTypes": [
+      "Power Station Failure",
+      "Severe Weather Power Disruption",
+      "Warehouse Fuel Shortage Cascade"
+    ],
+    "supportedMissionTypes": [
+      "Deploy Generator",
+      "Dispatch Repair Team",
+      "Generator Maintenance",
+      "Grid Load Redistribution",
+      "Repair Power Station",
+      "Repair Substation"
+    ],
+    "supportedAssetTypes": [
+      "substation",
+      "powerStation",
+      "hospital",
+      "shelter"
+    ],
+    "inputDatasets": [
+      "03-telemetry/Telemetry.json",
+      "03-telemetry/telemetry-rules.json",
+      "04-alerts/alerts.json",
+      "04-alerts/incidents.json",
+      "05-missions/missions.json",
+      "05-missions/mission-groups.json"
+    ],
+    "outputDatasets": [
+      "06-ai/predictions.json",
+      "06-ai/risk-assessments.json",
+      "06-ai/recommendations.json"
+    ],
+    "confidenceRange": {
+      "min": 87.0,
+      "max": 98.1
+    },
+    "averageExecutionTimeMilliseconds": 211,
+    "averageMemoryUsageMB": 616,
+    "averageCpuUsage": 22.4,
+    "createdAt": "2026-01-24T12:00:00Z",
+    "updatedAt": "2026-07-19T12:00:00Z"
+  },
+  {
+    "id": "AIM-007",
+    "name": "Population Impact Analyzer",
+    "description": "Estimates population exposure and protection outcomes for every candidate response action.",
+    "category": "Population Analysis",
+    "purpose": "Quantify how many people are affected or protected by a given incident or response.",
+    "version": "3.2.7",
+    "status": "Active",
+    "supportedIncidentTypes": [
+      "Power Station Failure",
+      "Severe Weather Power Disruption",
+      "Warehouse Fuel Shortage Cascade"
+    ],
+    "supportedMissionTypes": [
+      "Evacuation Support",
+      "Hospital Support",
+      "Medical Supply Delivery",
+      "Mobile Command Deployment",
+      "Shelter Support"
+    ],
+    "supportedAssetTypes": [
+      "hospital",
+      "shelter",
+      "city"
+    ],
+    "inputDatasets": [
+      "03-telemetry/Telemetry.json",
+      "03-telemetry/telemetry-rules.json",
+      "04-alerts/alerts.json",
+      "04-alerts/incidents.json",
+      "05-missions/missions.json",
+      "05-missions/mission-groups.json"
+    ],
+    "outputDatasets": [
+      "06-ai/predictions.json",
+      "06-ai/risk-assessments.json",
+      "06-ai/recommendations.json"
+    ],
+    "confidenceRange": {
+      "min": 83.6,
+      "max": 98.3
+    },
+    "averageExecutionTimeMilliseconds": 833,
+    "averageMemoryUsageMB": 598,
+    "averageCpuUsage": 33.0,
+    "createdAt": "2026-03-22T12:00:00Z",
+    "updatedAt": "2026-07-20T12:00:00Z"
+  },
+  {
+    "id": "AIM-008",
+    "name": "Generator Runtime Predictor",
+    "description": "Predicts remaining generator runtime from fuel percentage, load draw and historical consumption curves.",
+    "category": "Energy Analysis",
+    "purpose": "Predict when a deployed generator will run out of fuel or fail.",
+    "version": "2.5.1",
+    "status": "Active",
+    "supportedIncidentTypes": [
+      "Power Station Failure",
+      "Severe Weather Power Disruption",
+      "Warehouse Fuel Shortage Cascade"
+    ],
+    "supportedMissionTypes": [
+      "Deploy Generator",
+      "Dispatch Fuel Truck",
+      "Emergency Fuel Delivery",
+      "Generator Maintenance",
+      "Grid Load Redistribution"
+    ],
+    "supportedAssetTypes": [
+      "generator"
+    ],
+    "inputDatasets": [
+      "03-telemetry/Telemetry.json",
+      "03-telemetry/telemetry-rules.json",
+      "04-alerts/alerts.json",
+      "04-alerts/incidents.json",
+      "05-missions/missions.json",
+      "05-missions/mission-groups.json"
+    ],
+    "outputDatasets": [
+      "06-ai/predictions.json",
+      "06-ai/risk-assessments.json",
+      "06-ai/recommendations.json"
+    ],
+    "confidenceRange": {
+      "min": 78.7,
+      "max": 94.0
+    },
+    "averageExecutionTimeMilliseconds": 638,
+    "averageMemoryUsageMB": 739,
+    "averageCpuUsage": 22.0,
+    "createdAt": "2026-03-10T12:00:00Z",
+    "updatedAt": "2026-08-04T12:00:00Z"
+  },
+  {
+    "id": "AIM-009",
+    "name": "Fuel Consumption Predictor",
+    "description": "Forecasts fuel depletion across generators, fuel trucks and warehouses to anticipate resupply needs.",
+    "category": "Energy Analysis",
+    "purpose": "Predict fuel shortages before they interrupt backup power operations.",
+    "version": "3.3.0",
+    "status": "Active",
+    "supportedIncidentTypes": [
+      "Power Station Failure",
+      "Severe Weather Power Disruption",
+      "Warehouse Fuel Shortage Cascade"
+    ],
+    "supportedMissionTypes": [
+      "Dispatch Fuel Truck",
+      "Emergency Fuel Delivery",
+      "Road Clearance",
+      "Warehouse Resupply"
+    ],
+    "supportedAssetTypes": [
+      "generator",
+      "fuelTruck",
+      "warehouse"
+    ],
+    "inputDatasets": [
+      "03-telemetry/Telemetry.json",
+      "03-telemetry/telemetry-rules.json",
+      "04-alerts/alerts.json",
+      "04-alerts/incidents.json",
+      "05-missions/missions.json",
+      "05-missions/mission-groups.json"
+    ],
+    "outputDatasets": [
+      "06-ai/predictions.json",
+      "06-ai/risk-assessments.json",
+      "06-ai/recommendations.json"
+    ],
+    "confidenceRange": {
+      "min": 85.8,
+      "max": 96.0
+    },
+    "averageExecutionTimeMilliseconds": 415,
+    "averageMemoryUsageMB": 1020,
+    "averageCpuUsage": 27.4,
+    "createdAt": "2026-03-14T12:00:00Z",
+    "updatedAt": "2026-07-21T12:00:00Z"
+  },
+  {
+    "id": "AIM-010",
+    "name": "Risk Assessment Engine",
+    "description": "Aggregates multi-factor risk scores (energy, population, weather, cyber, logistics) into a unified asset risk profile.",
+    "category": "Risk Assessment",
+    "purpose": "Produce a normalized, explainable risk score for any monitored asset.",
+    "version": "3.0.4",
+    "status": "Active",
+    "supportedIncidentTypes": [
+      "Power Station Failure",
+      "Severe Weather Power Disruption",
+      "Warehouse Fuel Shortage Cascade"
+    ],
+    "supportedMissionTypes": [
+      "Deploy Generator",
+      "Dispatch Repair Team",
+      "Drone Inspection",
+      "Emergency Infrastructure Assessment",
+      "Emergency Inspection",
+      "Generator Maintenance"
+    ],
+    "supportedAssetTypes": [
+      "hospital",
+      "shelter",
+      "substation",
+      "powerStation",
+      "generator",
+      "batteryUnit",
+      "fuelTruck",
+      "warehouse",
+      "repairTeam",
+      "city"
+    ],
+    "inputDatasets": [
+      "03-telemetry/Telemetry.json",
+      "03-telemetry/telemetry-rules.json",
+      "04-alerts/alerts.json",
+      "04-alerts/incidents.json",
+      "05-missions/missions.json",
+      "05-missions/mission-groups.json"
+    ],
+    "outputDatasets": [
+      "06-ai/predictions.json",
+      "06-ai/risk-assessments.json",
+      "06-ai/recommendations.json"
+    ],
+    "confidenceRange": {
+      "min": 84.0,
+      "max": 98.0
+    },
+    "averageExecutionTimeMilliseconds": 905,
+    "averageMemoryUsageMB": 970,
+    "averageCpuUsage": 10.2,
+    "createdAt": "2026-03-30T12:00:00Z",
+    "updatedAt": "2026-08-04T12:00:00Z"
+  },
+  {
+    "id": "AIM-011",
+    "name": "Infrastructure Failure Predictor",
+    "description": "Predicts imminent hard failures of substations, power stations and transformers from anomaly trends.",
+    "category": "Prediction",
+    "purpose": "Anticipate infrastructure failure before it is detected by operators.",
+    "version": "4.2.7",
+    "status": "Active",
+    "supportedIncidentTypes": [
+      "Power Station Failure",
+      "Severe Weather Power Disruption",
+      "Warehouse Fuel Shortage Cascade"
+    ],
+    "supportedMissionTypes": [
+      "Dispatch Repair Team",
+      "Drone Inspection",
+      "Emergency Infrastructure Assessment",
+      "Emergency Inspection",
+      "Inspect Infrastructure",
+      "Repair Power Station"
+    ],
+    "supportedAssetTypes": [
+      "substation",
+      "powerStation",
+      "generator"
+    ],
+    "inputDatasets": [
+      "03-telemetry/Telemetry.json",
+      "03-telemetry/telemetry-rules.json",
+      "04-alerts/alerts.json",
+      "04-alerts/incidents.json",
+      "05-missions/missions.json",
+      "05-missions/mission-groups.json"
+    ],
+    "outputDatasets": [
+      "06-ai/predictions.json",
+      "06-ai/risk-assessments.json",
+      "06-ai/recommendations.json"
+    ],
+    "confidenceRange": {
+      "min": 78.2,
+      "max": 95.1
+    },
+    "averageExecutionTimeMilliseconds": 868,
+    "averageMemoryUsageMB": 366,
+    "averageCpuUsage": 13.3,
+    "createdAt": "2026-02-04T12:00:00Z",
+    "updatedAt": "2026-08-04T12:00:00Z"
+  },
+  {
+    "id": "AIM-012",
+    "name": "Communication Risk Analyzer",
+    "description": "Analyzes communication tower and network telemetry to predict connectivity loss affecting coordination.",
+    "category": "Communication Analysis",
+    "purpose": "Predict and score the risk of communication network degradation.",
+    "version": "2.0.9",
+    "status": "Active",
+    "supportedIncidentTypes": [
+      "Power Station Failure",
+      "Severe Weather Power Disruption",
+      "Warehouse Fuel Shortage Cascade"
+    ],
+    "supportedMissionTypes": [
+      "Communication Restoration",
+      "Restore Communication Tower"
+    ],
+    "supportedAssetTypes": [
+      "substation",
+      "warehouse",
+      "city"
+    ],
+    "inputDatasets": [
+      "03-telemetry/Telemetry.json",
+      "03-telemetry/telemetry-rules.json",
+      "04-alerts/alerts.json",
+      "04-alerts/incidents.json",
+      "05-missions/missions.json",
+      "05-missions/mission-groups.json"
+    ],
+    "outputDatasets": [
+      "06-ai/predictions.json",
+      "06-ai/risk-assessments.json",
+      "06-ai/recommendations.json"
+    ],
+    "confidenceRange": {
+      "min": 86.8,
+      "max": 96.6
+    },
+    "averageExecutionTimeMilliseconds": 427,
+    "averageMemoryUsageMB": 944,
+    "averageCpuUsage": 30.4,
+    "createdAt": "2026-01-09T12:00:00Z",
+    "updatedAt": "2026-07-31T12:00:00Z"
+  },
+  {
+    "id": "AIM-013",
+    "name": "Energy Recovery Estimator",
+    "description": "Estimates the megawatt-hours of energy that will be recovered by a given recommendation or response plan.",
+    "category": "Energy Analysis",
+    "purpose": "Quantify expected energy recovery outcomes of a proposed action.",
+    "version": "2.1.4",
+    "status": "Active",
+    "supportedIncidentTypes": [
+      "Power Station Failure",
+      "Severe Weather Power Disruption",
+      "Warehouse Fuel Shortage Cascade"
+    ],
+    "supportedMissionTypes": [
+      "Battery Replacement",
+      "Deploy Battery Unit",
+      "Deploy Generator",
+      "Generator Maintenance",
+      "Grid Load Redistribution"
+    ],
+    "supportedAssetTypes": [
+      "substation",
+      "powerStation",
+      "generator",
+      "batteryUnit"
+    ],
+    "inputDatasets": [
+      "03-telemetry/Telemetry.json",
+      "03-telemetry/telemetry-rules.json",
+      "04-alerts/alerts.json",
+      "04-alerts/incidents.json",
+      "05-missions/missions.json",
+      "05-missions/mission-groups.json"
+    ],
+    "outputDatasets": [
+      "06-ai/predictions.json",
+      "06-ai/risk-assessments.json",
+      "06-ai/recommendations.json"
+    ],
+    "confidenceRange": {
+      "min": 87.4,
+      "max": 95.6
+    },
+    "averageExecutionTimeMilliseconds": 684,
+    "averageMemoryUsageMB": 592,
+    "averageCpuUsage": 15.1,
+    "createdAt": "2025-12-23T12:00:00Z",
+    "updatedAt": "2026-07-24T12:00:00Z"
+  },
+  {
+    "id": "AIM-014",
+    "name": "Weather Impact Predictor",
+    "description": "Models the operational impact of current and forecast weather conditions on infrastructure and missions.",
+    "category": "Prediction",
+    "purpose": "Predict weather-driven degradation of infrastructure and mission execution.",
+    "version": "4.5.3",
+    "status": "Maintenance",
+    "supportedIncidentTypes": [
+      "Power Station Failure",
+      "Severe Weather Power Disruption",
+      "Warehouse Fuel Shortage Cascade"
+    ],
+    "supportedMissionTypes": [
+      "Drone Inspection",
+      "Emergency Infrastructure Assessment",
+      "Emergency Inspection",
+      "Evacuation Support",
+      "Inspect Infrastructure",
+      "Mobile Command Deployment"
+    ],
+    "supportedAssetTypes": [
+      "city",
+      "substation",
+      "powerStation",
+      "shelter"
+    ],
+    "inputDatasets": [
+      "03-telemetry/Telemetry.json",
+      "03-telemetry/telemetry-rules.json",
+      "04-alerts/alerts.json",
+      "04-alerts/incidents.json",
+      "05-missions/missions.json",
+      "05-missions/mission-groups.json"
+    ],
+    "outputDatasets": [
+      "06-ai/predictions.json",
+      "06-ai/risk-assessments.json",
+      "06-ai/recommendations.json"
+    ],
+    "confidenceRange": {
+      "min": 80.3,
+      "max": 97.9
+    },
+    "averageExecutionTimeMilliseconds": 782,
+    "averageMemoryUsageMB": 354,
+    "averageCpuUsage": 30.8,
+    "createdAt": "2026-02-15T12:00:00Z",
+    "updatedAt": "2026-07-28T12:00:00Z"
+  },
+  {
+    "id": "AIM-015",
+    "name": "Resource Allocation Optimizer",
+    "description": "Optimizes assignment of repair teams, generators, battery units and fuel trucks across competing mission demands.",
+    "category": "Resource Allocation",
+    "purpose": "Resolve resource contention across mission groups to maximize overall recovery outcome.",
+    "version": "4.0.6",
+    "status": "Maintenance",
+    "supportedIncidentTypes": [
+      "Power Station Failure",
+      "Severe Weather Power Disruption",
+      "Warehouse Fuel Shortage Cascade"
+    ],
+    "supportedMissionTypes": [
+      "Deploy Generator",
+      "Dispatch Fuel Truck",
+      "Emergency Fuel Delivery",
+      "Generator Maintenance",
+      "Grid Load Redistribution",
+      "Road Clearance"
+    ],
+    "supportedAssetTypes": [
+      "repairTeam",
+      "generator",
+      "batteryUnit",
+      "fuelTruck",
+      "warehouse"
+    ],
+    "inputDatasets": [
+      "03-telemetry/Telemetry.json",
+      "03-telemetry/telemetry-rules.json",
+      "04-alerts/alerts.json",
+      "04-alerts/incidents.json",
+      "05-missions/missions.json",
+      "05-missions/mission-groups.json"
+    ],
+    "outputDatasets": [
+      "06-ai/predictions.json",
+      "06-ai/risk-assessments.json",
+      "06-ai/recommendations.json"
+    ],
+    "confidenceRange": {
+      "min": 78.3,
+      "max": 97.2
+    },
+    "averageExecutionTimeMilliseconds": 137,
+    "averageMemoryUsageMB": 261,
+    "averageCpuUsage": 44.2,
+    "createdAt": "2026-01-19T12:00:00Z",
+    "updatedAt": "2026-07-29T12:00:00Z"
+  }
+]

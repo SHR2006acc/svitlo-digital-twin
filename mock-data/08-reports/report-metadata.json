@@ -1,0 +1,108 @@
+{
+  "version": "1.0.0",
+  "schemaVersion": "1.0.0",
+  "reportEngineVersion": "SVITLO-REPORTING-1.0.0",
+  "generatedAt": "2026-08-07T21:50:00Z",
+  "defaultLanguage": "en-UA",
+  "defaultTimezone": "Europe/Kyiv",
+  "supportedLanguages": [
+    "en",
+    "uk"
+  ],
+  "supportedReportTypes": [
+    "Executive Briefing",
+    "Daily Operational Report",
+    "Incident Report",
+    "Mission Report",
+    "Infrastructure Report",
+    "Resource Report",
+    "AI Decision Report",
+    "Recovery Report",
+    "Forecast Report"
+  ],
+  "supportedExportFormats": [
+    "PDF",
+    "HTML",
+    "JSON",
+    "CSV Summary",
+    "Printable View"
+  ],
+  "supportedTemplates": [
+    "TPL-EXB",
+    "TPL-DOR",
+    "TPL-IRP",
+    "TPL-MRP",
+    "TPL-INR",
+    "TPL-RSR",
+    "TPL-AIR",
+    "TPL-RCV",
+    "TPL-FCR"
+  ],
+  "supportedPriorities": [
+    "Critical",
+    "High",
+    "Medium",
+    "Low"
+  ],
+  "supportedStatuses": [
+    "Draft",
+    "Generated",
+    "Reviewed",
+    "Approved",
+    "Archived"
+  ],
+  "supportedPeriods": [
+    "Last Hour",
+    "Last 6 Hours",
+    "Last 24 Hours",
+    "Last 7 Days",
+    "Last 30 Days",
+    "Custom"
+  ],
+  "supportedSections": [
+    "Title",
+    "Executive Summary",
+    "Situation Overview",
+    "Operational Status",
+    "Infrastructure Status",
+    "Mission Summary",
+    "Resource Summary",
+    "AI Insights",
+    "Forecast",
+    "Recommendations",
+    "Appendix"
+  ],
+  "retentionPolicy": {
+    "activeReportRetentionDays": 90,
+    "archivedReportRetentionDays": 730,
+    "autoArchiveAfterDays": 30
+  },
+  "archivePolicy": {
+    "archiveOnStatus": [
+      "Resolved",
+      "Completed",
+      "Closed"
+    ],
+    "archiveReviewIntervalDays": 180
+  },
+  "defaultSorting": {
+    "field": "generatedAt",
+    "direction": "desc"
+  },
+  "refreshIntervalSeconds": 60,
+  "reportCounts": {
+    "Executive Briefing": 4,
+    "Daily Operational Report": 10,
+    "Incident Report": 58,
+    "Mission Report": 64,
+    "Infrastructure Report": 11,
+    "Resource Report": 8,
+    "AI Decision Report": 24,
+    "Recovery Report": 10,
+    "Forecast Report": 14
+  },
+  "sourceDatasets": [
+    "07-analytics"
+  ],
+  "lastUpdated": "2026-08-07T21:50:00Z"
+}

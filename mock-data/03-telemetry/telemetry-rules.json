@@ -1,0 +1,370 @@
+{
+  "city": {
+    "updateIntervalSeconds": 8,
+    "minimumValue": 0,
+    "maximumValue": 100,
+    "randomVariationPercentage": 2.5,
+    "healthDecayRate": 0.02,
+    "riskIncreaseRate": 0.05,
+    "failureProbability": 0.001,
+    "recoveryRate": 0.03,
+    "criticalThreshold": 30,
+    "warningThreshold": 55,
+    "simulationMode": "continuous",
+    "powerDemandVariation": 4.0,
+    "powerProductionVariation": 5.0,
+    "gridHealthDecay": 0.015,
+    "populationVariation": 0.1,
+    "weatherSensitivity": 0.6,
+    "nightConsumptionMultiplier": 0.72,
+    "peakHourMultiplier": 1.35
+  },
+  "hospital": {
+    "updateIntervalSeconds": 6,
+    "minimumValue": 0,
+    "maximumValue": 100,
+    "randomVariationPercentage": 1.8,
+    "healthDecayRate": 0.03,
+    "riskIncreaseRate": 0.06,
+    "failureProbability": 0.0015,
+    "recoveryRate": 0.04,
+    "criticalThreshold": 25,
+    "warningThreshold": 50,
+    "simulationMode": "continuous",
+    "batteryDecayPerMinute": 0.12,
+    "batteryChargeRate": 0.9,
+    "powerVariationKW": 6.0,
+    "patientVariation": 3,
+    "icuVariation": 1,
+    "healthVariation": 0.8,
+    "fuelConsumptionPerHour": 4.5,
+    "generatorSwitchThreshold": 20,
+    "criticalBatteryThreshold": 15,
+    "criticalLoadThreshold": 90,
+    "maximumSafeLoad": 85,
+    "failureProbabilityIncrease": 0.08
+  },
+  "shelter": {
+    "updateIntervalSeconds": 8,
+    "minimumValue": 0,
+    "maximumValue": 100,
+    "randomVariationPercentage": 1.5,
+    "healthDecayRate": 0.02,
+    "riskIncreaseRate": 0.04,
+    "failureProbability": 0.001,
+    "recoveryRate": 0.035,
+    "criticalThreshold": 25,
+    "warningThreshold": 50,
+    "simulationMode": "continuous",
+    "occupancyVariation": 2.0,
+    "batteryDecayPerMinute": 0.08,
+    "foodConsumptionPerHour": 0.05,
+    "waterConsumptionPerHour": 0.08,
+    "medicalSupplyConsumption": 0.03,
+    "riskVariation": 1.2,
+    "maximumCapacityVariation": 3.0
+  },
+  "powerStation": {
+    "updateIntervalSeconds": 5,
+    "minimumValue": 0,
+    "maximumValue": 100,
+    "randomVariationPercentage": 3.5,
+    "healthDecayRate": 0.015,
+    "riskIncreaseRate": 0.04,
+    "failureProbability": 0.0008,
+    "recoveryRate": 0.02,
+    "criticalThreshold": 30,
+    "warningThreshold": 55,
+    "simulationMode": "continuous",
+    "generationVariation": 5.0,
+    "loadVariation": 4.0,
+    "efficiencyVariation": 1.5,
+    "temperatureInfluence": 0.4,
+    "stormInfluence": 0.7,
+    "maintenanceProbability": 0.0005,
+    "maximumOutputVariation": 8.0
+  },
+  "substation": {
+    "updateIntervalSeconds": 6,
+    "minimumValue": 0,
+    "maximumValue": 130,
+    "randomVariationPercentage": 3.0,
+    "healthDecayRate": 0.02,
+    "riskIncreaseRate": 0.06,
+    "failureProbability": 0.0012,
+    "recoveryRate": 0.025,
+    "criticalThreshold": 30,
+    "warningThreshold": 55,
+    "simulationMode": "continuous",
+    "loadVariation": 4.5,
+    "overloadThreshold": 90,
+    "automaticRecoveryRate": 0.03,
+    "gridStabilityVariation": 1.5,
+    "voltageVariation": 2.0
+  },
+  "generator": {
+    "updateIntervalSeconds": 7,
+    "minimumValue": 0,
+    "maximumValue": 100,
+    "randomVariationPercentage": 1.2,
+    "healthDecayRate": 0.025,
+    "riskIncreaseRate": 0.05,
+    "failureProbability": 0.0018,
+    "recoveryRate": 0.03,
+    "criticalThreshold": 20,
+    "warningThreshold": 40,
+    "simulationMode": "event-driven",
+    "fuelConsumptionPerMinute": 0.18,
+    "idleFuelConsumption": 0.01,
+    "operationalFuelConsumption": 0.35,
+    "maximumRuntimeHours": 72,
+    "maintenanceProbability": 0.0006,
+    "repairDurationHours": 3.5,
+    "startupDelaySeconds": 20,
+    "shutdownDelaySeconds": 10,
+    "refuelThreshold": 15
+  },
+  "batteryUnit": {
+    "updateIntervalSeconds": 7,
+    "minimumValue": 0,
+    "maximumValue": 100,
+    "randomVariationPercentage": 1.0,
+    "healthDecayRate": 0.01,
+    "riskIncreaseRate": 0.03,
+    "failureProbability": 0.0008,
+    "recoveryRate": 0.05,
+    "criticalThreshold": 20,
+    "warningThreshold": 40,
+    "simulationMode": "event-driven",
+    "chargeDecayPerMinute": 0.25,
+    "chargeRatePerMinute": 0.6,
+    "temperatureVariation": 1.5,
+    "healthDecay": 0.008,
+    "maximumChargeCycles": 5000,
+    "lowBatteryThreshold": 20,
+    "chargingEfficiency": 0.92
+  },
+  "fuelTruck": {
+    "updateIntervalSeconds": 6,
+    "minimumValue": 0,
+    "maximumValue": 100,
+    "randomVariationPercentage": 1.5,
+    "healthDecayRate": 0.015,
+    "riskIncreaseRate": 0.03,
+    "failureProbability": 0.0007,
+    "recoveryRate": 0.02,
+    "criticalThreshold": 15,
+    "warningThreshold": 35,
+    "simulationMode": "event-driven",
+    "fuelConsumptionPerKm": 0.35,
+    "averageSpeedKmH": 55,
+    "trafficVariation": 0.25,
+    "loadingTimeMinutes": 20,
+    "unloadingTimeMinutes": 15,
+    "dispatchDelayMinutes": 8,
+    "refuellingRate": 45
+  },
+  "repairTeam": {
+    "updateIntervalSeconds": 6,
+    "minimumValue": 0,
+    "maximumValue": 100,
+    "randomVariationPercentage": 1.0,
+    "healthDecayRate": 0.01,
+    "riskIncreaseRate": 0.02,
+    "failureProbability": 0.0005,
+    "recoveryRate": 0.04,
+    "criticalThreshold": 30,
+    "warningThreshold": 50,
+    "simulationMode": "event-driven",
+    "averageSpeedKmH": 48,
+    "repairDurationHours": 2.5,
+    "deploymentDelayMinutes": 12,
+    "successProbability": 0.9,
+    "equipmentFailureProbability": 0.03,
+    "maintenanceSkill": 0.85
+  },
+  "warehouse": {
+    "updateIntervalSeconds": 15,
+    "minimumValue": 0,
+    "maximumValue": 100,
+    "randomVariationPercentage": 0.5,
+    "healthDecayRate": 0.005,
+    "riskIncreaseRate": 0.01,
+    "failureProbability": 0.0002,
+    "recoveryRate": 0.02,
+    "criticalThreshold": 20,
+    "warningThreshold": 40,
+    "simulationMode": "scheduled",
+    "fuelDispatchRate": 500,
+    "generatorDispatchRate": 1,
+    "batteryDispatchRate": 1,
+    "foodDispatchRate": 50,
+    "inventoryUpdateMinutes": 30,
+    "restockThreshold": 25
+  },
+  "weatherRules": {
+    "Clear": {
+      "powerProduction": 1.05,
+      "powerConsumption": 0.95,
+      "batteryEfficiency": 1.02,
+      "travelSpeed": 1.05,
+      "repairSpeed": 1.05,
+      "failureProbability": 0.9
+    },
+    "Cloudy": {
+      "powerProduction": 0.98,
+      "powerConsumption": 1.0,
+      "batteryEfficiency": 1.0,
+      "travelSpeed": 1.0,
+      "repairSpeed": 1.0,
+      "failureProbability": 1.0
+    },
+    "Overcast": {
+      "powerProduction": 0.92,
+      "powerConsumption": 1.03,
+      "batteryEfficiency": 0.97,
+      "travelSpeed": 0.97,
+      "repairSpeed": 0.95,
+      "failureProbability": 1.1
+    },
+    "Light Rain": {
+      "powerProduction": 0.88,
+      "powerConsumption": 1.05,
+      "batteryEfficiency": 0.95,
+      "travelSpeed": 0.9,
+      "repairSpeed": 0.85,
+      "failureProbability": 1.2
+    },
+    "Heavy Rain": {
+      "powerProduction": 0.78,
+      "powerConsumption": 1.1,
+      "batteryEfficiency": 0.9,
+      "travelSpeed": 0.75,
+      "repairSpeed": 0.65,
+      "failureProbability": 1.5
+    },
+    "Snow": {
+      "powerProduction": 0.7,
+      "powerConsumption": 1.25,
+      "batteryEfficiency": 0.82,
+      "travelSpeed": 0.6,
+      "repairSpeed": 0.55,
+      "failureProbability": 1.7
+    },
+    "Storm": {
+      "powerProduction": 0.5,
+      "powerConsumption": 1.35,
+      "batteryEfficiency": 0.75,
+      "travelSpeed": 0.4,
+      "repairSpeed": 0.3,
+      "failureProbability": 2.4
+    }
+  },
+  "timeRules": {
+    "Morning": {
+      "energyDemand": 1.1,
+      "hospitalLoad": 1.05,
+      "generatorUsage": 0.9,
+      "batteryConsumption": 1.0
+    },
+    "Afternoon": {
+      "energyDemand": 1.15,
+      "hospitalLoad": 1.1,
+      "generatorUsage": 1.0,
+      "batteryConsumption": 1.05
+    },
+    "Evening": {
+      "energyDemand": 1.3,
+      "hospitalLoad": 1.15,
+      "generatorUsage": 1.1,
+      "batteryConsumption": 1.15
+    },
+    "Night": {
+      "energyDemand": 0.7,
+      "hospitalLoad": 0.9,
+      "generatorUsage": 0.75,
+      "batteryConsumption": 0.85
+    },
+    "Peak Hours": {
+      "energyDemand": 1.45,
+      "hospitalLoad": 1.25,
+      "generatorUsage": 1.3,
+      "batteryConsumption": 1.3
+    }
+  },
+  "aiTriggers": [
+    {
+      "condition": "batteryPercentage < 20",
+      "recommendedAction": "Dispatch Battery Unit",
+      "priority": "high",
+      "estimatedResponseTime": 35
+    },
+    {
+      "condition": "fuelPercentage < 15",
+      "recommendedAction": "Dispatch Fuel Truck",
+      "priority": "high",
+      "estimatedResponseTime": 40
+    },
+    {
+      "condition": "healthScore < 40",
+      "recommendedAction": "Dispatch Repair Team",
+      "priority": "critical",
+      "estimatedResponseTime": 30
+    },
+    {
+      "condition": "loadPercentage > 90",
+      "recommendedAction": "Redistribute Load",
+      "priority": "high",
+      "estimatedResponseTime": 15
+    },
+    {
+      "condition": "hospital.currentPowerConsumptionKW > hospital.maximumSafeLoad",
+      "recommendedAction": "Deploy Generator",
+      "priority": "critical",
+      "estimatedResponseTime": 20
+    },
+    {
+      "condition": "signalStrength < 50",
+      "recommendedAction": "Inspect Communication Network",
+      "priority": "medium",
+      "estimatedResponseTime": 60
+    },
+    {
+      "condition": "riskScore > 75",
+      "recommendedAction": "Increase Monitoring Frequency",
+      "priority": "medium",
+      "estimatedResponseTime": 45
+    },
+    {
+      "condition": "batteryPercentage < 10",
+      "recommendedAction": "Emergency Power Escalation",
+      "priority": "critical",
+      "estimatedResponseTime": 10
+    },
+    {
+      "condition": "fuelPercentage < 5",
+      "recommendedAction": "Emergency Fuel Escalation",
+      "priority": "critical",
+      "estimatedResponseTime": 10
+    },
+    {
+      "condition": "gridFrequencyHz < 49.5 OR gridFrequencyHz > 50.5",
+      "recommendedAction": "Grid Stability Inspection",
+      "priority": "high",
+      "estimatedResponseTime": 20
+    }
+  ],
+  "simulationSettings": {
+    "simulationTickSeconds": 5,
+    "telemetryRefreshSeconds": 8,
+    "defaultInterpolation": "linear",
+    "movementInterpolation": "easeInOutQuad",
+    "predictionWindowHours": 6,
+    "maximumPredictionHours": 24,
+    "randomSeed": 2026,
+    "weatherEnabled": true,
+    "dayNightCycleEnabled": true,
+    "autoMissionGeneration": true,
+    "autoAlertGeneration": true
+  }
+}

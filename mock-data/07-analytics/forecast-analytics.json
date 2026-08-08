@@ -1,0 +1,7262 @@
+[
+  {
+    "id": "FCA-0001",
+    "forecastMetric": "Infrastructure Health",
+    "forecastPeriod": "Next 6 Hours",
+    "currentValue": 88.5,
+    "forecastValue": 89.2,
+    "expectedMinimum": 86.2,
+    "expectedMaximum": 92.2,
+    "confidence": 87.8,
+    "benchmark": 84.1,
+    "target": 95.6,
+    "trend": "Improving",
+    "expectedChange": 0.7,
+    "forecastReason": "Projection derived from 3 active AI prediction(s) and current mission/recovery trajectory over the next 6 hours horizon.",
+    "supportingPredictions": [
+      "PRED-000004",
+      "PRED-000005",
+      "PRED-000007"
+    ],
+    "supportingRiskAssessments": [
+      "RISK-000009",
+      "RISK-000010"
+    ],
+    "supportingRecommendations": [
+      "REC-000022",
+      "REC-000063"
+    ],
+    "history": [
+      {
+        "timestamp": "2026-08-06T23:00:00Z",
+        "value": 96.6
+      },
+      {
+        "timestamp": "2026-08-07T01:00:00Z",
+        "value": 92.2
+      },
+      {
+        "timestamp": "2026-08-07T03:00:00Z",
+        "value": 89.9
+      },
+      {
+        "timestamp": "2026-08-07T05:00:00Z",
+        "value": 90.9
+      },
+      {
+        "timestamp": "2026-08-07T07:00:00Z",
+        "value": 92.8
+      },
+      {
+        "timestamp": "2026-08-07T09:00:00Z",
+        "value": 95.5
+      },
+      {
+        "timestamp": "2026-08-07T11:00:00Z",
+        "value": 95.3
+      },
+      {
+        "timestamp": "2026-08-07T13:00:00Z",
+        "value": 93.9
+      },
+      {
+        "timestamp": "2026-08-07T15:00:00Z",
+        "value": 91.1
+      },
+      {
+        "timestamp": "2026-08-07T17:00:00Z",
+        "value": 91.4
+      },
+      {
+        "timestamp": "2026-08-07T19:00:00Z",
+        "value": 88.6
+      },
+      {
+        "timestamp": "2026-08-07T21:00:00Z",
+        "value": 88.5
+      }
+    ],
+    "sourceDatasets": [
+      "06-ai",
+      "05-missions"
+    ],
+    "visualization": {
+      "preferredChart": "Line Chart",
+      "compatibleCharts": [
+        "Line Chart",
+        "Forecast Dashboard",
+        "Prediction Dashboard",
+        "Executive Forecast",
+        "Planning Dashboard"
+      ],
+      "colorThresholds": {
+        "critical": 40,
+        "watch": 65,
+        "onTarget": 80,
+        "excellent": 92
+      },
+      "dashboardCompatibility": [
+        "Executive Dashboard",
+        "Operational Dashboard",
+        "Digital Twin Overview"
+      ]
+    },
+    "lastUpdated": "2026-08-07T21:00:00Z"
+  },
+  {
+    "id": "FCA-0002",
+    "forecastMetric": "Infrastructure Health",
+    "forecastPeriod": "Next 24 Hours",
+    "currentValue": 88.5,
+    "forecastValue": 90.6,
+    "expectedMinimum": 86.7,
+    "expectedMaximum": 94.5,
+    "confidence": 86.9,
+    "benchmark": 84.1,
+    "target": 95.6,
+    "trend": "Improving",
+    "expectedChange": 2.1,
+    "forecastReason": "Projection derived from 3 active AI prediction(s) and current mission/recovery trajectory over the next 24 hours horizon.",
+    "supportingPredictions": [
+      "PRED-000004",
+      "PRED-000005",
+      "PRED-000007"
+    ],
+    "supportingRiskAssessments": [
+      "RISK-000009",
+      "RISK-000010"
+    ],
+    "supportingRecommendations": [
+      "REC-000022",
+      "REC-000063"
+    ],
+    "history": [
+      {
+        "timestamp": "2026-08-06T23:00:00Z",
+        "value": 82.0
+      },
+      {
+        "timestamp": "2026-08-07T01:00:00Z",
+        "value": 84.1
+      },
+      {
+        "timestamp": "2026-08-07T03:00:00Z",
+        "value": 86.4
+      },
+      {
+        "timestamp": "2026-08-07T05:00:00Z",
+        "value": 88.5
+      },
+      {
+        "timestamp": "2026-08-07T07:00:00Z",
+        "value": 86.7
+      },
+      {
+        "timestamp": "2026-08-07T09:00:00Z",
+        "value": 87.5
+      },
+      {
+        "timestamp": "2026-08-07T11:00:00Z",
+        "value": 89.4
+      },
+      {
+        "timestamp": "2026-08-07T13:00:00Z",
+        "value": 87.5
+      },
+      {
+        "timestamp": "2026-08-07T15:00:00Z",
+        "value": 87.5
+      },
+      {
+        "timestamp": "2026-08-07T17:00:00Z",
+        "value": 87.0
+      },
+      {
+        "timestamp": "2026-08-07T19:00:00Z",
+        "value": 86.9
+      },
+      {
+        "timestamp": "2026-08-07T21:00:00Z",
+        "value": 88.5
+      }
+    ],
+    "sourceDatasets": [
+      "06-ai",
+      "05-missions"
+    ],
+    "visualization": {
+      "preferredChart": "Line Chart",
+      "compatibleCharts": [
+        "Line Chart",
+        "Forecast Dashboard",
+        "Prediction Dashboard",
+        "Executive Forecast",
+        "Planning Dashboard"
+      ],
+      "colorThresholds": {
+        "critical": 40,
+        "watch": 65,
+        "onTarget": 80,
+        "excellent": 92
+      },
+      "dashboardCompatibility": [
+        "Executive Dashboard",
+        "Operational Dashboard",
+        "Digital Twin Overview"
+      ]
+    },
+    "lastUpdated": "2026-08-07T21:00:00Z"
+  },
+  {
+    "id": "FCA-0003",
+    "forecastMetric": "Infrastructure Health",
+    "forecastPeriod": "Next 48 Hours",
+    "currentValue": 88.5,
+    "forecastValue": 91.7,
+    "expectedMinimum": 87.1,
+    "expectedMaximum": 96.3,
+    "confidence": 85.7,
+    "benchmark": 84.1,
+    "target": 95.6,
+    "trend": "Improving",
+    "expectedChange": 3.2,
+    "forecastReason": "Projection derived from 3 active AI prediction(s) and current mission/recovery trajectory over the next 48 hours horizon.",
+    "supportingPredictions": [
+      "PRED-000004",
+      "PRED-000005",
+      "PRED-000007"
+    ],
+    "supportingRiskAssessments": [
+      "RISK-000009",
+      "RISK-000010"
+    ],
+    "supportingRecommendations": [
+      "REC-000022",
+      "REC-000063"
+    ],
+    "history": [
+      {
+        "timestamp": "2026-08-06T23:00:00Z",
+        "value": 91.4
+      },
+      {
+        "timestamp": "2026-08-07T01:00:00Z",
+        "value": 92.0
+      },
+      {
+        "timestamp": "2026-08-07T03:00:00Z",
+        "value": 89.7
+      },
+      {
+        "timestamp": "2026-08-07T05:00:00Z",
+        "value": 88.5
+      },
+      {
+        "timestamp": "2026-08-07T07:00:00Z",
+        "value": 89.7
+      },
+      {
+        "timestamp": "2026-08-07T09:00:00Z",
+        "value": 91.7
+      },
+      {
+        "timestamp": "2026-08-07T11:00:00Z",
+        "value": 95.3
+      },
+      {
+        "timestamp": "2026-08-07T13:00:00Z",
+        "value": 95.5
+      },
+      {
+        "timestamp": "2026-08-07T15:00:00Z",
+        "value": 91.0
+      },
+      {
+        "timestamp": "2026-08-07T17:00:00Z",
+        "value": 89.6
+      },
+      {
+        "timestamp": "2026-08-07T19:00:00Z",
+        "value": 90.0
+      },
+      {
+        "timestamp": "2026-08-07T21:00:00Z",
+        "value": 88.5
+      }
+    ],
+    "sourceDatasets": [
+      "06-ai",
+      "05-missions"
+    ],
+    "visualization": {
+      "preferredChart": "Line Chart",
+      "compatibleCharts": [
+        "Line Chart",
+        "Forecast Dashboard",
+        "Prediction Dashboard",
+        "Executive Forecast",
+        "Planning Dashboard"
+      ],
+      "colorThresholds": {
+        "critical": 40,
+        "watch": 65,
+        "onTarget": 80,
+        "excellent": 92
+      },
+      "dashboardCompatibility": [
+        "Executive Dashboard",
+        "Operational Dashboard",
+        "Digital Twin Overview"
+      ]
+    },
+    "lastUpdated": "2026-08-07T21:00:00Z"
+  },
+  {
+    "id": "FCA-0004",
+    "forecastMetric": "Infrastructure Health",
+    "forecastPeriod": "Next 72 Hours",
+    "currentValue": 88.5,
+    "forecastValue": 92.5,
+    "expectedMinimum": 87.5,
+    "expectedMaximum": 97.5,
+    "confidence": 84.5,
+    "benchmark": 84.1,
+    "target": 95.6,
+    "trend": "Improving",
+    "expectedChange": 4.0,
+    "forecastReason": "Projection derived from 3 active AI prediction(s) and current mission/recovery trajectory over the next 72 hours horizon.",
+    "supportingPredictions": [
+      "PRED-000004",
+      "PRED-000005",
+      "PRED-000007"
+    ],
+    "supportingRiskAssessments": [
+      "RISK-000009",
+      "RISK-000010"
+    ],
+    "supportingRecommendations": [
+      "REC-000022",
+      "REC-000063"
+    ],
+    "history": [
+      {
+        "timestamp": "2026-08-06T23:00:00Z",
+        "value": 89.0
+      },
+      {
+        "timestamp": "2026-08-07T01:00:00Z",
+        "value": 89.3
+      },
+      {
+        "timestamp": "2026-08-07T03:00:00Z",
+        "value": 87.3
+      },
+      {
+        "timestamp": "2026-08-07T05:00:00Z",
+        "value": 89.0
+      },
+      {
+        "timestamp": "2026-08-07T07:00:00Z",
+        "value": 89.3
+      },
+      {
+        "timestamp": "2026-08-07T09:00:00Z",
+        "value": 86.3
+      },
+      {
+        "timestamp": "2026-08-07T11:00:00Z",
+        "value": 88.1
+      },
+      {
+        "timestamp": "2026-08-07T13:00:00Z",
+        "value": 90.9
+      },
+      {
+        "timestamp": "2026-08-07T15:00:00Z",
+        "value": 89.3
+      },
+      {
+        "timestamp": "2026-08-07T17:00:00Z",
+        "value": 90.7
+      },
+      {
+        "timestamp": "2026-08-07T19:00:00Z",
+        "value": 86.4
+      },
+      {
+        "timestamp": "2026-08-07T21:00:00Z",
+        "value": 88.5
+      }
+    ],
+    "sourceDatasets": [
+      "06-ai",
+      "05-missions"
+    ],
+    "visualization": {
+      "preferredChart": "Line Chart",
+      "compatibleCharts": [
+        "Line Chart",
+        "Forecast Dashboard",
+        "Prediction Dashboard",
+        "Executive Forecast",
+        "Planning Dashboard"
+      ],
+      "colorThresholds": {
+        "critical": 40,
+        "watch": 65,
+        "onTarget": 80,
+        "excellent": 92
+      },
+      "dashboardCompatibility": [
+        "Executive Dashboard",
+        "Operational Dashboard",
+        "Digital Twin Overview"
+      ]
+    },
+    "lastUpdated": "2026-08-07T21:00:00Z"
+  },
+  {
+    "id": "FCA-0005",
+    "forecastMetric": "Infrastructure Health",
+    "forecastPeriod": "Next 7 Days",
+    "currentValue": 88.5,
+    "forecastValue": 94.0,
+    "expectedMinimum": 88.0,
+    "expectedMaximum": 100.0,
+    "confidence": 79.7,
+    "benchmark": 84.1,
+    "target": 95.6,
+    "trend": "Improving",
+    "expectedChange": 5.5,
+    "forecastReason": "Projection derived from 3 active AI prediction(s) and current mission/recovery trajectory over the next 7 days horizon.",
+    "supportingPredictions": [
+      "PRED-000004",
+      "PRED-000005",
+      "PRED-000007"
+    ],
+    "supportingRiskAssessments": [
+      "RISK-000009",
+      "RISK-000010"
+    ],
+    "supportingRecommendations": [
+      "REC-000022",
+      "REC-000063"
+    ],
+    "history": [
+      {
+        "timestamp": "2026-08-06T23:00:00Z",
+        "value": 90.5
+      },
+      {
+        "timestamp": "2026-08-07T01:00:00Z",
+        "value": 91.6
+      },
+      {
+        "timestamp": "2026-08-07T03:00:00Z",
+        "value": 90.0
+      },
+      {
+        "timestamp": "2026-08-07T05:00:00Z",
+        "value": 86.8
+      },
+      {
+        "timestamp": "2026-08-07T07:00:00Z",
+        "value": 88.7
+      },
+      {
+        "timestamp": "2026-08-07T09:00:00Z",
+        "value": 85.0
+      },
+      {
+        "timestamp": "2026-08-07T11:00:00Z",
+        "value": 86.4
+      },
+      {
+        "timestamp": "2026-08-07T13:00:00Z",
+        "value": 84.2
+      },
+      {
+        "timestamp": "2026-08-07T15:00:00Z",
+        "value": 84.8
+      },
+      {
+        "timestamp": "2026-08-07T17:00:00Z",
+        "value": 84.9
+      },
+      {
+        "timestamp": "2026-08-07T19:00:00Z",
+        "value": 87.7
+      },
+      {
+        "timestamp": "2026-08-07T21:00:00Z",
+        "value": 88.5
+      }
+    ],
+    "sourceDatasets": [
+      "06-ai",
+      "05-missions"
+    ],
+    "visualization": {
+      "preferredChart": "Line Chart",
+      "compatibleCharts": [
+        "Line Chart",
+        "Forecast Dashboard",
+        "Prediction Dashboard",
+        "Executive Forecast",
+        "Planning Dashboard"
+      ],
+      "colorThresholds": {
+        "critical": 40,
+        "watch": 65,
+        "onTarget": 80,
+        "excellent": 92
+      },
+      "dashboardCompatibility": [
+        "Executive Dashboard",
+        "Operational Dashboard",
+        "Digital Twin Overview"
+      ]
+    },
+    "lastUpdated": "2026-08-07T21:00:00Z"
+  },
+  {
+    "id": "FCA-0006",
+    "forecastMetric": "Grid Stability",
+    "forecastPeriod": "Next 6 Hours",
+    "currentValue": 88.3,
+    "forecastValue": 88.8,
+    "expectedMinimum": 85.8,
+    "expectedMaximum": 91.8,
+    "confidence": 91.5,
+    "benchmark": 83.9,
+    "target": 95.4,
+    "trend": "Stable",
+    "expectedChange": 0.5,
+    "forecastReason": "Projection derived from 3 active AI prediction(s) and current mission/recovery trajectory over the next 6 hours horizon.",
+    "supportingPredictions": [
+      "PRED-000163",
+      "PRED-000190",
+      "PRED-000166"
+    ],
+    "supportingRiskAssessments": [
+      "RISK-000002",
+      "RISK-000001"
+    ],
+    "supportingRecommendations": [
+      "REC-000002",
+      "REC-000008"
+    ],
+    "history": [
+      {
+        "timestamp": "2026-08-06T23:00:00Z",
+        "value": 91.4
+      },
+      {
+        "timestamp": "2026-08-07T01:00:00Z",
+        "value": 94.5
+      },
+      {
+        "timestamp": "2026-08-07T03:00:00Z",
+        "value": 96.9
+      },
+      {
+        "timestamp": "2026-08-07T05:00:00Z",
+        "value": 92.7
+      },
+      {
+        "timestamp": "2026-08-07T07:00:00Z",
+        "value": 88.6
+      },
+      {
+        "timestamp": "2026-08-07T09:00:00Z",
+        "value": 87.9
+      },
+      {
+        "timestamp": "2026-08-07T11:00:00Z",
+        "value": 87.7
+      },
+      {
+        "timestamp": "2026-08-07T13:00:00Z",
+        "value": 87.7
+      },
+      {
+        "timestamp": "2026-08-07T15:00:00Z",
+        "value": 91.5
+      },
+      {
+        "timestamp": "2026-08-07T17:00:00Z",
+        "value": 89.1
+      },
+      {
+        "timestamp": "2026-08-07T19:00:00Z",
+        "value": 92.5
+      },
+      {
+        "timestamp": "2026-08-07T21:00:00Z",
+        "value": 88.3
+      }
+    ],
+    "sourceDatasets": [
+      "06-ai",
+      "05-missions"
+    ],
+    "visualization": {
+      "preferredChart": "Line Chart",
+      "compatibleCharts": [
+        "Line Chart",
+        "Forecast Dashboard",
+        "Prediction Dashboard",
+        "Executive Forecast",
+        "Planning Dashboard"
+      ],
+      "colorThresholds": {
+        "critical": 40,
+        "watch": 65,
+        "onTarget": 80,
+        "excellent": 92
+      },
+      "dashboardCompatibility": [
+        "Executive Dashboard",
+        "Operational Dashboard",
+        "Digital Twin Overview"
+      ]
+    },
+    "lastUpdated": "2026-08-07T21:00:00Z"
+  },
+  {
+    "id": "FCA-0007",
+    "forecastMetric": "Grid Stability",
+    "forecastPeriod": "Next 24 Hours",
+    "currentValue": 88.3,
+    "forecastValue": 90.1,
+    "expectedMinimum": 86.4,
+    "expectedMaximum": 93.8,
+    "confidence": 90.6,
+    "benchmark": 83.9,
+    "target": 95.4,
+    "trend": "Improving",
+    "expectedChange": 1.8,
+    "forecastReason": "Projection derived from 3 active AI prediction(s) and current mission/recovery trajectory over the next 24 hours horizon.",
+    "supportingPredictions": [
+      "PRED-000163",
+      "PRED-000190",
+      "PRED-000166"
+    ],
+    "supportingRiskAssessments": [
+      "RISK-000002",
+      "RISK-000001"
+    ],
+    "supportingRecommendations": [
+      "REC-000002",
+      "REC-000008"
+    ],
+    "history": [
+      {
+        "timestamp": "2026-08-06T23:00:00Z",
+        "value": 91.5
+      },
+      {
+        "timestamp": "2026-08-07T01:00:00Z",
+        "value": 92.9
+      },
+      {
+        "timestamp": "2026-08-07T03:00:00Z",
+        "value": 96.0
+      },
+      {
+        "timestamp": "2026-08-07T05:00:00Z",
+        "value": 96.7
+      },
+      {
+        "timestamp": "2026-08-07T07:00:00Z",
+        "value": 97.6
+      },
+      {
+        "timestamp": "2026-08-07T09:00:00Z",
+        "value": 95.9
+      },
+      {
+        "timestamp": "2026-08-07T11:00:00Z",
+        "value": 95.7
+      },
+      {
+        "timestamp": "2026-08-07T13:00:00Z",
+        "value": 95.4
+      },
+      {
+        "timestamp": "2026-08-07T15:00:00Z",
+        "value": 94.8
+      },
+      {
+        "timestamp": "2026-08-07T17:00:00Z",
+        "value": 90.3
+      },
+      {
+        "timestamp": "2026-08-07T19:00:00Z",
+        "value": 91.9
+      },
+      {
+        "timestamp": "2026-08-07T21:00:00Z",
+        "value": 88.3
+      }
+    ],
+    "sourceDatasets": [
+      "06-ai",
+      "05-missions"
+    ],
+    "visualization": {
+      "preferredChart": "Line Chart",
+      "compatibleCharts": [
+        "Line Chart",
+        "Forecast Dashboard",
+        "Prediction Dashboard",
+        "Executive Forecast",
+        "Planning Dashboard"
+      ],
+      "colorThresholds": {
+        "critical": 40,
+        "watch": 65,
+        "onTarget": 80,
+        "excellent": 92
+      },
+      "dashboardCompatibility": [
+        "Executive Dashboard",
+        "Operational Dashboard",
+        "Digital Twin Overview"
+      ]
+    },
+    "lastUpdated": "2026-08-07T21:00:00Z"
+  },
+  {
+    "id": "FCA-0008",
+    "forecastMetric": "Grid Stability",
+    "forecastPeriod": "Next 48 Hours",
+    "currentValue": 88.3,
+    "forecastValue": 90.7,
+    "expectedMinimum": 86.6,
+    "expectedMaximum": 94.8,
+    "confidence": 89.4,
+    "benchmark": 83.9,
+    "target": 95.4,
+    "trend": "Improving",
+    "expectedChange": 2.4,
+    "forecastReason": "Projection derived from 3 active AI prediction(s) and current mission/recovery trajectory over the next 48 hours horizon.",
+    "supportingPredictions": [
+      "PRED-000163",
+      "PRED-000190",
+      "PRED-000166"
+    ],
+    "supportingRiskAssessments": [
+      "RISK-000002",
+      "RISK-000001"
+    ],
+    "supportingRecommendations": [
+      "REC-000002",
+      "REC-000008"
+    ],
+    "history": [
+      {
+        "timestamp": "2026-08-06T23:00:00Z",
+        "value": 99.7
+      },
+      {
+        "timestamp": "2026-08-07T01:00:00Z",
+        "value": 97.4
+      },
+      {
+        "timestamp": "2026-08-07T03:00:00Z",
+        "value": 100.0
+      },
+      {
+        "timestamp": "2026-08-07T05:00:00Z",
+        "value": 100.0
+      },
+      {
+        "timestamp": "2026-08-07T07:00:00Z",
+        "value": 100.0
+      },
+      {
+        "timestamp": "2026-08-07T09:00:00Z",
+        "value": 98.5
+      },
+      {
+        "timestamp": "2026-08-07T11:00:00Z",
+        "value": 100.0
+      },
+      {
+        "timestamp": "2026-08-07T13:00:00Z",
+        "value": 96.6
+      },
+      {
+        "timestamp": "2026-08-07T15:00:00Z",
+        "value": 97.4
+      },
+      {
+        "timestamp": "2026-08-07T17:00:00Z",
+        "value": 93.3
+      },
+      {
+        "timestamp": "2026-08-07T19:00:00Z",
+        "value": 91.4
+      },
+      {
+        "timestamp": "2026-08-07T21:00:00Z",
+        "value": 88.3
+      }
+    ],
+    "sourceDatasets": [
+      "06-ai",
+      "05-missions"
+    ],
+    "visualization": {
+      "preferredChart": "Line Chart",
+      "compatibleCharts": [
+        "Line Chart",
+        "Forecast Dashboard",
+        "Prediction Dashboard",
+        "Executive Forecast",
+        "Planning Dashboard"
+      ],
+      "colorThresholds": {
+        "critical": 40,
+        "watch": 65,
+        "onTarget": 80,
+        "excellent": 92
+      },
+      "dashboardCompatibility": [
+        "Executive Dashboard",
+        "Operational Dashboard",
+        "Digital Twin Overview"
+      ]
+    },
+    "lastUpdated": "2026-08-07T21:00:00Z"
+  },
+  {
+    "id": "FCA-0009",
+    "forecastMetric": "Grid Stability",
+    "forecastPeriod": "Next 72 Hours",
+    "currentValue": 88.3,
+    "forecastValue": 90.3,
+    "expectedMinimum": 86.4,
+    "expectedMaximum": 94.2,
+    "confidence": 88.2,
+    "benchmark": 83.9,
+    "target": 95.4,
+    "trend": "Improving",
+    "expectedChange": 2.0,
+    "forecastReason": "Projection derived from 3 active AI prediction(s) and current mission/recovery trajectory over the next 72 hours horizon.",
+    "supportingPredictions": [
+      "PRED-000163",
+      "PRED-000190",
+      "PRED-000166"
+    ],
+    "supportingRiskAssessments": [
+      "RISK-000002",
+      "RISK-000001"
+    ],
+    "supportingRecommendations": [
+      "REC-000002",
+      "REC-000008"
+    ],
+    "history": [
+      {
+        "timestamp": "2026-08-06T23:00:00Z",
+        "value": 88.2
+      },
+      {
+        "timestamp": "2026-08-07T01:00:00Z",
+        "value": 87.2
+      },
+      {
+        "timestamp": "2026-08-07T03:00:00Z",
+        "value": 83.7
+      },
+      {
+        "timestamp": "2026-08-07T05:00:00Z",
+        "value": 82.1
+      },
+      {
+        "timestamp": "2026-08-07T07:00:00Z",
+        "value": 82.4
+      },
+      {
+        "timestamp": "2026-08-07T09:00:00Z",
+        "value": 85.3
+      },
+      {
+        "timestamp": "2026-08-07T11:00:00Z",
+        "value": 87.3
+      },
+      {
+        "timestamp": "2026-08-07T13:00:00Z",
+        "value": 88.1
+      },
+      {
+        "timestamp": "2026-08-07T15:00:00Z",
+        "value": 87.9
+      },
+      {
+        "timestamp": "2026-08-07T17:00:00Z",
+        "value": 87.0
+      },
+      {
+        "timestamp": "2026-08-07T19:00:00Z",
+        "value": 87.2
+      },
+      {
+        "timestamp": "2026-08-07T21:00:00Z",
+        "value": 88.3
+      }
+    ],
+    "sourceDatasets": [
+      "06-ai",
+      "05-missions"
+    ],
+    "visualization": {
+      "preferredChart": "Line Chart",
+      "compatibleCharts": [
+        "Line Chart",
+        "Forecast Dashboard",
+        "Prediction Dashboard",
+        "Executive Forecast",
+        "Planning Dashboard"
+      ],
+      "colorThresholds": {
+        "critical": 40,
+        "watch": 65,
+        "onTarget": 80,
+        "excellent": 92
+      },
+      "dashboardCompatibility": [
+        "Executive Dashboard",
+        "Operational Dashboard",
+        "Digital Twin Overview"
+      ]
+    },
+    "lastUpdated": "2026-08-07T21:00:00Z"
+  },
+  {
+    "id": "FCA-0010",
+    "forecastMetric": "Grid Stability",
+    "forecastPeriod": "Next 7 Days",
+    "currentValue": 88.3,
+    "forecastValue": 92.0,
+    "expectedMinimum": 87.2,
+    "expectedMaximum": 96.8,
+    "confidence": 83.4,
+    "benchmark": 83.9,
+    "target": 95.4,
+    "trend": "Improving",
+    "expectedChange": 3.7,
+    "forecastReason": "Projection derived from 3 active AI prediction(s) and current mission/recovery trajectory over the next 7 days horizon.",
+    "supportingPredictions": [
+      "PRED-000163",
+      "PRED-000190",
+      "PRED-000166"
+    ],
+    "supportingRiskAssessments": [
+      "RISK-000002",
+      "RISK-000001"
+    ],
+    "supportingRecommendations": [
+      "REC-000002",
+      "REC-000008"
+    ],
+    "history": [
+      {
+        "timestamp": "2026-08-06T23:00:00Z",
+        "value": 86.2
+      },
+      {
+        "timestamp": "2026-08-07T01:00:00Z",
+        "value": 87.3
+      },
+      {
+        "timestamp": "2026-08-07T03:00:00Z",
+        "value": 90.7
+      },
+      {
+        "timestamp": "2026-08-07T05:00:00Z",
+        "value": 87.8
+      },
+      {
+        "timestamp": "2026-08-07T07:00:00Z",
+        "value": 88.5
+      },
+      {
+        "timestamp": "2026-08-07T09:00:00Z",
+        "value": 87.6
+      },
+      {
+        "timestamp": "2026-08-07T11:00:00Z",
+        "value": 90.4
+      },
+      {
+        "timestamp": "2026-08-07T13:00:00Z",
+        "value": 91.3
+      },
+      {
+        "timestamp": "2026-08-07T15:00:00Z",
+        "value": 91.1
+      },
+      {
+        "timestamp": "2026-08-07T17:00:00Z",
+        "value": 89.4
+      },
+      {
+        "timestamp": "2026-08-07T19:00:00Z",
+        "value": 89.3
+      },
+      {
+        "timestamp": "2026-08-07T21:00:00Z",
+        "value": 88.3
+      }
+    ],
+    "sourceDatasets": [
+      "06-ai",
+      "05-missions"
+    ],
+    "visualization": {
+      "preferredChart": "Line Chart",
+      "compatibleCharts": [
+        "Line Chart",
+        "Forecast Dashboard",
+        "Prediction Dashboard",
+        "Executive Forecast",
+        "Planning Dashboard"
+      ],
+      "colorThresholds": {
+        "critical": 40,
+        "watch": 65,
+        "onTarget": 80,
+        "excellent": 92
+      },
+      "dashboardCompatibility": [
+        "Executive Dashboard",
+        "Operational Dashboard",
+        "Digital Twin Overview"
+      ]
+    },
+    "lastUpdated": "2026-08-07T21:00:00Z"
+  },
+  {
+    "id": "FCA-0011",
+    "forecastMetric": "Incident Count",
+    "forecastPeriod": "Next 6 Hours",
+    "currentValue": 24,
+    "forecastValue": 23.4,
+    "expectedMinimum": 22.4,
+    "expectedMaximum": 24.5,
+    "confidence": 88.4,
+    "benchmark": 25.2,
+    "target": 21.6,
+    "trend": "Improving",
+    "expectedChange": -0.6,
+    "forecastReason": "Projection derived from 3 active AI prediction(s) and current mission/recovery trajectory over the next 6 hours horizon.",
+    "supportingPredictions": [
+      "PRED-000228",
+      "PRED-000088",
+      "PRED-000204"
+    ],
+    "supportingRiskAssessments": [
+      "RISK-000009",
+      "RISK-000010"
+    ],
+    "supportingRecommendations": [
+      "REC-000003",
+      "REC-000005"
+    ],
+    "history": [
+      {
+        "timestamp": "2026-08-06T23:00:00Z",
+        "value": 23.6
+      },
+      {
+        "timestamp": "2026-08-07T01:00:00Z",
+        "value": 24.2
+      },
+      {
+        "timestamp": "2026-08-07T03:00:00Z",
+        "value": 23.5
+      },
+      {
+        "timestamp": "2026-08-07T05:00:00Z",
+        "value": 23.6
+      },
+      {
+        "timestamp": "2026-08-07T07:00:00Z",
+        "value": 23.4
+      },
+      {
+        "timestamp": "2026-08-07T09:00:00Z",
+        "value": 23.9
+      },
+      {
+        "timestamp": "2026-08-07T11:00:00Z",
+        "value": 24.5
+      },
+      {
+        "timestamp": "2026-08-07T13:00:00Z",
+        "value": 24.2
+      },
+      {
+        "timestamp": "2026-08-07T15:00:00Z",
+        "value": 23.5
+      },
+      {
+        "timestamp": "2026-08-07T17:00:00Z",
+        "value": 23.5
+      },
+      {
+        "timestamp": "2026-08-07T19:00:00Z",
+        "value": 24.3
+      },
+      {
+        "timestamp": "2026-08-07T21:00:00Z",
+        "value": 24
+      }
+    ],
+    "sourceDatasets": [
+      "06-ai",
+      "05-missions"
+    ],
+    "visualization": {
+      "preferredChart": "Line Chart",
+      "compatibleCharts": [
+        "Line Chart",
+        "Forecast Dashboard",
+        "Prediction Dashboard",
+        "Executive Forecast",
+        "Planning Dashboard"
+      ],
+      "colorThresholds": {
+        "critical": 40,
+        "watch": 65,
+        "onTarget": 80,
+        "excellent": 92
+      },
+      "dashboardCompatibility": [
+        "Executive Dashboard",
+        "Operational Dashboard",
+        "Digital Twin Overview"
+      ]
+    },
+    "lastUpdated": "2026-08-07T21:00:00Z"
+  },
+  {
+    "id": "FCA-0012",
+    "forecastMetric": "Incident Count",
+    "forecastPeriod": "Next 24 Hours",
+    "currentValue": 24,
+    "forecastValue": 22.3,
+    "expectedMinimum": 20.6,
+    "expectedMaximum": 24.1,
+    "confidence": 87.5,
+    "benchmark": 25.2,
+    "target": 21.6,
+    "trend": "Improving",
+    "expectedChange": -1.7,
+    "forecastReason": "Projection derived from 3 active AI prediction(s) and current mission/recovery trajectory over the next 24 hours horizon.",
+    "supportingPredictions": [
+      "PRED-000228",
+      "PRED-000088",
+      "PRED-000204"
+    ],
+    "supportingRiskAssessments": [
+      "RISK-000009",
+      "RISK-000010"
+    ],
+    "supportingRecommendations": [
+      "REC-000003",
+      "REC-000005"
+    ],
+    "history": [
+      {
+        "timestamp": "2026-08-06T23:00:00Z",
+        "value": 30.0
+      },
+      {
+        "timestamp": "2026-08-07T01:00:00Z",
+        "value": 29.0
+      },
+      {
+        "timestamp": "2026-08-07T03:00:00Z",
+        "value": 28.2
+      },
+      {
+        "timestamp": "2026-08-07T05:00:00Z",
+        "value": 27.8
+      },
+      {
+        "timestamp": "2026-08-07T07:00:00Z",
+        "value": 28.0
+      },
+      {
+        "timestamp": "2026-08-07T09:00:00Z",
+        "value": 28.2
+      },
+      {
+        "timestamp": "2026-08-07T11:00:00Z",
+        "value": 27.0
+      },
+      {
+        "timestamp": "2026-08-07T13:00:00Z",
+        "value": 26.4
+      },
+      {
+        "timestamp": "2026-08-07T15:00:00Z",
+        "value": 26.0
+      },
+      {
+        "timestamp": "2026-08-07T17:00:00Z",
+        "value": 25.0
+      },
+      {
+        "timestamp": "2026-08-07T19:00:00Z",
+        "value": 25.1
+      },
+      {
+        "timestamp": "2026-08-07T21:00:00Z",
+        "value": 24
+      }
+    ],
+    "sourceDatasets": [
+      "06-ai",
+      "05-missions"
+    ],
+    "visualization": {
+      "preferredChart": "Line Chart",
+      "compatibleCharts": [
+        "Line Chart",
+        "Forecast Dashboard",
+        "Prediction Dashboard",
+        "Executive Forecast",
+        "Planning Dashboard"
+      ],
+      "colorThresholds": {
+        "critical": 40,
+        "watch": 65,
+        "onTarget": 80,
+        "excellent": 92
+      },
+      "dashboardCompatibility": [
+        "Executive Dashboard",
+        "Operational Dashboard",
+        "Digital Twin Overview"
+      ]
+    },
+    "lastUpdated": "2026-08-07T21:00:00Z"
+  },
+  {
+    "id": "FCA-0013",
+    "forecastMetric": "Incident Count",
+    "forecastPeriod": "Next 48 Hours",
+    "currentValue": 24,
+    "forecastValue": 21.4,
+    "expectedMinimum": 19.2,
+    "expectedMaximum": 23.7,
+    "confidence": 86.3,
+    "benchmark": 25.2,
+    "target": 21.6,
+    "trend": "Improving",
+    "expectedChange": -2.6,
+    "forecastReason": "Projection derived from 3 active AI prediction(s) and current mission/recovery trajectory over the next 48 hours horizon.",
+    "supportingPredictions": [
+      "PRED-000228",
+      "PRED-000088",
+      "PRED-000204"
+    ],
+    "supportingRiskAssessments": [
+      "RISK-000009",
+      "RISK-000010"
+    ],
+    "supportingRecommendations": [
+      "REC-000003",
+      "REC-000005"
+    ],
+    "history": [
+      {
+        "timestamp": "2026-08-06T23:00:00Z",
+        "value": 23.2
+      },
+      {
+        "timestamp": "2026-08-07T01:00:00Z",
+        "value": 22.7
+      },
+      {
+        "timestamp": "2026-08-07T03:00:00Z",
+        "value": 22.6
+      },
+      {
+        "timestamp": "2026-08-07T05:00:00Z",
+        "value": 23.4
+      },
+      {
+        "timestamp": "2026-08-07T07:00:00Z",
+        "value": 24.0
+      },
+      {
+        "timestamp": "2026-08-07T09:00:00Z",
+        "value": 24.7
+      },
+      {
+        "timestamp": "2026-08-07T11:00:00Z",
+        "value": 24.3
+      },
+      {
+        "timestamp": "2026-08-07T13:00:00Z",
+        "value": 23.9
+      },
+      {
+        "timestamp": "2026-08-07T15:00:00Z",
+        "value": 24.3
+      },
+      {
+        "timestamp": "2026-08-07T17:00:00Z",
+        "value": 24.6
+      },
+      {
+        "timestamp": "2026-08-07T19:00:00Z",
+        "value": 24.5
+      },
+      {
+        "timestamp": "2026-08-07T21:00:00Z",
+        "value": 24
+      }
+    ],
+    "sourceDatasets": [
+      "06-ai",
+      "05-missions"
+    ],
+    "visualization": {
+      "preferredChart": "Line Chart",
+      "compatibleCharts": [
+        "Line Chart",
+        "Forecast Dashboard",
+        "Prediction Dashboard",
+        "Executive Forecast",
+        "Planning Dashboard"
+      ],
+      "colorThresholds": {
+        "critical": 40,
+        "watch": 65,
+        "onTarget": 80,
+        "excellent": 92
+      },
+      "dashboardCompatibility": [
+        "Executive Dashboard",
+        "Operational Dashboard",
+        "Digital Twin Overview"
+      ]
+    },
+    "lastUpdated": "2026-08-07T21:00:00Z"
+  },
+  {
+    "id": "FCA-0014",
+    "forecastMetric": "Incident Count",
+    "forecastPeriod": "Next 72 Hours",
+    "currentValue": 24,
+    "forecastValue": 22.0,
+    "expectedMinimum": 20.1,
+    "expectedMaximum": 23.9,
+    "confidence": 85.1,
+    "benchmark": 25.2,
+    "target": 21.6,
+    "trend": "Improving",
+    "expectedChange": -2.0,
+    "forecastReason": "Projection derived from 3 active AI prediction(s) and current mission/recovery trajectory over the next 72 hours horizon.",
+    "supportingPredictions": [
+      "PRED-000228",
+      "PRED-000088",
+      "PRED-000204"
+    ],
+    "supportingRiskAssessments": [
+      "RISK-000009",
+      "RISK-000010"
+    ],
+    "supportingRecommendations": [
+      "REC-000003",
+      "REC-000005"
+    ],
+    "history": [
+      {
+        "timestamp": "2026-08-06T23:00:00Z",
+        "value": 27.9
+      },
+      {
+        "timestamp": "2026-08-07T01:00:00Z",
+        "value": 27.1
+      },
+      {
+        "timestamp": "2026-08-07T03:00:00Z",
+        "value": 26.4
+      },
+      {
+        "timestamp": "2026-08-07T05:00:00Z",
+        "value": 25.5
+      },
+      {
+        "timestamp": "2026-08-07T07:00:00Z",
+        "value": 24.8
+      },
+      {
+        "timestamp": "2026-08-07T09:00:00Z",
+        "value": 24.5
+      },
+      {
+        "timestamp": "2026-08-07T11:00:00Z",
+        "value": 24.4
+      },
+      {
+        "timestamp": "2026-08-07T13:00:00Z",
+        "value": 24.9
+      },
+      {
+        "timestamp": "2026-08-07T15:00:00Z",
+        "value": 23.9
+      },
+      {
+        "timestamp": "2026-08-07T17:00:00Z",
+        "value": 24.9
+      },
+      {
+        "timestamp": "2026-08-07T19:00:00Z",
+        "value": 24.5
+      },
+      {
+        "timestamp": "2026-08-07T21:00:00Z",
+        "value": 24
+      }
+    ],
+    "sourceDatasets": [
+      "06-ai",
+      "05-missions"
+    ],
+    "visualization": {
+      "preferredChart": "Line Chart",
+      "compatibleCharts": [
+        "Line Chart",
+        "Forecast Dashboard",
+        "Prediction Dashboard",
+        "Executive Forecast",
+        "Planning Dashboard"
+      ],
+      "colorThresholds": {
+        "critical": 40,
+        "watch": 65,
+        "onTarget": 80,
+        "excellent": 92
+      },
+      "dashboardCompatibility": [
+        "Executive Dashboard",
+        "Operational Dashboard",
+        "Digital Twin Overview"
+      ]
+    },
+    "lastUpdated": "2026-08-07T21:00:00Z"
+  },
+  {
+    "id": "FCA-0015",
+    "forecastMetric": "Incident Count",
+    "forecastPeriod": "Next 7 Days",
+    "currentValue": 24,
+    "forecastValue": 17.5,
+    "expectedMinimum": 12.9,
+    "expectedMaximum": 22.1,
+    "confidence": 80.3,
+    "benchmark": 25.2,
+    "target": 21.6,
+    "trend": "Improving",
+    "expectedChange": -6.5,
+    "forecastReason": "Projection derived from 3 active AI prediction(s) and current mission/recovery trajectory over the next 7 days horizon.",
+    "supportingPredictions": [
+      "PRED-000228",
+      "PRED-000088",
+      "PRED-000204"
+    ],
+    "supportingRiskAssessments": [
+      "RISK-000009",
+      "RISK-000010"
+    ],
+    "supportingRecommendations": [
+      "REC-000003",
+      "REC-000005"
+    ],
+    "history": [
+      {
+        "timestamp": "2026-08-06T23:00:00Z",
+        "value": 25.0
+      },
+      {
+        "timestamp": "2026-08-07T01:00:00Z",
+        "value": 24.9
+      },
+      {
+        "timestamp": "2026-08-07T03:00:00Z",
+        "value": 24.1
+      },
+      {
+        "timestamp": "2026-08-07T05:00:00Z",
+        "value": 24.3
+      },
+      {
+        "timestamp": "2026-08-07T07:00:00Z",
+        "value": 24.3
+      },
+      {
+        "timestamp": "2026-08-07T09:00:00Z",
+        "value": 25.5
+      },
+      {
+        "timestamp": "2026-08-07T11:00:00Z",
+        "value": 24.7
+      },
+      {
+        "timestamp": "2026-08-07T13:00:00Z",
+        "value": 25.1
+      },
+      {
+        "timestamp": "2026-08-07T15:00:00Z",
+        "value": 24.3
+      },
+      {
+        "timestamp": "2026-08-07T17:00:00Z",
+        "value": 24.9
+      },
+      {
+        "timestamp": "2026-08-07T19:00:00Z",
+        "value": 24.3
+      },
+      {
+        "timestamp": "2026-08-07T21:00:00Z",
+        "value": 24
+      }
+    ],
+    "sourceDatasets": [
+      "06-ai",
+      "05-missions"
+    ],
+    "visualization": {
+      "preferredChart": "Line Chart",
+      "compatibleCharts": [
+        "Line Chart",
+        "Forecast Dashboard",
+        "Prediction Dashboard",
+        "Executive Forecast",
+        "Planning Dashboard"
+      ],
+      "colorThresholds": {
+        "critical": 40,
+        "watch": 65,
+        "onTarget": 80,
+        "excellent": 92
+      },
+      "dashboardCompatibility": [
+        "Executive Dashboard",
+        "Operational Dashboard",
+        "Digital Twin Overview"
+      ]
+    },
+    "lastUpdated": "2026-08-07T21:00:00Z"
+  },
+  {
+    "id": "FCA-0016",
+    "forecastMetric": "Mission Load",
+    "forecastPeriod": "Next 6 Hours",
+    "currentValue": 40,
+    "forecastValue": 39.4,
+    "expectedMinimum": 37.9,
+    "expectedMaximum": 41.0,
+    "confidence": 88.2,
+    "benchmark": 42.0,
+    "target": 36.0,
+    "trend": "Improving",
+    "expectedChange": -0.6,
+    "forecastReason": "Projection derived from 3 active AI prediction(s) and current mission/recovery trajectory over the next 6 hours horizon.",
+    "supportingPredictions": [
+      "PRED-000026",
+      "PRED-000033",
+      "PRED-000152"
+    ],
+    "supportingRiskAssessments": [
+      "RISK-000020",
+      "RISK-000021"
+    ],
+    "supportingRecommendations": [
+      "REC-000009",
+      "REC-000021"
+    ],
+    "history": [
+      {
+        "timestamp": "2026-08-06T23:00:00Z",
+        "value": 39.8
+      },
+      {
+        "timestamp": "2026-08-07T01:00:00Z",
+        "value": 39.9
+      },
+      {
+        "timestamp": "2026-08-07T03:00:00Z",
+        "value": 39.9
+      },
+      {
+        "timestamp": "2026-08-07T05:00:00Z",
+        "value": 40.1
+      },
+      {
+        "timestamp": "2026-08-07T07:00:00Z",
+        "value": 39.4
+      },
+      {
+        "timestamp": "2026-08-07T09:00:00Z",
+        "value": 39.7
+      },
+      {
+        "timestamp": "2026-08-07T11:00:00Z",
+        "value": 40.5
+      },
+      {
+        "timestamp": "2026-08-07T13:00:00Z",
+        "value": 40.2
+      },
+      {
+        "timestamp": "2026-08-07T15:00:00Z",
+        "value": 40.4
+      },
+      {
+        "timestamp": "2026-08-07T17:00:00Z",
+        "value": 40.9
+      },
+      {
+        "timestamp": "2026-08-07T19:00:00Z",
+        "value": 40.2
+      },
+      {
+        "timestamp": "2026-08-07T21:00:00Z",
+        "value": 40
+      }
+    ],
+    "sourceDatasets": [
+      "06-ai",
+      "05-missions"
+    ],
+    "visualization": {
+      "preferredChart": "Line Chart",
+      "compatibleCharts": [
+        "Line Chart",
+        "Forecast Dashboard",
+        "Prediction Dashboard",
+        "Executive Forecast",
+        "Planning Dashboard"
+      ],
+      "colorThresholds": {
+        "critical": 40,
+        "watch": 65,
+        "onTarget": 80,
+        "excellent": 92
+      },
+      "dashboardCompatibility": [
+        "Executive Dashboard",
+        "Operational Dashboard",
+        "Digital Twin Overview"
+      ]
+    },
+    "lastUpdated": "2026-08-07T21:00:00Z"
+  },
+  {
+    "id": "FCA-0017",
+    "forecastMetric": "Mission Load",
+    "forecastPeriod": "Next 24 Hours",
+    "currentValue": 40,
+    "forecastValue": 38.7,
+    "expectedMinimum": 36.7,
+    "expectedMaximum": 40.7,
+    "confidence": 87.3,
+    "benchmark": 42.0,
+    "target": 36.0,
+    "trend": "Improving",
+    "expectedChange": -1.3,
+    "forecastReason": "Projection derived from 3 active AI prediction(s) and current mission/recovery trajectory over the next 24 hours horizon.",
+    "supportingPredictions": [
+      "PRED-000026",
+      "PRED-000033",
+      "PRED-000152"
+    ],
+    "supportingRiskAssessments": [
+      "RISK-000020",
+      "RISK-000021"
+    ],
+    "supportingRecommendations": [
+      "REC-000009",
+      "REC-000021"
+    ],
+    "history": [
+      {
+        "timestamp": "2026-08-06T23:00:00Z",
+        "value": 40.5
+      },
+      {
+        "timestamp": "2026-08-07T01:00:00Z",
+        "value": 42.0
+      },
+      {
+        "timestamp": "2026-08-07T03:00:00Z",
+        "value": 41.0
+      },
+      {
+        "timestamp": "2026-08-07T05:00:00Z",
+        "value": 41.8
+      },
+      {
+        "timestamp": "2026-08-07T07:00:00Z",
+        "value": 43.2
+      },
+      {
+        "timestamp": "2026-08-07T09:00:00Z",
+        "value": 42.5
+      },
+      {
+        "timestamp": "2026-08-07T11:00:00Z",
+        "value": 41.3
+      },
+      {
+        "timestamp": "2026-08-07T13:00:00Z",
+        "value": 41.5
+      },
+      {
+        "timestamp": "2026-08-07T15:00:00Z",
+        "value": 40.1
+      },
+      {
+        "timestamp": "2026-08-07T17:00:00Z",
+        "value": 38.8
+      },
+      {
+        "timestamp": "2026-08-07T19:00:00Z",
+        "value": 40.3
+      },
+      {
+        "timestamp": "2026-08-07T21:00:00Z",
+        "value": 40
+      }
+    ],
+    "sourceDatasets": [
+      "06-ai",
+      "05-missions"
+    ],
+    "visualization": {
+      "preferredChart": "Line Chart",
+      "compatibleCharts": [
+        "Line Chart",
+        "Forecast Dashboard",
+        "Prediction Dashboard",
+        "Executive Forecast",
+        "Planning Dashboard"
+      ],
+      "colorThresholds": {
+        "critical": 40,
+        "watch": 65,
+        "onTarget": 80,
+        "excellent": 92
+      },
+      "dashboardCompatibility": [
+        "Executive Dashboard",
+        "Operational Dashboard",
+        "Digital Twin Overview"
+      ]
+    },
+    "lastUpdated": "2026-08-07T21:00:00Z"
+  },
+  {
+    "id": "FCA-0018",
+    "forecastMetric": "Mission Load",
+    "forecastPeriod": "Next 48 Hours",
+    "currentValue": 40,
+    "forecastValue": 37.1,
+    "expectedMinimum": 34.1,
+    "expectedMaximum": 40.0,
+    "confidence": 86.1,
+    "benchmark": 42.0,
+    "target": 36.0,
+    "trend": "Improving",
+    "expectedChange": -2.9,
+    "forecastReason": "Projection derived from 3 active AI prediction(s) and current mission/recovery trajectory over the next 48 hours horizon.",
+    "supportingPredictions": [
+      "PRED-000026",
+      "PRED-000033",
+      "PRED-000152"
+    ],
+    "supportingRiskAssessments": [
+      "RISK-000020",
+      "RISK-000021"
+    ],
+    "supportingRecommendations": [
+      "REC-000009",
+      "REC-000021"
+    ],
+    "history": [
+      {
+        "timestamp": "2026-08-06T23:00:00Z",
+        "value": 40.9
+      },
+      {
+        "timestamp": "2026-08-07T01:00:00Z",
+        "value": 41.1
+      },
+      {
+        "timestamp": "2026-08-07T03:00:00Z",
+        "value": 42.0
+      },
+      {
+        "timestamp": "2026-08-07T05:00:00Z",
+        "value": 42.1
+      },
+      {
+        "timestamp": "2026-08-07T07:00:00Z",
+        "value": 41.2
+      },
+      {
+        "timestamp": "2026-08-07T09:00:00Z",
+        "value": 40.2
+      },
+      {
+        "timestamp": "2026-08-07T11:00:00Z",
+        "value": 40.9
+      },
+      {
+        "timestamp": "2026-08-07T13:00:00Z",
+        "value": 39.2
+      },
+      {
+        "timestamp": "2026-08-07T15:00:00Z",
+        "value": 39.4
+      },
+      {
+        "timestamp": "2026-08-07T17:00:00Z",
+        "value": 39.9
+      },
+      {
+        "timestamp": "2026-08-07T19:00:00Z",
+        "value": 39.8
+      },
+      {
+        "timestamp": "2026-08-07T21:00:00Z",
+        "value": 40
+      }
+    ],
+    "sourceDatasets": [
+      "06-ai",
+      "05-missions"
+    ],
+    "visualization": {
+      "preferredChart": "Line Chart",
+      "compatibleCharts": [
+        "Line Chart",
+        "Forecast Dashboard",
+        "Prediction Dashboard",
+        "Executive Forecast",
+        "Planning Dashboard"
+      ],
+      "colorThresholds": {
+        "critical": 40,
+        "watch": 65,
+        "onTarget": 80,
+        "excellent": 92
+      },
+      "dashboardCompatibility": [
+        "Executive Dashboard",
+        "Operational Dashboard",
+        "Digital Twin Overview"
+      ]
+    },
+    "lastUpdated": "2026-08-07T21:00:00Z"
+  },
+  {
+    "id": "FCA-0019",
+    "forecastMetric": "Mission Load",
+    "forecastPeriod": "Next 72 Hours",
+    "currentValue": 40,
+    "forecastValue": 38.3,
+    "expectedMinimum": 36.0,
+    "expectedMaximum": 40.5,
+    "confidence": 84.9,
+    "benchmark": 42.0,
+    "target": 36.0,
+    "trend": "Improving",
+    "expectedChange": -1.7,
+    "forecastReason": "Projection derived from 3 active AI prediction(s) and current mission/recovery trajectory over the next 72 hours horizon.",
+    "supportingPredictions": [
+      "PRED-000026",
+      "PRED-000033",
+      "PRED-000152"
+    ],
+    "supportingRiskAssessments": [
+      "RISK-000020",
+      "RISK-000021"
+    ],
+    "supportingRecommendations": [
+      "REC-000009",
+      "REC-000021"
+    ],
+    "history": [
+      {
+        "timestamp": "2026-08-06T23:00:00Z",
+        "value": 44.1
+      },
+      {
+        "timestamp": "2026-08-07T01:00:00Z",
+        "value": 42.7
+      },
+      {
+        "timestamp": "2026-08-07T03:00:00Z",
+        "value": 43.2
+      },
+      {
+        "timestamp": "2026-08-07T05:00:00Z",
+        "value": 42.4
+      },
+      {
+        "timestamp": "2026-08-07T07:00:00Z",
+        "value": 42.9
+      },
+      {
+        "timestamp": "2026-08-07T09:00:00Z",
+        "value": 42.0
+      },
+      {
+        "timestamp": "2026-08-07T11:00:00Z",
+        "value": 41.2
+      },
+      {
+        "timestamp": "2026-08-07T13:00:00Z",
+        "value": 41.0
+      },
+      {
+        "timestamp": "2026-08-07T15:00:00Z",
+        "value": 42.3
+      },
+      {
+        "timestamp": "2026-08-07T17:00:00Z",
+        "value": 41.0
+      },
+      {
+        "timestamp": "2026-08-07T19:00:00Z",
+        "value": 40.4
+      },
+      {
+        "timestamp": "2026-08-07T21:00:00Z",
+        "value": 40
+      }
+    ],
+    "sourceDatasets": [
+      "06-ai",
+      "05-missions"
+    ],
+    "visualization": {
+      "preferredChart": "Line Chart",
+      "compatibleCharts": [
+        "Line Chart",
+        "Forecast Dashboard",
+        "Prediction Dashboard",
+        "Executive Forecast",
+        "Planning Dashboard"
+      ],
+      "colorThresholds": {
+        "critical": 40,
+        "watch": 65,
+        "onTarget": 80,
+        "excellent": 92
+      },
+      "dashboardCompatibility": [
+        "Executive Dashboard",
+        "Operational Dashboard",
+        "Digital Twin Overview"
+      ]
+    },
+    "lastUpdated": "2026-08-07T21:00:00Z"
+  },
+  {
+    "id": "FCA-0020",
+    "forecastMetric": "Mission Load",
+    "forecastPeriod": "Next 7 Days",
+    "currentValue": 40,
+    "forecastValue": 36.6,
+    "expectedMinimum": 33.4,
+    "expectedMaximum": 39.8,
+    "confidence": 80.1,
+    "benchmark": 42.0,
+    "target": 36.0,
+    "trend": "Improving",
+    "expectedChange": -3.4,
+    "forecastReason": "Projection derived from 3 active AI prediction(s) and current mission/recovery trajectory over the next 7 days horizon.",
+    "supportingPredictions": [
+      "PRED-000026",
+      "PRED-000033",
+      "PRED-000152"
+    ],
+    "supportingRiskAssessments": [
+      "RISK-000020",
+      "RISK-000021"
+    ],
+    "supportingRecommendations": [
+      "REC-000009",
+      "REC-000021"
+    ],
+    "history": [
+      {
+        "timestamp": "2026-08-06T23:00:00Z",
+        "value": 42.2
+      },
+      {
+        "timestamp": "2026-08-07T01:00:00Z",
+        "value": 41.3
+      },
+      {
+        "timestamp": "2026-08-07T03:00:00Z",
+        "value": 41.6
+      },
+      {
+        "timestamp": "2026-08-07T05:00:00Z",
+        "value": 42.0
+      },
+      {
+        "timestamp": "2026-08-07T07:00:00Z",
+        "value": 40.5
+      },
+      {
+        "timestamp": "2026-08-07T09:00:00Z",
+        "value": 39.2
+      },
+      {
+        "timestamp": "2026-08-07T11:00:00Z",
+        "value": 39.1
+      },
+      {
+        "timestamp": "2026-08-07T13:00:00Z",
+        "value": 38.5
+      },
+      {
+        "timestamp": "2026-08-07T15:00:00Z",
+        "value": 37.5
+      },
+      {
+        "timestamp": "2026-08-07T17:00:00Z",
+        "value": 38.6
+      },
+      {
+        "timestamp": "2026-08-07T19:00:00Z",
+        "value": 39.9
+      },
+      {
+        "timestamp": "2026-08-07T21:00:00Z",
+        "value": 40
+      }
+    ],
+    "sourceDatasets": [
+      "06-ai",
+      "05-missions"
+    ],
+    "visualization": {
+      "preferredChart": "Line Chart",
+      "compatibleCharts": [
+        "Line Chart",
+        "Forecast Dashboard",
+        "Prediction Dashboard",
+        "Executive Forecast",
+        "Planning Dashboard"
+      ],
+      "colorThresholds": {
+        "critical": 40,
+        "watch": 65,
+        "onTarget": 80,
+        "excellent": 92
+      },
+      "dashboardCompatibility": [
+        "Executive Dashboard",
+        "Operational Dashboard",
+        "Digital Twin Overview"
+      ]
+    },
+    "lastUpdated": "2026-08-07T21:00:00Z"
+  },
+  {
+    "id": "FCA-0021",
+    "forecastMetric": "Recovery Progress",
+    "forecastPeriod": "Next 6 Hours",
+    "currentValue": 47.6,
+    "forecastValue": 48.3,
+    "expectedMinimum": 46.4,
+    "expectedMaximum": 50.2,
+    "confidence": 88.1,
+    "benchmark": 45.2,
+    "target": 51.4,
+    "trend": "Improving",
+    "expectedChange": 0.7,
+    "forecastReason": "Projection derived from 3 active AI prediction(s) and current mission/recovery trajectory over the next 6 hours horizon.",
+    "supportingPredictions": [
+      "PRED-000037",
+      "PRED-000096",
+      "PRED-000103"
+    ],
+    "supportingRiskAssessments": [
+      "RISK-000020",
+      "RISK-000021"
+    ],
+    "supportingRecommendations": [
+      "REC-000004",
+      "REC-000005"
+    ],
+    "history": [
+      {
+        "timestamp": "2026-08-06T23:00:00Z",
+        "value": 49.4
+      },
+      {
+        "timestamp": "2026-08-07T01:00:00Z",
+        "value": 49.9
+      },
+      {
+        "timestamp": "2026-08-07T03:00:00Z",
+        "value": 48.5
+      },
+      {
+        "timestamp": "2026-08-07T05:00:00Z",
+        "value": 49.9
+      },
+      {
+        "timestamp": "2026-08-07T07:00:00Z",
+        "value": 48.2
+      },
+      {
+        "timestamp": "2026-08-07T09:00:00Z",
+        "value": 48.9
+      },
+      {
+        "timestamp": "2026-08-07T11:00:00Z",
+        "value": 50.4
+      },
+      {
+        "timestamp": "2026-08-07T13:00:00Z",
+        "value": 48.3
+      },
+      {
+        "timestamp": "2026-08-07T15:00:00Z",
+        "value": 47.2
+      },
+      {
+        "timestamp": "2026-08-07T17:00:00Z",
+        "value": 46.1
+      },
+      {
+        "timestamp": "2026-08-07T19:00:00Z",
+        "value": 48.6
+      },
+      {
+        "timestamp": "2026-08-07T21:00:00Z",
+        "value": 47.6
+      }
+    ],
+    "sourceDatasets": [
+      "06-ai",
+      "05-missions"
+    ],
+    "visualization": {
+      "preferredChart": "Line Chart",
+      "compatibleCharts": [
+        "Line Chart",
+        "Forecast Dashboard",
+        "Prediction Dashboard",
+        "Executive Forecast",
+        "Planning Dashboard"
+      ],
+      "colorThresholds": {
+        "critical": 40,
+        "watch": 65,
+        "onTarget": 80,
+        "excellent": 92
+      },
+      "dashboardCompatibility": [
+        "Executive Dashboard",
+        "Operational Dashboard",
+        "Digital Twin Overview"
+      ]
+    },
+    "lastUpdated": "2026-08-07T21:00:00Z"
+  },
+  {
+    "id": "FCA-0022",
+    "forecastMetric": "Recovery Progress",
+    "forecastPeriod": "Next 24 Hours",
+    "currentValue": 47.6,
+    "forecastValue": 50.0,
+    "expectedMinimum": 47.1,
+    "expectedMaximum": 52.9,
+    "confidence": 87.2,
+    "benchmark": 45.2,
+    "target": 51.4,
+    "trend": "Improving",
+    "expectedChange": 2.4,
+    "forecastReason": "Projection derived from 3 active AI prediction(s) and current mission/recovery trajectory over the next 24 hours horizon.",
+    "supportingPredictions": [
+      "PRED-000037",
+      "PRED-000096",
+      "PRED-000103"
+    ],
+    "supportingRiskAssessments": [
+      "RISK-000020",
+      "RISK-000021"
+    ],
+    "supportingRecommendations": [
+      "REC-000004",
+      "REC-000005"
+    ],
+    "history": [
+      {
+        "timestamp": "2026-08-06T23:00:00Z",
+        "value": 53.0
+      },
+      {
+        "timestamp": "2026-08-07T01:00:00Z",
+        "value": 52.0
+      },
+      {
+        "timestamp": "2026-08-07T03:00:00Z",
+        "value": 52.7
+      },
+      {
+        "timestamp": "2026-08-07T05:00:00Z",
+        "value": 53.0
+      },
+      {
+        "timestamp": "2026-08-07T07:00:00Z",
+        "value": 52.5
+      },
+      {
+        "timestamp": "2026-08-07T09:00:00Z",
+        "value": 52.3
+      },
+      {
+        "timestamp": "2026-08-07T11:00:00Z",
+        "value": 52.1
+      },
+      {
+        "timestamp": "2026-08-07T13:00:00Z",
+        "value": 52.8
+      },
+      {
+        "timestamp": "2026-08-07T15:00:00Z",
+        "value": 51.8
+      },
+      {
+        "timestamp": "2026-08-07T17:00:00Z",
+        "value": 50.3
+      },
+      {
+        "timestamp": "2026-08-07T19:00:00Z",
+        "value": 49.6
+      },
+      {
+        "timestamp": "2026-08-07T21:00:00Z",
+        "value": 47.6
+      }
+    ],
+    "sourceDatasets": [
+      "06-ai",
+      "05-missions"
+    ],
+    "visualization": {
+      "preferredChart": "Line Chart",
+      "compatibleCharts": [
+        "Line Chart",
+        "Forecast Dashboard",
+        "Prediction Dashboard",
+        "Executive Forecast",
+        "Planning Dashboard"
+      ],
+      "colorThresholds": {
+        "critical": 40,
+        "watch": 65,
+        "onTarget": 80,
+        "excellent": 92
+      },
+      "dashboardCompatibility": [
+        "Executive Dashboard",
+        "Operational Dashboard",
+        "Digital Twin Overview"
+      ]
+    },
+    "lastUpdated": "2026-08-07T21:00:00Z"
+  },
+  {
+    "id": "FCA-0023",
+    "forecastMetric": "Recovery Progress",
+    "forecastPeriod": "Next 48 Hours",
+    "currentValue": 47.6,
+    "forecastValue": 51.1,
+    "expectedMinimum": 47.6,
+    "expectedMaximum": 54.6,
+    "confidence": 86.0,
+    "benchmark": 45.2,
+    "target": 51.4,
+    "trend": "Improving",
+    "expectedChange": 3.5,
+    "forecastReason": "Projection derived from 3 active AI prediction(s) and current mission/recovery trajectory over the next 48 hours horizon.",
+    "supportingPredictions": [
+      "PRED-000037",
+      "PRED-000096",
+      "PRED-000103"
+    ],
+    "supportingRiskAssessments": [
+      "RISK-000020",
+      "RISK-000021"
+    ],
+    "supportingRecommendations": [
+      "REC-000004",
+      "REC-000005"
+    ],
+    "history": [
+      {
+        "timestamp": "2026-08-06T23:00:00Z",
+        "value": 46.0
+      },
+      {
+        "timestamp": "2026-08-07T01:00:00Z",
+        "value": 43.7
+      },
+      {
+        "timestamp": "2026-08-07T03:00:00Z",
+        "value": 44.8
+      },
+      {
+        "timestamp": "2026-08-07T05:00:00Z",
+        "value": 44.9
+      },
+      {
+        "timestamp": "2026-08-07T07:00:00Z",
+        "value": 46.0
+      },
+      {
+        "timestamp": "2026-08-07T09:00:00Z",
+        "value": 45.0
+      },
+      {
+        "timestamp": "2026-08-07T11:00:00Z",
+        "value": 46.7
+      },
+      {
+        "timestamp": "2026-08-07T13:00:00Z",
+        "value": 45.9
+      },
+      {
+        "timestamp": "2026-08-07T15:00:00Z",
+        "value": 43.9
+      },
+      {
+        "timestamp": "2026-08-07T17:00:00Z",
+        "value": 44.8
+      },
+      {
+        "timestamp": "2026-08-07T19:00:00Z",
+        "value": 46.9
+      },
+      {
+        "timestamp": "2026-08-07T21:00:00Z",
+        "value": 47.6
+      }
+    ],
+    "sourceDatasets": [
+      "06-ai",
+      "05-missions"
+    ],
+    "visualization": {
+      "preferredChart": "Line Chart",
+      "compatibleCharts": [
+        "Line Chart",
+        "Forecast Dashboard",
+        "Prediction Dashboard",
+        "Executive Forecast",
+        "Planning Dashboard"
+      ],
+      "colorThresholds": {
+        "critical": 40,
+        "watch": 65,
+        "onTarget": 80,
+        "excellent": 92
+      },
+      "dashboardCompatibility": [
+        "Executive Dashboard",
+        "Operational Dashboard",
+        "Digital Twin Overview"
+      ]
+    },
+    "lastUpdated": "2026-08-07T21:00:00Z"
+  },
+  {
+    "id": "FCA-0024",
+    "forecastMetric": "Recovery Progress",
+    "forecastPeriod": "Next 72 Hours",
+    "currentValue": 47.6,
+    "forecastValue": 50.8,
+    "expectedMinimum": 47.5,
+    "expectedMaximum": 54.1,
+    "confidence": 84.8,
+    "benchmark": 45.2,
+    "target": 51.4,
+    "trend": "Improving",
+    "expectedChange": 3.2,
+    "forecastReason": "Projection derived from 3 active AI prediction(s) and current mission/recovery trajectory over the next 72 hours horizon.",
+    "supportingPredictions": [
+      "PRED-000037",
+      "PRED-000096",
+      "PRED-000103"
+    ],
+    "supportingRiskAssessments": [
+      "RISK-000020",
+      "RISK-000021"
+    ],
+    "supportingRecommendations": [
+      "REC-000004",
+      "REC-000005"
+    ],
+    "history": [
+      {
+        "timestamp": "2026-08-06T23:00:00Z",
+        "value": 43.5
+      },
+      {
+        "timestamp": "2026-08-07T01:00:00Z",
+        "value": 42.5
+      },
+      {
+        "timestamp": "2026-08-07T03:00:00Z",
+        "value": 41.8
+      },
+      {
+        "timestamp": "2026-08-07T05:00:00Z",
+        "value": 41.8
+      },
+      {
+        "timestamp": "2026-08-07T07:00:00Z",
+        "value": 42.0
+      },
+      {
+        "timestamp": "2026-08-07T09:00:00Z",
+        "value": 41.4
+      },
+      {
+        "timestamp": "2026-08-07T11:00:00Z",
+        "value": 43.5
+      },
+      {
+        "timestamp": "2026-08-07T13:00:00Z",
+        "value": 45.1
+      },
+      {
+        "timestamp": "2026-08-07T15:00:00Z",
+        "value": 45.3
+      },
+      {
+        "timestamp": "2026-08-07T17:00:00Z",
+        "value": 46.3
+      },
+      {
+        "timestamp": "2026-08-07T19:00:00Z",
+        "value": 47.4
+      },
+      {
+        "timestamp": "2026-08-07T21:00:00Z",
+        "value": 47.6
+      }
+    ],
+    "sourceDatasets": [
+      "06-ai",
+      "05-missions"
+    ],
+    "visualization": {
+      "preferredChart": "Line Chart",
+      "compatibleCharts": [
+        "Line Chart",
+        "Forecast Dashboard",
+        "Prediction Dashboard",
+        "Executive Forecast",
+        "Planning Dashboard"
+      ],
+      "colorThresholds": {
+        "critical": 40,
+        "watch": 65,
+        "onTarget": 80,
+        "excellent": 92
+      },
+      "dashboardCompatibility": [
+        "Executive Dashboard",
+        "Operational Dashboard",
+        "Digital Twin Overview"
+      ]
+    },
+    "lastUpdated": "2026-08-07T21:00:00Z"
+  },
+  {
+    "id": "FCA-0025",
+    "forecastMetric": "Recovery Progress",
+    "forecastPeriod": "Next 7 Days",
+    "currentValue": 47.6,
+    "forecastValue": 51.5,
+    "expectedMinimum": 47.7,
+    "expectedMaximum": 55.3,
+    "confidence": 80.0,
+    "benchmark": 45.2,
+    "target": 51.4,
+    "trend": "Improving",
+    "expectedChange": 3.9,
+    "forecastReason": "Projection derived from 3 active AI prediction(s) and current mission/recovery trajectory over the next 7 days horizon.",
+    "supportingPredictions": [
+      "PRED-000037",
+      "PRED-000096",
+      "PRED-000103"
+    ],
+    "supportingRiskAssessments": [
+      "RISK-000020",
+      "RISK-000021"
+    ],
+    "supportingRecommendations": [
+      "REC-000004",
+      "REC-000005"
+    ],
+    "history": [
+      {
+        "timestamp": "2026-08-06T23:00:00Z",
+        "value": 43.0
+      },
+      {
+        "timestamp": "2026-08-07T01:00:00Z",
+        "value": 44.7
+      },
+      {
+        "timestamp": "2026-08-07T03:00:00Z",
+        "value": 44.2
+      },
+      {
+        "timestamp": "2026-08-07T05:00:00Z",
+        "value": 43.6
+      },
+      {
+        "timestamp": "2026-08-07T07:00:00Z",
+        "value": 44.7
+      },
+      {
+        "timestamp": "2026-08-07T09:00:00Z",
+        "value": 46.0
+      },
+      {
+        "timestamp": "2026-08-07T11:00:00Z",
+        "value": 44.9
+      },
+      {
+        "timestamp": "2026-08-07T13:00:00Z",
+        "value": 45.5
+      },
+      {
+        "timestamp": "2026-08-07T15:00:00Z",
+        "value": 46.3
+      },
+      {
+        "timestamp": "2026-08-07T17:00:00Z",
+        "value": 46.5
+      },
+      {
+        "timestamp": "2026-08-07T19:00:00Z",
+        "value": 46.7
+      },
+      {
+        "timestamp": "2026-08-07T21:00:00Z",
+        "value": 47.6
+      }
+    ],
+    "sourceDatasets": [
+      "06-ai",
+      "05-missions"
+    ],
+    "visualization": {
+      "preferredChart": "Line Chart",
+      "compatibleCharts": [
+        "Line Chart",
+        "Forecast Dashboard",
+        "Prediction Dashboard",
+        "Executive Forecast",
+        "Planning Dashboard"
+      ],
+      "colorThresholds": {
+        "critical": 40,
+        "watch": 65,
+        "onTarget": 80,
+        "excellent": 92
+      },
+      "dashboardCompatibility": [
+        "Executive Dashboard",
+        "Operational Dashboard",
+        "Digital Twin Overview"
+      ]
+    },
+    "lastUpdated": "2026-08-07T21:00:00Z"
+  },
+  {
+    "id": "FCA-0026",
+    "forecastMetric": "Energy Demand",
+    "forecastPeriod": "Next 6 Hours",
+    "currentValue": 17058.9,
+    "forecastValue": 17057.7,
+    "expectedMinimum": 16545.2,
+    "expectedMaximum": 17570.2,
+    "confidence": 91.6,
+    "benchmark": 17911.8,
+    "target": 15353.0,
+    "trend": "Improving",
+    "expectedChange": -1.2,
+    "forecastReason": "Projection derived from 3 active AI prediction(s) and current mission/recovery trajectory over the next 6 hours horizon.",
+    "supportingPredictions": [
+      "PRED-000009",
+      "PRED-000011",
+      "PRED-000013"
+    ],
+    "supportingRiskAssessments": [
+      "RISK-000016",
+      "RISK-000015"
+    ],
+    "supportingRecommendations": [
+      "REC-000027",
+      "REC-000148"
+    ],
+    "history": [
+      {
+        "timestamp": "2026-08-06T23:00:00Z",
+        "value": 18382.0
+      },
+      {
+        "timestamp": "2026-08-07T01:00:00Z",
+        "value": 17962.7
+      },
+      {
+        "timestamp": "2026-08-07T03:00:00Z",
+        "value": 17462.9
+      },
+      {
+        "timestamp": "2026-08-07T05:00:00Z",
+        "value": 17067.7
+      },
+      {
+        "timestamp": "2026-08-07T07:00:00Z",
+        "value": 16722.5
+      },
+      {
+        "timestamp": "2026-08-07T09:00:00Z",
+        "value": 16622.6
+      },
+      {
+        "timestamp": "2026-08-07T11:00:00Z",
+        "value": 17013.6
+      },
+      {
+        "timestamp": "2026-08-07T13:00:00Z",
+        "value": 16745.8
+      },
+      {
+        "timestamp": "2026-08-07T15:00:00Z",
+        "value": 16317.6
+      },
+      {
+        "timestamp": "2026-08-07T17:00:00Z",
+        "value": 16540.8
+      },
+      {
+        "timestamp": "2026-08-07T19:00:00Z",
+        "value": 16880.6
+      },
+      {
+        "timestamp": "2026-08-07T21:00:00Z",
+        "value": 17058.9
+      }
+    ],
+    "sourceDatasets": [
+      "06-ai",
+      "05-missions"
+    ],
+    "visualization": {
+      "preferredChart": "Line Chart",
+      "compatibleCharts": [
+        "Line Chart",
+        "Forecast Dashboard",
+        "Prediction Dashboard",
+        "Executive Forecast",
+        "Planning Dashboard"
+      ],
+      "colorThresholds": {
+        "critical": 40,
+        "watch": 65,
+        "onTarget": 80,
+        "excellent": 92
+      },
+      "dashboardCompatibility": [
+        "Executive Dashboard",
+        "Operational Dashboard",
+        "Digital Twin Overview"
+      ]
+    },
+    "lastUpdated": "2026-08-07T21:00:00Z"
+  },
+  {
+    "id": "FCA-0027",
+    "forecastMetric": "Energy Demand",
+    "forecastPeriod": "Next 24 Hours",
+    "currentValue": 17058.9,
+    "forecastValue": 17056.5,
+    "expectedMinimum": 16543.4,
+    "expectedMaximum": 17569.7,
+    "confidence": 90.7,
+    "benchmark": 17911.8,
+    "target": 15353.0,
+    "trend": "Improving",
+    "expectedChange": -2.4,
+    "forecastReason": "Projection derived from 3 active AI prediction(s) and current mission/recovery trajectory over the next 24 hours horizon.",
+    "supportingPredictions": [
+      "PRED-000009",
+      "PRED-000011",
+      "PRED-000013"
+    ],
+    "supportingRiskAssessments": [
+      "RISK-000016",
+      "RISK-000015"
+    ],
+    "supportingRecommendations": [
+      "REC-000027",
+      "REC-000148"
+    ],
+    "history": [
+      {
+        "timestamp": "2026-08-06T23:00:00Z",
+        "value": 15803.3
+      },
+      {
+        "timestamp": "2026-08-07T01:00:00Z",
+        "value": 15779.5
+      },
+      {
+        "timestamp": "2026-08-07T03:00:00Z",
+        "value": 15763.8
+      },
+      {
+        "timestamp": "2026-08-07T05:00:00Z",
+        "value": 16268.4
+      },
+      {
+        "timestamp": "2026-08-07T07:00:00Z",
+        "value": 16547.7
+      },
+      {
+        "timestamp": "2026-08-07T09:00:00Z",
+        "value": 16424.0
+      },
+      {
+        "timestamp": "2026-08-07T11:00:00Z",
+        "value": 16622.4
+      },
+      {
+        "timestamp": "2026-08-07T13:00:00Z",
+        "value": 17218.3
+      },
+      {
+        "timestamp": "2026-08-07T15:00:00Z",
+        "value": 18065.5
+      },
+      {
+        "timestamp": "2026-08-07T17:00:00Z",
+        "value": 17714.1
+      },
+      {
+        "timestamp": "2026-08-07T19:00:00Z",
+        "value": 17520.0
+      },
+      {
+        "timestamp": "2026-08-07T21:00:00Z",
+        "value": 17058.9
+      }
+    ],
+    "sourceDatasets": [
+      "06-ai",
+      "05-missions"
+    ],
+    "visualization": {
+      "preferredChart": "Line Chart",
+      "compatibleCharts": [
+        "Line Chart",
+        "Forecast Dashboard",
+        "Prediction Dashboard",
+        "Executive Forecast",
+        "Planning Dashboard"
+      ],
+      "colorThresholds": {
+        "critical": 40,
+        "watch": 65,
+        "onTarget": 80,
+        "excellent": 92
+      },
+      "dashboardCompatibility": [
+        "Executive Dashboard",
+        "Operational Dashboard",
+        "Digital Twin Overview"
+      ]
+    },
+    "lastUpdated": "2026-08-07T21:00:00Z"
+  },
+  {
+    "id": "FCA-0028",
+    "forecastMetric": "Energy Demand",
+    "forecastPeriod": "Next 48 Hours",
+    "currentValue": 17058.9,
+    "forecastValue": 17056.4,
+    "expectedMinimum": 16543.2,
+    "expectedMaximum": 17569.7,
+    "confidence": 89.5,
+    "benchmark": 17911.8,
+    "target": 15353.0,
+    "trend": "Improving",
+    "expectedChange": -2.4,
+    "forecastReason": "Projection derived from 3 active AI prediction(s) and current mission/recovery trajectory over the next 48 hours horizon.",
+    "supportingPredictions": [
+      "PRED-000009",
+      "PRED-000011",
+      "PRED-000013"
+    ],
+    "supportingRiskAssessments": [
+      "RISK-000016",
+      "RISK-000015"
+    ],
+    "supportingRecommendations": [
+      "REC-000027",
+      "REC-000148"
+    ],
+    "history": [
+      {
+        "timestamp": "2026-08-06T23:00:00Z",
+        "value": 19040.4
+      },
+      {
+        "timestamp": "2026-08-07T01:00:00Z",
+        "value": 18930.4
+      },
+      {
+        "timestamp": "2026-08-07T03:00:00Z",
+        "value": 18942.7
+      },
+      {
+        "timestamp": "2026-08-07T05:00:00Z",
+        "value": 18932.5
+      },
+      {
+        "timestamp": "2026-08-07T07:00:00Z",
+        "value": 18737.4
+      },
+      {
+        "timestamp": "2026-08-07T09:00:00Z",
+        "value": 18163.9
+      },
+      {
+        "timestamp": "2026-08-07T11:00:00Z",
+        "value": 17262.8
+      },
+      {
+        "timestamp": "2026-08-07T13:00:00Z",
+        "value": 17259.7
+      },
+      {
+        "timestamp": "2026-08-07T15:00:00Z",
+        "value": 17249.5
+      },
+      {
+        "timestamp": "2026-08-07T17:00:00Z",
+        "value": 17034.6
+      },
+      {
+        "timestamp": "2026-08-07T19:00:00Z",
+        "value": 17461.8
+      },
+      {
+        "timestamp": "2026-08-07T21:00:00Z",
+        "value": 17058.9
+      }
+    ],
+    "sourceDatasets": [
+      "06-ai",
+      "05-missions"
+    ],
+    "visualization": {
+      "preferredChart": "Line Chart",
+      "compatibleCharts": [
+        "Line Chart",
+        "Forecast Dashboard",
+        "Prediction Dashboard",
+        "Executive Forecast",
+        "Planning Dashboard"
+      ],
+      "colorThresholds": {
+        "critical": 40,
+        "watch": 65,
+        "onTarget": 80,
+        "excellent": 92
+      },
+      "dashboardCompatibility": [
+        "Executive Dashboard",
+        "Operational Dashboard",
+        "Digital Twin Overview"
+      ]
+    },
+    "lastUpdated": "2026-08-07T21:00:00Z"
+  },
+  {
+    "id": "FCA-0029",
+    "forecastMetric": "Energy Demand",
+    "forecastPeriod": "Next 72 Hours",
+    "currentValue": 17058.9,
+    "forecastValue": 17055.8,
+    "expectedMinimum": 16542.2,
+    "expectedMaximum": 17569.4,
+    "confidence": 88.3,
+    "benchmark": 17911.8,
+    "target": 15353.0,
+    "trend": "Improving",
+    "expectedChange": -3.1,
+    "forecastReason": "Projection derived from 3 active AI prediction(s) and current mission/recovery trajectory over the next 72 hours horizon.",
+    "supportingPredictions": [
+      "PRED-000009",
+      "PRED-000011",
+      "PRED-000013"
+    ],
+    "supportingRiskAssessments": [
+      "RISK-000016",
+      "RISK-000015"
+    ],
+    "supportingRecommendations": [
+      "REC-000027",
+      "REC-000148"
+    ],
+    "history": [
+      {
+        "timestamp": "2026-08-06T23:00:00Z",
+        "value": 18349.5
+      },
+      {
+        "timestamp": "2026-08-07T01:00:00Z",
+        "value": 18210.4
+      },
+      {
+        "timestamp": "2026-08-07T03:00:00Z",
+        "value": 17796.3
+      },
+      {
+        "timestamp": "2026-08-07T05:00:00Z",
+        "value": 17642.5
+      },
+      {
+        "timestamp": "2026-08-07T07:00:00Z",
+        "value": 17751.6
+      },
+      {
+        "timestamp": "2026-08-07T09:00:00Z",
+        "value": 17931.2
+      },
+      {
+        "timestamp": "2026-08-07T11:00:00Z",
+        "value": 17968.6
+      },
+      {
+        "timestamp": "2026-08-07T13:00:00Z",
+        "value": 17704.4
+      },
+      {
+        "timestamp": "2026-08-07T15:00:00Z",
+        "value": 18162.8
+      },
+      {
+        "timestamp": "2026-08-07T17:00:00Z",
+        "value": 17466.1
+      },
+      {
+        "timestamp": "2026-08-07T19:00:00Z",
+        "value": 17571.6
+      },
+      {
+        "timestamp": "2026-08-07T21:00:00Z",
+        "value": 17058.9
+      }
+    ],
+    "sourceDatasets": [
+      "06-ai",
+      "05-missions"
+    ],
+    "visualization": {
+      "preferredChart": "Line Chart",
+      "compatibleCharts": [
+        "Line Chart",
+        "Forecast Dashboard",
+        "Prediction Dashboard",
+        "Executive Forecast",
+        "Planning Dashboard"
+      ],
+      "colorThresholds": {
+        "critical": 40,
+        "watch": 65,
+        "onTarget": 80,
+        "excellent": 92
+      },
+      "dashboardCompatibility": [
+        "Executive Dashboard",
+        "Operational Dashboard",
+        "Digital Twin Overview"
+      ]
+    },
+    "lastUpdated": "2026-08-07T21:00:00Z"
+  },
+  {
+    "id": "FCA-0030",
+    "forecastMetric": "Energy Demand",
+    "forecastPeriod": "Next 7 Days",
+    "currentValue": 17058.9,
+    "forecastValue": 17054.9,
+    "expectedMinimum": 16540.8,
+    "expectedMaximum": 17569.1,
+    "confidence": 83.5,
+    "benchmark": 17911.8,
+    "target": 15353.0,
+    "trend": "Improving",
+    "expectedChange": -3.9,
+    "forecastReason": "Projection derived from 3 active AI prediction(s) and current mission/recovery trajectory over the next 7 days horizon.",
+    "supportingPredictions": [
+      "PRED-000009",
+      "PRED-000011",
+      "PRED-000013"
+    ],
+    "supportingRiskAssessments": [
+      "RISK-000016",
+      "RISK-000015"
+    ],
+    "supportingRecommendations": [
+      "REC-000027",
+      "REC-000148"
+    ],
+    "history": [
+      {
+        "timestamp": "2026-08-06T23:00:00Z",
+        "value": 17657.6
+      },
+      {
+        "timestamp": "2026-08-07T01:00:00Z",
+        "value": 17899.3
+      },
+      {
+        "timestamp": "2026-08-07T03:00:00Z",
+        "value": 17945.3
+      },
+      {
+        "timestamp": "2026-08-07T05:00:00Z",
+        "value": 17188.3
+      },
+      {
+        "timestamp": "2026-08-07T07:00:00Z",
+        "value": 17391.4
+      },
+      {
+        "timestamp": "2026-08-07T09:00:00Z",
+        "value": 16724.5
+      },
+      {
+        "timestamp": "2026-08-07T11:00:00Z",
+        "value": 16795.7
+      },
+      {
+        "timestamp": "2026-08-07T13:00:00Z",
+        "value": 17199.1
+      },
+      {
+        "timestamp": "2026-08-07T15:00:00Z",
+        "value": 17468.8
+      },
+      {
+        "timestamp": "2026-08-07T17:00:00Z",
+        "value": 16925.7
+      },
+      {
+        "timestamp": "2026-08-07T19:00:00Z",
+        "value": 17241.4
+      },
+      {
+        "timestamp": "2026-08-07T21:00:00Z",
+        "value": 17058.9
+      }
+    ],
+    "sourceDatasets": [
+      "06-ai",
+      "05-missions"
+    ],
+    "visualization": {
+      "preferredChart": "Line Chart",
+      "compatibleCharts": [
+        "Line Chart",
+        "Forecast Dashboard",
+        "Prediction Dashboard",
+        "Executive Forecast",
+        "Planning Dashboard"
+      ],
+      "colorThresholds": {
+        "critical": 40,
+        "watch": 65,
+        "onTarget": 80,
+        "excellent": 92
+      },
+      "dashboardCompatibility": [
+        "Executive Dashboard",
+        "Operational Dashboard",
+        "Digital Twin Overview"
+      ]
+    },
+    "lastUpdated": "2026-08-07T21:00:00Z"
+  },
+  {
+    "id": "FCA-0031",
+    "forecastMetric": "Energy Recovery",
+    "forecastPeriod": "Next 6 Hours",
+    "currentValue": 10661.8,
+    "forecastValue": 10662.6,
+    "expectedMinimum": 10342.3,
+    "expectedMaximum": 10983.0,
+    "confidence": 91.6,
+    "benchmark": 10128.7,
+    "target": 11514.7,
+    "trend": "Improving",
+    "expectedChange": 0.8,
+    "forecastReason": "Projection derived from 3 active AI prediction(s) and current mission/recovery trajectory over the next 6 hours horizon.",
+    "supportingPredictions": [
+      "PRED-000009",
+      "PRED-000011",
+      "PRED-000013"
+    ],
+    "supportingRiskAssessments": [
+      "RISK-000016",
+      "RISK-000015"
+    ],
+    "supportingRecommendations": [
+      "REC-000027",
+      "REC-000148"
+    ],
+    "history": [
+      {
+        "timestamp": "2026-08-06T23:00:00Z",
+        "value": 8474.5
+      },
+      {
+        "timestamp": "2026-08-07T01:00:00Z",
+        "value": 8612.6
+      },
+      {
+        "timestamp": "2026-08-07T03:00:00Z",
+        "value": 8803.8
+      },
+      {
+        "timestamp": "2026-08-07T05:00:00Z",
+        "value": 8818.0
+      },
+      {
+        "timestamp": "2026-08-07T07:00:00Z",
+        "value": 9133.6
+      },
+      {
+        "timestamp": "2026-08-07T09:00:00Z",
+        "value": 9331.7
+      },
+      {
+        "timestamp": "2026-08-07T11:00:00Z",
+        "value": 9486.0
+      },
+      {
+        "timestamp": "2026-08-07T13:00:00Z",
+        "value": 9971.5
+      },
+      {
+        "timestamp": "2026-08-07T15:00:00Z",
+        "value": 10341.7
+      },
+      {
+        "timestamp": "2026-08-07T17:00:00Z",
+        "value": 10336.8
+      },
+      {
+        "timestamp": "2026-08-07T19:00:00Z",
+        "value": 10498.7
+      },
+      {
+        "timestamp": "2026-08-07T21:00:00Z",
+        "value": 10661.8
+      }
+    ],
+    "sourceDatasets": [
+      "06-ai",
+      "05-missions"
+    ],
+    "visualization": {
+      "preferredChart": "Line Chart",
+      "compatibleCharts": [
+        "Line Chart",
+        "Forecast Dashboard",
+        "Prediction Dashboard",
+        "Executive Forecast",
+        "Planning Dashboard"
+      ],
+      "colorThresholds": {
+        "critical": 40,
+        "watch": 65,
+        "onTarget": 80,
+        "excellent": 92
+      },
+      "dashboardCompatibility": [
+        "Executive Dashboard",
+        "Operational Dashboard",
+        "Digital Twin Overview"
+      ]
+    },
+    "lastUpdated": "2026-08-07T21:00:00Z"
+  },
+  {
+    "id": "FCA-0032",
+    "forecastMetric": "Energy Recovery",
+    "forecastPeriod": "Next 24 Hours",
+    "currentValue": 10661.8,
+    "forecastValue": 10663.9,
+    "expectedMinimum": 10342.8,
+    "expectedMaximum": 10985.0,
+    "confidence": 90.7,
+    "benchmark": 10128.7,
+    "target": 11514.7,
+    "trend": "Improving",
+    "expectedChange": 2.1,
+    "forecastReason": "Projection derived from 3 active AI prediction(s) and current mission/recovery trajectory over the next 24 hours horizon.",
+    "supportingPredictions": [
+      "PRED-000009",
+      "PRED-000011",
+      "PRED-000013"
+    ],
+    "supportingRiskAssessments": [
+      "RISK-000016",
+      "RISK-000015"
+    ],
+    "supportingRecommendations": [
+      "REC-000027",
+      "REC-000148"
+    ],
+    "history": [
+      {
+        "timestamp": "2026-08-06T23:00:00Z",
+        "value": 9701.1
+      },
+      {
+        "timestamp": "2026-08-07T01:00:00Z",
+        "value": 9928.9
+      },
+      {
+        "timestamp": "2026-08-07T03:00:00Z",
+        "value": 10112.5
+      },
+      {
+        "timestamp": "2026-08-07T05:00:00Z",
+        "value": 10460.4
+      },
+      {
+        "timestamp": "2026-08-07T07:00:00Z",
+        "value": 10684.7
+      },
+      {
+        "timestamp": "2026-08-07T09:00:00Z",
+        "value": 10483.5
+      },
+      {
+        "timestamp": "2026-08-07T11:00:00Z",
+        "value": 10492.4
+      },
+      {
+        "timestamp": "2026-08-07T13:00:00Z",
+        "value": 10728.8
+      },
+      {
+        "timestamp": "2026-08-07T15:00:00Z",
+        "value": 10962.2
+      },
+      {
+        "timestamp": "2026-08-07T17:00:00Z",
+        "value": 11097.3
+      },
+      {
+        "timestamp": "2026-08-07T19:00:00Z",
+        "value": 10558.2
+      },
+      {
+        "timestamp": "2026-08-07T21:00:00Z",
+        "value": 10661.8
+      }
+    ],
+    "sourceDatasets": [
+      "06-ai",
+      "05-missions"
+    ],
+    "visualization": {
+      "preferredChart": "Line Chart",
+      "compatibleCharts": [
+        "Line Chart",
+        "Forecast Dashboard",
+        "Prediction Dashboard",
+        "Executive Forecast",
+        "Planning Dashboard"
+      ],
+      "colorThresholds": {
+        "critical": 40,
+        "watch": 65,
+        "onTarget": 80,
+        "excellent": 92
+      },
+      "dashboardCompatibility": [
+        "Executive Dashboard",
+        "Operational Dashboard",
+        "Digital Twin Overview"
+      ]
+    },
+    "lastUpdated": "2026-08-07T21:00:00Z"
+  },
+  {
+    "id": "FCA-0033",
+    "forecastMetric": "Energy Recovery",
+    "forecastPeriod": "Next 48 Hours",
+    "currentValue": 10661.8,
+    "forecastValue": 10664.8,
+    "expectedMinimum": 10343.1,
+    "expectedMaximum": 10986.4,
+    "confidence": 89.5,
+    "benchmark": 10128.7,
+    "target": 11514.7,
+    "trend": "Improving",
+    "expectedChange": 3.0,
+    "forecastReason": "Projection derived from 3 active AI prediction(s) and current mission/recovery trajectory over the next 48 hours horizon.",
+    "supportingPredictions": [
+      "PRED-000009",
+      "PRED-000011",
+      "PRED-000013"
+    ],
+    "supportingRiskAssessments": [
+      "RISK-000016",
+      "RISK-000015"
+    ],
+    "supportingRecommendations": [
+      "REC-000027",
+      "REC-000148"
+    ],
+    "history": [
+      {
+        "timestamp": "2026-08-06T23:00:00Z",
+        "value": 11365.9
+      },
+      {
+        "timestamp": "2026-08-07T01:00:00Z",
+        "value": 11128.5
+      },
+      {
+        "timestamp": "2026-08-07T03:00:00Z",
+        "value": 11495.4
+      },
+      {
+        "timestamp": "2026-08-07T05:00:00Z",
+        "value": 11696.7
+      },
+      {
+        "timestamp": "2026-08-07T07:00:00Z",
+        "value": 11289.4
+      },
+      {
+        "timestamp": "2026-08-07T09:00:00Z",
+        "value": 11197.5
+      },
+      {
+        "timestamp": "2026-08-07T11:00:00Z",
+        "value": 11064.5
+      },
+      {
+        "timestamp": "2026-08-07T13:00:00Z",
+        "value": 11135.1
+      },
+      {
+        "timestamp": "2026-08-07T15:00:00Z",
+        "value": 10782.7
+      },
+      {
+        "timestamp": "2026-08-07T17:00:00Z",
+        "value": 11039.9
+      },
+      {
+        "timestamp": "2026-08-07T19:00:00Z",
+        "value": 10665.1
+      },
+      {
+        "timestamp": "2026-08-07T21:00:00Z",
+        "value": 10661.8
+      }
+    ],
+    "sourceDatasets": [
+      "06-ai",
+      "05-missions"
+    ],
+    "visualization": {
+      "preferredChart": "Line Chart",
+      "compatibleCharts": [
+        "Line Chart",
+        "Forecast Dashboard",
+        "Prediction Dashboard",
+        "Executive Forecast",
+        "Planning Dashboard"
+      ],
+      "colorThresholds": {
+        "critical": 40,
+        "watch": 65,
+        "onTarget": 80,
+        "excellent": 92
+      },
+      "dashboardCompatibility": [
+        "Executive Dashboard",
+        "Operational Dashboard",
+        "Digital Twin Overview"
+      ]
+    },
+    "lastUpdated": "2026-08-07T21:00:00Z"
+  },
+  {
+    "id": "FCA-0034",
+    "forecastMetric": "Energy Recovery",
+    "forecastPeriod": "Next 72 Hours",
+    "currentValue": 10661.8,
+    "forecastValue": 10665.8,
+    "expectedMinimum": 10343.5,
+    "expectedMaximum": 10988.1,
+    "confidence": 88.3,
+    "benchmark": 10128.7,
+    "target": 11514.7,
+    "trend": "Improving",
+    "expectedChange": 4.0,
+    "forecastReason": "Projection derived from 3 active AI prediction(s) and current mission/recovery trajectory over the next 72 hours horizon.",
+    "supportingPredictions": [
+      "PRED-000009",
+      "PRED-000011",
+      "PRED-000013"
+    ],
+    "supportingRiskAssessments": [
+      "RISK-000016",
+      "RISK-000015"
+    ],
+    "supportingRecommendations": [
+      "REC-000027",
+      "REC-000148"
+    ],
+    "history": [
+      {
+        "timestamp": "2026-08-06T23:00:00Z",
+        "value": 10841.5
+      },
+      {
+        "timestamp": "2026-08-07T01:00:00Z",
+        "value": 10365.8
+      },
+      {
+        "timestamp": "2026-08-07T03:00:00Z",
+        "value": 10030.5
+      },
+      {
+        "timestamp": "2026-08-07T05:00:00Z",
+        "value": 10167.0
+      },
+      {
+        "timestamp": "2026-08-07T07:00:00Z",
+        "value": 10618.2
+      },
+      {
+        "timestamp": "2026-08-07T09:00:00Z",
+        "value": 10332.7
+      },
+      {
+        "timestamp": "2026-08-07T11:00:00Z",
+        "value": 10850.0
+      },
+      {
+        "timestamp": "2026-08-07T13:00:00Z",
+        "value": 10614.9
+      },
+      {
+        "timestamp": "2026-08-07T15:00:00Z",
+        "value": 10943.9
+      },
+      {
+        "timestamp": "2026-08-07T17:00:00Z",
+        "value": 10768.3
+      },
+      {
+        "timestamp": "2026-08-07T19:00:00Z",
+        "value": 10560.5
+      },
+      {
+        "timestamp": "2026-08-07T21:00:00Z",
+        "value": 10661.8
+      }
+    ],
+    "sourceDatasets": [
+      "06-ai",
+      "05-missions"
+    ],
+    "visualization": {
+      "preferredChart": "Line Chart",
+      "compatibleCharts": [
+        "Line Chart",
+        "Forecast Dashboard",
+        "Prediction Dashboard",
+        "Executive Forecast",
+        "Planning Dashboard"
+      ],
+      "colorThresholds": {
+        "critical": 40,
+        "watch": 65,
+        "onTarget": 80,
+        "excellent": 92
+      },
+      "dashboardCompatibility": [
+        "Executive Dashboard",
+        "Operational Dashboard",
+        "Digital Twin Overview"
+      ]
+    },
+    "lastUpdated": "2026-08-07T21:00:00Z"
+  },
+  {
+    "id": "FCA-0035",
+    "forecastMetric": "Energy Recovery",
+    "forecastPeriod": "Next 7 Days",
+    "currentValue": 10661.8,
+    "forecastValue": 10667.5,
+    "expectedMinimum": 10344.2,
+    "expectedMaximum": 10990.8,
+    "confidence": 83.5,
+    "benchmark": 10128.7,
+    "target": 11514.7,
+    "trend": "Improving",
+    "expectedChange": 5.7,
+    "forecastReason": "Projection derived from 3 active AI prediction(s) and current mission/recovery trajectory over the next 7 days horizon.",
+    "supportingPredictions": [
+      "PRED-000009",
+      "PRED-000011",
+      "PRED-000013"
+    ],
+    "supportingRiskAssessments": [
+      "RISK-000016",
+      "RISK-000015"
+    ],
+    "supportingRecommendations": [
+      "REC-000027",
+      "REC-000148"
+    ],
+    "history": [
+      {
+        "timestamp": "2026-08-06T23:00:00Z",
+        "value": 9443.3
+      },
+      {
+        "timestamp": "2026-08-07T01:00:00Z",
+        "value": 9195.9
+      },
+      {
+        "timestamp": "2026-08-07T03:00:00Z",
+        "value": 9645.2
+      },
+      {
+        "timestamp": "2026-08-07T05:00:00Z",
+        "value": 9942.9
+      },
+      {
+        "timestamp": "2026-08-07T07:00:00Z",
+        "value": 9648.2
+      },
+      {
+        "timestamp": "2026-08-07T09:00:00Z",
+        "value": 9660.2
+      },
+      {
+        "timestamp": "2026-08-07T11:00:00Z",
+        "value": 9723.5
+      },
+      {
+        "timestamp": "2026-08-07T13:00:00Z",
+        "value": 9491.4
+      },
+      {
+        "timestamp": "2026-08-07T15:00:00Z",
+        "value": 9935.7
+      },
+      {
+        "timestamp": "2026-08-07T17:00:00Z",
+        "value": 10211.5
+      },
+      {
+        "timestamp": "2026-08-07T19:00:00Z",
+        "value": 10454.6
+      },
+      {
+        "timestamp": "2026-08-07T21:00:00Z",
+        "value": 10661.8
+      }
+    ],
+    "sourceDatasets": [
+      "06-ai",
+      "05-missions"
+    ],
+    "visualization": {
+      "preferredChart": "Line Chart",
+      "compatibleCharts": [
+        "Line Chart",
+        "Forecast Dashboard",
+        "Prediction Dashboard",
+        "Executive Forecast",
+        "Planning Dashboard"
+      ],
+      "colorThresholds": {
+        "critical": 40,
+        "watch": 65,
+        "onTarget": 80,
+        "excellent": 92
+      },
+      "dashboardCompatibility": [
+        "Executive Dashboard",
+        "Operational Dashboard",
+        "Digital Twin Overview"
+      ]
+    },
+    "lastUpdated": "2026-08-07T21:00:00Z"
+  },
+  {
+    "id": "FCA-0036",
+    "forecastMetric": "Population Risk",
+    "forecastPeriod": "Next 6 Hours",
+    "currentValue": 48.7,
+    "forecastValue": 47.5,
+    "expectedMinimum": 45.4,
+    "expectedMaximum": 49.7,
+    "confidence": 90.8,
+    "benchmark": 51.1,
+    "target": 43.8,
+    "trend": "Improving",
+    "expectedChange": -1.2,
+    "forecastReason": "Projection derived from 3 active AI prediction(s) and current mission/recovery trajectory over the next 6 hours horizon.",
+    "supportingPredictions": [
+      "PRED-000001",
+      "PRED-000016",
+      "PRED-000018"
+    ],
+    "supportingRiskAssessments": [
+      "RISK-000002",
+      "RISK-000001"
+    ],
+    "supportingRecommendations": [
+      "REC-000080"
+    ],
+    "history": [
+      {
+        "timestamp": "2026-08-06T23:00:00Z",
+        "value": 46.1
+      },
+      {
+        "timestamp": "2026-08-07T01:00:00Z",
+        "value": 46.6
+      },
+      {
+        "timestamp": "2026-08-07T03:00:00Z",
+        "value": 44.9
+      },
+      {
+        "timestamp": "2026-08-07T05:00:00Z",
+        "value": 45.8
+      },
+      {
+        "timestamp": "2026-08-07T07:00:00Z",
+        "value": 44.7
+      },
+      {
+        "timestamp": "2026-08-07T09:00:00Z",
+        "value": 45.8
+      },
+      {
+        "timestamp": "2026-08-07T11:00:00Z",
+        "value": 46.3
+      },
+      {
+        "timestamp": "2026-08-07T13:00:00Z",
+        "value": 46.2
+      },
+      {
+        "timestamp": "2026-08-07T15:00:00Z",
+        "value": 47.4
+      },
+      {
+        "timestamp": "2026-08-07T17:00:00Z",
+        "value": 48.0
+      },
+      {
+        "timestamp": "2026-08-07T19:00:00Z",
+        "value": 47.5
+      },
+      {
+        "timestamp": "2026-08-07T21:00:00Z",
+        "value": 48.7
+      }
+    ],
+    "sourceDatasets": [
+      "06-ai",
+      "05-missions"
+    ],
+    "visualization": {
+      "preferredChart": "Line Chart",
+      "compatibleCharts": [
+        "Line Chart",
+        "Forecast Dashboard",
+        "Prediction Dashboard",
+        "Executive Forecast",
+        "Planning Dashboard"
+      ],
+      "colorThresholds": {
+        "critical": 40,
+        "watch": 65,
+        "onTarget": 80,
+        "excellent": 92
+      },
+      "dashboardCompatibility": [
+        "Executive Dashboard",
+        "Operational Dashboard",
+        "Digital Twin Overview"
+      ]
+    },
+    "lastUpdated": "2026-08-07T21:00:00Z"
+  },
+  {
+    "id": "FCA-0037",
+    "forecastMetric": "Population Risk",
+    "forecastPeriod": "Next 24 Hours",
+    "currentValue": 48.7,
+    "forecastValue": 47.6,
+    "expectedMinimum": 45.5,
+    "expectedMaximum": 49.7,
+    "confidence": 89.9,
+    "benchmark": 51.1,
+    "target": 43.8,
+    "trend": "Improving",
+    "expectedChange": -1.1,
+    "forecastReason": "Projection derived from 3 active AI prediction(s) and current mission/recovery trajectory over the next 24 hours horizon.",
+    "supportingPredictions": [
+      "PRED-000001",
+      "PRED-000016",
+      "PRED-000018"
+    ],
+    "supportingRiskAssessments": [
+      "RISK-000002",
+      "RISK-000001"
+    ],
+    "supportingRecommendations": [
+      "REC-000080"
+    ],
+    "history": [
+      {
+        "timestamp": "2026-08-06T23:00:00Z",
+        "value": 43.7
+      },
+      {
+        "timestamp": "2026-08-07T01:00:00Z",
+        "value": 45.9
+      },
+      {
+        "timestamp": "2026-08-07T03:00:00Z",
+        "value": 46.4
+      },
+      {
+        "timestamp": "2026-08-07T05:00:00Z",
+        "value": 48.6
+      },
+      {
+        "timestamp": "2026-08-07T07:00:00Z",
+        "value": 48.2
+      },
+      {
+        "timestamp": "2026-08-07T09:00:00Z",
+        "value": 47.0
+      },
+      {
+        "timestamp": "2026-08-07T11:00:00Z",
+        "value": 48.0
+      },
+      {
+        "timestamp": "2026-08-07T13:00:00Z",
+        "value": 47.5
+      },
+      {
+        "timestamp": "2026-08-07T15:00:00Z",
+        "value": 48.9
+      },
+      {
+        "timestamp": "2026-08-07T17:00:00Z",
+        "value": 48.2
+      },
+      {
+        "timestamp": "2026-08-07T19:00:00Z",
+        "value": 47.5
+      },
+      {
+        "timestamp": "2026-08-07T21:00:00Z",
+        "value": 48.7
+      }
+    ],
+    "sourceDatasets": [
+      "06-ai",
+      "05-missions"
+    ],
+    "visualization": {
+      "preferredChart": "Line Chart",
+      "compatibleCharts": [
+        "Line Chart",
+        "Forecast Dashboard",
+        "Prediction Dashboard",
+        "Executive Forecast",
+        "Planning Dashboard"
+      ],
+      "colorThresholds": {
+        "critical": 40,
+        "watch": 65,
+        "onTarget": 80,
+        "excellent": 92
+      },
+      "dashboardCompatibility": [
+        "Executive Dashboard",
+        "Operational Dashboard",
+        "Digital Twin Overview"
+      ]
+    },
+    "lastUpdated": "2026-08-07T21:00:00Z"
+  },
+  {
+    "id": "FCA-0038",
+    "forecastMetric": "Population Risk",
+    "forecastPeriod": "Next 48 Hours",
+    "currentValue": 48.7,
+    "forecastValue": 46.8,
+    "expectedMinimum": 44.3,
+    "expectedMaximum": 49.4,
+    "confidence": 88.7,
+    "benchmark": 51.1,
+    "target": 43.8,
+    "trend": "Improving",
+    "expectedChange": -1.8,
+    "forecastReason": "Projection derived from 3 active AI prediction(s) and current mission/recovery trajectory over the next 48 hours horizon.",
+    "supportingPredictions": [
+      "PRED-000001",
+      "PRED-000016",
+      "PRED-000018"
+    ],
+    "supportingRiskAssessments": [
+      "RISK-000002",
+      "RISK-000001"
+    ],
+    "supportingRecommendations": [
+      "REC-000080"
+    ],
+    "history": [
+      {
+        "timestamp": "2026-08-06T23:00:00Z",
+        "value": 46.2
+      },
+      {
+        "timestamp": "2026-08-07T01:00:00Z",
+        "value": 47.5
+      },
+      {
+        "timestamp": "2026-08-07T03:00:00Z",
+        "value": 46.0
+      },
+      {
+        "timestamp": "2026-08-07T05:00:00Z",
+        "value": 47.0
+      },
+      {
+        "timestamp": "2026-08-07T07:00:00Z",
+        "value": 48.6
+      },
+      {
+        "timestamp": "2026-08-07T09:00:00Z",
+        "value": 47.7
+      },
+      {
+        "timestamp": "2026-08-07T11:00:00Z",
+        "value": 50.2
+      },
+      {
+        "timestamp": "2026-08-07T13:00:00Z",
+        "value": 48.9
+      },
+      {
+        "timestamp": "2026-08-07T15:00:00Z",
+        "value": 48.6
+      },
+      {
+        "timestamp": "2026-08-07T17:00:00Z",
+        "value": 49.1
+      },
+      {
+        "timestamp": "2026-08-07T19:00:00Z",
+        "value": 49.2
+      },
+      {
+        "timestamp": "2026-08-07T21:00:00Z",
+        "value": 48.7
+      }
+    ],
+    "sourceDatasets": [
+      "06-ai",
+      "05-missions"
+    ],
+    "visualization": {
+      "preferredChart": "Line Chart",
+      "compatibleCharts": [
+        "Line Chart",
+        "Forecast Dashboard",
+        "Prediction Dashboard",
+        "Executive Forecast",
+        "Planning Dashboard"
+      ],
+      "colorThresholds": {
+        "critical": 40,
+        "watch": 65,
+        "onTarget": 80,
+        "excellent": 92
+      },
+      "dashboardCompatibility": [
+        "Executive Dashboard",
+        "Operational Dashboard",
+        "Digital Twin Overview"
+      ]
+    },
+    "lastUpdated": "2026-08-07T21:00:00Z"
+  },
+  {
+    "id": "FCA-0039",
+    "forecastMetric": "Population Risk",
+    "forecastPeriod": "Next 72 Hours",
+    "currentValue": 48.7,
+    "forecastValue": 46.6,
+    "expectedMinimum": 43.8,
+    "expectedMaximum": 49.3,
+    "confidence": 87.5,
+    "benchmark": 51.1,
+    "target": 43.8,
+    "trend": "Improving",
+    "expectedChange": -2.1,
+    "forecastReason": "Projection derived from 3 active AI prediction(s) and current mission/recovery trajectory over the next 72 hours horizon.",
+    "supportingPredictions": [
+      "PRED-000001",
+      "PRED-000016",
+      "PRED-000018"
+    ],
+    "supportingRiskAssessments": [
+      "RISK-000002",
+      "RISK-000001"
+    ],
+    "supportingRecommendations": [
+      "REC-000080"
+    ],
+    "history": [
+      {
+        "timestamp": "2026-08-06T23:00:00Z",
+        "value": 38.8
+      },
+      {
+        "timestamp": "2026-08-07T01:00:00Z",
+        "value": 39.7
+      },
+      {
+        "timestamp": "2026-08-07T03:00:00Z",
+        "value": 41.8
+      },
+      {
+        "timestamp": "2026-08-07T05:00:00Z",
+        "value": 39.7
+      },
+      {
+        "timestamp": "2026-08-07T07:00:00Z",
+        "value": 41.8
+      },
+      {
+        "timestamp": "2026-08-07T09:00:00Z",
+        "value": 40.8
+      },
+      {
+        "timestamp": "2026-08-07T11:00:00Z",
+        "value": 42.1
+      },
+      {
+        "timestamp": "2026-08-07T13:00:00Z",
+        "value": 43.8
+      },
+      {
+        "timestamp": "2026-08-07T15:00:00Z",
+        "value": 45.7
+      },
+      {
+        "timestamp": "2026-08-07T17:00:00Z",
+        "value": 47.6
+      },
+      {
+        "timestamp": "2026-08-07T19:00:00Z",
+        "value": 47.5
+      },
+      {
+        "timestamp": "2026-08-07T21:00:00Z",
+        "value": 48.7
+      }
+    ],
+    "sourceDatasets": [
+      "06-ai",
+      "05-missions"
+    ],
+    "visualization": {
+      "preferredChart": "Line Chart",
+      "compatibleCharts": [
+        "Line Chart",
+        "Forecast Dashboard",
+        "Prediction Dashboard",
+        "Executive Forecast",
+        "Planning Dashboard"
+      ],
+      "colorThresholds": {
+        "critical": 40,
+        "watch": 65,
+        "onTarget": 80,
+        "excellent": 92
+      },
+      "dashboardCompatibility": [
+        "Executive Dashboard",
+        "Operational Dashboard",
+        "Digital Twin Overview"
+      ]
+    },
+    "lastUpdated": "2026-08-07T21:00:00Z"
+  },
+  {
+    "id": "FCA-0040",
+    "forecastMetric": "Population Risk",
+    "forecastPeriod": "Next 7 Days",
+    "currentValue": 48.7,
+    "forecastValue": 45.9,
+    "expectedMinimum": 42.7,
+    "expectedMaximum": 49.0,
+    "confidence": 82.7,
+    "benchmark": 51.1,
+    "target": 43.8,
+    "trend": "Improving",
+    "expectedChange": -2.8,
+    "forecastReason": "Projection derived from 3 active AI prediction(s) and current mission/recovery trajectory over the next 7 days horizon.",
+    "supportingPredictions": [
+      "PRED-000001",
+      "PRED-000016",
+      "PRED-000018"
+    ],
+    "supportingRiskAssessments": [
+      "RISK-000002",
+      "RISK-000001"
+    ],
+    "supportingRecommendations": [
+      "REC-000080"
+    ],
+    "history": [
+      {
+        "timestamp": "2026-08-06T23:00:00Z",
+        "value": 50.5
+      },
+      {
+        "timestamp": "2026-08-07T01:00:00Z",
+        "value": 51.0
+      },
+      {
+        "timestamp": "2026-08-07T03:00:00Z",
+        "value": 48.9
+      },
+      {
+        "timestamp": "2026-08-07T05:00:00Z",
+        "value": 47.6
+      },
+      {
+        "timestamp": "2026-08-07T07:00:00Z",
+        "value": 48.4
+      },
+      {
+        "timestamp": "2026-08-07T09:00:00Z",
+        "value": 46.7
+      },
+      {
+        "timestamp": "2026-08-07T11:00:00Z",
+        "value": 47.2
+      },
+      {
+        "timestamp": "2026-08-07T13:00:00Z",
+        "value": 46.6
+      },
+      {
+        "timestamp": "2026-08-07T15:00:00Z",
+        "value": 47.0
+      },
+      {
+        "timestamp": "2026-08-07T17:00:00Z",
+        "value": 48.3
+      },
+      {
+        "timestamp": "2026-08-07T19:00:00Z",
+        "value": 49.3
+      },
+      {
+        "timestamp": "2026-08-07T21:00:00Z",
+        "value": 48.7
+      }
+    ],
+    "sourceDatasets": [
+      "06-ai",
+      "05-missions"
+    ],
+    "visualization": {
+      "preferredChart": "Line Chart",
+      "compatibleCharts": [
+        "Line Chart",
+        "Forecast Dashboard",
+        "Prediction Dashboard",
+        "Executive Forecast",
+        "Planning Dashboard"
+      ],
+      "colorThresholds": {
+        "critical": 40,
+        "watch": 65,
+        "onTarget": 80,
+        "excellent": 92
+      },
+      "dashboardCompatibility": [
+        "Executive Dashboard",
+        "Operational Dashboard",
+        "Digital Twin Overview"
+      ]
+    },
+    "lastUpdated": "2026-08-07T21:00:00Z"
+  },
+  {
+    "id": "FCA-0041",
+    "forecastMetric": "Fuel Consumption",
+    "forecastPeriod": "Next 6 Hours",
+    "currentValue": 1.4,
+    "forecastValue": 0.8,
+    "expectedMinimum": 0.4,
+    "expectedMaximum": 1.2,
+    "confidence": 88.6,
+    "benchmark": 1.5,
+    "target": 1.3,
+    "trend": "Improving",
+    "expectedChange": -0.6,
+    "forecastReason": "Projection derived from 3 active AI prediction(s) and current mission/recovery trajectory over the next 6 hours horizon.",
+    "supportingPredictions": [
+      "PRED-000052",
+      "PRED-000072",
+      "PRED-000079"
+    ],
+    "supportingRiskAssessments": [
+      "RISK-000009",
+      "RISK-000010"
+    ],
+    "supportingRecommendations": [
+      "REC-000149"
+    ],
+    "history": [
+      {
+        "timestamp": "2026-08-06T23:00:00Z",
+        "value": 0.4
+      },
+      {
+        "timestamp": "2026-08-07T01:00:00Z",
+        "value": 1.1
+      },
+      {
+        "timestamp": "2026-08-07T03:00:00Z",
+        "value": 1.6
+      },
+      {
+        "timestamp": "2026-08-07T05:00:00Z",
+        "value": 2.0
+      },
+      {
+        "timestamp": "2026-08-07T07:00:00Z",
+        "value": 1.8
+      },
+      {
+        "timestamp": "2026-08-07T09:00:00Z",
+        "value": 1.0
+      },
+      {
+        "timestamp": "2026-08-07T11:00:00Z",
+        "value": 0.8
+      },
+      {
+        "timestamp": "2026-08-07T13:00:00Z",
+        "value": 1.6
+      },
+      {
+        "timestamp": "2026-08-07T15:00:00Z",
+        "value": 1.9
+      },
+      {
+        "timestamp": "2026-08-07T17:00:00Z",
+        "value": 1.7
+      },
+      {
+        "timestamp": "2026-08-07T19:00:00Z",
+        "value": 0.9
+      },
+      {
+        "timestamp": "2026-08-07T21:00:00Z",
+        "value": 1.4
+      }
+    ],
+    "sourceDatasets": [
+      "06-ai",
+      "05-missions"
+    ],
+    "visualization": {
+      "preferredChart": "Line Chart",
+      "compatibleCharts": [
+        "Line Chart",
+        "Forecast Dashboard",
+        "Prediction Dashboard",
+        "Executive Forecast",
+        "Planning Dashboard"
+      ],
+      "colorThresholds": {
+        "critical": 40,
+        "watch": 65,
+        "onTarget": 80,
+        "excellent": 92
+      },
+      "dashboardCompatibility": [
+        "Executive Dashboard",
+        "Operational Dashboard",
+        "Digital Twin Overview"
+      ]
+    },
+    "lastUpdated": "2026-08-07T21:00:00Z"
+  },
+  {
+    "id": "FCA-0042",
+    "forecastMetric": "Fuel Consumption",
+    "forecastPeriod": "Next 24 Hours",
+    "currentValue": 1.4,
+    "forecastValue": 0,
+    "expectedMinimum": 0,
+    "expectedMaximum": 1.0,
+    "confidence": 87.7,
+    "benchmark": 1.5,
+    "target": 1.3,
+    "trend": "Improving",
+    "expectedChange": -1.4,
+    "forecastReason": "Projection derived from 3 active AI prediction(s) and current mission/recovery trajectory over the next 24 hours horizon.",
+    "supportingPredictions": [
+      "PRED-000052",
+      "PRED-000072",
+      "PRED-000079"
+    ],
+    "supportingRiskAssessments": [
+      "RISK-000009",
+      "RISK-000010"
+    ],
+    "supportingRecommendations": [
+      "REC-000149"
+    ],
+    "history": [
+      {
+        "timestamp": "2026-08-06T23:00:00Z",
+        "value": 1.4
+      },
+      {
+        "timestamp": "2026-08-07T01:00:00Z",
+        "value": 1.9
+      },
+      {
+        "timestamp": "2026-08-07T03:00:00Z",
+        "value": 1.4
+      },
+      {
+        "timestamp": "2026-08-07T05:00:00Z",
+        "value": 0.9
+      },
+      {
+        "timestamp": "2026-08-07T07:00:00Z",
+        "value": 0.1
+      },
+      {
+        "timestamp": "2026-08-07T09:00:00Z",
+        "value": 0.4
+      },
+      {
+        "timestamp": "2026-08-07T11:00:00Z",
+        "value": 0.4
+      },
+      {
+        "timestamp": "2026-08-07T13:00:00Z",
+        "value": 1.3
+      },
+      {
+        "timestamp": "2026-08-07T15:00:00Z",
+        "value": 2.5
+      },
+      {
+        "timestamp": "2026-08-07T17:00:00Z",
+        "value": 2.1
+      },
+      {
+        "timestamp": "2026-08-07T19:00:00Z",
+        "value": 1.5
+      },
+      {
+        "timestamp": "2026-08-07T21:00:00Z",
+        "value": 1.4
+      }
+    ],
+    "sourceDatasets": [
+      "06-ai",
+      "05-missions"
+    ],
+    "visualization": {
+      "preferredChart": "Line Chart",
+      "compatibleCharts": [
+        "Line Chart",
+        "Forecast Dashboard",
+        "Prediction Dashboard",
+        "Executive Forecast",
+        "Planning Dashboard"
+      ],
+      "colorThresholds": {
+        "critical": 40,
+        "watch": 65,
+        "onTarget": 80,
+        "excellent": 92
+      },
+      "dashboardCompatibility": [
+        "Executive Dashboard",
+        "Operational Dashboard",
+        "Digital Twin Overview"
+      ]
+    },
+    "lastUpdated": "2026-08-07T21:00:00Z"
+  },
+  {
+    "id": "FCA-0043",
+    "forecastMetric": "Fuel Consumption",
+    "forecastPeriod": "Next 48 Hours",
+    "currentValue": 1.4,
+    "forecastValue": 0,
+    "expectedMinimum": 0,
+    "expectedMaximum": 1.5,
+    "confidence": 86.5,
+    "benchmark": 1.5,
+    "target": 1.3,
+    "trend": "Improving",
+    "expectedChange": -1.4,
+    "forecastReason": "Projection derived from 3 active AI prediction(s) and current mission/recovery trajectory over the next 48 hours horizon.",
+    "supportingPredictions": [
+      "PRED-000052",
+      "PRED-000072",
+      "PRED-000079"
+    ],
+    "supportingRiskAssessments": [
+      "RISK-000009",
+      "RISK-000010"
+    ],
+    "supportingRecommendations": [
+      "REC-000149"
+    ],
+    "history": [
+      {
+        "timestamp": "2026-08-06T23:00:00Z",
+        "value": 2.0
+      },
+      {
+        "timestamp": "2026-08-07T01:00:00Z",
+        "value": 1.9
+      },
+      {
+        "timestamp": "2026-08-07T03:00:00Z",
+        "value": 0.8
+      },
+      {
+        "timestamp": "2026-08-07T05:00:00Z",
+        "value": 1.4
+      },
+      {
+        "timestamp": "2026-08-07T07:00:00Z",
+        "value": 1.7
+      },
+      {
+        "timestamp": "2026-08-07T09:00:00Z",
+        "value": 1.9
+      },
+      {
+        "timestamp": "2026-08-07T11:00:00Z",
+        "value": 2.5
+      },
+      {
+        "timestamp": "2026-08-07T13:00:00Z",
+        "value": 1.9
+      },
+      {
+        "timestamp": "2026-08-07T15:00:00Z",
+        "value": 1.7
+      },
+      {
+        "timestamp": "2026-08-07T17:00:00Z",
+        "value": 1.9
+      },
+      {
+        "timestamp": "2026-08-07T19:00:00Z",
+        "value": 1.9
+      },
+      {
+        "timestamp": "2026-08-07T21:00:00Z",
+        "value": 1.4
+      }
+    ],
+    "sourceDatasets": [
+      "06-ai",
+      "05-missions"
+    ],
+    "visualization": {
+      "preferredChart": "Line Chart",
+      "compatibleCharts": [
+        "Line Chart",
+        "Forecast Dashboard",
+        "Prediction Dashboard",
+        "Executive Forecast",
+        "Planning Dashboard"
+      ],
+      "colorThresholds": {
+        "critical": 40,
+        "watch": 65,
+        "onTarget": 80,
+        "excellent": 92
+      },
+      "dashboardCompatibility": [
+        "Executive Dashboard",
+        "Operational Dashboard",
+        "Digital Twin Overview"
+      ]
+    },
+    "lastUpdated": "2026-08-07T21:00:00Z"
+  },
+  {
+    "id": "FCA-0044",
+    "forecastMetric": "Fuel Consumption",
+    "forecastPeriod": "Next 72 Hours",
+    "currentValue": 1.4,
+    "forecastValue": 0,
+    "expectedMinimum": 0,
+    "expectedMaximum": 2.2,
+    "confidence": 85.3,
+    "benchmark": 1.5,
+    "target": 1.3,
+    "trend": "Improving",
+    "expectedChange": -1.4,
+    "forecastReason": "Projection derived from 3 active AI prediction(s) and current mission/recovery trajectory over the next 72 hours horizon.",
+    "supportingPredictions": [
+      "PRED-000052",
+      "PRED-000072",
+      "PRED-000079"
+    ],
+    "supportingRiskAssessments": [
+      "RISK-000009",
+      "RISK-000010"
+    ],
+    "supportingRecommendations": [
+      "REC-000149"
+    ],
+    "history": [
+      {
+        "timestamp": "2026-08-06T23:00:00Z",
+        "value": 0.4
+      },
+      {
+        "timestamp": "2026-08-07T01:00:00Z",
+        "value": 0.8
+      },
+      {
+        "timestamp": "2026-08-07T03:00:00Z",
+        "value": 0.7
+      },
+      {
+        "timestamp": "2026-08-07T05:00:00Z",
+        "value": 0.6
+      },
+      {
+        "timestamp": "2026-08-07T07:00:00Z",
+        "value": 1.5
+      },
+      {
+        "timestamp": "2026-08-07T09:00:00Z",
+        "value": 1.9
+      },
+      {
+        "timestamp": "2026-08-07T11:00:00Z",
+        "value": 1.8
+      },
+      {
+        "timestamp": "2026-08-07T13:00:00Z",
+        "value": 1.9
+      },
+      {
+        "timestamp": "2026-08-07T15:00:00Z",
+        "value": 0.8
+      },
+      {
+        "timestamp": "2026-08-07T17:00:00Z",
+        "value": 0.9
+      },
+      {
+        "timestamp": "2026-08-07T19:00:00Z",
+        "value": 1.4
+      },
+      {
+        "timestamp": "2026-08-07T21:00:00Z",
+        "value": 1.4
+      }
+    ],
+    "sourceDatasets": [
+      "06-ai",
+      "05-missions"
+    ],
+    "visualization": {
+      "preferredChart": "Line Chart",
+      "compatibleCharts": [
+        "Line Chart",
+        "Forecast Dashboard",
+        "Prediction Dashboard",
+        "Executive Forecast",
+        "Planning Dashboard"
+      ],
+      "colorThresholds": {
+        "critical": 40,
+        "watch": 65,
+        "onTarget": 80,
+        "excellent": 92
+      },
+      "dashboardCompatibility": [
+        "Executive Dashboard",
+        "Operational Dashboard",
+        "Digital Twin Overview"
+      ]
+    },
+    "lastUpdated": "2026-08-07T21:00:00Z"
+  },
+  {
+    "id": "FCA-0045",
+    "forecastMetric": "Fuel Consumption",
+    "forecastPeriod": "Next 7 Days",
+    "currentValue": 1.4,
+    "forecastValue": 0,
+    "expectedMinimum": 0,
+    "expectedMaximum": 3.1,
+    "confidence": 80.5,
+    "benchmark": 1.5,
+    "target": 1.3,
+    "trend": "Improving",
+    "expectedChange": -1.4,
+    "forecastReason": "Projection derived from 3 active AI prediction(s) and current mission/recovery trajectory over the next 7 days horizon.",
+    "supportingPredictions": [
+      "PRED-000052",
+      "PRED-000072",
+      "PRED-000079"
+    ],
+    "supportingRiskAssessments": [
+      "RISK-000009",
+      "RISK-000010"
+    ],
+    "supportingRecommendations": [
+      "REC-000149"
+    ],
+    "history": [
+      {
+        "timestamp": "2026-08-06T23:00:00Z",
+        "value": 1.8
+      },
+      {
+        "timestamp": "2026-08-07T01:00:00Z",
+        "value": 2.7
+      },
+      {
+        "timestamp": "2026-08-07T03:00:00Z",
+        "value": 3.4
+      },
+      {
+        "timestamp": "2026-08-07T05:00:00Z",
+        "value": 2.2
+      },
+      {
+        "timestamp": "2026-08-07T07:00:00Z",
+        "value": 1.0
+      },
+      {
+        "timestamp": "2026-08-07T09:00:00Z",
+        "value": 0.9
+      },
+      {
+        "timestamp": "2026-08-07T11:00:00Z",
+        "value": 0.3
+      },
+      {
+        "timestamp": "2026-08-07T13:00:00Z",
+        "value": 1.5
+      },
+      {
+        "timestamp": "2026-08-07T15:00:00Z",
+        "value": 2.2
+      },
+      {
+        "timestamp": "2026-08-07T17:00:00Z",
+        "value": 1.2
+      },
+      {
+        "timestamp": "2026-08-07T19:00:00Z",
+        "value": 0.7
+      },
+      {
+        "timestamp": "2026-08-07T21:00:00Z",
+        "value": 1.4
+      }
+    ],
+    "sourceDatasets": [
+      "06-ai",
+      "05-missions"
+    ],
+    "visualization": {
+      "preferredChart": "Line Chart",
+      "compatibleCharts": [
+        "Line Chart",
+        "Forecast Dashboard",
+        "Prediction Dashboard",
+        "Executive Forecast",
+        "Planning Dashboard"
+      ],
+      "colorThresholds": {
+        "critical": 40,
+        "watch": 65,
+        "onTarget": 80,
+        "excellent": 92
+      },
+      "dashboardCompatibility": [
+        "Executive Dashboard",
+        "Operational Dashboard",
+        "Digital Twin Overview"
+      ]
+    },
+    "lastUpdated": "2026-08-07T21:00:00Z"
+  },
+  {
+    "id": "FCA-0046",
+    "forecastMetric": "Generator Usage",
+    "forecastPeriod": "Next 6 Hours",
+    "currentValue": 65.0,
+    "forecastValue": 65.9,
+    "expectedMinimum": 63.4,
+    "expectedMaximum": 68.4,
+    "confidence": 87.5,
+    "benchmark": 61.8,
+    "target": 70.2,
+    "trend": "Improving",
+    "expectedChange": 0.9,
+    "forecastReason": "Projection derived from 3 active AI prediction(s) and current mission/recovery trajectory over the next 6 hours horizon.",
+    "supportingPredictions": [
+      "PRED-000019",
+      "PRED-000045",
+      "PRED-000052"
+    ],
+    "supportingRiskAssessments": [
+      "RISK-000002",
+      "RISK-000001"
+    ],
+    "supportingRecommendations": [
+      "REC-000054",
+      "REC-000096"
+    ],
+    "history": [
+      {
+        "timestamp": "2026-08-06T23:00:00Z",
+        "value": 58.1
+      },
+      {
+        "timestamp": "2026-08-07T01:00:00Z",
+        "value": 57.6
+      },
+      {
+        "timestamp": "2026-08-07T03:00:00Z",
+        "value": 60.3
+      },
+      {
+        "timestamp": "2026-08-07T05:00:00Z",
+        "value": 62.4
+      },
+      {
+        "timestamp": "2026-08-07T07:00:00Z",
+        "value": 61.7
+      },
+      {
+        "timestamp": "2026-08-07T09:00:00Z",
+        "value": 60.4
+      },
+      {
+        "timestamp": "2026-08-07T11:00:00Z",
+        "value": 62.0
+      },
+      {
+        "timestamp": "2026-08-07T13:00:00Z",
+        "value": 62.5
+      },
+      {
+        "timestamp": "2026-08-07T15:00:00Z",
+        "value": 62.1
+      },
+      {
+        "timestamp": "2026-08-07T17:00:00Z",
+        "value": 64.1
+      },
+      {
+        "timestamp": "2026-08-07T19:00:00Z",
+        "value": 62.5
+      },
+      {
+        "timestamp": "2026-08-07T21:00:00Z",
+        "value": 65.0
+      }
+    ],
+    "sourceDatasets": [
+      "06-ai",
+      "05-missions"
+    ],
+    "visualization": {
+      "preferredChart": "Line Chart",
+      "compatibleCharts": [
+        "Line Chart",
+        "Forecast Dashboard",
+        "Prediction Dashboard",
+        "Executive Forecast",
+        "Planning Dashboard"
+      ],
+      "colorThresholds": {
+        "critical": 40,
+        "watch": 65,
+        "onTarget": 80,
+        "excellent": 92
+      },
+      "dashboardCompatibility": [
+        "Executive Dashboard",
+        "Operational Dashboard",
+        "Digital Twin Overview"
+      ]
+    },
+    "lastUpdated": "2026-08-07T21:00:00Z"
+  },
+  {
+    "id": "FCA-0047",
+    "forecastMetric": "Generator Usage",
+    "forecastPeriod": "Next 24 Hours",
+    "currentValue": 65.0,
+    "forecastValue": 66.6,
+    "expectedMinimum": 63.7,
+    "expectedMaximum": 69.5,
+    "confidence": 86.6,
+    "benchmark": 61.8,
+    "target": 70.2,
+    "trend": "Improving",
+    "expectedChange": 1.6,
+    "forecastReason": "Projection derived from 3 active AI prediction(s) and current mission/recovery trajectory over the next 24 hours horizon.",
+    "supportingPredictions": [
+      "PRED-000019",
+      "PRED-000045",
+      "PRED-000052"
+    ],
+    "supportingRiskAssessments": [
+      "RISK-000002",
+      "RISK-000001"
+    ],
+    "supportingRecommendations": [
+      "REC-000054",
+      "REC-000096"
+    ],
+    "history": [
+      {
+        "timestamp": "2026-08-06T23:00:00Z",
+        "value": 71.6
+      },
+      {
+        "timestamp": "2026-08-07T01:00:00Z",
+        "value": 71.2
+      },
+      {
+        "timestamp": "2026-08-07T03:00:00Z",
+        "value": 73.4
+      },
+      {
+        "timestamp": "2026-08-07T05:00:00Z",
+        "value": 72.6
+      },
+      {
+        "timestamp": "2026-08-07T07:00:00Z",
+        "value": 71.0
+      },
+      {
+        "timestamp": "2026-08-07T09:00:00Z",
+        "value": 69.6
+      },
+      {
+        "timestamp": "2026-08-07T11:00:00Z",
+        "value": 67.9
+      },
+      {
+        "timestamp": "2026-08-07T13:00:00Z",
+        "value": 66.6
+      },
+      {
+        "timestamp": "2026-08-07T15:00:00Z",
+        "value": 65.8
+      },
+      {
+        "timestamp": "2026-08-07T17:00:00Z",
+        "value": 65.7
+      },
+      {
+        "timestamp": "2026-08-07T19:00:00Z",
+        "value": 64.8
+      },
+      {
+        "timestamp": "2026-08-07T21:00:00Z",
+        "value": 65.0
+      }
+    ],
+    "sourceDatasets": [
+      "06-ai",
+      "05-missions"
+    ],
+    "visualization": {
+      "preferredChart": "Line Chart",
+      "compatibleCharts": [
+        "Line Chart",
+        "Forecast Dashboard",
+        "Prediction Dashboard",
+        "Executive Forecast",
+        "Planning Dashboard"
+      ],
+      "colorThresholds": {
+        "critical": 40,
+        "watch": 65,
+        "onTarget": 80,
+        "excellent": 92
+      },
+      "dashboardCompatibility": [
+        "Executive Dashboard",
+        "Operational Dashboard",
+        "Digital Twin Overview"
+      ]
+    },
+    "lastUpdated": "2026-08-07T21:00:00Z"
+  },
+  {
+    "id": "FCA-0048",
+    "forecastMetric": "Generator Usage",
+    "forecastPeriod": "Next 48 Hours",
+    "currentValue": 65.0,
+    "forecastValue": 67.5,
+    "expectedMinimum": 64.1,
+    "expectedMaximum": 70.9,
+    "confidence": 85.4,
+    "benchmark": 61.8,
+    "target": 70.2,
+    "trend": "Improving",
+    "expectedChange": 2.5,
+    "forecastReason": "Projection derived from 3 active AI prediction(s) and current mission/recovery trajectory over the next 48 hours horizon.",
+    "supportingPredictions": [
+      "PRED-000019",
+      "PRED-000045",
+      "PRED-000052"
+    ],
+    "supportingRiskAssessments": [
+      "RISK-000002",
+      "RISK-000001"
+    ],
+    "supportingRecommendations": [
+      "REC-000054",
+      "REC-000096"
+    ],
+    "history": [
+      {
+        "timestamp": "2026-08-06T23:00:00Z",
+        "value": 68.1
+      },
+      {
+        "timestamp": "2026-08-07T01:00:00Z",
+        "value": 67.2
+      },
+      {
+        "timestamp": "2026-08-07T03:00:00Z",
+        "value": 68.0
+      },
+      {
+        "timestamp": "2026-08-07T05:00:00Z",
+        "value": 65.3
+      },
+      {
+        "timestamp": "2026-08-07T07:00:00Z",
+        "value": 62.9
+      },
+      {
+        "timestamp": "2026-08-07T09:00:00Z",
+        "value": 62.3
+      },
+      {
+        "timestamp": "2026-08-07T11:00:00Z",
+        "value": 63.8
+      },
+      {
+        "timestamp": "2026-08-07T13:00:00Z",
+        "value": 63.3
+      },
+      {
+        "timestamp": "2026-08-07T15:00:00Z",
+        "value": 63.6
+      },
+      {
+        "timestamp": "2026-08-07T17:00:00Z",
+        "value": 65.1
+      },
+      {
+        "timestamp": "2026-08-07T19:00:00Z",
+        "value": 67.8
+      },
+      {
+        "timestamp": "2026-08-07T21:00:00Z",
+        "value": 65.0
+      }
+    ],
+    "sourceDatasets": [
+      "06-ai",
+      "05-missions"
+    ],
+    "visualization": {
+      "preferredChart": "Line Chart",
+      "compatibleCharts": [
+        "Line Chart",
+        "Forecast Dashboard",
+        "Prediction Dashboard",
+        "Executive Forecast",
+        "Planning Dashboard"
+      ],
+      "colorThresholds": {
+        "critical": 40,
+        "watch": 65,
+        "onTarget": 80,
+        "excellent": 92
+      },
+      "dashboardCompatibility": [
+        "Executive Dashboard",
+        "Operational Dashboard",
+        "Digital Twin Overview"
+      ]
+    },
+    "lastUpdated": "2026-08-07T21:00:00Z"
+  },
+  {
+    "id": "FCA-0049",
+    "forecastMetric": "Generator Usage",
+    "forecastPeriod": "Next 72 Hours",
+    "currentValue": 65.0,
+    "forecastValue": 68.8,
+    "expectedMinimum": 64.6,
+    "expectedMaximum": 73.0,
+    "confidence": 84.2,
+    "benchmark": 61.8,
+    "target": 70.2,
+    "trend": "Improving",
+    "expectedChange": 3.8,
+    "forecastReason": "Projection derived from 3 active AI prediction(s) and current mission/recovery trajectory over the next 72 hours horizon.",
+    "supportingPredictions": [
+      "PRED-000019",
+      "PRED-000045",
+      "PRED-000052"
+    ],
+    "supportingRiskAssessments": [
+      "RISK-000002",
+      "RISK-000001"
+    ],
+    "supportingRecommendations": [
+      "REC-000054",
+      "REC-000096"
+    ],
+    "history": [
+      {
+        "timestamp": "2026-08-06T23:00:00Z",
+        "value": 54.8
+      },
+      {
+        "timestamp": "2026-08-07T01:00:00Z",
+        "value": 57.5
+      },
+      {
+        "timestamp": "2026-08-07T03:00:00Z",
+        "value": 60.7
+      },
+      {
+        "timestamp": "2026-08-07T05:00:00Z",
+        "value": 60.4
+      },
+      {
+        "timestamp": "2026-08-07T07:00:00Z",
+        "value": 61.6
+      },
+      {
+        "timestamp": "2026-08-07T09:00:00Z",
+        "value": 60.3
+      },
+      {
+        "timestamp": "2026-08-07T11:00:00Z",
+        "value": 59.1
+      },
+      {
+        "timestamp": "2026-08-07T13:00:00Z",
+        "value": 60.7
+      },
+      {
+        "timestamp": "2026-08-07T15:00:00Z",
+        "value": 62.5
+      },
+      {
+        "timestamp": "2026-08-07T17:00:00Z",
+        "value": 63.2
+      },
+      {
+        "timestamp": "2026-08-07T19:00:00Z",
+        "value": 64.9
+      },
+      {
+        "timestamp": "2026-08-07T21:00:00Z",
+        "value": 65.0
+      }
+    ],
+    "sourceDatasets": [
+      "06-ai",
+      "05-missions"
+    ],
+    "visualization": {
+      "preferredChart": "Line Chart",
+      "compatibleCharts": [
+        "Line Chart",
+        "Forecast Dashboard",
+        "Prediction Dashboard",
+        "Executive Forecast",
+        "Planning Dashboard"
+      ],
+      "colorThresholds": {
+        "critical": 40,
+        "watch": 65,
+        "onTarget": 80,
+        "excellent": 92
+      },
+      "dashboardCompatibility": [
+        "Executive Dashboard",
+        "Operational Dashboard",
+        "Digital Twin Overview"
+      ]
+    },
+    "lastUpdated": "2026-08-07T21:00:00Z"
+  },
+  {
+    "id": "FCA-0050",
+    "forecastMetric": "Generator Usage",
+    "forecastPeriod": "Next 7 Days",
+    "currentValue": 65.0,
+    "forecastValue": 71.7,
+    "expectedMinimum": 65.7,
+    "expectedMaximum": 77.7,
+    "confidence": 79.4,
+    "benchmark": 61.8,
+    "target": 70.2,
+    "trend": "Improving",
+    "expectedChange": 6.7,
+    "forecastReason": "Projection derived from 3 active AI prediction(s) and current mission/recovery trajectory over the next 7 days horizon.",
+    "supportingPredictions": [
+      "PRED-000019",
+      "PRED-000045",
+      "PRED-000052"
+    ],
+    "supportingRiskAssessments": [
+      "RISK-000002",
+      "RISK-000001"
+    ],
+    "supportingRecommendations": [
+      "REC-000054",
+      "REC-000096"
+    ],
+    "history": [
+      {
+        "timestamp": "2026-08-06T23:00:00Z",
+        "value": 54.3
+      },
+      {
+        "timestamp": "2026-08-07T01:00:00Z",
+        "value": 54.3
+      },
+      {
+        "timestamp": "2026-08-07T03:00:00Z",
+        "value": 54.8
+      },
+      {
+        "timestamp": "2026-08-07T05:00:00Z",
+        "value": 57.5
+      },
+      {
+        "timestamp": "2026-08-07T07:00:00Z",
+        "value": 60.0
+      },
+      {
+        "timestamp": "2026-08-07T09:00:00Z",
+        "value": 61.6
+      },
+      {
+        "timestamp": "2026-08-07T11:00:00Z",
+        "value": 61.9
+      },
+      {
+        "timestamp": "2026-08-07T13:00:00Z",
+        "value": 63.8
+      },
+      {
+        "timestamp": "2026-08-07T15:00:00Z",
+        "value": 64.4
+      },
+      {
+        "timestamp": "2026-08-07T17:00:00Z",
+        "value": 65.2
+      },
+      {
+        "timestamp": "2026-08-07T19:00:00Z",
+        "value": 66.8
+      },
+      {
+        "timestamp": "2026-08-07T21:00:00Z",
+        "value": 65.0
+      }
+    ],
+    "sourceDatasets": [
+      "06-ai",
+      "05-missions"
+    ],
+    "visualization": {
+      "preferredChart": "Line Chart",
+      "compatibleCharts": [
+        "Line Chart",
+        "Forecast Dashboard",
+        "Prediction Dashboard",
+        "Executive Forecast",
+        "Planning Dashboard"
+      ],
+      "colorThresholds": {
+        "critical": 40,
+        "watch": 65,
+        "onTarget": 80,
+        "excellent": 92
+      },
+      "dashboardCompatibility": [
+        "Executive Dashboard",
+        "Operational Dashboard",
+        "Digital Twin Overview"
+      ]
+    },
+    "lastUpdated": "2026-08-07T21:00:00Z"
+  },
+  {
+    "id": "FCA-0051",
+    "forecastMetric": "Hospital Availability",
+    "forecastPeriod": "Next 6 Hours",
+    "currentValue": 88.2,
+    "forecastValue": 89.1,
+    "expectedMinimum": 85.9,
+    "expectedMaximum": 92.3,
+    "confidence": 90.9,
+    "benchmark": 83.8,
+    "target": 95.3,
+    "trend": "Improving",
+    "expectedChange": 0.9,
+    "forecastReason": "Projection derived from 3 active AI prediction(s) and current mission/recovery trajectory over the next 6 hours horizon.",
+    "supportingPredictions": [
+      "PRED-000029",
+      "PRED-000031",
+      "PRED-000056"
+    ],
+    "supportingRiskAssessments": [
+      "RISK-000002",
+      "RISK-000001"
+    ],
+    "supportingRecommendations": [
+      "REC-000011",
+      "REC-000062"
+    ],
+    "history": [
+      {
+        "timestamp": "2026-08-06T23:00:00Z",
+        "value": 81.9
+      },
+      {
+        "timestamp": "2026-08-07T01:00:00Z",
+        "value": 82.0
+      },
+      {
+        "timestamp": "2026-08-07T03:00:00Z",
+        "value": 84.8
+      },
+      {
+        "timestamp": "2026-08-07T05:00:00Z",
+        "value": 82.4
+      },
+      {
+        "timestamp": "2026-08-07T07:00:00Z",
+        "value": 85.3
+      },
+      {
+        "timestamp": "2026-08-07T09:00:00Z",
+        "value": 85.7
+      },
+      {
+        "timestamp": "2026-08-07T11:00:00Z",
+        "value": 82.9
+      },
+      {
+        "timestamp": "2026-08-07T13:00:00Z",
+        "value": 84.7
+      },
+      {
+        "timestamp": "2026-08-07T15:00:00Z",
+        "value": 85.7
+      },
+      {
+        "timestamp": "2026-08-07T17:00:00Z",
+        "value": 83.7
+      },
+      {
+        "timestamp": "2026-08-07T19:00:00Z",
+        "value": 85.4
+      },
+      {
+        "timestamp": "2026-08-07T21:00:00Z",
+        "value": 88.2
+      }
+    ],
+    "sourceDatasets": [
+      "06-ai",
+      "05-missions"
+    ],
+    "visualization": {
+      "preferredChart": "Line Chart",
+      "compatibleCharts": [
+        "Line Chart",
+        "Forecast Dashboard",
+        "Prediction Dashboard",
+        "Executive Forecast",
+        "Planning Dashboard"
+      ],
+      "colorThresholds": {
+        "critical": 40,
+        "watch": 65,
+        "onTarget": 80,
+        "excellent": 92
+      },
+      "dashboardCompatibility": [
+        "Executive Dashboard",
+        "Operational Dashboard",
+        "Digital Twin Overview"
+      ]
+    },
+    "lastUpdated": "2026-08-07T21:00:00Z"
+  },
+  {
+    "id": "FCA-0052",
+    "forecastMetric": "Hospital Availability",
+    "forecastPeriod": "Next 24 Hours",
+    "currentValue": 88.2,
+    "forecastValue": 90.1,
+    "expectedMinimum": 86.4,
+    "expectedMaximum": 93.8,
+    "confidence": 90.0,
+    "benchmark": 83.8,
+    "target": 95.3,
+    "trend": "Improving",
+    "expectedChange": 1.9,
+    "forecastReason": "Projection derived from 3 active AI prediction(s) and current mission/recovery trajectory over the next 24 hours horizon.",
+    "supportingPredictions": [
+      "PRED-000029",
+      "PRED-000031",
+      "PRED-000056"
+    ],
+    "supportingRiskAssessments": [
+      "RISK-000002",
+      "RISK-000001"
+    ],
+    "supportingRecommendations": [
+      "REC-000011",
+      "REC-000062"
+    ],
+    "history": [
+      {
+        "timestamp": "2026-08-06T23:00:00Z",
+        "value": 73.5
+      },
+      {
+        "timestamp": "2026-08-07T01:00:00Z",
+        "value": 71.8
+      },
+      {
+        "timestamp": "2026-08-07T03:00:00Z",
+        "value": 73.3
+      },
+      {
+        "timestamp": "2026-08-07T05:00:00Z",
+        "value": 76.8
+      },
+      {
+        "timestamp": "2026-08-07T07:00:00Z",
+        "value": 78.7
+      },
+      {
+        "timestamp": "2026-08-07T09:00:00Z",
+        "value": 76.9
+      },
+      {
+        "timestamp": "2026-08-07T11:00:00Z",
+        "value": 78.4
+      },
+      {
+        "timestamp": "2026-08-07T13:00:00Z",
+        "value": 83.0
+      },
+      {
+        "timestamp": "2026-08-07T15:00:00Z",
+        "value": 83.7
+      },
+      {
+        "timestamp": "2026-08-07T17:00:00Z",
+        "value": 85.2
+      },
+      {
+        "timestamp": "2026-08-07T19:00:00Z",
+        "value": 86.9
+      },
+      {
+        "timestamp": "2026-08-07T21:00:00Z",
+        "value": 88.2
+      }
+    ],
+    "sourceDatasets": [
+      "06-ai",
+      "05-missions"
+    ],
+    "visualization": {
+      "preferredChart": "Line Chart",
+      "compatibleCharts": [
+        "Line Chart",
+        "Forecast Dashboard",
+        "Prediction Dashboard",
+        "Executive Forecast",
+        "Planning Dashboard"
+      ],
+      "colorThresholds": {
+        "critical": 40,
+        "watch": 65,
+        "onTarget": 80,
+        "excellent": 92
+      },
+      "dashboardCompatibility": [
+        "Executive Dashboard",
+        "Operational Dashboard",
+        "Digital Twin Overview"
+      ]
+    },
+    "lastUpdated": "2026-08-07T21:00:00Z"
+  },
+  {
+    "id": "FCA-0053",
+    "forecastMetric": "Hospital Availability",
+    "forecastPeriod": "Next 48 Hours",
+    "currentValue": 88.2,
+    "forecastValue": 90.6,
+    "expectedMinimum": 86.5,
+    "expectedMaximum": 94.7,
+    "confidence": 88.8,
+    "benchmark": 83.8,
+    "target": 95.3,
+    "trend": "Improving",
+    "expectedChange": 2.4,
+    "forecastReason": "Projection derived from 3 active AI prediction(s) and current mission/recovery trajectory over the next 48 hours horizon.",
+    "supportingPredictions": [
+      "PRED-000029",
+      "PRED-000031",
+      "PRED-000056"
+    ],
+    "supportingRiskAssessments": [
+      "RISK-000002",
+      "RISK-000001"
+    ],
+    "supportingRecommendations": [
+      "REC-000011",
+      "REC-000062"
+    ],
+    "history": [
+      {
+        "timestamp": "2026-08-06T23:00:00Z",
+        "value": 84.3
+      },
+      {
+        "timestamp": "2026-08-07T01:00:00Z",
+        "value": 87.6
+      },
+      {
+        "timestamp": "2026-08-07T03:00:00Z",
+        "value": 91.2
+      },
+      {
+        "timestamp": "2026-08-07T05:00:00Z",
+        "value": 90.5
+      },
+      {
+        "timestamp": "2026-08-07T07:00:00Z",
+        "value": 90.6
+      },
+      {
+        "timestamp": "2026-08-07T09:00:00Z",
+        "value": 90.9
+      },
+      {
+        "timestamp": "2026-08-07T11:00:00Z",
+        "value": 90.3
+      },
+      {
+        "timestamp": "2026-08-07T13:00:00Z",
+        "value": 87.9
+      },
+      {
+        "timestamp": "2026-08-07T15:00:00Z",
+        "value": 91.7
+      },
+      {
+        "timestamp": "2026-08-07T17:00:00Z",
+        "value": 89.4
+      },
+      {
+        "timestamp": "2026-08-07T19:00:00Z",
+        "value": 90.4
+      },
+      {
+        "timestamp": "2026-08-07T21:00:00Z",
+        "value": 88.2
+      }
+    ],
+    "sourceDatasets": [
+      "06-ai",
+      "05-missions"
+    ],
+    "visualization": {
+      "preferredChart": "Line Chart",
+      "compatibleCharts": [
+        "Line Chart",
+        "Forecast Dashboard",
+        "Prediction Dashboard",
+        "Executive Forecast",
+        "Planning Dashboard"
+      ],
+      "colorThresholds": {
+        "critical": 40,
+        "watch": 65,
+        "onTarget": 80,
+        "excellent": 92
+      },
+      "dashboardCompatibility": [
+        "Executive Dashboard",
+        "Operational Dashboard",
+        "Digital Twin Overview"
+      ]
+    },
+    "lastUpdated": "2026-08-07T21:00:00Z"
+  },
+  {
+    "id": "FCA-0054",
+    "forecastMetric": "Hospital Availability",
+    "forecastPeriod": "Next 72 Hours",
+    "currentValue": 88.2,
+    "forecastValue": 90.6,
+    "expectedMinimum": 86.5,
+    "expectedMaximum": 94.7,
+    "confidence": 87.6,
+    "benchmark": 83.8,
+    "target": 95.3,
+    "trend": "Improving",
+    "expectedChange": 2.4,
+    "forecastReason": "Projection derived from 3 active AI prediction(s) and current mission/recovery trajectory over the next 72 hours horizon.",
+    "supportingPredictions": [
+      "PRED-000029",
+      "PRED-000031",
+      "PRED-000056"
+    ],
+    "supportingRiskAssessments": [
+      "RISK-000002",
+      "RISK-000001"
+    ],
+    "supportingRecommendations": [
+      "REC-000011",
+      "REC-000062"
+    ],
+    "history": [
+      {
+        "timestamp": "2026-08-06T23:00:00Z",
+        "value": 81.0
+      },
+      {
+        "timestamp": "2026-08-07T01:00:00Z",
+        "value": 82.2
+      },
+      {
+        "timestamp": "2026-08-07T03:00:00Z",
+        "value": 80.7
+      },
+      {
+        "timestamp": "2026-08-07T05:00:00Z",
+        "value": 80.5
+      },
+      {
+        "timestamp": "2026-08-07T07:00:00Z",
+        "value": 79.3
+      },
+      {
+        "timestamp": "2026-08-07T09:00:00Z",
+        "value": 79.2
+      },
+      {
+        "timestamp": "2026-08-07T11:00:00Z",
+        "value": 78.7
+      },
+      {
+        "timestamp": "2026-08-07T13:00:00Z",
+        "value": 82.8
+      },
+      {
+        "timestamp": "2026-08-07T15:00:00Z",
+        "value": 81.6
+      },
+      {
+        "timestamp": "2026-08-07T17:00:00Z",
+        "value": 86.3
+      },
+      {
+        "timestamp": "2026-08-07T19:00:00Z",
+        "value": 90.4
+      },
+      {
+        "timestamp": "2026-08-07T21:00:00Z",
+        "value": 88.2
+      }
+    ],
+    "sourceDatasets": [
+      "06-ai",
+      "05-missions"
+    ],
+    "visualization": {
+      "preferredChart": "Line Chart",
+      "compatibleCharts": [
+        "Line Chart",
+        "Forecast Dashboard",
+        "Prediction Dashboard",
+        "Executive Forecast",
+        "Planning Dashboard"
+      ],
+      "colorThresholds": {
+        "critical": 40,
+        "watch": 65,
+        "onTarget": 80,
+        "excellent": 92
+      },
+      "dashboardCompatibility": [
+        "Executive Dashboard",
+        "Operational Dashboard",
+        "Digital Twin Overview"
+      ]
+    },
+    "lastUpdated": "2026-08-07T21:00:00Z"
+  },
+  {
+    "id": "FCA-0055",
+    "forecastMetric": "Hospital Availability",
+    "forecastPeriod": "Next 7 Days",
+    "currentValue": 88.2,
+    "forecastValue": 92.2,
+    "expectedMinimum": 87.2,
+    "expectedMaximum": 97.2,
+    "confidence": 82.8,
+    "benchmark": 83.8,
+    "target": 95.3,
+    "trend": "Improving",
+    "expectedChange": 4.0,
+    "forecastReason": "Projection derived from 3 active AI prediction(s) and current mission/recovery trajectory over the next 7 days horizon.",
+    "supportingPredictions": [
+      "PRED-000029",
+      "PRED-000031",
+      "PRED-000056"
+    ],
+    "supportingRiskAssessments": [
+      "RISK-000002",
+      "RISK-000001"
+    ],
+    "supportingRecommendations": [
+      "REC-000011",
+      "REC-000062"
+    ],
+    "history": [
+      {
+        "timestamp": "2026-08-06T23:00:00Z",
+        "value": 73.5
+      },
+      {
+        "timestamp": "2026-08-07T01:00:00Z",
+        "value": 75.9
+      },
+      {
+        "timestamp": "2026-08-07T03:00:00Z",
+        "value": 77.3
+      },
+      {
+        "timestamp": "2026-08-07T05:00:00Z",
+        "value": 76.3
+      },
+      {
+        "timestamp": "2026-08-07T07:00:00Z",
+        "value": 79.6
+      },
+      {
+        "timestamp": "2026-08-07T09:00:00Z",
+        "value": 79.8
+      },
+      {
+        "timestamp": "2026-08-07T11:00:00Z",
+        "value": 79.9
+      },
+      {
+        "timestamp": "2026-08-07T13:00:00Z",
+        "value": 83.7
+      },
+      {
+        "timestamp": "2026-08-07T15:00:00Z",
+        "value": 80.9
+      },
+      {
+        "timestamp": "2026-08-07T17:00:00Z",
+        "value": 83.8
+      },
+      {
+        "timestamp": "2026-08-07T19:00:00Z",
+        "value": 86.7
+      },
+      {
+        "timestamp": "2026-08-07T21:00:00Z",
+        "value": 88.2
+      }
+    ],
+    "sourceDatasets": [
+      "06-ai",
+      "05-missions"
+    ],
+    "visualization": {
+      "preferredChart": "Line Chart",
+      "compatibleCharts": [
+        "Line Chart",
+        "Forecast Dashboard",
+        "Prediction Dashboard",
+        "Executive Forecast",
+        "Planning Dashboard"
+      ],
+      "colorThresholds": {
+        "critical": 40,
+        "watch": 65,
+        "onTarget": 80,
+        "excellent": 92
+      },
+      "dashboardCompatibility": [
+        "Executive Dashboard",
+        "Operational Dashboard",
+        "Digital Twin Overview"
+      ]
+    },
+    "lastUpdated": "2026-08-07T21:00:00Z"
+  },
+  {
+    "id": "FCA-0056",
+    "forecastMetric": "Communication Coverage",
+    "forecastPeriod": "Next 6 Hours",
+    "currentValue": 78.0,
+    "forecastValue": 78.8,
+    "expectedMinimum": 76.0,
+    "expectedMaximum": 81.6,
+    "confidence": 90.7,
+    "benchmark": 74.1,
+    "target": 84.2,
+    "trend": "Improving",
+    "expectedChange": 0.8,
+    "forecastReason": "Projection derived from 3 active AI prediction(s) and current mission/recovery trajectory over the next 6 hours horizon.",
+    "supportingPredictions": [
+      "PRED-000030",
+      "PRED-000046",
+      "PRED-000049"
+    ],
+    "supportingRiskAssessments": [
+      "RISK-000020",
+      "RISK-000021"
+    ],
+    "supportingRecommendations": [
+      "REC-000019"
+    ],
+    "history": [
+      {
+        "timestamp": "2026-08-06T23:00:00Z",
+        "value": 81.1
+      },
+      {
+        "timestamp": "2026-08-07T01:00:00Z",
+        "value": 78.3
+      },
+      {
+        "timestamp": "2026-08-07T03:00:00Z",
+        "value": 78.6
+      },
+      {
+        "timestamp": "2026-08-07T05:00:00Z",
+        "value": 79.7
+      },
+      {
+        "timestamp": "2026-08-07T07:00:00Z",
+        "value": 77.9
+      },
+      {
+        "timestamp": "2026-08-07T09:00:00Z",
+        "value": 76.7
+      },
+      {
+        "timestamp": "2026-08-07T11:00:00Z",
+        "value": 78.5
+      },
+      {
+        "timestamp": "2026-08-07T13:00:00Z",
+        "value": 75.5
+      },
+      {
+        "timestamp": "2026-08-07T15:00:00Z",
+        "value": 74.3
+      },
+      {
+        "timestamp": "2026-08-07T17:00:00Z",
+        "value": 76.5
+      },
+      {
+        "timestamp": "2026-08-07T19:00:00Z",
+        "value": 75.0
+      },
+      {
+        "timestamp": "2026-08-07T21:00:00Z",
+        "value": 78.0
+      }
+    ],
+    "sourceDatasets": [
+      "06-ai",
+      "05-missions"
+    ],
+    "visualization": {
+      "preferredChart": "Line Chart",
+      "compatibleCharts": [
+        "Line Chart",
+        "Forecast Dashboard",
+        "Prediction Dashboard",
+        "Executive Forecast",
+        "Planning Dashboard"
+      ],
+      "colorThresholds": {
+        "critical": 40,
+        "watch": 65,
+        "onTarget": 80,
+        "excellent": 92
+      },
+      "dashboardCompatibility": [
+        "Executive Dashboard",
+        "Operational Dashboard",
+        "Digital Twin Overview"
+      ]
+    },
+    "lastUpdated": "2026-08-07T21:00:00Z"
+  },
+  {
+    "id": "FCA-0057",
+    "forecastMetric": "Communication Coverage",
+    "forecastPeriod": "Next 24 Hours",
+    "currentValue": 78.0,
+    "forecastValue": 80.0,
+    "expectedMinimum": 76.4,
+    "expectedMaximum": 83.6,
+    "confidence": 89.8,
+    "benchmark": 74.1,
+    "target": 84.2,
+    "trend": "Improving",
+    "expectedChange": 2.0,
+    "forecastReason": "Projection derived from 3 active AI prediction(s) and current mission/recovery trajectory over the next 24 hours horizon.",
+    "supportingPredictions": [
+      "PRED-000030",
+      "PRED-000046",
+      "PRED-000049"
+    ],
+    "supportingRiskAssessments": [
+      "RISK-000020",
+      "RISK-000021"
+    ],
+    "supportingRecommendations": [
+      "REC-000019"
+    ],
+    "history": [
+      {
+        "timestamp": "2026-08-06T23:00:00Z",
+        "value": 80.4
+      },
+      {
+        "timestamp": "2026-08-07T01:00:00Z",
+        "value": 82.5
+      },
+      {
+        "timestamp": "2026-08-07T03:00:00Z",
+        "value": 80.3
+      },
+      {
+        "timestamp": "2026-08-07T05:00:00Z",
+        "value": 81.5
+      },
+      {
+        "timestamp": "2026-08-07T07:00:00Z",
+        "value": 82.0
+      },
+      {
+        "timestamp": "2026-08-07T09:00:00Z",
+        "value": 84.0
+      },
+      {
+        "timestamp": "2026-08-07T11:00:00Z",
+        "value": 81.9
+      },
+      {
+        "timestamp": "2026-08-07T13:00:00Z",
+        "value": 79.3
+      },
+      {
+        "timestamp": "2026-08-07T15:00:00Z",
+        "value": 79.4
+      },
+      {
+        "timestamp": "2026-08-07T17:00:00Z",
+        "value": 77.7
+      },
+      {
+        "timestamp": "2026-08-07T19:00:00Z",
+        "value": 75.8
+      },
+      {
+        "timestamp": "2026-08-07T21:00:00Z",
+        "value": 78.0
+      }
+    ],
+    "sourceDatasets": [
+      "06-ai",
+      "05-missions"
+    ],
+    "visualization": {
+      "preferredChart": "Line Chart",
+      "compatibleCharts": [
+        "Line Chart",
+        "Forecast Dashboard",
+        "Prediction Dashboard",
+        "Executive Forecast",
+        "Planning Dashboard"
+      ],
+      "colorThresholds": {
+        "critical": 40,
+        "watch": 65,
+        "onTarget": 80,
+        "excellent": 92
+      },
+      "dashboardCompatibility": [
+        "Executive Dashboard",
+        "Operational Dashboard",
+        "Digital Twin Overview"
+      ]
+    },
+    "lastUpdated": "2026-08-07T21:00:00Z"
+  },
+  {
+    "id": "FCA-0058",
+    "forecastMetric": "Communication Coverage",
+    "forecastPeriod": "Next 48 Hours",
+    "currentValue": 78.0,
+    "forecastValue": 79.9,
+    "expectedMinimum": 76.4,
+    "expectedMaximum": 83.4,
+    "confidence": 88.6,
+    "benchmark": 74.1,
+    "target": 84.2,
+    "trend": "Improving",
+    "expectedChange": 1.9,
+    "forecastReason": "Projection derived from 3 active AI prediction(s) and current mission/recovery trajectory over the next 48 hours horizon.",
+    "supportingPredictions": [
+      "PRED-000030",
+      "PRED-000046",
+      "PRED-000049"
+    ],
+    "supportingRiskAssessments": [
+      "RISK-000020",
+      "RISK-000021"
+    ],
+    "supportingRecommendations": [
+      "REC-000019"
+    ],
+    "history": [
+      {
+        "timestamp": "2026-08-06T23:00:00Z",
+        "value": 77.8
+      },
+      {
+        "timestamp": "2026-08-07T01:00:00Z",
+        "value": 77.2
+      },
+      {
+        "timestamp": "2026-08-07T03:00:00Z",
+        "value": 75.4
+      },
+      {
+        "timestamp": "2026-08-07T05:00:00Z",
+        "value": 78.9
+      },
+      {
+        "timestamp": "2026-08-07T07:00:00Z",
+        "value": 79.2
+      },
+      {
+        "timestamp": "2026-08-07T09:00:00Z",
+        "value": 80.2
+      },
+      {
+        "timestamp": "2026-08-07T11:00:00Z",
+        "value": 81.7
+      },
+      {
+        "timestamp": "2026-08-07T13:00:00Z",
+        "value": 78.5
+      },
+      {
+        "timestamp": "2026-08-07T15:00:00Z",
+        "value": 76.5
+      },
+      {
+        "timestamp": "2026-08-07T17:00:00Z",
+        "value": 78.9
+      },
+      {
+        "timestamp": "2026-08-07T19:00:00Z",
+        "value": 78.9
+      },
+      {
+        "timestamp": "2026-08-07T21:00:00Z",
+        "value": 78.0
+      }
+    ],
+    "sourceDatasets": [
+      "06-ai",
+      "05-missions"
+    ],
+    "visualization": {
+      "preferredChart": "Line Chart",
+      "compatibleCharts": [
+        "Line Chart",
+        "Forecast Dashboard",
+        "Prediction Dashboard",
+        "Executive Forecast",
+        "Planning Dashboard"
+      ],
+      "colorThresholds": {
+        "critical": 40,
+        "watch": 65,
+        "onTarget": 80,
+        "excellent": 92
+      },
+      "dashboardCompatibility": [
+        "Executive Dashboard",
+        "Operational Dashboard",
+        "Digital Twin Overview"
+      ]
+    },
+    "lastUpdated": "2026-08-07T21:00:00Z"
+  },
+  {
+    "id": "FCA-0059",
+    "forecastMetric": "Communication Coverage",
+    "forecastPeriod": "Next 72 Hours",
+    "currentValue": 78.0,
+    "forecastValue": 80.7,
+    "expectedMinimum": 76.7,
+    "expectedMaximum": 84.7,
+    "confidence": 87.4,
+    "benchmark": 74.1,
+    "target": 84.2,
+    "trend": "Improving",
+    "expectedChange": 2.7,
+    "forecastReason": "Projection derived from 3 active AI prediction(s) and current mission/recovery trajectory over the next 72 hours horizon.",
+    "supportingPredictions": [
+      "PRED-000030",
+      "PRED-000046",
+      "PRED-000049"
+    ],
+    "supportingRiskAssessments": [
+      "RISK-000020",
+      "RISK-000021"
+    ],
+    "supportingRecommendations": [
+      "REC-000019"
+    ],
+    "history": [
+      {
+        "timestamp": "2026-08-06T23:00:00Z",
+        "value": 83.4
+      },
+      {
+        "timestamp": "2026-08-07T01:00:00Z",
+        "value": 87.2
+      },
+      {
+        "timestamp": "2026-08-07T03:00:00Z",
+        "value": 86.5
+      },
+      {
+        "timestamp": "2026-08-07T05:00:00Z",
+        "value": 87.5
+      },
+      {
+        "timestamp": "2026-08-07T07:00:00Z",
+        "value": 87.6
+      },
+      {
+        "timestamp": "2026-08-07T09:00:00Z",
+        "value": 89.0
+      },
+      {
+        "timestamp": "2026-08-07T11:00:00Z",
+        "value": 87.1
+      },
+      {
+        "timestamp": "2026-08-07T13:00:00Z",
+        "value": 84.0
+      },
+      {
+        "timestamp": "2026-08-07T15:00:00Z",
+        "value": 82.7
+      },
+      {
+        "timestamp": "2026-08-07T17:00:00Z",
+        "value": 81.8
+      },
+      {
+        "timestamp": "2026-08-07T19:00:00Z",
+        "value": 78.5
+      },
+      {
+        "timestamp": "2026-08-07T21:00:00Z",
+        "value": 78.0
+      }
+    ],
+    "sourceDatasets": [
+      "06-ai",
+      "05-missions"
+    ],
+    "visualization": {
+      "preferredChart": "Line Chart",
+      "compatibleCharts": [
+        "Line Chart",
+        "Forecast Dashboard",
+        "Prediction Dashboard",
+        "Executive Forecast",
+        "Planning Dashboard"
+      ],
+      "colorThresholds": {
+        "critical": 40,
+        "watch": 65,
+        "onTarget": 80,
+        "excellent": 92
+      },
+      "dashboardCompatibility": [
+        "Executive Dashboard",
+        "Operational Dashboard",
+        "Digital Twin Overview"
+      ]
+    },
+    "lastUpdated": "2026-08-07T21:00:00Z"
+  },
+  {
+    "id": "FCA-0060",
+    "forecastMetric": "Communication Coverage",
+    "forecastPeriod": "Next 7 Days",
+    "currentValue": 78.0,
+    "forecastValue": 84.3,
+    "expectedMinimum": 78.2,
+    "expectedMaximum": 90.4,
+    "confidence": 82.6,
+    "benchmark": 74.1,
+    "target": 84.2,
+    "trend": "Improving",
+    "expectedChange": 6.3,
+    "forecastReason": "Projection derived from 3 active AI prediction(s) and current mission/recovery trajectory over the next 7 days horizon.",
+    "supportingPredictions": [
+      "PRED-000030",
+      "PRED-000046",
+      "PRED-000049"
+    ],
+    "supportingRiskAssessments": [
+      "RISK-000020",
+      "RISK-000021"
+    ],
+    "supportingRecommendations": [
+      "REC-000019"
+    ],
+    "history": [
+      {
+        "timestamp": "2026-08-06T23:00:00Z",
+        "value": 75.7
+      },
+      {
+        "timestamp": "2026-08-07T01:00:00Z",
+        "value": 78.3
+      },
+      {
+        "timestamp": "2026-08-07T03:00:00Z",
+        "value": 78.4
+      },
+      {
+        "timestamp": "2026-08-07T05:00:00Z",
+        "value": 79.5
+      },
+      {
+        "timestamp": "2026-08-07T07:00:00Z",
+        "value": 78.2
+      },
+      {
+        "timestamp": "2026-08-07T09:00:00Z",
+        "value": 74.2
+      },
+      {
+        "timestamp": "2026-08-07T11:00:00Z",
+        "value": 77.9
+      },
+      {
+        "timestamp": "2026-08-07T13:00:00Z",
+        "value": 82.1
+      },
+      {
+        "timestamp": "2026-08-07T15:00:00Z",
+        "value": 78.1
+      },
+      {
+        "timestamp": "2026-08-07T17:00:00Z",
+        "value": 77.7
+      },
+      {
+        "timestamp": "2026-08-07T19:00:00Z",
+        "value": 79.6
+      },
+      {
+        "timestamp": "2026-08-07T21:00:00Z",
+        "value": 78.0
+      }
+    ],
+    "sourceDatasets": [
+      "06-ai",
+      "05-missions"
+    ],
+    "visualization": {
+      "preferredChart": "Line Chart",
+      "compatibleCharts": [
+        "Line Chart",
+        "Forecast Dashboard",
+        "Prediction Dashboard",
+        "Executive Forecast",
+        "Planning Dashboard"
+      ],
+      "colorThresholds": {
+        "critical": 40,
+        "watch": 65,
+        "onTarget": 80,
+        "excellent": 92
+      },
+      "dashboardCompatibility": [
+        "Executive Dashboard",
+        "Operational Dashboard",
+        "Digital Twin Overview"
+      ]
+    },
+    "lastUpdated": "2026-08-07T21:00:00Z"
+  },
+  {
+    "id": "FCA-0061",
+    "forecastMetric": "AI Confidence",
+    "forecastPeriod": "Next 6 Hours",
+    "currentValue": 90.3,
+    "forecastValue": 91.4,
+    "expectedMinimum": 88.0,
+    "expectedMaximum": 94.8,
+    "confidence": 89.5,
+    "benchmark": 85.8,
+    "target": 97.6,
+    "trend": "Improving",
+    "expectedChange": 1.1,
+    "forecastReason": "Projection derived from 3 active AI prediction(s) and current mission/recovery trajectory over the next 6 hours horizon.",
+    "supportingPredictions": [
+      "PRED-000003",
+      "PRED-000005",
+      "PRED-000008"
+    ],
+    "supportingRiskAssessments": [
+      "RISK-000002",
+      "RISK-000001"
+    ],
+    "supportingRecommendations": [
+      "REC-000022"
+    ],
+    "history": [
+      {
+        "timestamp": "2026-08-06T23:00:00Z",
+        "value": 87.8
+      },
+      {
+        "timestamp": "2026-08-07T01:00:00Z",
+        "value": 85.9
+      },
+      {
+        "timestamp": "2026-08-07T03:00:00Z",
+        "value": 85.3
+      },
+      {
+        "timestamp": "2026-08-07T05:00:00Z",
+        "value": 83.3
+      },
+      {
+        "timestamp": "2026-08-07T07:00:00Z",
+        "value": 86.0
+      },
+      {
+        "timestamp": "2026-08-07T09:00:00Z",
+        "value": 86.8
+      },
+      {
+        "timestamp": "2026-08-07T11:00:00Z",
+        "value": 89.7
+      },
+      {
+        "timestamp": "2026-08-07T13:00:00Z",
+        "value": 90.3
+      },
+      {
+        "timestamp": "2026-08-07T15:00:00Z",
+        "value": 89.2
+      },
+      {
+        "timestamp": "2026-08-07T17:00:00Z",
+        "value": 93.4
+      },
+      {
+        "timestamp": "2026-08-07T19:00:00Z",
+        "value": 91.3
+      },
+      {
+        "timestamp": "2026-08-07T21:00:00Z",
+        "value": 90.3
+      }
+    ],
+    "sourceDatasets": [
+      "06-ai",
+      "05-missions"
+    ],
+    "visualization": {
+      "preferredChart": "Line Chart",
+      "compatibleCharts": [
+        "Line Chart",
+        "Forecast Dashboard",
+        "Prediction Dashboard",
+        "Executive Forecast",
+        "Planning Dashboard"
+      ],
+      "colorThresholds": {
+        "critical": 40,
+        "watch": 65,
+        "onTarget": 80,
+        "excellent": 92
+      },
+      "dashboardCompatibility": [
+        "Executive Dashboard",
+        "Operational Dashboard",
+        "Digital Twin Overview"
+      ]
+    },
+    "lastUpdated": "2026-08-07T21:00:00Z"
+  },
+  {
+    "id": "FCA-0062",
+    "forecastMetric": "AI Confidence",
+    "forecastPeriod": "Next 24 Hours",
+    "currentValue": 90.3,
+    "forecastValue": 91.7,
+    "expectedMinimum": 88.2,
+    "expectedMaximum": 95.2,
+    "confidence": 88.6,
+    "benchmark": 85.8,
+    "target": 97.6,
+    "trend": "Improving",
+    "expectedChange": 1.4,
+    "forecastReason": "Projection derived from 3 active AI prediction(s) and current mission/recovery trajectory over the next 24 hours horizon.",
+    "supportingPredictions": [
+      "PRED-000003",
+      "PRED-000005",
+      "PRED-000008"
+    ],
+    "supportingRiskAssessments": [
+      "RISK-000002",
+      "RISK-000001"
+    ],
+    "supportingRecommendations": [
+      "REC-000022"
+    ],
+    "history": [
+      {
+        "timestamp": "2026-08-06T23:00:00Z",
+        "value": 99.7
+      },
+      {
+        "timestamp": "2026-08-07T01:00:00Z",
+        "value": 97.4
+      },
+      {
+        "timestamp": "2026-08-07T03:00:00Z",
+        "value": 95.5
+      },
+      {
+        "timestamp": "2026-08-07T05:00:00Z",
+        "value": 93.9
+      },
+      {
+        "timestamp": "2026-08-07T07:00:00Z",
+        "value": 94.0
+      },
+      {
+        "timestamp": "2026-08-07T09:00:00Z",
+        "value": 91.7
+      },
+      {
+        "timestamp": "2026-08-07T11:00:00Z",
+        "value": 90.6
+      },
+      {
+        "timestamp": "2026-08-07T13:00:00Z",
+        "value": 89.8
+      },
+      {
+        "timestamp": "2026-08-07T15:00:00Z",
+        "value": 92.1
+      },
+      {
+        "timestamp": "2026-08-07T17:00:00Z",
+        "value": 91.3
+      },
+      {
+        "timestamp": "2026-08-07T19:00:00Z",
+        "value": 91.7
+      },
+      {
+        "timestamp": "2026-08-07T21:00:00Z",
+        "value": 90.3
+      }
+    ],
+    "sourceDatasets": [
+      "06-ai",
+      "05-missions"
+    ],
+    "visualization": {
+      "preferredChart": "Line Chart",
+      "compatibleCharts": [
+        "Line Chart",
+        "Forecast Dashboard",
+        "Prediction Dashboard",
+        "Executive Forecast",
+        "Planning Dashboard"
+      ],
+      "colorThresholds": {
+        "critical": 40,
+        "watch": 65,
+        "onTarget": 80,
+        "excellent": 92
+      },
+      "dashboardCompatibility": [
+        "Executive Dashboard",
+        "Operational Dashboard",
+        "Digital Twin Overview"
+      ]
+    },
+    "lastUpdated": "2026-08-07T21:00:00Z"
+  },
+  {
+    "id": "FCA-0063",
+    "forecastMetric": "AI Confidence",
+    "forecastPeriod": "Next 48 Hours",
+    "currentValue": 90.3,
+    "forecastValue": 92.3,
+    "expectedMinimum": 88.4,
+    "expectedMaximum": 96.2,
+    "confidence": 87.4,
+    "benchmark": 85.8,
+    "target": 97.6,
+    "trend": "Improving",
+    "expectedChange": 2.0,
+    "forecastReason": "Projection derived from 3 active AI prediction(s) and current mission/recovery trajectory over the next 48 hours horizon.",
+    "supportingPredictions": [
+      "PRED-000003",
+      "PRED-000005",
+      "PRED-000008"
+    ],
+    "supportingRiskAssessments": [
+      "RISK-000002",
+      "RISK-000001"
+    ],
+    "supportingRecommendations": [
+      "REC-000022"
+    ],
+    "history": [
+      {
+        "timestamp": "2026-08-06T23:00:00Z",
+        "value": 90.1
+      },
+      {
+        "timestamp": "2026-08-07T01:00:00Z",
+        "value": 93.4
+      },
+      {
+        "timestamp": "2026-08-07T03:00:00Z",
+        "value": 94.2
+      },
+      {
+        "timestamp": "2026-08-07T05:00:00Z",
+        "value": 90.5
+      },
+      {
+        "timestamp": "2026-08-07T07:00:00Z",
+        "value": 93.0
+      },
+      {
+        "timestamp": "2026-08-07T09:00:00Z",
+        "value": 90.1
+      },
+      {
+        "timestamp": "2026-08-07T11:00:00Z",
+        "value": 94.0
+      },
+      {
+        "timestamp": "2026-08-07T13:00:00Z",
+        "value": 90.6
+      },
+      {
+        "timestamp": "2026-08-07T15:00:00Z",
+        "value": 91.2
+      },
+      {
+        "timestamp": "2026-08-07T17:00:00Z",
+        "value": 87.1
+      },
+      {
+        "timestamp": "2026-08-07T19:00:00Z",
+        "value": 89.1
+      },
+      {
+        "timestamp": "2026-08-07T21:00:00Z",
+        "value": 90.3
+      }
+    ],
+    "sourceDatasets": [
+      "06-ai",
+      "05-missions"
+    ],
+    "visualization": {
+      "preferredChart": "Line Chart",
+      "compatibleCharts": [
+        "Line Chart",
+        "Forecast Dashboard",
+        "Prediction Dashboard",
+        "Executive Forecast",
+        "Planning Dashboard"
+      ],
+      "colorThresholds": {
+        "critical": 40,
+        "watch": 65,
+        "onTarget": 80,
+        "excellent": 92
+      },
+      "dashboardCompatibility": [
+        "Executive Dashboard",
+        "Operational Dashboard",
+        "Digital Twin Overview"
+      ]
+    },
+    "lastUpdated": "2026-08-07T21:00:00Z"
+  },
+  {
+    "id": "FCA-0064",
+    "forecastMetric": "AI Confidence",
+    "forecastPeriod": "Next 72 Hours",
+    "currentValue": 90.3,
+    "forecastValue": 94.2,
+    "expectedMinimum": 89.2,
+    "expectedMaximum": 99.2,
+    "confidence": 86.2,
+    "benchmark": 85.8,
+    "target": 97.6,
+    "trend": "Improving",
+    "expectedChange": 3.9,
+    "forecastReason": "Projection derived from 3 active AI prediction(s) and current mission/recovery trajectory over the next 72 hours horizon.",
+    "supportingPredictions": [
+      "PRED-000003",
+      "PRED-000005",
+      "PRED-000008"
+    ],
+    "supportingRiskAssessments": [
+      "RISK-000002",
+      "RISK-000001"
+    ],
+    "supportingRecommendations": [
+      "REC-000022"
+    ],
+    "history": [
+      {
+        "timestamp": "2026-08-06T23:00:00Z",
+        "value": 100.0
+      },
+      {
+        "timestamp": "2026-08-07T01:00:00Z",
+        "value": 100.0
+      },
+      {
+        "timestamp": "2026-08-07T03:00:00Z",
+        "value": 96.7
+      },
+      {
+        "timestamp": "2026-08-07T05:00:00Z",
+        "value": 98.5
+      },
+      {
+        "timestamp": "2026-08-07T07:00:00Z",
+        "value": 95.5
+      },
+      {
+        "timestamp": "2026-08-07T09:00:00Z",
+        "value": 96.0
+      },
+      {
+        "timestamp": "2026-08-07T11:00:00Z",
+        "value": 94.7
+      },
+      {
+        "timestamp": "2026-08-07T13:00:00Z",
+        "value": 92.5
+      },
+      {
+        "timestamp": "2026-08-07T15:00:00Z",
+        "value": 90.8
+      },
+      {
+        "timestamp": "2026-08-07T17:00:00Z",
+        "value": 87.5
+      },
+      {
+        "timestamp": "2026-08-07T19:00:00Z",
+        "value": 91.4
+      },
+      {
+        "timestamp": "2026-08-07T21:00:00Z",
+        "value": 90.3
+      }
+    ],
+    "sourceDatasets": [
+      "06-ai",
+      "05-missions"
+    ],
+    "visualization": {
+      "preferredChart": "Line Chart",
+      "compatibleCharts": [
+        "Line Chart",
+        "Forecast Dashboard",
+        "Prediction Dashboard",
+        "Executive Forecast",
+        "Planning Dashboard"
+      ],
+      "colorThresholds": {
+        "critical": 40,
+        "watch": 65,
+        "onTarget": 80,
+        "excellent": 92
+      },
+      "dashboardCompatibility": [
+        "Executive Dashboard",
+        "Operational Dashboard",
+        "Digital Twin Overview"
+      ]
+    },
+    "lastUpdated": "2026-08-07T21:00:00Z"
+  },
+  {
+    "id": "FCA-0065",
+    "forecastMetric": "AI Confidence",
+    "forecastPeriod": "Next 7 Days",
+    "currentValue": 90.3,
+    "forecastValue": 93.6,
+    "expectedMinimum": 89.0,
+    "expectedMaximum": 98.2,
+    "confidence": 81.4,
+    "benchmark": 85.8,
+    "target": 97.6,
+    "trend": "Improving",
+    "expectedChange": 3.3,
+    "forecastReason": "Projection derived from 3 active AI prediction(s) and current mission/recovery trajectory over the next 7 days horizon.",
+    "supportingPredictions": [
+      "PRED-000003",
+      "PRED-000005",
+      "PRED-000008"
+    ],
+    "supportingRiskAssessments": [
+      "RISK-000002",
+      "RISK-000001"
+    ],
+    "supportingRecommendations": [
+      "REC-000022"
+    ],
+    "history": [
+      {
+        "timestamp": "2026-08-06T23:00:00Z",
+        "value": 92.7
+      },
+      {
+        "timestamp": "2026-08-07T01:00:00Z",
+        "value": 93.1
+      },
+      {
+        "timestamp": "2026-08-07T03:00:00Z",
+        "value": 92.1
+      },
+      {
+        "timestamp": "2026-08-07T05:00:00Z",
+        "value": 89.8
+      },
+      {
+        "timestamp": "2026-08-07T07:00:00Z",
+        "value": 87.0
+      },
+      {
+        "timestamp": "2026-08-07T09:00:00Z",
+        "value": 87.8
+      },
+      {
+        "timestamp": "2026-08-07T11:00:00Z",
+        "value": 88.9
+      },
+      {
+        "timestamp": "2026-08-07T13:00:00Z",
+        "value": 87.1
+      },
+      {
+        "timestamp": "2026-08-07T15:00:00Z",
+        "value": 86.3
+      },
+      {
+        "timestamp": "2026-08-07T17:00:00Z",
+        "value": 88.1
+      },
+      {
+        "timestamp": "2026-08-07T19:00:00Z",
+        "value": 86.4
+      },
+      {
+        "timestamp": "2026-08-07T21:00:00Z",
+        "value": 90.3
+      }
+    ],
+    "sourceDatasets": [
+      "06-ai",
+      "05-missions"
+    ],
+    "visualization": {
+      "preferredChart": "Line Chart",
+      "compatibleCharts": [
+        "Line Chart",
+        "Forecast Dashboard",
+        "Prediction Dashboard",
+        "Executive Forecast",
+        "Planning Dashboard"
+      ],
+      "colorThresholds": {
+        "critical": 40,
+        "watch": 65,
+        "onTarget": 80,
+        "excellent": 92
+      },
+      "dashboardCompatibility": [
+        "Executive Dashboard",
+        "Operational Dashboard",
+        "Digital Twin Overview"
+      ]
+    },
+    "lastUpdated": "2026-08-07T21:00:00Z"
+  },
+  {
+    "id": "FCA-0066",
+    "forecastMetric": "Operational Readiness",
+    "forecastPeriod": "Next 6 Hours",
+    "currentValue": 86.5,
+    "forecastValue": 87.1,
+    "expectedMinimum": 84.2,
+    "expectedMaximum": 90.0,
+    "confidence": 88.4,
+    "benchmark": 82.1,
+    "target": 93.4,
+    "trend": "Improving",
+    "expectedChange": 0.6,
+    "forecastReason": "Projection derived from 3 active AI prediction(s) and current mission/recovery trajectory over the next 6 hours horizon.",
+    "supportingPredictions": [
+      "PRED-000026",
+      "PRED-000033",
+      "PRED-000037"
+    ],
+    "supportingRiskAssessments": [
+      "RISK-000020",
+      "RISK-000021"
+    ],
+    "supportingRecommendations": [
+      "REC-000009",
+      "REC-000021"
+    ],
+    "history": [
+      {
+        "timestamp": "2026-08-06T23:00:00Z",
+        "value": 93.3
+      },
+      {
+        "timestamp": "2026-08-07T01:00:00Z",
+        "value": 93.9
+      },
+      {
+        "timestamp": "2026-08-07T03:00:00Z",
+        "value": 92.1
+      },
+      {
+        "timestamp": "2026-08-07T05:00:00Z",
+        "value": 89.6
+      },
+      {
+        "timestamp": "2026-08-07T07:00:00Z",
+        "value": 87.2
+      },
+      {
+        "timestamp": "2026-08-07T09:00:00Z",
+        "value": 87.4
+      },
+      {
+        "timestamp": "2026-08-07T11:00:00Z",
+        "value": 87.8
+      },
+      {
+        "timestamp": "2026-08-07T13:00:00Z",
+        "value": 87.0
+      },
+      {
+        "timestamp": "2026-08-07T15:00:00Z",
+        "value": 88.0
+      },
+      {
+        "timestamp": "2026-08-07T17:00:00Z",
+        "value": 87.6
+      },
+      {
+        "timestamp": "2026-08-07T19:00:00Z",
+        "value": 89.6
+      },
+      {
+        "timestamp": "2026-08-07T21:00:00Z",
+        "value": 86.5
+      }
+    ],
+    "sourceDatasets": [
+      "06-ai",
+      "05-missions"
+    ],
+    "visualization": {
+      "preferredChart": "Line Chart",
+      "compatibleCharts": [
+        "Line Chart",
+        "Forecast Dashboard",
+        "Prediction Dashboard",
+        "Executive Forecast",
+        "Planning Dashboard"
+      ],
+      "colorThresholds": {
+        "critical": 40,
+        "watch": 65,
+        "onTarget": 80,
+        "excellent": 92
+      },
+      "dashboardCompatibility": [
+        "Executive Dashboard",
+        "Operational Dashboard",
+        "Digital Twin Overview"
+      ]
+    },
+    "lastUpdated": "2026-08-07T21:00:00Z"
+  },
+  {
+    "id": "FCA-0067",
+    "forecastMetric": "Operational Readiness",
+    "forecastPeriod": "Next 24 Hours",
+    "currentValue": 86.5,
+    "forecastValue": 88.6,
+    "expectedMinimum": 84.8,
+    "expectedMaximum": 92.4,
+    "confidence": 87.5,
+    "benchmark": 82.1,
+    "target": 93.4,
+    "trend": "Improving",
+    "expectedChange": 2.1,
+    "forecastReason": "Projection derived from 3 active AI prediction(s) and current mission/recovery trajectory over the next 24 hours horizon.",
+    "supportingPredictions": [
+      "PRED-000026",
+      "PRED-000033",
+      "PRED-000037"
+    ],
+    "supportingRiskAssessments": [
+      "RISK-000020",
+      "RISK-000021"
+    ],
+    "supportingRecommendations": [
+      "REC-000009",
+      "REC-000021"
+    ],
+    "history": [
+      {
+        "timestamp": "2026-08-06T23:00:00Z",
+        "value": 95.1
+      },
+      {
+        "timestamp": "2026-08-07T01:00:00Z",
+        "value": 94.1
+      },
+      {
+        "timestamp": "2026-08-07T03:00:00Z",
+        "value": 91.9
+      },
+      {
+        "timestamp": "2026-08-07T05:00:00Z",
+        "value": 93.6
+      },
+      {
+        "timestamp": "2026-08-07T07:00:00Z",
+        "value": 92.9
+      },
+      {
+        "timestamp": "2026-08-07T09:00:00Z",
+        "value": 92.0
+      },
+      {
+        "timestamp": "2026-08-07T11:00:00Z",
+        "value": 88.5
+      },
+      {
+        "timestamp": "2026-08-07T13:00:00Z",
+        "value": 87.2
+      },
+      {
+        "timestamp": "2026-08-07T15:00:00Z",
+        "value": 86.1
+      },
+      {
+        "timestamp": "2026-08-07T17:00:00Z",
+        "value": 87.0
+      },
+      {
+        "timestamp": "2026-08-07T19:00:00Z",
+        "value": 85.6
+      },
+      {
+        "timestamp": "2026-08-07T21:00:00Z",
+        "value": 86.5
+      }
+    ],
+    "sourceDatasets": [
+      "06-ai",
+      "05-missions"
+    ],
+    "visualization": {
+      "preferredChart": "Line Chart",
+      "compatibleCharts": [
+        "Line Chart",
+        "Forecast Dashboard",
+        "Prediction Dashboard",
+        "Executive Forecast",
+        "Planning Dashboard"
+      ],
+      "colorThresholds": {
+        "critical": 40,
+        "watch": 65,
+        "onTarget": 80,
+        "excellent": 92
+      },
+      "dashboardCompatibility": [
+        "Executive Dashboard",
+        "Operational Dashboard",
+        "Digital Twin Overview"
+      ]
+    },
+    "lastUpdated": "2026-08-07T21:00:00Z"
+  },
+  {
+    "id": "FCA-0068",
+    "forecastMetric": "Operational Readiness",
+    "forecastPeriod": "Next 48 Hours",
+    "currentValue": 86.5,
+    "forecastValue": 89.4,
+    "expectedMinimum": 85.0,
+    "expectedMaximum": 93.8,
+    "confidence": 86.3,
+    "benchmark": 82.1,
+    "target": 93.4,
+    "trend": "Improving",
+    "expectedChange": 2.9,
+    "forecastReason": "Projection derived from 3 active AI prediction(s) and current mission/recovery trajectory over the next 48 hours horizon.",
+    "supportingPredictions": [
+      "PRED-000026",
+      "PRED-000033",
+      "PRED-000037"
+    ],
+    "supportingRiskAssessments": [
+      "RISK-000020",
+      "RISK-000021"
+    ],
+    "supportingRecommendations": [
+      "REC-000009",
+      "REC-000021"
+    ],
+    "history": [
+      {
+        "timestamp": "2026-08-06T23:00:00Z",
+        "value": 92.2
+      },
+      {
+        "timestamp": "2026-08-07T01:00:00Z",
+        "value": 91.2
+      },
+      {
+        "timestamp": "2026-08-07T03:00:00Z",
+        "value": 90.7
+      },
+      {
+        "timestamp": "2026-08-07T05:00:00Z",
+        "value": 87.2
+      },
+      {
+        "timestamp": "2026-08-07T07:00:00Z",
+        "value": 89.1
+      },
+      {
+        "timestamp": "2026-08-07T09:00:00Z",
+        "value": 86.3
+      },
+      {
+        "timestamp": "2026-08-07T11:00:00Z",
+        "value": 85.8
+      },
+      {
+        "timestamp": "2026-08-07T13:00:00Z",
+        "value": 84.0
+      },
+      {
+        "timestamp": "2026-08-07T15:00:00Z",
+        "value": 81.9
+      },
+      {
+        "timestamp": "2026-08-07T17:00:00Z",
+        "value": 85.9
+      },
+      {
+        "timestamp": "2026-08-07T19:00:00Z",
+        "value": 84.0
+      },
+      {
+        "timestamp": "2026-08-07T21:00:00Z",
+        "value": 86.5
+      }
+    ],
+    "sourceDatasets": [
+      "06-ai",
+      "05-missions"
+    ],
+    "visualization": {
+      "preferredChart": "Line Chart",
+      "compatibleCharts": [
+        "Line Chart",
+        "Forecast Dashboard",
+        "Prediction Dashboard",
+        "Executive Forecast",
+        "Planning Dashboard"
+      ],
+      "colorThresholds": {
+        "critical": 40,
+        "watch": 65,
+        "onTarget": 80,
+        "excellent": 92
+      },
+      "dashboardCompatibility": [
+        "Executive Dashboard",
+        "Operational Dashboard",
+        "Digital Twin Overview"
+      ]
+    },
+    "lastUpdated": "2026-08-07T21:00:00Z"
+  },
+  {
+    "id": "FCA-0069",
+    "forecastMetric": "Operational Readiness",
+    "forecastPeriod": "Next 72 Hours",
+    "currentValue": 86.5,
+    "forecastValue": 89.3,
+    "expectedMinimum": 85.0,
+    "expectedMaximum": 93.6,
+    "confidence": 85.1,
+    "benchmark": 82.1,
+    "target": 93.4,
+    "trend": "Improving",
+    "expectedChange": 2.8,
+    "forecastReason": "Projection derived from 3 active AI prediction(s) and current mission/recovery trajectory over the next 72 hours horizon.",
+    "supportingPredictions": [
+      "PRED-000026",
+      "PRED-000033",
+      "PRED-000037"
+    ],
+    "supportingRiskAssessments": [
+      "RISK-000020",
+      "RISK-000021"
+    ],
+    "supportingRecommendations": [
+      "REC-000009",
+      "REC-000021"
+    ],
+    "history": [
+      {
+        "timestamp": "2026-08-06T23:00:00Z",
+        "value": 89.7
+      },
+      {
+        "timestamp": "2026-08-07T01:00:00Z",
+        "value": 90.9
+      },
+      {
+        "timestamp": "2026-08-07T03:00:00Z",
+        "value": 88.7
+      },
+      {
+        "timestamp": "2026-08-07T05:00:00Z",
+        "value": 84.8
+      },
+      {
+        "timestamp": "2026-08-07T07:00:00Z",
+        "value": 84.6
+      },
+      {
+        "timestamp": "2026-08-07T09:00:00Z",
+        "value": 87.3
+      },
+      {
+        "timestamp": "2026-08-07T11:00:00Z",
+        "value": 84.4
+      },
+      {
+        "timestamp": "2026-08-07T13:00:00Z",
+        "value": 88.0
+      },
+      {
+        "timestamp": "2026-08-07T15:00:00Z",
+        "value": 90.1
+      },
+      {
+        "timestamp": "2026-08-07T17:00:00Z",
+        "value": 88.5
+      },
+      {
+        "timestamp": "2026-08-07T19:00:00Z",
+        "value": 89.7
+      },
+      {
+        "timestamp": "2026-08-07T21:00:00Z",
+        "value": 86.5
+      }
+    ],
+    "sourceDatasets": [
+      "06-ai",
+      "05-missions"
+    ],
+    "visualization": {
+      "preferredChart": "Line Chart",
+      "compatibleCharts": [
+        "Line Chart",
+        "Forecast Dashboard",
+        "Prediction Dashboard",
+        "Executive Forecast",
+        "Planning Dashboard"
+      ],
+      "colorThresholds": {
+        "critical": 40,
+        "watch": 65,
+        "onTarget": 80,
+        "excellent": 92
+      },
+      "dashboardCompatibility": [
+        "Executive Dashboard",
+        "Operational Dashboard",
+        "Digital Twin Overview"
+      ]
+    },
+    "lastUpdated": "2026-08-07T21:00:00Z"
+  },
+  {
+    "id": "FCA-0070",
+    "forecastMetric": "Operational Readiness",
+    "forecastPeriod": "Next 7 Days",
+    "currentValue": 86.5,
+    "forecastValue": 89.5,
+    "expectedMinimum": 85.1,
+    "expectedMaximum": 93.9,
+    "confidence": 80.3,
+    "benchmark": 82.1,
+    "target": 93.4,
+    "trend": "Improving",
+    "expectedChange": 3.0,
+    "forecastReason": "Projection derived from 3 active AI prediction(s) and current mission/recovery trajectory over the next 7 days horizon.",
+    "supportingPredictions": [
+      "PRED-000026",
+      "PRED-000033",
+      "PRED-000037"
+    ],
+    "supportingRiskAssessments": [
+      "RISK-000020",
+      "RISK-000021"
+    ],
+    "supportingRecommendations": [
+      "REC-000009",
+      "REC-000021"
+    ],
+    "history": [
+      {
+        "timestamp": "2026-08-06T23:00:00Z",
+        "value": 94.9
+      },
+      {
+        "timestamp": "2026-08-07T01:00:00Z",
+        "value": 96.2
+      },
+      {
+        "timestamp": "2026-08-07T03:00:00Z",
+        "value": 95.3
+      },
+      {
+        "timestamp": "2026-08-07T05:00:00Z",
+        "value": 92.7
+      },
+      {
+        "timestamp": "2026-08-07T07:00:00Z",
+        "value": 94.9
+      },
+      {
+        "timestamp": "2026-08-07T09:00:00Z",
+        "value": 93.3
+      },
+      {
+        "timestamp": "2026-08-07T11:00:00Z",
+        "value": 90.6
+      },
+      {
+        "timestamp": "2026-08-07T13:00:00Z",
+        "value": 89.7
+      },
+      {
+        "timestamp": "2026-08-07T15:00:00Z",
+        "value": 86.9
+      },
+      {
+        "timestamp": "2026-08-07T17:00:00Z",
+        "value": 87.7
+      },
+      {
+        "timestamp": "2026-08-07T19:00:00Z",
+        "value": 86.0
+      },
+      {
+        "timestamp": "2026-08-07T21:00:00Z",
+        "value": 86.5
+      }
+    ],
+    "sourceDatasets": [
+      "06-ai",
+      "05-missions"
+    ],
+    "visualization": {
+      "preferredChart": "Line Chart",
+      "compatibleCharts": [
+        "Line Chart",
+        "Forecast Dashboard",
+        "Prediction Dashboard",
+        "Executive Forecast",
+        "Planning Dashboard"
+      ],
+      "colorThresholds": {
+        "critical": 40,
+        "watch": 65,
+        "onTarget": 80,
+        "excellent": 92
+      },
+      "dashboardCompatibility": [
+        "Executive Dashboard",
+        "Operational Dashboard",
+        "Digital Twin Overview"
+      ]
+    },
+    "lastUpdated": "2026-08-07T21:00:00Z"
+  }
+]

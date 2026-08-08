@@ -1,0 +1,3459 @@
+[
+  {
+    "id": "RPB-001",
+    "name": "Hospital Backup Power Failure Response",
+    "description": "Defines the AI reasoning sequence used to analyze and respond to: Battery or generator telemetry on a hospital drops below safe threshold.",
+    "category": "Hospital Protection",
+    "trigger": "Battery or generator telemetry on a hospital drops below safe threshold.",
+    "supportedIncidentTypes": [
+      "Power Station Failure",
+      "Severe Weather Power Disruption"
+    ],
+    "requiredDatasets": [
+      "03-telemetry/Telemetry.json",
+      "04-alerts/alerts.json",
+      "04-alerts/incidents.json",
+      "05-missions/mission-groups.json",
+      "02-resources"
+    ],
+    "analysisSteps": [
+      {
+        "stepNumber": 1,
+        "title": "Detect anomaly",
+        "description": "Identify the triggering telemetry deviation or alert.",
+        "requiredDataset": "03-telemetry/Telemetry.json",
+        "generatedOutput": "Anomaly signature",
+        "estimatedExecutionTimeMilliseconds": 124
+      },
+      {
+        "stepNumber": 2,
+        "title": "Validate telemetry",
+        "description": "Cross-check the anomaly against telemetry rules and recent history.",
+        "requiredDataset": "03-telemetry/telemetry-rules.json",
+        "generatedOutput": "Validated telemetry window",
+        "estimatedExecutionTimeMilliseconds": 70
+      },
+      {
+        "stepNumber": 3,
+        "title": "Correlate alerts",
+        "description": "Group related alerts into a single incident context.",
+        "requiredDataset": "04-alerts/alerts.json",
+        "generatedOutput": "Alert cluster",
+        "estimatedExecutionTimeMilliseconds": 59
+      },
+      {
+        "stepNumber": 4,
+        "title": "Analyze asset trend",
+        "description": "Analyze the affected asset's short-term performance trend.",
+        "requiredDataset": "03-telemetry/Telemetry.json",
+        "generatedOutput": "Trend curve",
+        "estimatedExecutionTimeMilliseconds": 83
+      },
+      {
+        "stepNumber": 5,
+        "title": "Check nearby resources",
+        "description": "Identify nearby available repair teams, generators, batteries or fuel trucks.",
+        "requiredDataset": "02-resources",
+        "generatedOutput": "Candidate resource list",
+        "estimatedExecutionTimeMilliseconds": 31
+      },
+      {
+        "stepNumber": 6,
+        "title": "Check fuel availability",
+        "description": "Verify fuel reserves of candidate generators, trucks and warehouses.",
+        "requiredDataset": "02-resources/fuelTrucks.json",
+        "generatedOutput": "Fuel availability score",
+        "estimatedExecutionTimeMilliseconds": 190
+      },
+      {
+        "stepNumber": 7,
+        "title": "Estimate travel time",
+        "description": "Estimate travel time and distance for candidate resources.",
+        "requiredDataset": "05-missions/resource-assignments.json",
+        "generatedOutput": "Travel time estimate",
+        "estimatedExecutionTimeMilliseconds": 153
+      },
+      {
+        "stepNumber": 8,
+        "title": "Evaluate asset criticality",
+        "description": "Evaluate population and infrastructure criticality of the affected asset.",
+        "requiredDataset": "01-infrastructure",
+        "generatedOutput": "Criticality score",
+        "estimatedExecutionTimeMilliseconds": 16
+      }
+    ],
+    "decisionCriteria": [
+      "Repair team ETA under 30 minutes",
+      "Generator within 10 km",
+      "Substation load above 85%",
+      "Historical incident similarity above 80%",
+      "Fuel availability above 35%",
+      "Resource available"
+    ],
+    "confidenceCalculation": "Weighted average of telemetry quality, historical similarity, resource availability, weather reliability and infrastructure health, normalized to a 0-100 confidence score.",
+    "generatedOutputs": [
+      "Prediction",
+      "Risk Assessment",
+      "Recommendation"
+    ],
+    "fallbackLogic": {
+      "primaryStrategy": "Execute highest-confidence recommendation automatically flagged for operator approval.",
+      "secondaryStrategy": "Fall back to next-ranked alternative recommendation if primary resource is unavailable.",
+      "emergencyStrategy": "Escalate to manual operator review with all supporting evidence attached.",
+      "operatorReview": "Required whenever overall confidence falls below 80% or resource conflicts are detected."
+    },
+    "reasoningGraph": {
+      "nodes": [
+        "Input Data",
+        "Analysis",
+        "Predictions",
+        "Risk Assessment",
+        "Alternatives",
+        "Optimization",
+        "Recommendation",
+        "Confidence Calculation"
+      ],
+      "edges": [
+        [
+          "Input Data",
+          "Analysis"
+        ],
+        [
+          "Analysis",
+          "Predictions"
+        ],
+        [
+          "Predictions",
+          "Risk Assessment"
+        ],
+        [
+          "Risk Assessment",
+          "Alternatives"
+        ],
+        [
+          "Alternatives",
+          "Optimization"
+        ],
+        [
+          "Optimization",
+          "Recommendation"
+        ],
+        [
+          "Recommendation",
+          "Confidence Calculation"
+        ]
+      ]
+    },
+    "averageExecutionTimeMilliseconds": 726,
+    "averageConfidence": 85.4,
+    "createdAt": "2026-04-29T12:00:00Z",
+    "updatedAt": "2026-08-05T12:00:00Z"
+  },
+  {
+    "id": "RPB-002",
+    "name": "Shelter Power Loss Response",
+    "description": "Defines the AI reasoning sequence used to analyze and respond to: Shelter battery or generator telemetry indicates imminent power loss.",
+    "category": "Infrastructure Protection",
+    "trigger": "Shelter battery or generator telemetry indicates imminent power loss.",
+    "supportedIncidentTypes": [
+      "Power Station Failure",
+      "Severe Weather Power Disruption"
+    ],
+    "requiredDatasets": [
+      "03-telemetry/Telemetry.json",
+      "04-alerts/alerts.json",
+      "04-alerts/incidents.json",
+      "05-missions/mission-groups.json",
+      "02-resources"
+    ],
+    "analysisSteps": [
+      {
+        "stepNumber": 1,
+        "title": "Detect anomaly",
+        "description": "Identify the triggering telemetry deviation or alert.",
+        "requiredDataset": "03-telemetry/Telemetry.json",
+        "generatedOutput": "Anomaly signature",
+        "estimatedExecutionTimeMilliseconds": 170
+      },
+      {
+        "stepNumber": 2,
+        "title": "Validate telemetry",
+        "description": "Cross-check the anomaly against telemetry rules and recent history.",
+        "requiredDataset": "03-telemetry/telemetry-rules.json",
+        "generatedOutput": "Validated telemetry window",
+        "estimatedExecutionTimeMilliseconds": 181
+      },
+      {
+        "stepNumber": 3,
+        "title": "Correlate alerts",
+        "description": "Group related alerts into a single incident context.",
+        "requiredDataset": "04-alerts/alerts.json",
+        "generatedOutput": "Alert cluster",
+        "estimatedExecutionTimeMilliseconds": 109
+      },
+      {
+        "stepNumber": 4,
+        "title": "Analyze asset trend",
+        "description": "Analyze the affected asset's short-term performance trend.",
+        "requiredDataset": "03-telemetry/Telemetry.json",
+        "generatedOutput": "Trend curve",
+        "estimatedExecutionTimeMilliseconds": 39
+      },
+      {
+        "stepNumber": 5,
+        "title": "Check nearby resources",
+        "description": "Identify nearby available repair teams, generators, batteries or fuel trucks.",
+        "requiredDataset": "02-resources",
+        "generatedOutput": "Candidate resource list",
+        "estimatedExecutionTimeMilliseconds": 104
+      },
+      {
+        "stepNumber": 6,
+        "title": "Check fuel availability",
+        "description": "Verify fuel reserves of candidate generators, trucks and warehouses.",
+        "requiredDataset": "02-resources/fuelTrucks.json",
+        "generatedOutput": "Fuel availability score",
+        "estimatedExecutionTimeMilliseconds": 148
+      },
+      {
+        "stepNumber": 7,
+        "title": "Estimate travel time",
+        "description": "Estimate travel time and distance for candidate resources.",
+        "requiredDataset": "05-missions/resource-assignments.json",
+        "generatedOutput": "Travel time estimate",
+        "estimatedExecutionTimeMilliseconds": 103
+      },
+      {
+        "stepNumber": 8,
+        "title": "Evaluate asset criticality",
+        "description": "Evaluate population and infrastructure criticality of the affected asset.",
+        "requiredDataset": "01-infrastructure",
+        "generatedOutput": "Criticality score",
+        "estimatedExecutionTimeMilliseconds": 79
+      },
+      {
+        "stepNumber": 9,
+        "title": "Generate prediction",
+        "description": "Generate a forward-looking prediction of the failure timeline.",
+        "requiredDataset": "06-ai/predictions.json",
+        "generatedOutput": "Prediction record",
+        "estimatedExecutionTimeMilliseconds": 169
+      },
+      {
+        "stepNumber": 10,
+        "title": "Generate risk assessment",
+        "description": "Aggregate risk factors into a unified risk score.",
+        "requiredDataset": "06-ai/risk-assessments.json",
+        "generatedOutput": "Risk assessment record",
+        "estimatedExecutionTimeMilliseconds": 109
+      },
+      {
+        "stepNumber": 11,
+        "title": "Compare response options",
+        "description": "Compare candidate response strategies against optimization goals.",
+        "requiredDataset": "05-missions/mission-types.json",
+        "generatedOutput": "Ranked strategy list",
+        "estimatedExecutionTimeMilliseconds": 108
+      }
+    ],
+    "decisionCriteria": [
+      "Communication operational",
+      "Mission success probability above 90%",
+      "Repair team ETA under 30 minutes",
+      "Resource available",
+      "Fuel availability above 35%",
+      "Historical incident similarity above 80%"
+    ],
+    "confidenceCalculation": "Weighted average of telemetry quality, historical similarity, resource availability, weather reliability and infrastructure health, normalized to a 0-100 confidence score.",
+    "generatedOutputs": [
+      "Prediction",
+      "Risk Assessment",
+      "Recommendation"
+    ],
+    "fallbackLogic": {
+      "primaryStrategy": "Execute highest-confidence recommendation automatically flagged for operator approval.",
+      "secondaryStrategy": "Fall back to next-ranked alternative recommendation if primary resource is unavailable.",
+      "emergencyStrategy": "Escalate to manual operator review with all supporting evidence attached.",
+      "operatorReview": "Required whenever overall confidence falls below 80% or resource conflicts are detected."
+    },
+    "reasoningGraph": {
+      "nodes": [
+        "Input Data",
+        "Analysis",
+        "Predictions",
+        "Risk Assessment",
+        "Alternatives",
+        "Optimization",
+        "Recommendation",
+        "Confidence Calculation"
+      ],
+      "edges": [
+        [
+          "Input Data",
+          "Analysis"
+        ],
+        [
+          "Analysis",
+          "Predictions"
+        ],
+        [
+          "Predictions",
+          "Risk Assessment"
+        ],
+        [
+          "Risk Assessment",
+          "Alternatives"
+        ],
+        [
+          "Alternatives",
+          "Optimization"
+        ],
+        [
+          "Optimization",
+          "Recommendation"
+        ],
+        [
+          "Recommendation",
+          "Confidence Calculation"
+        ]
+      ]
+    },
+    "averageExecutionTimeMilliseconds": 1319,
+    "averageConfidence": 86.4,
+    "createdAt": "2026-02-19T12:00:00Z",
+    "updatedAt": "2026-07-30T12:00:00Z"
+  },
+  {
+    "id": "RPB-003",
+    "name": "Substation Overload Mitigation",
+    "description": "Defines the AI reasoning sequence used to analyze and respond to: Substation load percentage exceeds safe operating threshold.",
+    "category": "Infrastructure Protection",
+    "trigger": "Substation load percentage exceeds safe operating threshold.",
+    "supportedIncidentTypes": [
+      "Power Station Failure"
+    ],
+    "requiredDatasets": [
+      "03-telemetry/Telemetry.json",
+      "04-alerts/alerts.json",
+      "04-alerts/incidents.json",
+      "05-missions/mission-groups.json",
+      "02-resources"
+    ],
+    "analysisSteps": [
+      {
+        "stepNumber": 1,
+        "title": "Detect anomaly",
+        "description": "Identify the triggering telemetry deviation or alert.",
+        "requiredDataset": "03-telemetry/Telemetry.json",
+        "generatedOutput": "Anomaly signature",
+        "estimatedExecutionTimeMilliseconds": 151
+      },
+      {
+        "stepNumber": 2,
+        "title": "Validate telemetry",
+        "description": "Cross-check the anomaly against telemetry rules and recent history.",
+        "requiredDataset": "03-telemetry/telemetry-rules.json",
+        "generatedOutput": "Validated telemetry window",
+        "estimatedExecutionTimeMilliseconds": 38
+      },
+      {
+        "stepNumber": 3,
+        "title": "Correlate alerts",
+        "description": "Group related alerts into a single incident context.",
+        "requiredDataset": "04-alerts/alerts.json",
+        "generatedOutput": "Alert cluster",
+        "estimatedExecutionTimeMilliseconds": 89
+      },
+      {
+        "stepNumber": 4,
+        "title": "Analyze asset trend",
+        "description": "Analyze the affected asset's short-term performance trend.",
+        "requiredDataset": "03-telemetry/Telemetry.json",
+        "generatedOutput": "Trend curve",
+        "estimatedExecutionTimeMilliseconds": 86
+      },
+      {
+        "stepNumber": 5,
+        "title": "Check nearby resources",
+        "description": "Identify nearby available repair teams, generators, batteries or fuel trucks.",
+        "requiredDataset": "02-resources",
+        "generatedOutput": "Candidate resource list",
+        "estimatedExecutionTimeMilliseconds": 167
+      },
+      {
+        "stepNumber": 6,
+        "title": "Check fuel availability",
+        "description": "Verify fuel reserves of candidate generators, trucks and warehouses.",
+        "requiredDataset": "02-resources/fuelTrucks.json",
+        "generatedOutput": "Fuel availability score",
+        "estimatedExecutionTimeMilliseconds": 179
+      },
+      {
+        "stepNumber": 7,
+        "title": "Estimate travel time",
+        "description": "Estimate travel time and distance for candidate resources.",
+        "requiredDataset": "05-missions/resource-assignments.json",
+        "generatedOutput": "Travel time estimate",
+        "estimatedExecutionTimeMilliseconds": 70
+      },
+      {
+        "stepNumber": 8,
+        "title": "Evaluate asset criticality",
+        "description": "Evaluate population and infrastructure criticality of the affected asset.",
+        "requiredDataset": "01-infrastructure",
+        "generatedOutput": "Criticality score",
+        "estimatedExecutionTimeMilliseconds": 22
+      },
+      {
+        "stepNumber": 9,
+        "title": "Generate prediction",
+        "description": "Generate a forward-looking prediction of the failure timeline.",
+        "requiredDataset": "06-ai/predictions.json",
+        "generatedOutput": "Prediction record",
+        "estimatedExecutionTimeMilliseconds": 36
+      },
+      {
+        "stepNumber": 10,
+        "title": "Generate risk assessment",
+        "description": "Aggregate risk factors into a unified risk score.",
+        "requiredDataset": "06-ai/risk-assessments.json",
+        "generatedOutput": "Risk assessment record",
+        "estimatedExecutionTimeMilliseconds": 122
+      }
+    ],
+    "decisionCriteria": [
+      "Battery below 15%",
+      "Generator within 10 km",
+      "Repair team ETA under 30 minutes",
+      "Population impact above 20,000",
+      "Mission success probability above 90%",
+      "Fuel availability above 35%"
+    ],
+    "confidenceCalculation": "Weighted average of telemetry quality, historical similarity, resource availability, weather reliability and infrastructure health, normalized to a 0-100 confidence score.",
+    "generatedOutputs": [
+      "Prediction",
+      "Risk Assessment",
+      "Recommendation"
+    ],
+    "fallbackLogic": {
+      "primaryStrategy": "Execute highest-confidence recommendation automatically flagged for operator approval.",
+      "secondaryStrategy": "Fall back to next-ranked alternative recommendation if primary resource is unavailable.",
+      "emergencyStrategy": "Escalate to manual operator review with all supporting evidence attached.",
+      "operatorReview": "Required whenever overall confidence falls below 80% or resource conflicts are detected."
+    },
+    "reasoningGraph": {
+      "nodes": [
+        "Input Data",
+        "Analysis",
+        "Predictions",
+        "Risk Assessment",
+        "Alternatives",
+        "Optimization",
+        "Recommendation",
+        "Confidence Calculation"
+      ],
+      "edges": [
+        [
+          "Input Data",
+          "Analysis"
+        ],
+        [
+          "Analysis",
+          "Predictions"
+        ],
+        [
+          "Predictions",
+          "Risk Assessment"
+        ],
+        [
+          "Risk Assessment",
+          "Alternatives"
+        ],
+        [
+          "Alternatives",
+          "Optimization"
+        ],
+        [
+          "Optimization",
+          "Recommendation"
+        ],
+        [
+          "Recommendation",
+          "Confidence Calculation"
+        ]
+      ]
+    },
+    "averageExecutionTimeMilliseconds": 960,
+    "averageConfidence": 85.3,
+    "createdAt": "2026-02-10T12:00:00Z",
+    "updatedAt": "2026-07-24T12:00:00Z"
+  },
+  {
+    "id": "RPB-004",
+    "name": "Power Station Failure Cascade Analysis",
+    "description": "Defines the AI reasoning sequence used to analyze and respond to: Power station output drops below safe operating capacity.",
+    "category": "Infrastructure Protection",
+    "trigger": "Power station output drops below safe operating capacity.",
+    "supportedIncidentTypes": [
+      "Power Station Failure"
+    ],
+    "requiredDatasets": [
+      "03-telemetry/Telemetry.json",
+      "04-alerts/alerts.json",
+      "04-alerts/incidents.json",
+      "05-missions/mission-groups.json",
+      "02-resources"
+    ],
+    "analysisSteps": [
+      {
+        "stepNumber": 1,
+        "title": "Detect anomaly",
+        "description": "Identify the triggering telemetry deviation or alert.",
+        "requiredDataset": "03-telemetry/Telemetry.json",
+        "generatedOutput": "Anomaly signature",
+        "estimatedExecutionTimeMilliseconds": 70
+      },
+      {
+        "stepNumber": 2,
+        "title": "Validate telemetry",
+        "description": "Cross-check the anomaly against telemetry rules and recent history.",
+        "requiredDataset": "03-telemetry/telemetry-rules.json",
+        "generatedOutput": "Validated telemetry window",
+        "estimatedExecutionTimeMilliseconds": 140
+      },
+      {
+        "stepNumber": 3,
+        "title": "Correlate alerts",
+        "description": "Group related alerts into a single incident context.",
+        "requiredDataset": "04-alerts/alerts.json",
+        "generatedOutput": "Alert cluster",
+        "estimatedExecutionTimeMilliseconds": 95
+      },
+      {
+        "stepNumber": 4,
+        "title": "Analyze asset trend",
+        "description": "Analyze the affected asset's short-term performance trend.",
+        "requiredDataset": "03-telemetry/Telemetry.json",
+        "generatedOutput": "Trend curve",
+        "estimatedExecutionTimeMilliseconds": 75
+      },
+      {
+        "stepNumber": 5,
+        "title": "Check nearby resources",
+        "description": "Identify nearby available repair teams, generators, batteries or fuel trucks.",
+        "requiredDataset": "02-resources",
+        "generatedOutput": "Candidate resource list",
+        "estimatedExecutionTimeMilliseconds": 55
+      },
+      {
+        "stepNumber": 6,
+        "title": "Check fuel availability",
+        "description": "Verify fuel reserves of candidate generators, trucks and warehouses.",
+        "requiredDataset": "02-resources/fuelTrucks.json",
+        "generatedOutput": "Fuel availability score",
+        "estimatedExecutionTimeMilliseconds": 160
+      },
+      {
+        "stepNumber": 7,
+        "title": "Estimate travel time",
+        "description": "Estimate travel time and distance for candidate resources.",
+        "requiredDataset": "05-missions/resource-assignments.json",
+        "generatedOutput": "Travel time estimate",
+        "estimatedExecutionTimeMilliseconds": 28
+      },
+      {
+        "stepNumber": 8,
+        "title": "Evaluate asset criticality",
+        "description": "Evaluate population and infrastructure criticality of the affected asset.",
+        "requiredDataset": "01-infrastructure",
+        "generatedOutput": "Criticality score",
+        "estimatedExecutionTimeMilliseconds": 154
+      }
+    ],
+    "decisionCriteria": [
+      "Battery below 15%",
+      "Communication operational",
+      "Fuel availability above 35%",
+      "Substation load above 85%"
+    ],
+    "confidenceCalculation": "Weighted average of telemetry quality, historical similarity, resource availability, weather reliability and infrastructure health, normalized to a 0-100 confidence score.",
+    "generatedOutputs": [
+      "Prediction",
+      "Risk Assessment",
+      "Recommendation"
+    ],
+    "fallbackLogic": {
+      "primaryStrategy": "Execute highest-confidence recommendation automatically flagged for operator approval.",
+      "secondaryStrategy": "Fall back to next-ranked alternative recommendation if primary resource is unavailable.",
+      "emergencyStrategy": "Escalate to manual operator review with all supporting evidence attached.",
+      "operatorReview": "Required whenever overall confidence falls below 80% or resource conflicts are detected."
+    },
+    "reasoningGraph": {
+      "nodes": [
+        "Input Data",
+        "Analysis",
+        "Predictions",
+        "Risk Assessment",
+        "Alternatives",
+        "Optimization",
+        "Recommendation",
+        "Confidence Calculation"
+      ],
+      "edges": [
+        [
+          "Input Data",
+          "Analysis"
+        ],
+        [
+          "Analysis",
+          "Predictions"
+        ],
+        [
+          "Predictions",
+          "Risk Assessment"
+        ],
+        [
+          "Risk Assessment",
+          "Alternatives"
+        ],
+        [
+          "Alternatives",
+          "Optimization"
+        ],
+        [
+          "Optimization",
+          "Recommendation"
+        ],
+        [
+          "Recommendation",
+          "Confidence Calculation"
+        ]
+      ]
+    },
+    "averageExecutionTimeMilliseconds": 777,
+    "averageConfidence": 84.8,
+    "createdAt": "2026-02-28T12:00:00Z",
+    "updatedAt": "2026-07-18T12:00:00Z"
+  },
+  {
+    "id": "RPB-005",
+    "name": "Generator Fuel Depletion Response",
+    "description": "Defines the AI reasoning sequence used to analyze and respond to: Generator fuel percentage or runtime trends toward depletion.",
+    "category": "Fuel Logistics",
+    "trigger": "Generator fuel percentage or runtime trends toward depletion.",
+    "supportedIncidentTypes": [
+      "Warehouse Fuel Shortage Cascade",
+      "Power Station Failure"
+    ],
+    "requiredDatasets": [
+      "03-telemetry/Telemetry.json",
+      "04-alerts/alerts.json",
+      "04-alerts/incidents.json",
+      "05-missions/mission-groups.json",
+      "02-resources"
+    ],
+    "analysisSteps": [
+      {
+        "stepNumber": 1,
+        "title": "Detect anomaly",
+        "description": "Identify the triggering telemetry deviation or alert.",
+        "requiredDataset": "03-telemetry/Telemetry.json",
+        "generatedOutput": "Anomaly signature",
+        "estimatedExecutionTimeMilliseconds": 32
+      },
+      {
+        "stepNumber": 2,
+        "title": "Validate telemetry",
+        "description": "Cross-check the anomaly against telemetry rules and recent history.",
+        "requiredDataset": "03-telemetry/telemetry-rules.json",
+        "generatedOutput": "Validated telemetry window",
+        "estimatedExecutionTimeMilliseconds": 193
+      },
+      {
+        "stepNumber": 3,
+        "title": "Correlate alerts",
+        "description": "Group related alerts into a single incident context.",
+        "requiredDataset": "04-alerts/alerts.json",
+        "generatedOutput": "Alert cluster",
+        "estimatedExecutionTimeMilliseconds": 185
+      },
+      {
+        "stepNumber": 4,
+        "title": "Analyze asset trend",
+        "description": "Analyze the affected asset's short-term performance trend.",
+        "requiredDataset": "03-telemetry/Telemetry.json",
+        "generatedOutput": "Trend curve",
+        "estimatedExecutionTimeMilliseconds": 83
+      },
+      {
+        "stepNumber": 5,
+        "title": "Check nearby resources",
+        "description": "Identify nearby available repair teams, generators, batteries or fuel trucks.",
+        "requiredDataset": "02-resources",
+        "generatedOutput": "Candidate resource list",
+        "estimatedExecutionTimeMilliseconds": 61
+      },
+      {
+        "stepNumber": 6,
+        "title": "Check fuel availability",
+        "description": "Verify fuel reserves of candidate generators, trucks and warehouses.",
+        "requiredDataset": "02-resources/fuelTrucks.json",
+        "generatedOutput": "Fuel availability score",
+        "estimatedExecutionTimeMilliseconds": 163
+      },
+      {
+        "stepNumber": 7,
+        "title": "Estimate travel time",
+        "description": "Estimate travel time and distance for candidate resources.",
+        "requiredDataset": "05-missions/resource-assignments.json",
+        "generatedOutput": "Travel time estimate",
+        "estimatedExecutionTimeMilliseconds": 148
+      },
+      {
+        "stepNumber": 8,
+        "title": "Evaluate asset criticality",
+        "description": "Evaluate population and infrastructure criticality of the affected asset.",
+        "requiredDataset": "01-infrastructure",
+        "generatedOutput": "Criticality score",
+        "estimatedExecutionTimeMilliseconds": 61
+      },
+      {
+        "stepNumber": 9,
+        "title": "Generate prediction",
+        "description": "Generate a forward-looking prediction of the failure timeline.",
+        "requiredDataset": "06-ai/predictions.json",
+        "generatedOutput": "Prediction record",
+        "estimatedExecutionTimeMilliseconds": 204
+      },
+      {
+        "stepNumber": 10,
+        "title": "Generate risk assessment",
+        "description": "Aggregate risk factors into a unified risk score.",
+        "requiredDataset": "06-ai/risk-assessments.json",
+        "generatedOutput": "Risk assessment record",
+        "estimatedExecutionTimeMilliseconds": 146
+      },
+      {
+        "stepNumber": 11,
+        "title": "Compare response options",
+        "description": "Compare candidate response strategies against optimization goals.",
+        "requiredDataset": "05-missions/mission-types.json",
+        "generatedOutput": "Ranked strategy list",
+        "estimatedExecutionTimeMilliseconds": 40
+      },
+      {
+        "stepNumber": 12,
+        "title": "Generate recommendation",
+        "description": "Generate the top-ranked recommendation with alternatives.",
+        "requiredDataset": "06-ai/recommendations.json",
+        "generatedOutput": "Recommendation record",
+        "estimatedExecutionTimeMilliseconds": 106
+      },
+      {
+        "stepNumber": 13,
+        "title": "Calculate confidence",
+        "description": "Calculate the overall confidence score from all contributing factors.",
+        "requiredDataset": "06-ai/recommendations.json",
+        "generatedOutput": "Confidence breakdown",
+        "estimatedExecutionTimeMilliseconds": 175
+      }
+    ],
+    "decisionCriteria": [
+      "Battery below 15%",
+      "Hospital classified Critical",
+      "Generator within 10 km",
+      "Resource available",
+      "Weather acceptable",
+      "Repair team ETA under 30 minutes"
+    ],
+    "confidenceCalculation": "Weighted average of telemetry quality, historical similarity, resource availability, weather reliability and infrastructure health, normalized to a 0-100 confidence score.",
+    "generatedOutputs": [
+      "Prediction",
+      "Risk Assessment",
+      "Recommendation"
+    ],
+    "fallbackLogic": {
+      "primaryStrategy": "Execute highest-confidence recommendation automatically flagged for operator approval.",
+      "secondaryStrategy": "Fall back to next-ranked alternative recommendation if primary resource is unavailable.",
+      "emergencyStrategy": "Escalate to manual operator review with all supporting evidence attached.",
+      "operatorReview": "Required whenever overall confidence falls below 80% or resource conflicts are detected."
+    },
+    "reasoningGraph": {
+      "nodes": [
+        "Input Data",
+        "Analysis",
+        "Predictions",
+        "Risk Assessment",
+        "Alternatives",
+        "Optimization",
+        "Recommendation",
+        "Confidence Calculation"
+      ],
+      "edges": [
+        [
+          "Input Data",
+          "Analysis"
+        ],
+        [
+          "Analysis",
+          "Predictions"
+        ],
+        [
+          "Predictions",
+          "Risk Assessment"
+        ],
+        [
+          "Risk Assessment",
+          "Alternatives"
+        ],
+        [
+          "Alternatives",
+          "Optimization"
+        ],
+        [
+          "Optimization",
+          "Recommendation"
+        ],
+        [
+          "Recommendation",
+          "Confidence Calculation"
+        ]
+      ]
+    },
+    "averageExecutionTimeMilliseconds": 1597,
+    "averageConfidence": 93.7,
+    "createdAt": "2026-01-06T12:00:00Z",
+    "updatedAt": "2026-07-31T12:00:00Z"
+  },
+  {
+    "id": "RPB-006",
+    "name": "Battery Unit Runtime Response",
+    "description": "Defines the AI reasoning sequence used to analyze and respond to: Battery unit charge and remaining hours trend toward exhaustion.",
+    "category": "Resource Allocation",
+    "trigger": "Battery unit charge and remaining hours trend toward exhaustion.",
+    "supportedIncidentTypes": [
+      "Power Station Failure",
+      "Severe Weather Power Disruption"
+    ],
+    "requiredDatasets": [
+      "03-telemetry/Telemetry.json",
+      "04-alerts/alerts.json",
+      "04-alerts/incidents.json",
+      "05-missions/mission-groups.json",
+      "02-resources"
+    ],
+    "analysisSteps": [
+      {
+        "stepNumber": 1,
+        "title": "Detect anomaly",
+        "description": "Identify the triggering telemetry deviation or alert.",
+        "requiredDataset": "03-telemetry/Telemetry.json",
+        "generatedOutput": "Anomaly signature",
+        "estimatedExecutionTimeMilliseconds": 200
+      },
+      {
+        "stepNumber": 2,
+        "title": "Validate telemetry",
+        "description": "Cross-check the anomaly against telemetry rules and recent history.",
+        "requiredDataset": "03-telemetry/telemetry-rules.json",
+        "generatedOutput": "Validated telemetry window",
+        "estimatedExecutionTimeMilliseconds": 120
+      },
+      {
+        "stepNumber": 3,
+        "title": "Correlate alerts",
+        "description": "Group related alerts into a single incident context.",
+        "requiredDataset": "04-alerts/alerts.json",
+        "generatedOutput": "Alert cluster",
+        "estimatedExecutionTimeMilliseconds": 92
+      },
+      {
+        "stepNumber": 4,
+        "title": "Analyze asset trend",
+        "description": "Analyze the affected asset's short-term performance trend.",
+        "requiredDataset": "03-telemetry/Telemetry.json",
+        "generatedOutput": "Trend curve",
+        "estimatedExecutionTimeMilliseconds": 99
+      },
+      {
+        "stepNumber": 5,
+        "title": "Check nearby resources",
+        "description": "Identify nearby available repair teams, generators, batteries or fuel trucks.",
+        "requiredDataset": "02-resources",
+        "generatedOutput": "Candidate resource list",
+        "estimatedExecutionTimeMilliseconds": 102
+      },
+      {
+        "stepNumber": 6,
+        "title": "Check fuel availability",
+        "description": "Verify fuel reserves of candidate generators, trucks and warehouses.",
+        "requiredDataset": "02-resources/fuelTrucks.json",
+        "generatedOutput": "Fuel availability score",
+        "estimatedExecutionTimeMilliseconds": 67
+      },
+      {
+        "stepNumber": 7,
+        "title": "Estimate travel time",
+        "description": "Estimate travel time and distance for candidate resources.",
+        "requiredDataset": "05-missions/resource-assignments.json",
+        "generatedOutput": "Travel time estimate",
+        "estimatedExecutionTimeMilliseconds": 120
+      },
+      {
+        "stepNumber": 8,
+        "title": "Evaluate asset criticality",
+        "description": "Evaluate population and infrastructure criticality of the affected asset.",
+        "requiredDataset": "01-infrastructure",
+        "generatedOutput": "Criticality score",
+        "estimatedExecutionTimeMilliseconds": 111
+      },
+      {
+        "stepNumber": 9,
+        "title": "Generate prediction",
+        "description": "Generate a forward-looking prediction of the failure timeline.",
+        "requiredDataset": "06-ai/predictions.json",
+        "generatedOutput": "Prediction record",
+        "estimatedExecutionTimeMilliseconds": 184
+      },
+      {
+        "stepNumber": 10,
+        "title": "Generate risk assessment",
+        "description": "Aggregate risk factors into a unified risk score.",
+        "requiredDataset": "06-ai/risk-assessments.json",
+        "generatedOutput": "Risk assessment record",
+        "estimatedExecutionTimeMilliseconds": 94
+      },
+      {
+        "stepNumber": 11,
+        "title": "Compare response options",
+        "description": "Compare candidate response strategies against optimization goals.",
+        "requiredDataset": "05-missions/mission-types.json",
+        "generatedOutput": "Ranked strategy list",
+        "estimatedExecutionTimeMilliseconds": 71
+      }
+    ],
+    "decisionCriteria": [
+      "Battery below 15%",
+      "Substation load above 85%",
+      "Mission success probability above 90%",
+      "Generator within 10 km",
+      "Population impact above 20,000",
+      "Weather acceptable"
+    ],
+    "confidenceCalculation": "Weighted average of telemetry quality, historical similarity, resource availability, weather reliability and infrastructure health, normalized to a 0-100 confidence score.",
+    "generatedOutputs": [
+      "Prediction",
+      "Risk Assessment",
+      "Recommendation"
+    ],
+    "fallbackLogic": {
+      "primaryStrategy": "Execute highest-confidence recommendation automatically flagged for operator approval.",
+      "secondaryStrategy": "Fall back to next-ranked alternative recommendation if primary resource is unavailable.",
+      "emergencyStrategy": "Escalate to manual operator review with all supporting evidence attached.",
+      "operatorReview": "Required whenever overall confidence falls below 80% or resource conflicts are detected."
+    },
+    "reasoningGraph": {
+      "nodes": [
+        "Input Data",
+        "Analysis",
+        "Predictions",
+        "Risk Assessment",
+        "Alternatives",
+        "Optimization",
+        "Recommendation",
+        "Confidence Calculation"
+      ],
+      "edges": [
+        [
+          "Input Data",
+          "Analysis"
+        ],
+        [
+          "Analysis",
+          "Predictions"
+        ],
+        [
+          "Predictions",
+          "Risk Assessment"
+        ],
+        [
+          "Risk Assessment",
+          "Alternatives"
+        ],
+        [
+          "Alternatives",
+          "Optimization"
+        ],
+        [
+          "Optimization",
+          "Recommendation"
+        ],
+        [
+          "Recommendation",
+          "Confidence Calculation"
+        ]
+      ]
+    },
+    "averageExecutionTimeMilliseconds": 1260,
+    "averageConfidence": 89.2,
+    "createdAt": "2026-04-22T12:00:00Z",
+    "updatedAt": "2026-07-31T12:00:00Z"
+  },
+  {
+    "id": "RPB-007",
+    "name": "Fuel Truck Dispatch Optimization",
+    "description": "Defines the AI reasoning sequence used to analyze and respond to: Warehouse or generator fuel telemetry falls below resupply threshold.",
+    "category": "Fuel Logistics",
+    "trigger": "Warehouse or generator fuel telemetry falls below resupply threshold.",
+    "supportedIncidentTypes": [
+      "Warehouse Fuel Shortage Cascade"
+    ],
+    "requiredDatasets": [
+      "03-telemetry/Telemetry.json",
+      "04-alerts/alerts.json",
+      "04-alerts/incidents.json",
+      "05-missions/mission-groups.json",
+      "02-resources"
+    ],
+    "analysisSteps": [
+      {
+        "stepNumber": 1,
+        "title": "Detect anomaly",
+        "description": "Identify the triggering telemetry deviation or alert.",
+        "requiredDataset": "03-telemetry/Telemetry.json",
+        "generatedOutput": "Anomaly signature",
+        "estimatedExecutionTimeMilliseconds": 83
+      },
+      {
+        "stepNumber": 2,
+        "title": "Validate telemetry",
+        "description": "Cross-check the anomaly against telemetry rules and recent history.",
+        "requiredDataset": "03-telemetry/telemetry-rules.json",
+        "generatedOutput": "Validated telemetry window",
+        "estimatedExecutionTimeMilliseconds": 23
+      },
+      {
+        "stepNumber": 3,
+        "title": "Correlate alerts",
+        "description": "Group related alerts into a single incident context.",
+        "requiredDataset": "04-alerts/alerts.json",
+        "generatedOutput": "Alert cluster",
+        "estimatedExecutionTimeMilliseconds": 177
+      },
+      {
+        "stepNumber": 4,
+        "title": "Analyze asset trend",
+        "description": "Analyze the affected asset's short-term performance trend.",
+        "requiredDataset": "03-telemetry/Telemetry.json",
+        "generatedOutput": "Trend curve",
+        "estimatedExecutionTimeMilliseconds": 204
+      },
+      {
+        "stepNumber": 5,
+        "title": "Check nearby resources",
+        "description": "Identify nearby available repair teams, generators, batteries or fuel trucks.",
+        "requiredDataset": "02-resources",
+        "generatedOutput": "Candidate resource list",
+        "estimatedExecutionTimeMilliseconds": 52
+      },
+      {
+        "stepNumber": 6,
+        "title": "Check fuel availability",
+        "description": "Verify fuel reserves of candidate generators, trucks and warehouses.",
+        "requiredDataset": "02-resources/fuelTrucks.json",
+        "generatedOutput": "Fuel availability score",
+        "estimatedExecutionTimeMilliseconds": 136
+      },
+      {
+        "stepNumber": 7,
+        "title": "Estimate travel time",
+        "description": "Estimate travel time and distance for candidate resources.",
+        "requiredDataset": "05-missions/resource-assignments.json",
+        "generatedOutput": "Travel time estimate",
+        "estimatedExecutionTimeMilliseconds": 101
+      },
+      {
+        "stepNumber": 8,
+        "title": "Evaluate asset criticality",
+        "description": "Evaluate population and infrastructure criticality of the affected asset.",
+        "requiredDataset": "01-infrastructure",
+        "generatedOutput": "Criticality score",
+        "estimatedExecutionTimeMilliseconds": 64
+      }
+    ],
+    "decisionCriteria": [
+      "Resource available",
+      "Hospital classified Critical",
+      "Mission success probability above 90%",
+      "Population impact above 20,000",
+      "Historical incident similarity above 80%"
+    ],
+    "confidenceCalculation": "Weighted average of telemetry quality, historical similarity, resource availability, weather reliability and infrastructure health, normalized to a 0-100 confidence score.",
+    "generatedOutputs": [
+      "Prediction",
+      "Risk Assessment",
+      "Recommendation"
+    ],
+    "fallbackLogic": {
+      "primaryStrategy": "Execute highest-confidence recommendation automatically flagged for operator approval.",
+      "secondaryStrategy": "Fall back to next-ranked alternative recommendation if primary resource is unavailable.",
+      "emergencyStrategy": "Escalate to manual operator review with all supporting evidence attached.",
+      "operatorReview": "Required whenever overall confidence falls below 80% or resource conflicts are detected."
+    },
+    "reasoningGraph": {
+      "nodes": [
+        "Input Data",
+        "Analysis",
+        "Predictions",
+        "Risk Assessment",
+        "Alternatives",
+        "Optimization",
+        "Recommendation",
+        "Confidence Calculation"
+      ],
+      "edges": [
+        [
+          "Input Data",
+          "Analysis"
+        ],
+        [
+          "Analysis",
+          "Predictions"
+        ],
+        [
+          "Predictions",
+          "Risk Assessment"
+        ],
+        [
+          "Risk Assessment",
+          "Alternatives"
+        ],
+        [
+          "Alternatives",
+          "Optimization"
+        ],
+        [
+          "Optimization",
+          "Recommendation"
+        ],
+        [
+          "Recommendation",
+          "Confidence Calculation"
+        ]
+      ]
+    },
+    "averageExecutionTimeMilliseconds": 840,
+    "averageConfidence": 94.1,
+    "createdAt": "2026-04-18T12:00:00Z",
+    "updatedAt": "2026-07-23T12:00:00Z"
+  },
+  {
+    "id": "RPB-008",
+    "name": "Repair Team Allocation Strategy",
+    "description": "Defines the AI reasoning sequence used to analyze and respond to: Multiple mission groups compete for the same repair team.",
+    "category": "Resource Allocation",
+    "trigger": "Multiple mission groups compete for the same repair team.",
+    "supportedIncidentTypes": [
+      "Power Station Failure",
+      "Severe Weather Power Disruption"
+    ],
+    "requiredDatasets": [
+      "03-telemetry/Telemetry.json",
+      "04-alerts/alerts.json",
+      "04-alerts/incidents.json",
+      "05-missions/mission-groups.json",
+      "02-resources"
+    ],
+    "analysisSteps": [
+      {
+        "stepNumber": 1,
+        "title": "Detect anomaly",
+        "description": "Identify the triggering telemetry deviation or alert.",
+        "requiredDataset": "03-telemetry/Telemetry.json",
+        "generatedOutput": "Anomaly signature",
+        "estimatedExecutionTimeMilliseconds": 121
+      },
+      {
+        "stepNumber": 2,
+        "title": "Validate telemetry",
+        "description": "Cross-check the anomaly against telemetry rules and recent history.",
+        "requiredDataset": "03-telemetry/telemetry-rules.json",
+        "generatedOutput": "Validated telemetry window",
+        "estimatedExecutionTimeMilliseconds": 89
+      },
+      {
+        "stepNumber": 3,
+        "title": "Correlate alerts",
+        "description": "Group related alerts into a single incident context.",
+        "requiredDataset": "04-alerts/alerts.json",
+        "generatedOutput": "Alert cluster",
+        "estimatedExecutionTimeMilliseconds": 39
+      },
+      {
+        "stepNumber": 4,
+        "title": "Analyze asset trend",
+        "description": "Analyze the affected asset's short-term performance trend.",
+        "requiredDataset": "03-telemetry/Telemetry.json",
+        "generatedOutput": "Trend curve",
+        "estimatedExecutionTimeMilliseconds": 29
+      },
+      {
+        "stepNumber": 5,
+        "title": "Check nearby resources",
+        "description": "Identify nearby available repair teams, generators, batteries or fuel trucks.",
+        "requiredDataset": "02-resources",
+        "generatedOutput": "Candidate resource list",
+        "estimatedExecutionTimeMilliseconds": 70
+      },
+      {
+        "stepNumber": 6,
+        "title": "Check fuel availability",
+        "description": "Verify fuel reserves of candidate generators, trucks and warehouses.",
+        "requiredDataset": "02-resources/fuelTrucks.json",
+        "generatedOutput": "Fuel availability score",
+        "estimatedExecutionTimeMilliseconds": 65
+      },
+      {
+        "stepNumber": 7,
+        "title": "Estimate travel time",
+        "description": "Estimate travel time and distance for candidate resources.",
+        "requiredDataset": "05-missions/resource-assignments.json",
+        "generatedOutput": "Travel time estimate",
+        "estimatedExecutionTimeMilliseconds": 28
+      },
+      {
+        "stepNumber": 8,
+        "title": "Evaluate asset criticality",
+        "description": "Evaluate population and infrastructure criticality of the affected asset.",
+        "requiredDataset": "01-infrastructure",
+        "generatedOutput": "Criticality score",
+        "estimatedExecutionTimeMilliseconds": 198
+      },
+      {
+        "stepNumber": 9,
+        "title": "Generate prediction",
+        "description": "Generate a forward-looking prediction of the failure timeline.",
+        "requiredDataset": "06-ai/predictions.json",
+        "generatedOutput": "Prediction record",
+        "estimatedExecutionTimeMilliseconds": 55
+      },
+      {
+        "stepNumber": 10,
+        "title": "Generate risk assessment",
+        "description": "Aggregate risk factors into a unified risk score.",
+        "requiredDataset": "06-ai/risk-assessments.json",
+        "generatedOutput": "Risk assessment record",
+        "estimatedExecutionTimeMilliseconds": 58
+      }
+    ],
+    "decisionCriteria": [
+      "Mission success probability above 90%",
+      "Battery below 15%",
+      "Generator within 10 km",
+      "Population impact above 20,000"
+    ],
+    "confidenceCalculation": "Weighted average of telemetry quality, historical similarity, resource availability, weather reliability and infrastructure health, normalized to a 0-100 confidence score.",
+    "generatedOutputs": [
+      "Prediction",
+      "Risk Assessment",
+      "Recommendation"
+    ],
+    "fallbackLogic": {
+      "primaryStrategy": "Execute highest-confidence recommendation automatically flagged for operator approval.",
+      "secondaryStrategy": "Fall back to next-ranked alternative recommendation if primary resource is unavailable.",
+      "emergencyStrategy": "Escalate to manual operator review with all supporting evidence attached.",
+      "operatorReview": "Required whenever overall confidence falls below 80% or resource conflicts are detected."
+    },
+    "reasoningGraph": {
+      "nodes": [
+        "Input Data",
+        "Analysis",
+        "Predictions",
+        "Risk Assessment",
+        "Alternatives",
+        "Optimization",
+        "Recommendation",
+        "Confidence Calculation"
+      ],
+      "edges": [
+        [
+          "Input Data",
+          "Analysis"
+        ],
+        [
+          "Analysis",
+          "Predictions"
+        ],
+        [
+          "Predictions",
+          "Risk Assessment"
+        ],
+        [
+          "Risk Assessment",
+          "Alternatives"
+        ],
+        [
+          "Alternatives",
+          "Optimization"
+        ],
+        [
+          "Optimization",
+          "Recommendation"
+        ],
+        [
+          "Recommendation",
+          "Confidence Calculation"
+        ]
+      ]
+    },
+    "averageExecutionTimeMilliseconds": 752,
+    "averageConfidence": 91.0,
+    "createdAt": "2026-04-12T12:00:00Z",
+    "updatedAt": "2026-07-30T12:00:00Z"
+  },
+  {
+    "id": "RPB-009",
+    "name": "Mission Group Formation Planning",
+    "description": "Defines the AI reasoning sequence used to analyze and respond to: A new incident requires a coordinated multi-mission response.",
+    "category": "Mission Planning",
+    "trigger": "A new incident requires a coordinated multi-mission response.",
+    "supportedIncidentTypes": [
+      "Power Station Failure",
+      "Severe Weather Power Disruption",
+      "Warehouse Fuel Shortage Cascade"
+    ],
+    "requiredDatasets": [
+      "03-telemetry/Telemetry.json",
+      "04-alerts/alerts.json",
+      "04-alerts/incidents.json",
+      "05-missions/mission-groups.json",
+      "02-resources"
+    ],
+    "analysisSteps": [
+      {
+        "stepNumber": 1,
+        "title": "Detect anomaly",
+        "description": "Identify the triggering telemetry deviation or alert.",
+        "requiredDataset": "03-telemetry/Telemetry.json",
+        "generatedOutput": "Anomaly signature",
+        "estimatedExecutionTimeMilliseconds": 120
+      },
+      {
+        "stepNumber": 2,
+        "title": "Validate telemetry",
+        "description": "Cross-check the anomaly against telemetry rules and recent history.",
+        "requiredDataset": "03-telemetry/telemetry-rules.json",
+        "generatedOutput": "Validated telemetry window",
+        "estimatedExecutionTimeMilliseconds": 38
+      },
+      {
+        "stepNumber": 3,
+        "title": "Correlate alerts",
+        "description": "Group related alerts into a single incident context.",
+        "requiredDataset": "04-alerts/alerts.json",
+        "generatedOutput": "Alert cluster",
+        "estimatedExecutionTimeMilliseconds": 29
+      },
+      {
+        "stepNumber": 4,
+        "title": "Analyze asset trend",
+        "description": "Analyze the affected asset's short-term performance trend.",
+        "requiredDataset": "03-telemetry/Telemetry.json",
+        "generatedOutput": "Trend curve",
+        "estimatedExecutionTimeMilliseconds": 89
+      },
+      {
+        "stepNumber": 5,
+        "title": "Check nearby resources",
+        "description": "Identify nearby available repair teams, generators, batteries or fuel trucks.",
+        "requiredDataset": "02-resources",
+        "generatedOutput": "Candidate resource list",
+        "estimatedExecutionTimeMilliseconds": 147
+      },
+      {
+        "stepNumber": 6,
+        "title": "Check fuel availability",
+        "description": "Verify fuel reserves of candidate generators, trucks and warehouses.",
+        "requiredDataset": "02-resources/fuelTrucks.json",
+        "generatedOutput": "Fuel availability score",
+        "estimatedExecutionTimeMilliseconds": 179
+      },
+      {
+        "stepNumber": 7,
+        "title": "Estimate travel time",
+        "description": "Estimate travel time and distance for candidate resources.",
+        "requiredDataset": "05-missions/resource-assignments.json",
+        "generatedOutput": "Travel time estimate",
+        "estimatedExecutionTimeMilliseconds": 203
+      },
+      {
+        "stepNumber": 8,
+        "title": "Evaluate asset criticality",
+        "description": "Evaluate population and infrastructure criticality of the affected asset.",
+        "requiredDataset": "01-infrastructure",
+        "generatedOutput": "Criticality score",
+        "estimatedExecutionTimeMilliseconds": 33
+      },
+      {
+        "stepNumber": 9,
+        "title": "Generate prediction",
+        "description": "Generate a forward-looking prediction of the failure timeline.",
+        "requiredDataset": "06-ai/predictions.json",
+        "generatedOutput": "Prediction record",
+        "estimatedExecutionTimeMilliseconds": 201
+      },
+      {
+        "stepNumber": 10,
+        "title": "Generate risk assessment",
+        "description": "Aggregate risk factors into a unified risk score.",
+        "requiredDataset": "06-ai/risk-assessments.json",
+        "generatedOutput": "Risk assessment record",
+        "estimatedExecutionTimeMilliseconds": 114
+      },
+      {
+        "stepNumber": 11,
+        "title": "Compare response options",
+        "description": "Compare candidate response strategies against optimization goals.",
+        "requiredDataset": "05-missions/mission-types.json",
+        "generatedOutput": "Ranked strategy list",
+        "estimatedExecutionTimeMilliseconds": 153
+      },
+      {
+        "stepNumber": 12,
+        "title": "Generate recommendation",
+        "description": "Generate the top-ranked recommendation with alternatives.",
+        "requiredDataset": "06-ai/recommendations.json",
+        "generatedOutput": "Recommendation record",
+        "estimatedExecutionTimeMilliseconds": 201
+      },
+      {
+        "stepNumber": 13,
+        "title": "Calculate confidence",
+        "description": "Calculate the overall confidence score from all contributing factors.",
+        "requiredDataset": "06-ai/recommendations.json",
+        "generatedOutput": "Confidence breakdown",
+        "estimatedExecutionTimeMilliseconds": 176
+      }
+    ],
+    "decisionCriteria": [
+      "Resource available",
+      "Hospital classified Critical",
+      "Weather acceptable",
+      "Battery below 15%",
+      "Repair team ETA under 30 minutes"
+    ],
+    "confidenceCalculation": "Weighted average of telemetry quality, historical similarity, resource availability, weather reliability and infrastructure health, normalized to a 0-100 confidence score.",
+    "generatedOutputs": [
+      "Prediction",
+      "Risk Assessment",
+      "Recommendation"
+    ],
+    "fallbackLogic": {
+      "primaryStrategy": "Execute highest-confidence recommendation automatically flagged for operator approval.",
+      "secondaryStrategy": "Fall back to next-ranked alternative recommendation if primary resource is unavailable.",
+      "emergencyStrategy": "Escalate to manual operator review with all supporting evidence attached.",
+      "operatorReview": "Required whenever overall confidence falls below 80% or resource conflicts are detected."
+    },
+    "reasoningGraph": {
+      "nodes": [
+        "Input Data",
+        "Analysis",
+        "Predictions",
+        "Risk Assessment",
+        "Alternatives",
+        "Optimization",
+        "Recommendation",
+        "Confidence Calculation"
+      ],
+      "edges": [
+        [
+          "Input Data",
+          "Analysis"
+        ],
+        [
+          "Analysis",
+          "Predictions"
+        ],
+        [
+          "Predictions",
+          "Risk Assessment"
+        ],
+        [
+          "Risk Assessment",
+          "Alternatives"
+        ],
+        [
+          "Alternatives",
+          "Optimization"
+        ],
+        [
+          "Optimization",
+          "Recommendation"
+        ],
+        [
+          "Recommendation",
+          "Confidence Calculation"
+        ]
+      ]
+    },
+    "averageExecutionTimeMilliseconds": 1683,
+    "averageConfidence": 84.9,
+    "createdAt": "2026-02-04T12:00:00Z",
+    "updatedAt": "2026-07-12T12:00:00Z"
+  },
+  {
+    "id": "RPB-010",
+    "name": "Mission Sequencing Optimization",
+    "description": "Defines the AI reasoning sequence used to analyze and respond to: Multiple missions within a mission group require prioritization.",
+    "category": "Mission Planning",
+    "trigger": "Multiple missions within a mission group require prioritization.",
+    "supportedIncidentTypes": [
+      "Power Station Failure",
+      "Severe Weather Power Disruption",
+      "Warehouse Fuel Shortage Cascade"
+    ],
+    "requiredDatasets": [
+      "03-telemetry/Telemetry.json",
+      "04-alerts/alerts.json",
+      "04-alerts/incidents.json",
+      "05-missions/mission-groups.json",
+      "02-resources"
+    ],
+    "analysisSteps": [
+      {
+        "stepNumber": 1,
+        "title": "Detect anomaly",
+        "description": "Identify the triggering telemetry deviation or alert.",
+        "requiredDataset": "03-telemetry/Telemetry.json",
+        "generatedOutput": "Anomaly signature",
+        "estimatedExecutionTimeMilliseconds": 27
+      },
+      {
+        "stepNumber": 2,
+        "title": "Validate telemetry",
+        "description": "Cross-check the anomaly against telemetry rules and recent history.",
+        "requiredDataset": "03-telemetry/telemetry-rules.json",
+        "generatedOutput": "Validated telemetry window",
+        "estimatedExecutionTimeMilliseconds": 190
+      },
+      {
+        "stepNumber": 3,
+        "title": "Correlate alerts",
+        "description": "Group related alerts into a single incident context.",
+        "requiredDataset": "04-alerts/alerts.json",
+        "generatedOutput": "Alert cluster",
+        "estimatedExecutionTimeMilliseconds": 79
+      },
+      {
+        "stepNumber": 4,
+        "title": "Analyze asset trend",
+        "description": "Analyze the affected asset's short-term performance trend.",
+        "requiredDataset": "03-telemetry/Telemetry.json",
+        "generatedOutput": "Trend curve",
+        "estimatedExecutionTimeMilliseconds": 201
+      },
+      {
+        "stepNumber": 5,
+        "title": "Check nearby resources",
+        "description": "Identify nearby available repair teams, generators, batteries or fuel trucks.",
+        "requiredDataset": "02-resources",
+        "generatedOutput": "Candidate resource list",
+        "estimatedExecutionTimeMilliseconds": 212
+      },
+      {
+        "stepNumber": 6,
+        "title": "Check fuel availability",
+        "description": "Verify fuel reserves of candidate generators, trucks and warehouses.",
+        "requiredDataset": "02-resources/fuelTrucks.json",
+        "generatedOutput": "Fuel availability score",
+        "estimatedExecutionTimeMilliseconds": 147
+      },
+      {
+        "stepNumber": 7,
+        "title": "Estimate travel time",
+        "description": "Estimate travel time and distance for candidate resources.",
+        "requiredDataset": "05-missions/resource-assignments.json",
+        "generatedOutput": "Travel time estimate",
+        "estimatedExecutionTimeMilliseconds": 49
+      },
+      {
+        "stepNumber": 8,
+        "title": "Evaluate asset criticality",
+        "description": "Evaluate population and infrastructure criticality of the affected asset.",
+        "requiredDataset": "01-infrastructure",
+        "generatedOutput": "Criticality score",
+        "estimatedExecutionTimeMilliseconds": 64
+      },
+      {
+        "stepNumber": 9,
+        "title": "Generate prediction",
+        "description": "Generate a forward-looking prediction of the failure timeline.",
+        "requiredDataset": "06-ai/predictions.json",
+        "generatedOutput": "Prediction record",
+        "estimatedExecutionTimeMilliseconds": 105
+      },
+      {
+        "stepNumber": 10,
+        "title": "Generate risk assessment",
+        "description": "Aggregate risk factors into a unified risk score.",
+        "requiredDataset": "06-ai/risk-assessments.json",
+        "generatedOutput": "Risk assessment record",
+        "estimatedExecutionTimeMilliseconds": 146
+      },
+      {
+        "stepNumber": 11,
+        "title": "Compare response options",
+        "description": "Compare candidate response strategies against optimization goals.",
+        "requiredDataset": "05-missions/mission-types.json",
+        "generatedOutput": "Ranked strategy list",
+        "estimatedExecutionTimeMilliseconds": 34
+      },
+      {
+        "stepNumber": 12,
+        "title": "Generate recommendation",
+        "description": "Generate the top-ranked recommendation with alternatives.",
+        "requiredDataset": "06-ai/recommendations.json",
+        "generatedOutput": "Recommendation record",
+        "estimatedExecutionTimeMilliseconds": 171
+      },
+      {
+        "stepNumber": 13,
+        "title": "Calculate confidence",
+        "description": "Calculate the overall confidence score from all contributing factors.",
+        "requiredDataset": "06-ai/recommendations.json",
+        "generatedOutput": "Confidence breakdown",
+        "estimatedExecutionTimeMilliseconds": 210
+      },
+      {
+        "stepNumber": 14,
+        "title": "Output recommendation",
+        "description": "Deliver the recommendation to the operator dashboard for approval.",
+        "requiredDataset": "06-ai/recommendations.json",
+        "generatedOutput": "Operator-facing recommendation",
+        "estimatedExecutionTimeMilliseconds": 211
+      }
+    ],
+    "decisionCriteria": [
+      "Population impact above 20,000",
+      "Hospital classified Critical",
+      "Historical incident similarity above 80%",
+      "Fuel availability above 35%",
+      "Substation load above 85%"
+    ],
+    "confidenceCalculation": "Weighted average of telemetry quality, historical similarity, resource availability, weather reliability and infrastructure health, normalized to a 0-100 confidence score.",
+    "generatedOutputs": [
+      "Prediction",
+      "Risk Assessment",
+      "Recommendation"
+    ],
+    "fallbackLogic": {
+      "primaryStrategy": "Execute highest-confidence recommendation automatically flagged for operator approval.",
+      "secondaryStrategy": "Fall back to next-ranked alternative recommendation if primary resource is unavailable.",
+      "emergencyStrategy": "Escalate to manual operator review with all supporting evidence attached.",
+      "operatorReview": "Required whenever overall confidence falls below 80% or resource conflicts are detected."
+    },
+    "reasoningGraph": {
+      "nodes": [
+        "Input Data",
+        "Analysis",
+        "Predictions",
+        "Risk Assessment",
+        "Alternatives",
+        "Optimization",
+        "Recommendation",
+        "Confidence Calculation"
+      ],
+      "edges": [
+        [
+          "Input Data",
+          "Analysis"
+        ],
+        [
+          "Analysis",
+          "Predictions"
+        ],
+        [
+          "Predictions",
+          "Risk Assessment"
+        ],
+        [
+          "Risk Assessment",
+          "Alternatives"
+        ],
+        [
+          "Alternatives",
+          "Optimization"
+        ],
+        [
+          "Optimization",
+          "Recommendation"
+        ],
+        [
+          "Recommendation",
+          "Confidence Calculation"
+        ]
+      ]
+    },
+    "averageExecutionTimeMilliseconds": 1846,
+    "averageConfidence": 94.2,
+    "createdAt": "2026-04-06T12:00:00Z",
+    "updatedAt": "2026-07-08T12:00:00Z"
+  },
+  {
+    "id": "RPB-011",
+    "name": "Infrastructure Failure Prediction",
+    "description": "Defines the AI reasoning sequence used to analyze and respond to: Telemetry anomaly trend indicates a probable future infrastructure failure.",
+    "category": "Prediction",
+    "trigger": "Telemetry anomaly trend indicates a probable future infrastructure failure.",
+    "supportedIncidentTypes": [
+      "Power Station Failure"
+    ],
+    "requiredDatasets": [
+      "03-telemetry/Telemetry.json",
+      "04-alerts/alerts.json",
+      "04-alerts/incidents.json",
+      "05-missions/mission-groups.json",
+      "02-resources"
+    ],
+    "analysisSteps": [
+      {
+        "stepNumber": 1,
+        "title": "Detect anomaly",
+        "description": "Identify the triggering telemetry deviation or alert.",
+        "requiredDataset": "03-telemetry/Telemetry.json",
+        "generatedOutput": "Anomaly signature",
+        "estimatedExecutionTimeMilliseconds": 186
+      },
+      {
+        "stepNumber": 2,
+        "title": "Validate telemetry",
+        "description": "Cross-check the anomaly against telemetry rules and recent history.",
+        "requiredDataset": "03-telemetry/telemetry-rules.json",
+        "generatedOutput": "Validated telemetry window",
+        "estimatedExecutionTimeMilliseconds": 125
+      },
+      {
+        "stepNumber": 3,
+        "title": "Correlate alerts",
+        "description": "Group related alerts into a single incident context.",
+        "requiredDataset": "04-alerts/alerts.json",
+        "generatedOutput": "Alert cluster",
+        "estimatedExecutionTimeMilliseconds": 218
+      },
+      {
+        "stepNumber": 4,
+        "title": "Analyze asset trend",
+        "description": "Analyze the affected asset's short-term performance trend.",
+        "requiredDataset": "03-telemetry/Telemetry.json",
+        "generatedOutput": "Trend curve",
+        "estimatedExecutionTimeMilliseconds": 218
+      },
+      {
+        "stepNumber": 5,
+        "title": "Check nearby resources",
+        "description": "Identify nearby available repair teams, generators, batteries or fuel trucks.",
+        "requiredDataset": "02-resources",
+        "generatedOutput": "Candidate resource list",
+        "estimatedExecutionTimeMilliseconds": 171
+      },
+      {
+        "stepNumber": 6,
+        "title": "Check fuel availability",
+        "description": "Verify fuel reserves of candidate generators, trucks and warehouses.",
+        "requiredDataset": "02-resources/fuelTrucks.json",
+        "generatedOutput": "Fuel availability score",
+        "estimatedExecutionTimeMilliseconds": 142
+      },
+      {
+        "stepNumber": 7,
+        "title": "Estimate travel time",
+        "description": "Estimate travel time and distance for candidate resources.",
+        "requiredDataset": "05-missions/resource-assignments.json",
+        "generatedOutput": "Travel time estimate",
+        "estimatedExecutionTimeMilliseconds": 129
+      },
+      {
+        "stepNumber": 8,
+        "title": "Evaluate asset criticality",
+        "description": "Evaluate population and infrastructure criticality of the affected asset.",
+        "requiredDataset": "01-infrastructure",
+        "generatedOutput": "Criticality score",
+        "estimatedExecutionTimeMilliseconds": 148
+      },
+      {
+        "stepNumber": 9,
+        "title": "Generate prediction",
+        "description": "Generate a forward-looking prediction of the failure timeline.",
+        "requiredDataset": "06-ai/predictions.json",
+        "generatedOutput": "Prediction record",
+        "estimatedExecutionTimeMilliseconds": 116
+      },
+      {
+        "stepNumber": 10,
+        "title": "Generate risk assessment",
+        "description": "Aggregate risk factors into a unified risk score.",
+        "requiredDataset": "06-ai/risk-assessments.json",
+        "generatedOutput": "Risk assessment record",
+        "estimatedExecutionTimeMilliseconds": 75
+      }
+    ],
+    "decisionCriteria": [
+      "Fuel availability above 35%",
+      "Battery below 15%",
+      "Hospital classified Critical",
+      "Historical incident similarity above 80%"
+    ],
+    "confidenceCalculation": "Weighted average of telemetry quality, historical similarity, resource availability, weather reliability and infrastructure health, normalized to a 0-100 confidence score.",
+    "generatedOutputs": [
+      "Prediction",
+      "Risk Assessment",
+      "Recommendation"
+    ],
+    "fallbackLogic": {
+      "primaryStrategy": "Execute highest-confidence recommendation automatically flagged for operator approval.",
+      "secondaryStrategy": "Fall back to next-ranked alternative recommendation if primary resource is unavailable.",
+      "emergencyStrategy": "Escalate to manual operator review with all supporting evidence attached.",
+      "operatorReview": "Required whenever overall confidence falls below 80% or resource conflicts are detected."
+    },
+    "reasoningGraph": {
+      "nodes": [
+        "Input Data",
+        "Analysis",
+        "Predictions",
+        "Risk Assessment",
+        "Alternatives",
+        "Optimization",
+        "Recommendation",
+        "Confidence Calculation"
+      ],
+      "edges": [
+        [
+          "Input Data",
+          "Analysis"
+        ],
+        [
+          "Analysis",
+          "Predictions"
+        ],
+        [
+          "Predictions",
+          "Risk Assessment"
+        ],
+        [
+          "Risk Assessment",
+          "Alternatives"
+        ],
+        [
+          "Alternatives",
+          "Optimization"
+        ],
+        [
+          "Optimization",
+          "Recommendation"
+        ],
+        [
+          "Recommendation",
+          "Confidence Calculation"
+        ]
+      ]
+    },
+    "averageExecutionTimeMilliseconds": 1528,
+    "averageConfidence": 90.0,
+    "createdAt": "2026-05-01T12:00:00Z",
+    "updatedAt": "2026-07-31T12:00:00Z"
+  },
+  {
+    "id": "RPB-012",
+    "name": "Grid Load Redistribution Analysis",
+    "description": "Defines the AI reasoning sequence used to analyze and respond to: Substation load imbalance detected across a regional grid segment.",
+    "category": "Grid Recovery",
+    "trigger": "Substation load imbalance detected across a regional grid segment.",
+    "supportedIncidentTypes": [
+      "Power Station Failure"
+    ],
+    "requiredDatasets": [
+      "03-telemetry/Telemetry.json",
+      "04-alerts/alerts.json",
+      "04-alerts/incidents.json",
+      "05-missions/mission-groups.json",
+      "02-resources"
+    ],
+    "analysisSteps": [
+      {
+        "stepNumber": 1,
+        "title": "Detect anomaly",
+        "description": "Identify the triggering telemetry deviation or alert.",
+        "requiredDataset": "03-telemetry/Telemetry.json",
+        "generatedOutput": "Anomaly signature",
+        "estimatedExecutionTimeMilliseconds": 156
+      },
+      {
+        "stepNumber": 2,
+        "title": "Validate telemetry",
+        "description": "Cross-check the anomaly against telemetry rules and recent history.",
+        "requiredDataset": "03-telemetry/telemetry-rules.json",
+        "generatedOutput": "Validated telemetry window",
+        "estimatedExecutionTimeMilliseconds": 107
+      },
+      {
+        "stepNumber": 3,
+        "title": "Correlate alerts",
+        "description": "Group related alerts into a single incident context.",
+        "requiredDataset": "04-alerts/alerts.json",
+        "generatedOutput": "Alert cluster",
+        "estimatedExecutionTimeMilliseconds": 122
+      },
+      {
+        "stepNumber": 4,
+        "title": "Analyze asset trend",
+        "description": "Analyze the affected asset's short-term performance trend.",
+        "requiredDataset": "03-telemetry/Telemetry.json",
+        "generatedOutput": "Trend curve",
+        "estimatedExecutionTimeMilliseconds": 25
+      },
+      {
+        "stepNumber": 5,
+        "title": "Check nearby resources",
+        "description": "Identify nearby available repair teams, generators, batteries or fuel trucks.",
+        "requiredDataset": "02-resources",
+        "generatedOutput": "Candidate resource list",
+        "estimatedExecutionTimeMilliseconds": 115
+      },
+      {
+        "stepNumber": 6,
+        "title": "Check fuel availability",
+        "description": "Verify fuel reserves of candidate generators, trucks and warehouses.",
+        "requiredDataset": "02-resources/fuelTrucks.json",
+        "generatedOutput": "Fuel availability score",
+        "estimatedExecutionTimeMilliseconds": 69
+      },
+      {
+        "stepNumber": 7,
+        "title": "Estimate travel time",
+        "description": "Estimate travel time and distance for candidate resources.",
+        "requiredDataset": "05-missions/resource-assignments.json",
+        "generatedOutput": "Travel time estimate",
+        "estimatedExecutionTimeMilliseconds": 186
+      },
+      {
+        "stepNumber": 8,
+        "title": "Evaluate asset criticality",
+        "description": "Evaluate population and infrastructure criticality of the affected asset.",
+        "requiredDataset": "01-infrastructure",
+        "generatedOutput": "Criticality score",
+        "estimatedExecutionTimeMilliseconds": 123
+      },
+      {
+        "stepNumber": 9,
+        "title": "Generate prediction",
+        "description": "Generate a forward-looking prediction of the failure timeline.",
+        "requiredDataset": "06-ai/predictions.json",
+        "generatedOutput": "Prediction record",
+        "estimatedExecutionTimeMilliseconds": 40
+      },
+      {
+        "stepNumber": 10,
+        "title": "Generate risk assessment",
+        "description": "Aggregate risk factors into a unified risk score.",
+        "requiredDataset": "06-ai/risk-assessments.json",
+        "generatedOutput": "Risk assessment record",
+        "estimatedExecutionTimeMilliseconds": 57
+      },
+      {
+        "stepNumber": 11,
+        "title": "Compare response options",
+        "description": "Compare candidate response strategies against optimization goals.",
+        "requiredDataset": "05-missions/mission-types.json",
+        "generatedOutput": "Ranked strategy list",
+        "estimatedExecutionTimeMilliseconds": 29
+      },
+      {
+        "stepNumber": 12,
+        "title": "Generate recommendation",
+        "description": "Generate the top-ranked recommendation with alternatives.",
+        "requiredDataset": "06-ai/recommendations.json",
+        "generatedOutput": "Recommendation record",
+        "estimatedExecutionTimeMilliseconds": 19
+      }
+    ],
+    "decisionCriteria": [
+      "Repair team ETA under 30 minutes",
+      "Population impact above 20,000",
+      "Substation load above 85%",
+      "Resource available",
+      "Hospital classified Critical"
+    ],
+    "confidenceCalculation": "Weighted average of telemetry quality, historical similarity, resource availability, weather reliability and infrastructure health, normalized to a 0-100 confidence score.",
+    "generatedOutputs": [
+      "Prediction",
+      "Risk Assessment",
+      "Recommendation"
+    ],
+    "fallbackLogic": {
+      "primaryStrategy": "Execute highest-confidence recommendation automatically flagged for operator approval.",
+      "secondaryStrategy": "Fall back to next-ranked alternative recommendation if primary resource is unavailable.",
+      "emergencyStrategy": "Escalate to manual operator review with all supporting evidence attached.",
+      "operatorReview": "Required whenever overall confidence falls below 80% or resource conflicts are detected."
+    },
+    "reasoningGraph": {
+      "nodes": [
+        "Input Data",
+        "Analysis",
+        "Predictions",
+        "Risk Assessment",
+        "Alternatives",
+        "Optimization",
+        "Recommendation",
+        "Confidence Calculation"
+      ],
+      "edges": [
+        [
+          "Input Data",
+          "Analysis"
+        ],
+        [
+          "Analysis",
+          "Predictions"
+        ],
+        [
+          "Predictions",
+          "Risk Assessment"
+        ],
+        [
+          "Risk Assessment",
+          "Alternatives"
+        ],
+        [
+          "Alternatives",
+          "Optimization"
+        ],
+        [
+          "Optimization",
+          "Recommendation"
+        ],
+        [
+          "Recommendation",
+          "Confidence Calculation"
+        ]
+      ]
+    },
+    "averageExecutionTimeMilliseconds": 1048,
+    "averageConfidence": 96.0,
+    "createdAt": "2026-01-25T12:00:00Z",
+    "updatedAt": "2026-07-30T12:00:00Z"
+  },
+  {
+    "id": "RPB-013",
+    "name": "Regional Risk Aggregation",
+    "description": "Defines the AI reasoning sequence used to analyze and respond to: Multiple assets in a city show elevated risk scores simultaneously.",
+    "category": "Risk Assessment",
+    "trigger": "Multiple assets in a city show elevated risk scores simultaneously.",
+    "supportedIncidentTypes": [
+      "Power Station Failure",
+      "Severe Weather Power Disruption",
+      "Warehouse Fuel Shortage Cascade"
+    ],
+    "requiredDatasets": [
+      "03-telemetry/Telemetry.json",
+      "04-alerts/alerts.json",
+      "04-alerts/incidents.json",
+      "05-missions/mission-groups.json",
+      "02-resources"
+    ],
+    "analysisSteps": [
+      {
+        "stepNumber": 1,
+        "title": "Detect anomaly",
+        "description": "Identify the triggering telemetry deviation or alert.",
+        "requiredDataset": "03-telemetry/Telemetry.json",
+        "generatedOutput": "Anomaly signature",
+        "estimatedExecutionTimeMilliseconds": 192
+      },
+      {
+        "stepNumber": 2,
+        "title": "Validate telemetry",
+        "description": "Cross-check the anomaly against telemetry rules and recent history.",
+        "requiredDataset": "03-telemetry/telemetry-rules.json",
+        "generatedOutput": "Validated telemetry window",
+        "estimatedExecutionTimeMilliseconds": 201
+      },
+      {
+        "stepNumber": 3,
+        "title": "Correlate alerts",
+        "description": "Group related alerts into a single incident context.",
+        "requiredDataset": "04-alerts/alerts.json",
+        "generatedOutput": "Alert cluster",
+        "estimatedExecutionTimeMilliseconds": 201
+      },
+      {
+        "stepNumber": 4,
+        "title": "Analyze asset trend",
+        "description": "Analyze the affected asset's short-term performance trend.",
+        "requiredDataset": "03-telemetry/Telemetry.json",
+        "generatedOutput": "Trend curve",
+        "estimatedExecutionTimeMilliseconds": 127
+      },
+      {
+        "stepNumber": 5,
+        "title": "Check nearby resources",
+        "description": "Identify nearby available repair teams, generators, batteries or fuel trucks.",
+        "requiredDataset": "02-resources",
+        "generatedOutput": "Candidate resource list",
+        "estimatedExecutionTimeMilliseconds": 44
+      },
+      {
+        "stepNumber": 6,
+        "title": "Check fuel availability",
+        "description": "Verify fuel reserves of candidate generators, trucks and warehouses.",
+        "requiredDataset": "02-resources/fuelTrucks.json",
+        "generatedOutput": "Fuel availability score",
+        "estimatedExecutionTimeMilliseconds": 122
+      },
+      {
+        "stepNumber": 7,
+        "title": "Estimate travel time",
+        "description": "Estimate travel time and distance for candidate resources.",
+        "requiredDataset": "05-missions/resource-assignments.json",
+        "generatedOutput": "Travel time estimate",
+        "estimatedExecutionTimeMilliseconds": 84
+      },
+      {
+        "stepNumber": 8,
+        "title": "Evaluate asset criticality",
+        "description": "Evaluate population and infrastructure criticality of the affected asset.",
+        "requiredDataset": "01-infrastructure",
+        "generatedOutput": "Criticality score",
+        "estimatedExecutionTimeMilliseconds": 81
+      },
+      {
+        "stepNumber": 9,
+        "title": "Generate prediction",
+        "description": "Generate a forward-looking prediction of the failure timeline.",
+        "requiredDataset": "06-ai/predictions.json",
+        "generatedOutput": "Prediction record",
+        "estimatedExecutionTimeMilliseconds": 151
+      },
+      {
+        "stepNumber": 10,
+        "title": "Generate risk assessment",
+        "description": "Aggregate risk factors into a unified risk score.",
+        "requiredDataset": "06-ai/risk-assessments.json",
+        "generatedOutput": "Risk assessment record",
+        "estimatedExecutionTimeMilliseconds": 173
+      },
+      {
+        "stepNumber": 11,
+        "title": "Compare response options",
+        "description": "Compare candidate response strategies against optimization goals.",
+        "requiredDataset": "05-missions/mission-types.json",
+        "generatedOutput": "Ranked strategy list",
+        "estimatedExecutionTimeMilliseconds": 17
+      },
+      {
+        "stepNumber": 12,
+        "title": "Generate recommendation",
+        "description": "Generate the top-ranked recommendation with alternatives.",
+        "requiredDataset": "06-ai/recommendations.json",
+        "generatedOutput": "Recommendation record",
+        "estimatedExecutionTimeMilliseconds": 98
+      },
+      {
+        "stepNumber": 13,
+        "title": "Calculate confidence",
+        "description": "Calculate the overall confidence score from all contributing factors.",
+        "requiredDataset": "06-ai/recommendations.json",
+        "generatedOutput": "Confidence breakdown",
+        "estimatedExecutionTimeMilliseconds": 76
+      }
+    ],
+    "decisionCriteria": [
+      "Resource available",
+      "Fuel availability above 35%",
+      "Communication operational",
+      "Mission success probability above 90%"
+    ],
+    "confidenceCalculation": "Weighted average of telemetry quality, historical similarity, resource availability, weather reliability and infrastructure health, normalized to a 0-100 confidence score.",
+    "generatedOutputs": [
+      "Prediction",
+      "Risk Assessment",
+      "Recommendation"
+    ],
+    "fallbackLogic": {
+      "primaryStrategy": "Execute highest-confidence recommendation automatically flagged for operator approval.",
+      "secondaryStrategy": "Fall back to next-ranked alternative recommendation if primary resource is unavailable.",
+      "emergencyStrategy": "Escalate to manual operator review with all supporting evidence attached.",
+      "operatorReview": "Required whenever overall confidence falls below 80% or resource conflicts are detected."
+    },
+    "reasoningGraph": {
+      "nodes": [
+        "Input Data",
+        "Analysis",
+        "Predictions",
+        "Risk Assessment",
+        "Alternatives",
+        "Optimization",
+        "Recommendation",
+        "Confidence Calculation"
+      ],
+      "edges": [
+        [
+          "Input Data",
+          "Analysis"
+        ],
+        [
+          "Analysis",
+          "Predictions"
+        ],
+        [
+          "Predictions",
+          "Risk Assessment"
+        ],
+        [
+          "Risk Assessment",
+          "Alternatives"
+        ],
+        [
+          "Alternatives",
+          "Optimization"
+        ],
+        [
+          "Optimization",
+          "Recommendation"
+        ],
+        [
+          "Recommendation",
+          "Confidence Calculation"
+        ]
+      ]
+    },
+    "averageExecutionTimeMilliseconds": 1567,
+    "averageConfidence": 88.9,
+    "createdAt": "2026-02-12T12:00:00Z",
+    "updatedAt": "2026-07-17T12:00:00Z"
+  },
+  {
+    "id": "RPB-014",
+    "name": "Population Evacuation Assessment",
+    "description": "Defines the AI reasoning sequence used to analyze and respond to: Critical infrastructure loss threatens population safety in a shelter zone.",
+    "category": "Population Protection",
+    "trigger": "Critical infrastructure loss threatens population safety in a shelter zone.",
+    "supportedIncidentTypes": [
+      "Severe Weather Power Disruption"
+    ],
+    "requiredDatasets": [
+      "03-telemetry/Telemetry.json",
+      "04-alerts/alerts.json",
+      "04-alerts/incidents.json",
+      "05-missions/mission-groups.json",
+      "02-resources"
+    ],
+    "analysisSteps": [
+      {
+        "stepNumber": 1,
+        "title": "Detect anomaly",
+        "description": "Identify the triggering telemetry deviation or alert.",
+        "requiredDataset": "03-telemetry/Telemetry.json",
+        "generatedOutput": "Anomaly signature",
+        "estimatedExecutionTimeMilliseconds": 76
+      },
+      {
+        "stepNumber": 2,
+        "title": "Validate telemetry",
+        "description": "Cross-check the anomaly against telemetry rules and recent history.",
+        "requiredDataset": "03-telemetry/telemetry-rules.json",
+        "generatedOutput": "Validated telemetry window",
+        "estimatedExecutionTimeMilliseconds": 125
+      },
+      {
+        "stepNumber": 3,
+        "title": "Correlate alerts",
+        "description": "Group related alerts into a single incident context.",
+        "requiredDataset": "04-alerts/alerts.json",
+        "generatedOutput": "Alert cluster",
+        "estimatedExecutionTimeMilliseconds": 160
+      },
+      {
+        "stepNumber": 4,
+        "title": "Analyze asset trend",
+        "description": "Analyze the affected asset's short-term performance trend.",
+        "requiredDataset": "03-telemetry/Telemetry.json",
+        "generatedOutput": "Trend curve",
+        "estimatedExecutionTimeMilliseconds": 63
+      },
+      {
+        "stepNumber": 5,
+        "title": "Check nearby resources",
+        "description": "Identify nearby available repair teams, generators, batteries or fuel trucks.",
+        "requiredDataset": "02-resources",
+        "generatedOutput": "Candidate resource list",
+        "estimatedExecutionTimeMilliseconds": 215
+      },
+      {
+        "stepNumber": 6,
+        "title": "Check fuel availability",
+        "description": "Verify fuel reserves of candidate generators, trucks and warehouses.",
+        "requiredDataset": "02-resources/fuelTrucks.json",
+        "generatedOutput": "Fuel availability score",
+        "estimatedExecutionTimeMilliseconds": 122
+      },
+      {
+        "stepNumber": 7,
+        "title": "Estimate travel time",
+        "description": "Estimate travel time and distance for candidate resources.",
+        "requiredDataset": "05-missions/resource-assignments.json",
+        "generatedOutput": "Travel time estimate",
+        "estimatedExecutionTimeMilliseconds": 117
+      },
+      {
+        "stepNumber": 8,
+        "title": "Evaluate asset criticality",
+        "description": "Evaluate population and infrastructure criticality of the affected asset.",
+        "requiredDataset": "01-infrastructure",
+        "generatedOutput": "Criticality score",
+        "estimatedExecutionTimeMilliseconds": 99
+      },
+      {
+        "stepNumber": 9,
+        "title": "Generate prediction",
+        "description": "Generate a forward-looking prediction of the failure timeline.",
+        "requiredDataset": "06-ai/predictions.json",
+        "generatedOutput": "Prediction record",
+        "estimatedExecutionTimeMilliseconds": 145
+      },
+      {
+        "stepNumber": 10,
+        "title": "Generate risk assessment",
+        "description": "Aggregate risk factors into a unified risk score.",
+        "requiredDataset": "06-ai/risk-assessments.json",
+        "generatedOutput": "Risk assessment record",
+        "estimatedExecutionTimeMilliseconds": 116
+      },
+      {
+        "stepNumber": 11,
+        "title": "Compare response options",
+        "description": "Compare candidate response strategies against optimization goals.",
+        "requiredDataset": "05-missions/mission-types.json",
+        "generatedOutput": "Ranked strategy list",
+        "estimatedExecutionTimeMilliseconds": 203
+      },
+      {
+        "stepNumber": 12,
+        "title": "Generate recommendation",
+        "description": "Generate the top-ranked recommendation with alternatives.",
+        "requiredDataset": "06-ai/recommendations.json",
+        "generatedOutput": "Recommendation record",
+        "estimatedExecutionTimeMilliseconds": 194
+      },
+      {
+        "stepNumber": 13,
+        "title": "Calculate confidence",
+        "description": "Calculate the overall confidence score from all contributing factors.",
+        "requiredDataset": "06-ai/recommendations.json",
+        "generatedOutput": "Confidence breakdown",
+        "estimatedExecutionTimeMilliseconds": 16
+      }
+    ],
+    "decisionCriteria": [
+      "Hospital classified Critical",
+      "Mission success probability above 90%",
+      "Repair team ETA under 30 minutes",
+      "Resource available",
+      "Battery below 15%",
+      "Historical incident similarity above 80%"
+    ],
+    "confidenceCalculation": "Weighted average of telemetry quality, historical similarity, resource availability, weather reliability and infrastructure health, normalized to a 0-100 confidence score.",
+    "generatedOutputs": [
+      "Prediction",
+      "Risk Assessment",
+      "Recommendation"
+    ],
+    "fallbackLogic": {
+      "primaryStrategy": "Execute highest-confidence recommendation automatically flagged for operator approval.",
+      "secondaryStrategy": "Fall back to next-ranked alternative recommendation if primary resource is unavailable.",
+      "emergencyStrategy": "Escalate to manual operator review with all supporting evidence attached.",
+      "operatorReview": "Required whenever overall confidence falls below 80% or resource conflicts are detected."
+    },
+    "reasoningGraph": {
+      "nodes": [
+        "Input Data",
+        "Analysis",
+        "Predictions",
+        "Risk Assessment",
+        "Alternatives",
+        "Optimization",
+        "Recommendation",
+        "Confidence Calculation"
+      ],
+      "edges": [
+        [
+          "Input Data",
+          "Analysis"
+        ],
+        [
+          "Analysis",
+          "Predictions"
+        ],
+        [
+          "Predictions",
+          "Risk Assessment"
+        ],
+        [
+          "Risk Assessment",
+          "Alternatives"
+        ],
+        [
+          "Alternatives",
+          "Optimization"
+        ],
+        [
+          "Optimization",
+          "Recommendation"
+        ],
+        [
+          "Recommendation",
+          "Confidence Calculation"
+        ]
+      ]
+    },
+    "averageExecutionTimeMilliseconds": 1651,
+    "averageConfidence": 85.7,
+    "createdAt": "2026-03-05T12:00:00Z",
+    "updatedAt": "2026-07-23T12:00:00Z"
+  },
+  {
+    "id": "RPB-015",
+    "name": "Communication Network Recovery Planning",
+    "description": "Defines the AI reasoning sequence used to analyze and respond to: Communication or signal telemetry degrades below reliability threshold.",
+    "category": "Communication Recovery",
+    "trigger": "Communication or signal telemetry degrades below reliability threshold.",
+    "supportedIncidentTypes": [
+      "Severe Weather Power Disruption"
+    ],
+    "requiredDatasets": [
+      "03-telemetry/Telemetry.json",
+      "04-alerts/alerts.json",
+      "04-alerts/incidents.json",
+      "05-missions/mission-groups.json",
+      "02-resources"
+    ],
+    "analysisSteps": [
+      {
+        "stepNumber": 1,
+        "title": "Detect anomaly",
+        "description": "Identify the triggering telemetry deviation or alert.",
+        "requiredDataset": "03-telemetry/Telemetry.json",
+        "generatedOutput": "Anomaly signature",
+        "estimatedExecutionTimeMilliseconds": 162
+      },
+      {
+        "stepNumber": 2,
+        "title": "Validate telemetry",
+        "description": "Cross-check the anomaly against telemetry rules and recent history.",
+        "requiredDataset": "03-telemetry/telemetry-rules.json",
+        "generatedOutput": "Validated telemetry window",
+        "estimatedExecutionTimeMilliseconds": 115
+      },
+      {
+        "stepNumber": 3,
+        "title": "Correlate alerts",
+        "description": "Group related alerts into a single incident context.",
+        "requiredDataset": "04-alerts/alerts.json",
+        "generatedOutput": "Alert cluster",
+        "estimatedExecutionTimeMilliseconds": 72
+      },
+      {
+        "stepNumber": 4,
+        "title": "Analyze asset trend",
+        "description": "Analyze the affected asset's short-term performance trend.",
+        "requiredDataset": "03-telemetry/Telemetry.json",
+        "generatedOutput": "Trend curve",
+        "estimatedExecutionTimeMilliseconds": 102
+      },
+      {
+        "stepNumber": 5,
+        "title": "Check nearby resources",
+        "description": "Identify nearby available repair teams, generators, batteries or fuel trucks.",
+        "requiredDataset": "02-resources",
+        "generatedOutput": "Candidate resource list",
+        "estimatedExecutionTimeMilliseconds": 188
+      },
+      {
+        "stepNumber": 6,
+        "title": "Check fuel availability",
+        "description": "Verify fuel reserves of candidate generators, trucks and warehouses.",
+        "requiredDataset": "02-resources/fuelTrucks.json",
+        "generatedOutput": "Fuel availability score",
+        "estimatedExecutionTimeMilliseconds": 175
+      },
+      {
+        "stepNumber": 7,
+        "title": "Estimate travel time",
+        "description": "Estimate travel time and distance for candidate resources.",
+        "requiredDataset": "05-missions/resource-assignments.json",
+        "generatedOutput": "Travel time estimate",
+        "estimatedExecutionTimeMilliseconds": 187
+      },
+      {
+        "stepNumber": 8,
+        "title": "Evaluate asset criticality",
+        "description": "Evaluate population and infrastructure criticality of the affected asset.",
+        "requiredDataset": "01-infrastructure",
+        "generatedOutput": "Criticality score",
+        "estimatedExecutionTimeMilliseconds": 184
+      },
+      {
+        "stepNumber": 9,
+        "title": "Generate prediction",
+        "description": "Generate a forward-looking prediction of the failure timeline.",
+        "requiredDataset": "06-ai/predictions.json",
+        "generatedOutput": "Prediction record",
+        "estimatedExecutionTimeMilliseconds": 32
+      },
+      {
+        "stepNumber": 10,
+        "title": "Generate risk assessment",
+        "description": "Aggregate risk factors into a unified risk score.",
+        "requiredDataset": "06-ai/risk-assessments.json",
+        "generatedOutput": "Risk assessment record",
+        "estimatedExecutionTimeMilliseconds": 135
+      },
+      {
+        "stepNumber": 11,
+        "title": "Compare response options",
+        "description": "Compare candidate response strategies against optimization goals.",
+        "requiredDataset": "05-missions/mission-types.json",
+        "generatedOutput": "Ranked strategy list",
+        "estimatedExecutionTimeMilliseconds": 130
+      }
+    ],
+    "decisionCriteria": [
+      "Repair team ETA under 30 minutes",
+      "Communication operational",
+      "Resource available",
+      "Hospital classified Critical"
+    ],
+    "confidenceCalculation": "Weighted average of telemetry quality, historical similarity, resource availability, weather reliability and infrastructure health, normalized to a 0-100 confidence score.",
+    "generatedOutputs": [
+      "Prediction",
+      "Risk Assessment",
+      "Recommendation"
+    ],
+    "fallbackLogic": {
+      "primaryStrategy": "Execute highest-confidence recommendation automatically flagged for operator approval.",
+      "secondaryStrategy": "Fall back to next-ranked alternative recommendation if primary resource is unavailable.",
+      "emergencyStrategy": "Escalate to manual operator review with all supporting evidence attached.",
+      "operatorReview": "Required whenever overall confidence falls below 80% or resource conflicts are detected."
+    },
+    "reasoningGraph": {
+      "nodes": [
+        "Input Data",
+        "Analysis",
+        "Predictions",
+        "Risk Assessment",
+        "Alternatives",
+        "Optimization",
+        "Recommendation",
+        "Confidence Calculation"
+      ],
+      "edges": [
+        [
+          "Input Data",
+          "Analysis"
+        ],
+        [
+          "Analysis",
+          "Predictions"
+        ],
+        [
+          "Predictions",
+          "Risk Assessment"
+        ],
+        [
+          "Risk Assessment",
+          "Alternatives"
+        ],
+        [
+          "Alternatives",
+          "Optimization"
+        ],
+        [
+          "Optimization",
+          "Recommendation"
+        ],
+        [
+          "Recommendation",
+          "Confidence Calculation"
+        ]
+      ]
+    },
+    "averageExecutionTimeMilliseconds": 1482,
+    "averageConfidence": 93.3,
+    "createdAt": "2026-03-02T12:00:00Z",
+    "updatedAt": "2026-07-20T12:00:00Z"
+  },
+  {
+    "id": "RPB-016",
+    "name": "Weather Impact Response Planning",
+    "description": "Defines the AI reasoning sequence used to analyze and respond to: Weather telemetry forecasts conditions likely to damage infrastructure.",
+    "category": "Weather Response",
+    "trigger": "Weather telemetry forecasts conditions likely to damage infrastructure.",
+    "supportedIncidentTypes": [
+      "Severe Weather Power Disruption"
+    ],
+    "requiredDatasets": [
+      "03-telemetry/Telemetry.json",
+      "04-alerts/alerts.json",
+      "04-alerts/incidents.json",
+      "05-missions/mission-groups.json",
+      "02-resources"
+    ],
+    "analysisSteps": [
+      {
+        "stepNumber": 1,
+        "title": "Detect anomaly",
+        "description": "Identify the triggering telemetry deviation or alert.",
+        "requiredDataset": "03-telemetry/Telemetry.json",
+        "generatedOutput": "Anomaly signature",
+        "estimatedExecutionTimeMilliseconds": 214
+      },
+      {
+        "stepNumber": 2,
+        "title": "Validate telemetry",
+        "description": "Cross-check the anomaly against telemetry rules and recent history.",
+        "requiredDataset": "03-telemetry/telemetry-rules.json",
+        "generatedOutput": "Validated telemetry window",
+        "estimatedExecutionTimeMilliseconds": 54
+      },
+      {
+        "stepNumber": 3,
+        "title": "Correlate alerts",
+        "description": "Group related alerts into a single incident context.",
+        "requiredDataset": "04-alerts/alerts.json",
+        "generatedOutput": "Alert cluster",
+        "estimatedExecutionTimeMilliseconds": 125
+      },
+      {
+        "stepNumber": 4,
+        "title": "Analyze asset trend",
+        "description": "Analyze the affected asset's short-term performance trend.",
+        "requiredDataset": "03-telemetry/Telemetry.json",
+        "generatedOutput": "Trend curve",
+        "estimatedExecutionTimeMilliseconds": 91
+      },
+      {
+        "stepNumber": 5,
+        "title": "Check nearby resources",
+        "description": "Identify nearby available repair teams, generators, batteries or fuel trucks.",
+        "requiredDataset": "02-resources",
+        "generatedOutput": "Candidate resource list",
+        "estimatedExecutionTimeMilliseconds": 131
+      },
+      {
+        "stepNumber": 6,
+        "title": "Check fuel availability",
+        "description": "Verify fuel reserves of candidate generators, trucks and warehouses.",
+        "requiredDataset": "02-resources/fuelTrucks.json",
+        "generatedOutput": "Fuel availability score",
+        "estimatedExecutionTimeMilliseconds": 131
+      },
+      {
+        "stepNumber": 7,
+        "title": "Estimate travel time",
+        "description": "Estimate travel time and distance for candidate resources.",
+        "requiredDataset": "05-missions/resource-assignments.json",
+        "generatedOutput": "Travel time estimate",
+        "estimatedExecutionTimeMilliseconds": 215
+      },
+      {
+        "stepNumber": 8,
+        "title": "Evaluate asset criticality",
+        "description": "Evaluate population and infrastructure criticality of the affected asset.",
+        "requiredDataset": "01-infrastructure",
+        "generatedOutput": "Criticality score",
+        "estimatedExecutionTimeMilliseconds": 176
+      },
+      {
+        "stepNumber": 9,
+        "title": "Generate prediction",
+        "description": "Generate a forward-looking prediction of the failure timeline.",
+        "requiredDataset": "06-ai/predictions.json",
+        "generatedOutput": "Prediction record",
+        "estimatedExecutionTimeMilliseconds": 118
+      },
+      {
+        "stepNumber": 10,
+        "title": "Generate risk assessment",
+        "description": "Aggregate risk factors into a unified risk score.",
+        "requiredDataset": "06-ai/risk-assessments.json",
+        "generatedOutput": "Risk assessment record",
+        "estimatedExecutionTimeMilliseconds": 200
+      },
+      {
+        "stepNumber": 11,
+        "title": "Compare response options",
+        "description": "Compare candidate response strategies against optimization goals.",
+        "requiredDataset": "05-missions/mission-types.json",
+        "generatedOutput": "Ranked strategy list",
+        "estimatedExecutionTimeMilliseconds": 60
+      },
+      {
+        "stepNumber": 12,
+        "title": "Generate recommendation",
+        "description": "Generate the top-ranked recommendation with alternatives.",
+        "requiredDataset": "06-ai/recommendations.json",
+        "generatedOutput": "Recommendation record",
+        "estimatedExecutionTimeMilliseconds": 86
+      },
+      {
+        "stepNumber": 13,
+        "title": "Calculate confidence",
+        "description": "Calculate the overall confidence score from all contributing factors.",
+        "requiredDataset": "06-ai/recommendations.json",
+        "generatedOutput": "Confidence breakdown",
+        "estimatedExecutionTimeMilliseconds": 106
+      }
+    ],
+    "decisionCriteria": [
+      "Fuel availability above 35%",
+      "Historical incident similarity above 80%",
+      "Mission success probability above 90%",
+      "Weather acceptable",
+      "Battery below 15%",
+      "Generator within 10 km"
+    ],
+    "confidenceCalculation": "Weighted average of telemetry quality, historical similarity, resource availability, weather reliability and infrastructure health, normalized to a 0-100 confidence score.",
+    "generatedOutputs": [
+      "Prediction",
+      "Risk Assessment",
+      "Recommendation"
+    ],
+    "fallbackLogic": {
+      "primaryStrategy": "Execute highest-confidence recommendation automatically flagged for operator approval.",
+      "secondaryStrategy": "Fall back to next-ranked alternative recommendation if primary resource is unavailable.",
+      "emergencyStrategy": "Escalate to manual operator review with all supporting evidence attached.",
+      "operatorReview": "Required whenever overall confidence falls below 80% or resource conflicts are detected."
+    },
+    "reasoningGraph": {
+      "nodes": [
+        "Input Data",
+        "Analysis",
+        "Predictions",
+        "Risk Assessment",
+        "Alternatives",
+        "Optimization",
+        "Recommendation",
+        "Confidence Calculation"
+      ],
+      "edges": [
+        [
+          "Input Data",
+          "Analysis"
+        ],
+        [
+          "Analysis",
+          "Predictions"
+        ],
+        [
+          "Predictions",
+          "Risk Assessment"
+        ],
+        [
+          "Risk Assessment",
+          "Alternatives"
+        ],
+        [
+          "Alternatives",
+          "Optimization"
+        ],
+        [
+          "Optimization",
+          "Recommendation"
+        ],
+        [
+          "Recommendation",
+          "Confidence Calculation"
+        ]
+      ]
+    },
+    "averageExecutionTimeMilliseconds": 1707,
+    "averageConfidence": 94.5,
+    "createdAt": "2026-04-23T12:00:00Z",
+    "updatedAt": "2026-07-21T12:00:00Z"
+  },
+  {
+    "id": "RPB-017",
+    "name": "Cyber Anomaly Investigation",
+    "description": "Defines the AI reasoning sequence used to analyze and respond to: Unexplained telemetry or control anomalies suggest possible cyber interference.",
+    "category": "Cyber Security",
+    "trigger": "Unexplained telemetry or control anomalies suggest possible cyber interference.",
+    "supportedIncidentTypes": [
+      "Power Station Failure"
+    ],
+    "requiredDatasets": [
+      "03-telemetry/Telemetry.json",
+      "04-alerts/alerts.json",
+      "04-alerts/incidents.json",
+      "05-missions/mission-groups.json",
+      "02-resources"
+    ],
+    "analysisSteps": [
+      {
+        "stepNumber": 1,
+        "title": "Detect anomaly",
+        "description": "Identify the triggering telemetry deviation or alert.",
+        "requiredDataset": "03-telemetry/Telemetry.json",
+        "generatedOutput": "Anomaly signature",
+        "estimatedExecutionTimeMilliseconds": 41
+      },
+      {
+        "stepNumber": 2,
+        "title": "Validate telemetry",
+        "description": "Cross-check the anomaly against telemetry rules and recent history.",
+        "requiredDataset": "03-telemetry/telemetry-rules.json",
+        "generatedOutput": "Validated telemetry window",
+        "estimatedExecutionTimeMilliseconds": 151
+      },
+      {
+        "stepNumber": 3,
+        "title": "Correlate alerts",
+        "description": "Group related alerts into a single incident context.",
+        "requiredDataset": "04-alerts/alerts.json",
+        "generatedOutput": "Alert cluster",
+        "estimatedExecutionTimeMilliseconds": 147
+      },
+      {
+        "stepNumber": 4,
+        "title": "Analyze asset trend",
+        "description": "Analyze the affected asset's short-term performance trend.",
+        "requiredDataset": "03-telemetry/Telemetry.json",
+        "generatedOutput": "Trend curve",
+        "estimatedExecutionTimeMilliseconds": 209
+      },
+      {
+        "stepNumber": 5,
+        "title": "Check nearby resources",
+        "description": "Identify nearby available repair teams, generators, batteries or fuel trucks.",
+        "requiredDataset": "02-resources",
+        "generatedOutput": "Candidate resource list",
+        "estimatedExecutionTimeMilliseconds": 183
+      },
+      {
+        "stepNumber": 6,
+        "title": "Check fuel availability",
+        "description": "Verify fuel reserves of candidate generators, trucks and warehouses.",
+        "requiredDataset": "02-resources/fuelTrucks.json",
+        "generatedOutput": "Fuel availability score",
+        "estimatedExecutionTimeMilliseconds": 79
+      },
+      {
+        "stepNumber": 7,
+        "title": "Estimate travel time",
+        "description": "Estimate travel time and distance for candidate resources.",
+        "requiredDataset": "05-missions/resource-assignments.json",
+        "generatedOutput": "Travel time estimate",
+        "estimatedExecutionTimeMilliseconds": 220
+      },
+      {
+        "stepNumber": 8,
+        "title": "Evaluate asset criticality",
+        "description": "Evaluate population and infrastructure criticality of the affected asset.",
+        "requiredDataset": "01-infrastructure",
+        "generatedOutput": "Criticality score",
+        "estimatedExecutionTimeMilliseconds": 59
+      },
+      {
+        "stepNumber": 9,
+        "title": "Generate prediction",
+        "description": "Generate a forward-looking prediction of the failure timeline.",
+        "requiredDataset": "06-ai/predictions.json",
+        "generatedOutput": "Prediction record",
+        "estimatedExecutionTimeMilliseconds": 91
+      },
+      {
+        "stepNumber": 10,
+        "title": "Generate risk assessment",
+        "description": "Aggregate risk factors into a unified risk score.",
+        "requiredDataset": "06-ai/risk-assessments.json",
+        "generatedOutput": "Risk assessment record",
+        "estimatedExecutionTimeMilliseconds": 48
+      },
+      {
+        "stepNumber": 11,
+        "title": "Compare response options",
+        "description": "Compare candidate response strategies against optimization goals.",
+        "requiredDataset": "05-missions/mission-types.json",
+        "generatedOutput": "Ranked strategy list",
+        "estimatedExecutionTimeMilliseconds": 26
+      }
+    ],
+    "decisionCriteria": [
+      "Population impact above 20,000",
+      "Hospital classified Critical",
+      "Battery below 15%",
+      "Weather acceptable",
+      "Generator within 10 km"
+    ],
+    "confidenceCalculation": "Weighted average of telemetry quality, historical similarity, resource availability, weather reliability and infrastructure health, normalized to a 0-100 confidence score.",
+    "generatedOutputs": [
+      "Prediction",
+      "Risk Assessment",
+      "Recommendation"
+    ],
+    "fallbackLogic": {
+      "primaryStrategy": "Execute highest-confidence recommendation automatically flagged for operator approval.",
+      "secondaryStrategy": "Fall back to next-ranked alternative recommendation if primary resource is unavailable.",
+      "emergencyStrategy": "Escalate to manual operator review with all supporting evidence attached.",
+      "operatorReview": "Required whenever overall confidence falls below 80% or resource conflicts are detected."
+    },
+    "reasoningGraph": {
+      "nodes": [
+        "Input Data",
+        "Analysis",
+        "Predictions",
+        "Risk Assessment",
+        "Alternatives",
+        "Optimization",
+        "Recommendation",
+        "Confidence Calculation"
+      ],
+      "edges": [
+        [
+          "Input Data",
+          "Analysis"
+        ],
+        [
+          "Analysis",
+          "Predictions"
+        ],
+        [
+          "Predictions",
+          "Risk Assessment"
+        ],
+        [
+          "Risk Assessment",
+          "Alternatives"
+        ],
+        [
+          "Alternatives",
+          "Optimization"
+        ],
+        [
+          "Optimization",
+          "Recommendation"
+        ],
+        [
+          "Recommendation",
+          "Confidence Calculation"
+        ]
+      ]
+    },
+    "averageExecutionTimeMilliseconds": 1254,
+    "averageConfidence": 88.2,
+    "createdAt": "2026-04-28T12:00:00Z",
+    "updatedAt": "2026-07-28T12:00:00Z"
+  },
+  {
+    "id": "RPB-018",
+    "name": "Warehouse Resupply Strategy",
+    "description": "Defines the AI reasoning sequence used to analyze and respond to: Warehouse stored fuel or equipment drops below operational reserve.",
+    "category": "Fuel Logistics",
+    "trigger": "Warehouse stored fuel or equipment drops below operational reserve.",
+    "supportedIncidentTypes": [
+      "Warehouse Fuel Shortage Cascade"
+    ],
+    "requiredDatasets": [
+      "03-telemetry/Telemetry.json",
+      "04-alerts/alerts.json",
+      "04-alerts/incidents.json",
+      "05-missions/mission-groups.json",
+      "02-resources"
+    ],
+    "analysisSteps": [
+      {
+        "stepNumber": 1,
+        "title": "Detect anomaly",
+        "description": "Identify the triggering telemetry deviation or alert.",
+        "requiredDataset": "03-telemetry/Telemetry.json",
+        "generatedOutput": "Anomaly signature",
+        "estimatedExecutionTimeMilliseconds": 20
+      },
+      {
+        "stepNumber": 2,
+        "title": "Validate telemetry",
+        "description": "Cross-check the anomaly against telemetry rules and recent history.",
+        "requiredDataset": "03-telemetry/telemetry-rules.json",
+        "generatedOutput": "Validated telemetry window",
+        "estimatedExecutionTimeMilliseconds": 156
+      },
+      {
+        "stepNumber": 3,
+        "title": "Correlate alerts",
+        "description": "Group related alerts into a single incident context.",
+        "requiredDataset": "04-alerts/alerts.json",
+        "generatedOutput": "Alert cluster",
+        "estimatedExecutionTimeMilliseconds": 167
+      },
+      {
+        "stepNumber": 4,
+        "title": "Analyze asset trend",
+        "description": "Analyze the affected asset's short-term performance trend.",
+        "requiredDataset": "03-telemetry/Telemetry.json",
+        "generatedOutput": "Trend curve",
+        "estimatedExecutionTimeMilliseconds": 47
+      },
+      {
+        "stepNumber": 5,
+        "title": "Check nearby resources",
+        "description": "Identify nearby available repair teams, generators, batteries or fuel trucks.",
+        "requiredDataset": "02-resources",
+        "generatedOutput": "Candidate resource list",
+        "estimatedExecutionTimeMilliseconds": 179
+      },
+      {
+        "stepNumber": 6,
+        "title": "Check fuel availability",
+        "description": "Verify fuel reserves of candidate generators, trucks and warehouses.",
+        "requiredDataset": "02-resources/fuelTrucks.json",
+        "generatedOutput": "Fuel availability score",
+        "estimatedExecutionTimeMilliseconds": 83
+      },
+      {
+        "stepNumber": 7,
+        "title": "Estimate travel time",
+        "description": "Estimate travel time and distance for candidate resources.",
+        "requiredDataset": "05-missions/resource-assignments.json",
+        "generatedOutput": "Travel time estimate",
+        "estimatedExecutionTimeMilliseconds": 109
+      },
+      {
+        "stepNumber": 8,
+        "title": "Evaluate asset criticality",
+        "description": "Evaluate population and infrastructure criticality of the affected asset.",
+        "requiredDataset": "01-infrastructure",
+        "generatedOutput": "Criticality score",
+        "estimatedExecutionTimeMilliseconds": 208
+      },
+      {
+        "stepNumber": 9,
+        "title": "Generate prediction",
+        "description": "Generate a forward-looking prediction of the failure timeline.",
+        "requiredDataset": "06-ai/predictions.json",
+        "generatedOutput": "Prediction record",
+        "estimatedExecutionTimeMilliseconds": 37
+      },
+      {
+        "stepNumber": 10,
+        "title": "Generate risk assessment",
+        "description": "Aggregate risk factors into a unified risk score.",
+        "requiredDataset": "06-ai/risk-assessments.json",
+        "generatedOutput": "Risk assessment record",
+        "estimatedExecutionTimeMilliseconds": 133
+      }
+    ],
+    "decisionCriteria": [
+      "Hospital classified Critical",
+      "Battery below 15%",
+      "Historical incident similarity above 80%",
+      "Population impact above 20,000",
+      "Mission success probability above 90%",
+      "Substation load above 85%"
+    ],
+    "confidenceCalculation": "Weighted average of telemetry quality, historical similarity, resource availability, weather reliability and infrastructure health, normalized to a 0-100 confidence score.",
+    "generatedOutputs": [
+      "Prediction",
+      "Risk Assessment",
+      "Recommendation"
+    ],
+    "fallbackLogic": {
+      "primaryStrategy": "Execute highest-confidence recommendation automatically flagged for operator approval.",
+      "secondaryStrategy": "Fall back to next-ranked alternative recommendation if primary resource is unavailable.",
+      "emergencyStrategy": "Escalate to manual operator review with all supporting evidence attached.",
+      "operatorReview": "Required whenever overall confidence falls below 80% or resource conflicts are detected."
+    },
+    "reasoningGraph": {
+      "nodes": [
+        "Input Data",
+        "Analysis",
+        "Predictions",
+        "Risk Assessment",
+        "Alternatives",
+        "Optimization",
+        "Recommendation",
+        "Confidence Calculation"
+      ],
+      "edges": [
+        [
+          "Input Data",
+          "Analysis"
+        ],
+        [
+          "Analysis",
+          "Predictions"
+        ],
+        [
+          "Predictions",
+          "Risk Assessment"
+        ],
+        [
+          "Risk Assessment",
+          "Alternatives"
+        ],
+        [
+          "Alternatives",
+          "Optimization"
+        ],
+        [
+          "Optimization",
+          "Recommendation"
+        ],
+        [
+          "Recommendation",
+          "Confidence Calculation"
+        ]
+      ]
+    },
+    "averageExecutionTimeMilliseconds": 1139,
+    "averageConfidence": 87.2,
+    "createdAt": "2026-01-30T12:00:00Z",
+    "updatedAt": "2026-07-20T12:00:00Z"
+  },
+  {
+    "id": "RPB-019",
+    "name": "National Grid Stability Review",
+    "description": "Defines the AI reasoning sequence used to analyze and respond to: Aggregated regional risk trends indicate potential national grid instability.",
+    "category": "Strategic Planning",
+    "trigger": "Aggregated regional risk trends indicate potential national grid instability.",
+    "supportedIncidentTypes": [
+      "Power Station Failure",
+      "Severe Weather Power Disruption",
+      "Warehouse Fuel Shortage Cascade"
+    ],
+    "requiredDatasets": [
+      "03-telemetry/Telemetry.json",
+      "04-alerts/alerts.json",
+      "04-alerts/incidents.json",
+      "05-missions/mission-groups.json",
+      "02-resources"
+    ],
+    "analysisSteps": [
+      {
+        "stepNumber": 1,
+        "title": "Detect anomaly",
+        "description": "Identify the triggering telemetry deviation or alert.",
+        "requiredDataset": "03-telemetry/Telemetry.json",
+        "generatedOutput": "Anomaly signature",
+        "estimatedExecutionTimeMilliseconds": 150
+      },
+      {
+        "stepNumber": 2,
+        "title": "Validate telemetry",
+        "description": "Cross-check the anomaly against telemetry rules and recent history.",
+        "requiredDataset": "03-telemetry/telemetry-rules.json",
+        "generatedOutput": "Validated telemetry window",
+        "estimatedExecutionTimeMilliseconds": 187
+      },
+      {
+        "stepNumber": 3,
+        "title": "Correlate alerts",
+        "description": "Group related alerts into a single incident context.",
+        "requiredDataset": "04-alerts/alerts.json",
+        "generatedOutput": "Alert cluster",
+        "estimatedExecutionTimeMilliseconds": 65
+      },
+      {
+        "stepNumber": 4,
+        "title": "Analyze asset trend",
+        "description": "Analyze the affected asset's short-term performance trend.",
+        "requiredDataset": "03-telemetry/Telemetry.json",
+        "generatedOutput": "Trend curve",
+        "estimatedExecutionTimeMilliseconds": 168
+      },
+      {
+        "stepNumber": 5,
+        "title": "Check nearby resources",
+        "description": "Identify nearby available repair teams, generators, batteries or fuel trucks.",
+        "requiredDataset": "02-resources",
+        "generatedOutput": "Candidate resource list",
+        "estimatedExecutionTimeMilliseconds": 209
+      },
+      {
+        "stepNumber": 6,
+        "title": "Check fuel availability",
+        "description": "Verify fuel reserves of candidate generators, trucks and warehouses.",
+        "requiredDataset": "02-resources/fuelTrucks.json",
+        "generatedOutput": "Fuel availability score",
+        "estimatedExecutionTimeMilliseconds": 163
+      },
+      {
+        "stepNumber": 7,
+        "title": "Estimate travel time",
+        "description": "Estimate travel time and distance for candidate resources.",
+        "requiredDataset": "05-missions/resource-assignments.json",
+        "generatedOutput": "Travel time estimate",
+        "estimatedExecutionTimeMilliseconds": 138
+      },
+      {
+        "stepNumber": 8,
+        "title": "Evaluate asset criticality",
+        "description": "Evaluate population and infrastructure criticality of the affected asset.",
+        "requiredDataset": "01-infrastructure",
+        "generatedOutput": "Criticality score",
+        "estimatedExecutionTimeMilliseconds": 78
+      },
+      {
+        "stepNumber": 9,
+        "title": "Generate prediction",
+        "description": "Generate a forward-looking prediction of the failure timeline.",
+        "requiredDataset": "06-ai/predictions.json",
+        "generatedOutput": "Prediction record",
+        "estimatedExecutionTimeMilliseconds": 154
+      },
+      {
+        "stepNumber": 10,
+        "title": "Generate risk assessment",
+        "description": "Aggregate risk factors into a unified risk score.",
+        "requiredDataset": "06-ai/risk-assessments.json",
+        "generatedOutput": "Risk assessment record",
+        "estimatedExecutionTimeMilliseconds": 27
+      },
+      {
+        "stepNumber": 11,
+        "title": "Compare response options",
+        "description": "Compare candidate response strategies against optimization goals.",
+        "requiredDataset": "05-missions/mission-types.json",
+        "generatedOutput": "Ranked strategy list",
+        "estimatedExecutionTimeMilliseconds": 34
+      }
+    ],
+    "decisionCriteria": [
+      "Communication operational",
+      "Mission success probability above 90%",
+      "Hospital classified Critical",
+      "Substation load above 85%"
+    ],
+    "confidenceCalculation": "Weighted average of telemetry quality, historical similarity, resource availability, weather reliability and infrastructure health, normalized to a 0-100 confidence score.",
+    "generatedOutputs": [
+      "Prediction",
+      "Risk Assessment",
+      "Recommendation"
+    ],
+    "fallbackLogic": {
+      "primaryStrategy": "Execute highest-confidence recommendation automatically flagged for operator approval.",
+      "secondaryStrategy": "Fall back to next-ranked alternative recommendation if primary resource is unavailable.",
+      "emergencyStrategy": "Escalate to manual operator review with all supporting evidence attached.",
+      "operatorReview": "Required whenever overall confidence falls below 80% or resource conflicts are detected."
+    },
+    "reasoningGraph": {
+      "nodes": [
+        "Input Data",
+        "Analysis",
+        "Predictions",
+        "Risk Assessment",
+        "Alternatives",
+        "Optimization",
+        "Recommendation",
+        "Confidence Calculation"
+      ],
+      "edges": [
+        [
+          "Input Data",
+          "Analysis"
+        ],
+        [
+          "Analysis",
+          "Predictions"
+        ],
+        [
+          "Predictions",
+          "Risk Assessment"
+        ],
+        [
+          "Risk Assessment",
+          "Alternatives"
+        ],
+        [
+          "Alternatives",
+          "Optimization"
+        ],
+        [
+          "Optimization",
+          "Recommendation"
+        ],
+        [
+          "Recommendation",
+          "Confidence Calculation"
+        ]
+      ]
+    },
+    "averageExecutionTimeMilliseconds": 1373,
+    "averageConfidence": 93.5,
+    "createdAt": "2026-04-02T12:00:00Z",
+    "updatedAt": "2026-07-20T12:00:00Z"
+  },
+  {
+    "id": "RPB-020",
+    "name": "Post-Incident Recovery Roadmap",
+    "description": "Defines the AI reasoning sequence used to analyze and respond to: An incident has reached the resolution stage and requires a recovery roadmap.",
+    "category": "Recovery Planning",
+    "trigger": "An incident has reached the resolution stage and requires a recovery roadmap.",
+    "supportedIncidentTypes": [
+      "Power Station Failure",
+      "Severe Weather Power Disruption",
+      "Warehouse Fuel Shortage Cascade"
+    ],
+    "requiredDatasets": [
+      "03-telemetry/Telemetry.json",
+      "04-alerts/alerts.json",
+      "04-alerts/incidents.json",
+      "05-missions/mission-groups.json",
+      "02-resources"
+    ],
+    "analysisSteps": [
+      {
+        "stepNumber": 1,
+        "title": "Detect anomaly",
+        "description": "Identify the triggering telemetry deviation or alert.",
+        "requiredDataset": "03-telemetry/Telemetry.json",
+        "generatedOutput": "Anomaly signature",
+        "estimatedExecutionTimeMilliseconds": 65
+      },
+      {
+        "stepNumber": 2,
+        "title": "Validate telemetry",
+        "description": "Cross-check the anomaly against telemetry rules and recent history.",
+        "requiredDataset": "03-telemetry/telemetry-rules.json",
+        "generatedOutput": "Validated telemetry window",
+        "estimatedExecutionTimeMilliseconds": 64
+      },
+      {
+        "stepNumber": 3,
+        "title": "Correlate alerts",
+        "description": "Group related alerts into a single incident context.",
+        "requiredDataset": "04-alerts/alerts.json",
+        "generatedOutput": "Alert cluster",
+        "estimatedExecutionTimeMilliseconds": 147
+      },
+      {
+        "stepNumber": 4,
+        "title": "Analyze asset trend",
+        "description": "Analyze the affected asset's short-term performance trend.",
+        "requiredDataset": "03-telemetry/Telemetry.json",
+        "generatedOutput": "Trend curve",
+        "estimatedExecutionTimeMilliseconds": 143
+      },
+      {
+        "stepNumber": 5,
+        "title": "Check nearby resources",
+        "description": "Identify nearby available repair teams, generators, batteries or fuel trucks.",
+        "requiredDataset": "02-resources",
+        "generatedOutput": "Candidate resource list",
+        "estimatedExecutionTimeMilliseconds": 203
+      },
+      {
+        "stepNumber": 6,
+        "title": "Check fuel availability",
+        "description": "Verify fuel reserves of candidate generators, trucks and warehouses.",
+        "requiredDataset": "02-resources/fuelTrucks.json",
+        "generatedOutput": "Fuel availability score",
+        "estimatedExecutionTimeMilliseconds": 167
+      },
+      {
+        "stepNumber": 7,
+        "title": "Estimate travel time",
+        "description": "Estimate travel time and distance for candidate resources.",
+        "requiredDataset": "05-missions/resource-assignments.json",
+        "generatedOutput": "Travel time estimate",
+        "estimatedExecutionTimeMilliseconds": 60
+      },
+      {
+        "stepNumber": 8,
+        "title": "Evaluate asset criticality",
+        "description": "Evaluate population and infrastructure criticality of the affected asset.",
+        "requiredDataset": "01-infrastructure",
+        "generatedOutput": "Criticality score",
+        "estimatedExecutionTimeMilliseconds": 140
+      },
+      {
+        "stepNumber": 9,
+        "title": "Generate prediction",
+        "description": "Generate a forward-looking prediction of the failure timeline.",
+        "requiredDataset": "06-ai/predictions.json",
+        "generatedOutput": "Prediction record",
+        "estimatedExecutionTimeMilliseconds": 116
+      },
+      {
+        "stepNumber": 10,
+        "title": "Generate risk assessment",
+        "description": "Aggregate risk factors into a unified risk score.",
+        "requiredDataset": "06-ai/risk-assessments.json",
+        "generatedOutput": "Risk assessment record",
+        "estimatedExecutionTimeMilliseconds": 111
+      }
+    ],
+    "decisionCriteria": [
+      "Mission success probability above 90%",
+      "Substation load above 85%",
+      "Battery below 15%",
+      "Repair team ETA under 30 minutes",
+      "Resource available"
+    ],
+    "confidenceCalculation": "Weighted average of telemetry quality, historical similarity, resource availability, weather reliability and infrastructure health, normalized to a 0-100 confidence score.",
+    "generatedOutputs": [
+      "Prediction",
+      "Risk Assessment",
+      "Recommendation"
+    ],
+    "fallbackLogic": {
+      "primaryStrategy": "Execute highest-confidence recommendation automatically flagged for operator approval.",
+      "secondaryStrategy": "Fall back to next-ranked alternative recommendation if primary resource is unavailable.",
+      "emergencyStrategy": "Escalate to manual operator review with all supporting evidence attached.",
+      "operatorReview": "Required whenever overall confidence falls below 80% or resource conflicts are detected."
+    },
+    "reasoningGraph": {
+      "nodes": [
+        "Input Data",
+        "Analysis",
+        "Predictions",
+        "Risk Assessment",
+        "Alternatives",
+        "Optimization",
+        "Recommendation",
+        "Confidence Calculation"
+      ],
+      "edges": [
+        [
+          "Input Data",
+          "Analysis"
+        ],
+        [
+          "Analysis",
+          "Predictions"
+        ],
+        [
+          "Predictions",
+          "Risk Assessment"
+        ],
+        [
+          "Risk Assessment",
+          "Alternatives"
+        ],
+        [
+          "Alternatives",
+          "Optimization"
+        ],
+        [
+          "Optimization",
+          "Recommendation"
+        ],
+        [
+          "Recommendation",
+          "Confidence Calculation"
+        ]
+      ]
+    },
+    "averageExecutionTimeMilliseconds": 1216,
+    "averageConfidence": 86.8,
+    "createdAt": "2026-02-12T12:00:00Z",
+    "updatedAt": "2026-07-12T12:00:00Z"
+  }
+]

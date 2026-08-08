@@ -1,0 +1,1774 @@
+[
+  {
+    "id": "RSR-0001",
+    "reportNumber": "RSR-0001",
+    "reportVersion": "1.0.0",
+    "reportType": "Resource Report",
+    "reportCategory": "Resource",
+    "resourceType": "Repair Teams",
+    "title": "Resource Report — Repair Teams",
+    "summary": "Repair Teams: 1 available of 16, 75.0% utilization.",
+    "description": "Fleet and operational analytics for Repair Teams deployed across active missions.",
+    "generatedAt": "2026-08-07T21:50:00Z",
+    "reportPeriod": "Last 24 Hours",
+    "estimatedReadingTime": "2 min",
+    "status": "Generated",
+    "priority": "High",
+    "confidence": 87.6,
+    "tags": [
+      "Logistics",
+      "Infrastructure"
+    ],
+    "sourceDatasets": [
+      "02-resources",
+      "05-missions",
+      "07-analytics"
+    ],
+    "relatedObjects": {
+      "resourceAnalyticsId": "RSA-001",
+      "resources": [
+        "RPT-KYV-01",
+        "RPT-KYV-02",
+        "RPT-KYV-03",
+        "RPT-KHA-01",
+        "RPT-KHA-02",
+        "RPT-DNI-01",
+        "RPT-DNI-02",
+        "RPT-ODE-01",
+        "RPT-ODE-02",
+        "RPT-ZAP-01",
+        "RPT-ZAP-02",
+        "RPT-LVI-01",
+        "RPT-LVI-02",
+        "RPT-MYK-01",
+        "RPT-CHE-01",
+        "RPT-SUM-01",
+        "RPT-KHE-01"
+      ],
+      "resourceAssignments": [
+        "RA-00001",
+        "RA-00002",
+        "RA-00003",
+        "RA-00004",
+        "RA-00005",
+        "RA-00007",
+        "RA-00008",
+        "RA-00010",
+        "RA-00011",
+        "RA-00013",
+        "RA-00014",
+        "RA-00015",
+        "RA-00016",
+        "RA-00018",
+        "RA-00019",
+        "RA-00020",
+        "RA-00021",
+        "RA-00022",
+        "RA-00026",
+        "RA-00027"
+      ],
+      "missions": [
+        "MSN-00001",
+        "MSN-00002",
+        "MSN-00003",
+        "MSN-00004",
+        "MSN-00006",
+        "MSN-00008",
+        "MSN-00009",
+        "MSN-00011",
+        "MSN-00012",
+        "MSN-00013",
+        "MSN-00016",
+        "MSN-00018",
+        "MSN-00020",
+        "MSN-00021",
+        "MSN-00022",
+        "MSN-00023",
+        "MSN-00024",
+        "MSN-00025",
+        "MSN-00026",
+        "MSN-00027"
+      ]
+    },
+    "sections": [
+      {
+        "id": "RSR-0001-SEC-01",
+        "title": "Resource Summary",
+        "description": "Fleet status, availability and operational readiness for this resource category.",
+        "content": {
+          "fleetStatus": "1 available / 12 busy / 2 in maintenance / 1 offline",
+          "availability": 6.2,
+          "utilization": 75.0,
+          "operationalReadiness": 83.5,
+          "missionParticipation": 33.8,
+          "maintenanceStatus": "Improving"
+        },
+        "importance": "high",
+        "relatedObjects": [
+          "RPT-KYV-01",
+          "RPT-KYV-02",
+          "RPT-KYV-03",
+          "RPT-KHA-01",
+          "RPT-KHA-02",
+          "RPT-DNI-01",
+          "RPT-DNI-02",
+          "RPT-ODE-01",
+          "RPT-ODE-02",
+          "RPT-ZAP-01",
+          "RPT-ZAP-02",
+          "RPT-LVI-01",
+          "RPT-LVI-02",
+          "RPT-MYK-01",
+          "RPT-CHE-01",
+          "RPT-SUM-01",
+          "RPT-KHE-01"
+        ],
+        "visualization": {
+          "preferredChart": "Gauge",
+          "compatibleCharts": [
+            "Gauge",
+            "KPI Card"
+          ]
+        }
+      },
+      {
+        "id": "RSR-0001-SEC-02",
+        "title": "Performance",
+        "description": "Mission participation, response time and cost performance for this resource category.",
+        "content": {
+          "missionCount": 58,
+          "averageMissionDuration": 65.0,
+          "responseTime": 20.0,
+          "recoveryContribution": 29.7,
+          "fuelUsage": 2.74,
+          "operationalCost": 21709.87
+        },
+        "importance": "high",
+        "relatedObjects": [
+          "MSN-00001",
+          "MSN-00002",
+          "MSN-00003",
+          "MSN-00004",
+          "MSN-00006",
+          "MSN-00008",
+          "MSN-00009",
+          "MSN-00011",
+          "MSN-00012",
+          "MSN-00013"
+        ],
+        "visualization": {
+          "preferredChart": "Bar Chart",
+          "compatibleCharts": [
+            "Bar Chart",
+            "Comparison Card"
+          ]
+        }
+      },
+      {
+        "id": "RSR-0001-SEC-03",
+        "title": "Maintenance",
+        "description": "Scheduled, completed and pending maintenance for this resource category.",
+        "content": {
+          "scheduledMaintenance": 2,
+          "completedMaintenance": null,
+          "pendingMaintenance": 2,
+          "failureRate": 6.5
+        },
+        "importance": "medium",
+        "relatedObjects": [
+          "RPT-KYV-01",
+          "RPT-KYV-02",
+          "RPT-KYV-03",
+          "RPT-KHA-01",
+          "RPT-KHA-02",
+          "RPT-DNI-01",
+          "RPT-DNI-02",
+          "RPT-ODE-01",
+          "RPT-ODE-02",
+          "RPT-ZAP-01",
+          "RPT-ZAP-02",
+          "RPT-LVI-01",
+          "RPT-LVI-02",
+          "RPT-MYK-01",
+          "RPT-CHE-01",
+          "RPT-SUM-01",
+          "RPT-KHE-01"
+        ],
+        "visualization": {
+          "preferredChart": "Statistic Card",
+          "compatibleCharts": [
+            "Statistic Card"
+          ]
+        }
+      },
+      {
+        "id": "RSR-0001-SEC-04",
+        "title": "Utilization",
+        "description": "Idle vs busy time, dispatch and return performance for this resource category.",
+        "content": {
+          "idleTime": 21.1,
+          "busyTime": 75.0,
+          "dispatchPerformance": 14.3,
+          "returnPerformance": 25.4,
+          "resourceEfficiency": 84.5
+        },
+        "importance": "medium",
+        "relatedObjects": [
+          "RSA-001"
+        ],
+        "visualization": {
+          "preferredChart": "Donut Chart",
+          "compatibleCharts": [
+            "Donut Chart",
+            "Bar Chart"
+          ]
+        }
+      }
+    ],
+    "recommendations": [
+      {
+        "id": "RSR-0001-REC-01",
+        "title": "Increase Repair Teams fleet capacity",
+        "description": "Availability rate is 6.2% against a benchmark of 70.0%.",
+        "priority": "High",
+        "category": "Resource Management",
+        "expectedImpact": "Improved deployment rate toward target of 85.0%",
+        "relatedObjects": [
+          "RSA-001"
+        ],
+        "sourceReference": "RSA-001"
+      }
+    ],
+    "attachments": [
+      {
+        "id": "RSR-0001-ATT-01",
+        "type": "analytics",
+        "title": "Repair Teams Resource Analytics",
+        "referenceId": "RSA-001",
+        "referenceDataset": "07-analytics",
+        "description": "Source resource analytics record."
+      },
+      {
+        "id": "RSR-0001-ATT-M01",
+        "type": "mission",
+        "title": "Mission MSN-00001",
+        "referenceId": "MSN-00001",
+        "referenceDataset": "05-missions",
+        "description": "Mission utilizing this resource category."
+      },
+      {
+        "id": "RSR-0001-ATT-M02",
+        "type": "mission",
+        "title": "Mission MSN-00002",
+        "referenceId": "MSN-00002",
+        "referenceDataset": "05-missions",
+        "description": "Mission utilizing this resource category."
+      },
+      {
+        "id": "RSR-0001-ATT-M03",
+        "type": "mission",
+        "title": "Mission MSN-00003",
+        "referenceId": "MSN-00003",
+        "referenceDataset": "05-missions",
+        "description": "Mission utilizing this resource category."
+      }
+    ],
+    "generatedBy": "SVITLO Enterprise Reporting Engine v1.0.0",
+    "lastUpdated": "2026-08-07T21:50:00Z"
+  },
+  {
+    "id": "RSR-0002",
+    "reportNumber": "RSR-0002",
+    "reportVersion": "1.0.0",
+    "reportType": "Resource Report",
+    "reportCategory": "Resource",
+    "resourceType": "Fuel Trucks",
+    "title": "Resource Report — Fuel Trucks",
+    "summary": "Fuel Trucks: 5 available of 7, 14.3% utilization.",
+    "description": "Fleet and operational analytics for Fuel Trucks deployed across active missions.",
+    "generatedAt": "2026-08-07T21:50:00Z",
+    "reportPeriod": "Last 24 Hours",
+    "estimatedReadingTime": "2 min",
+    "status": "Generated",
+    "priority": "Medium",
+    "confidence": 85.2,
+    "tags": [
+      "Logistics",
+      "Infrastructure"
+    ],
+    "sourceDatasets": [
+      "02-resources",
+      "05-missions",
+      "07-analytics"
+    ],
+    "relatedObjects": {
+      "resourceAnalyticsId": "RSA-002",
+      "resources": [
+        "FTR-KYV-01",
+        "FTR-KYV-02",
+        "FTR-KYV-03",
+        "FTR-KHA-01",
+        "FTR-KHA-02",
+        "FTR-DNI-01",
+        "FTR-DNI-02",
+        "FTR-ODE-01",
+        "FTR-ODE-02",
+        "FTR-ZAP-01",
+        "FTR-ZAP-02",
+        "FTR-LVI-01",
+        "FTR-LVI-02",
+        "FTR-MYK-01",
+        "FTR-CHE-01",
+        "FTR-SUM-01",
+        "FTR-KHE-01"
+      ],
+      "resourceAssignments": [
+        "RA-00009",
+        "RA-00025",
+        "RA-00031",
+        "RA-00105",
+        "RA-00112",
+        "RA-00119"
+      ],
+      "missions": [
+        "MSN-00005",
+        "MSN-00015",
+        "MSN-00019",
+        "MSN-00067",
+        "MSN-00072",
+        "MSN-00077"
+      ]
+    },
+    "sections": [
+      {
+        "id": "RSR-0002-SEC-01",
+        "title": "Resource Summary",
+        "description": "Fleet status, availability and operational readiness for this resource category.",
+        "content": {
+          "fleetStatus": "5 available / 1 busy / 1 in maintenance / 0 offline",
+          "availability": 71.4,
+          "utilization": 14.3,
+          "operationalReadiness": 90.3,
+          "missionParticipation": 7.5,
+          "maintenanceStatus": "Declining"
+        },
+        "importance": "high",
+        "relatedObjects": [
+          "FTR-KYV-01",
+          "FTR-KYV-02",
+          "FTR-KYV-03",
+          "FTR-KHA-01",
+          "FTR-KHA-02",
+          "FTR-DNI-01",
+          "FTR-DNI-02",
+          "FTR-ODE-01",
+          "FTR-ODE-02",
+          "FTR-ZAP-01",
+          "FTR-ZAP-02",
+          "FTR-LVI-01",
+          "FTR-LVI-02",
+          "FTR-MYK-01",
+          "FTR-CHE-01",
+          "FTR-SUM-01",
+          "FTR-KHE-01"
+        ],
+        "visualization": {
+          "preferredChart": "Gauge",
+          "compatibleCharts": [
+            "Gauge",
+            "KPI Card"
+          ]
+        }
+      },
+      {
+        "id": "RSR-0002-SEC-02",
+        "title": "Performance",
+        "description": "Mission participation, response time and cost performance for this resource category.",
+        "content": {
+          "missionCount": 6,
+          "averageMissionDuration": 120.0,
+          "responseTime": 20.0,
+          "recoveryContribution": 27.6,
+          "fuelUsage": 1.06,
+          "operationalCost": 15961.27
+        },
+        "importance": "high",
+        "relatedObjects": [
+          "MSN-00005",
+          "MSN-00015",
+          "MSN-00019",
+          "MSN-00067",
+          "MSN-00072",
+          "MSN-00077"
+        ],
+        "visualization": {
+          "preferredChart": "Bar Chart",
+          "compatibleCharts": [
+            "Bar Chart",
+            "Comparison Card"
+          ]
+        }
+      },
+      {
+        "id": "RSR-0002-SEC-03",
+        "title": "Maintenance",
+        "description": "Scheduled, completed and pending maintenance for this resource category.",
+        "content": {
+          "scheduledMaintenance": 1,
+          "completedMaintenance": null,
+          "pendingMaintenance": 1,
+          "failureRate": 6.4
+        },
+        "importance": "medium",
+        "relatedObjects": [
+          "FTR-KYV-01",
+          "FTR-KYV-02",
+          "FTR-KYV-03",
+          "FTR-KHA-01",
+          "FTR-KHA-02",
+          "FTR-DNI-01",
+          "FTR-DNI-02",
+          "FTR-ODE-01",
+          "FTR-ODE-02",
+          "FTR-ZAP-01",
+          "FTR-ZAP-02",
+          "FTR-LVI-01",
+          "FTR-LVI-02",
+          "FTR-MYK-01",
+          "FTR-CHE-01",
+          "FTR-SUM-01",
+          "FTR-KHE-01"
+        ],
+        "visualization": {
+          "preferredChart": "Statistic Card",
+          "compatibleCharts": [
+            "Statistic Card"
+          ]
+        }
+      },
+      {
+        "id": "RSR-0002-SEC-04",
+        "title": "Utilization",
+        "description": "Idle vs busy time, dispatch and return performance for this resource category.",
+        "content": {
+          "idleTime": 75.9,
+          "busyTime": 14.3,
+          "dispatchPerformance": 14.4,
+          "returnPerformance": 21.5,
+          "resourceEfficiency": 9.5
+        },
+        "importance": "medium",
+        "relatedObjects": [
+          "RSA-002"
+        ],
+        "visualization": {
+          "preferredChart": "Donut Chart",
+          "compatibleCharts": [
+            "Donut Chart",
+            "Bar Chart"
+          ]
+        }
+      }
+    ],
+    "recommendations": [
+      {
+        "id": "RSR-0002-REC-01",
+        "title": "Maintain current Fuel Trucks fleet allocation",
+        "description": "Availability rate is 71.4% against a benchmark of 70.0%.",
+        "priority": "Medium",
+        "category": "Resource Management",
+        "expectedImpact": "Improved deployment rate toward target of 85.0%",
+        "relatedObjects": [
+          "RSA-002"
+        ],
+        "sourceReference": "RSA-002"
+      }
+    ],
+    "attachments": [
+      {
+        "id": "RSR-0002-ATT-01",
+        "type": "analytics",
+        "title": "Fuel Trucks Resource Analytics",
+        "referenceId": "RSA-002",
+        "referenceDataset": "07-analytics",
+        "description": "Source resource analytics record."
+      },
+      {
+        "id": "RSR-0002-ATT-M01",
+        "type": "mission",
+        "title": "Mission MSN-00005",
+        "referenceId": "MSN-00005",
+        "referenceDataset": "05-missions",
+        "description": "Mission utilizing this resource category."
+      },
+      {
+        "id": "RSR-0002-ATT-M02",
+        "type": "mission",
+        "title": "Mission MSN-00015",
+        "referenceId": "MSN-00015",
+        "referenceDataset": "05-missions",
+        "description": "Mission utilizing this resource category."
+      },
+      {
+        "id": "RSR-0002-ATT-M03",
+        "type": "mission",
+        "title": "Mission MSN-00019",
+        "referenceId": "MSN-00019",
+        "referenceDataset": "05-missions",
+        "description": "Mission utilizing this resource category."
+      }
+    ],
+    "generatedBy": "SVITLO Enterprise Reporting Engine v1.0.0",
+    "lastUpdated": "2026-08-07T21:50:00Z"
+  },
+  {
+    "id": "RSR-0003",
+    "reportNumber": "RSR-0003",
+    "reportVersion": "1.0.0",
+    "reportType": "Resource Report",
+    "reportCategory": "Resource",
+    "resourceType": "Generators",
+    "title": "Resource Report — Generators",
+    "summary": "Generators: 4 available of 7, 42.9% utilization.",
+    "description": "Fleet and operational analytics for Generators deployed across active missions.",
+    "generatedAt": "2026-08-07T21:50:00Z",
+    "reportPeriod": "Last 24 Hours",
+    "estimatedReadingTime": "2 min",
+    "status": "Generated",
+    "priority": "Medium",
+    "confidence": 87.0,
+    "tags": [
+      "Logistics",
+      "Infrastructure"
+    ],
+    "sourceDatasets": [
+      "02-resources",
+      "05-missions",
+      "07-analytics"
+    ],
+    "relatedObjects": {
+      "resourceAnalyticsId": "RSA-003",
+      "resources": [
+        "GEN-KYV-01",
+        "GEN-KYV-02",
+        "GEN-KYV-03",
+        "GEN-KYV-04",
+        "GEN-KYV-05",
+        "GEN-KHA-01",
+        "GEN-KHA-02",
+        "GEN-KHA-03",
+        "GEN-KHA-04",
+        "GEN-DNI-01",
+        "GEN-DNI-02",
+        "GEN-DNI-03",
+        "GEN-ODE-01",
+        "GEN-ODE-02",
+        "GEN-ODE-03",
+        "GEN-ZAP-01",
+        "GEN-ZAP-02",
+        "GEN-ZAP-03",
+        "GEN-LVI-01",
+        "GEN-LVI-02",
+        "GEN-LVI-03",
+        "GEN-MYK-01",
+        "GEN-MYK-02",
+        "GEN-CHE-01",
+        "GEN-CHE-02",
+        "GEN-SUM-01",
+        "GEN-SUM-02",
+        "GEN-KHE-01",
+        "GEN-KHE-02"
+      ],
+      "resourceAssignments": [
+        "RA-00006",
+        "RA-00012",
+        "RA-00017",
+        "RA-00023",
+        "RA-00024",
+        "RA-00028",
+        "RA-00030",
+        "RA-00102",
+        "RA-00110",
+        "RA-00121"
+      ],
+      "missions": [
+        "MSN-00003",
+        "MSN-00007",
+        "MSN-00010",
+        "MSN-00013",
+        "MSN-00014",
+        "MSN-00017",
+        "MSN-00018",
+        "MSN-00066",
+        "MSN-00071",
+        "MSN-00079"
+      ]
+    },
+    "sections": [
+      {
+        "id": "RSR-0003-SEC-01",
+        "title": "Resource Summary",
+        "description": "Fleet status, availability and operational readiness for this resource category.",
+        "content": {
+          "fleetStatus": "4 available / 3 busy / 0 in maintenance / 0 offline",
+          "availability": 57.1,
+          "utilization": 42.9,
+          "operationalReadiness": 87.3,
+          "missionParticipation": 12.5,
+          "maintenanceStatus": "Declining"
+        },
+        "importance": "high",
+        "relatedObjects": [
+          "GEN-KYV-01",
+          "GEN-KYV-02",
+          "GEN-KYV-03",
+          "GEN-KYV-04",
+          "GEN-KYV-05",
+          "GEN-KHA-01",
+          "GEN-KHA-02",
+          "GEN-KHA-03",
+          "GEN-KHA-04",
+          "GEN-DNI-01",
+          "GEN-DNI-02",
+          "GEN-DNI-03",
+          "GEN-ODE-01",
+          "GEN-ODE-02",
+          "GEN-ODE-03",
+          "GEN-ZAP-01",
+          "GEN-ZAP-02",
+          "GEN-ZAP-03",
+          "GEN-LVI-01",
+          "GEN-LVI-02",
+          "GEN-LVI-03",
+          "GEN-MYK-01",
+          "GEN-MYK-02",
+          "GEN-CHE-01",
+          "GEN-CHE-02",
+          "GEN-SUM-01",
+          "GEN-SUM-02",
+          "GEN-KHE-01",
+          "GEN-KHE-02"
+        ],
+        "visualization": {
+          "preferredChart": "Gauge",
+          "compatibleCharts": [
+            "Gauge",
+            "KPI Card"
+          ]
+        }
+      },
+      {
+        "id": "RSR-0003-SEC-02",
+        "title": "Performance",
+        "description": "Mission participation, response time and cost performance for this resource category.",
+        "content": {
+          "missionCount": 10,
+          "averageMissionDuration": 150.0,
+          "responseTime": 20.0,
+          "recoveryContribution": 38.8,
+          "fuelUsage": 2.33,
+          "operationalCost": 13387.0
+        },
+        "importance": "high",
+        "relatedObjects": [
+          "MSN-00003",
+          "MSN-00007",
+          "MSN-00010",
+          "MSN-00013",
+          "MSN-00014",
+          "MSN-00017",
+          "MSN-00018",
+          "MSN-00066",
+          "MSN-00071",
+          "MSN-00079"
+        ],
+        "visualization": {
+          "preferredChart": "Bar Chart",
+          "compatibleCharts": [
+            "Bar Chart",
+            "Comparison Card"
+          ]
+        }
+      },
+      {
+        "id": "RSR-0003-SEC-03",
+        "title": "Maintenance",
+        "description": "Scheduled, completed and pending maintenance for this resource category.",
+        "content": {
+          "scheduledMaintenance": 0,
+          "completedMaintenance": null,
+          "pendingMaintenance": 0,
+          "failureRate": 2.0
+        },
+        "importance": "medium",
+        "relatedObjects": [
+          "GEN-KYV-01",
+          "GEN-KYV-02",
+          "GEN-KYV-03",
+          "GEN-KYV-04",
+          "GEN-KYV-05",
+          "GEN-KHA-01",
+          "GEN-KHA-02",
+          "GEN-KHA-03",
+          "GEN-KHA-04",
+          "GEN-DNI-01",
+          "GEN-DNI-02",
+          "GEN-DNI-03",
+          "GEN-ODE-01",
+          "GEN-ODE-02",
+          "GEN-ODE-03",
+          "GEN-ZAP-01",
+          "GEN-ZAP-02",
+          "GEN-ZAP-03",
+          "GEN-LVI-01",
+          "GEN-LVI-02",
+          "GEN-LVI-03",
+          "GEN-MYK-01",
+          "GEN-MYK-02",
+          "GEN-CHE-01",
+          "GEN-CHE-02",
+          "GEN-SUM-01",
+          "GEN-SUM-02",
+          "GEN-KHE-01",
+          "GEN-KHE-02"
+        ],
+        "visualization": {
+          "preferredChart": "Statistic Card",
+          "compatibleCharts": [
+            "Statistic Card"
+          ]
+        }
+      },
+      {
+        "id": "RSR-0003-SEC-04",
+        "title": "Utilization",
+        "description": "Idle vs busy time, dispatch and return performance for this resource category.",
+        "content": {
+          "idleTime": 51.5,
+          "busyTime": 42.9,
+          "dispatchPerformance": 11.2,
+          "returnPerformance": 21.2,
+          "resourceEfficiency": 47.0
+        },
+        "importance": "medium",
+        "relatedObjects": [
+          "RSA-003"
+        ],
+        "visualization": {
+          "preferredChart": "Donut Chart",
+          "compatibleCharts": [
+            "Donut Chart",
+            "Bar Chart"
+          ]
+        }
+      }
+    ],
+    "recommendations": [
+      {
+        "id": "RSR-0003-REC-01",
+        "title": "Maintain current Generators fleet allocation",
+        "description": "Availability rate is 57.1% against a benchmark of 70.0%.",
+        "priority": "Medium",
+        "category": "Resource Management",
+        "expectedImpact": "Improved deployment rate toward target of 85.0%",
+        "relatedObjects": [
+          "RSA-003"
+        ],
+        "sourceReference": "RSA-003"
+      }
+    ],
+    "attachments": [
+      {
+        "id": "RSR-0003-ATT-01",
+        "type": "analytics",
+        "title": "Generators Resource Analytics",
+        "referenceId": "RSA-003",
+        "referenceDataset": "07-analytics",
+        "description": "Source resource analytics record."
+      },
+      {
+        "id": "RSR-0003-ATT-M01",
+        "type": "mission",
+        "title": "Mission MSN-00003",
+        "referenceId": "MSN-00003",
+        "referenceDataset": "05-missions",
+        "description": "Mission utilizing this resource category."
+      },
+      {
+        "id": "RSR-0003-ATT-M02",
+        "type": "mission",
+        "title": "Mission MSN-00007",
+        "referenceId": "MSN-00007",
+        "referenceDataset": "05-missions",
+        "description": "Mission utilizing this resource category."
+      },
+      {
+        "id": "RSR-0003-ATT-M03",
+        "type": "mission",
+        "title": "Mission MSN-00010",
+        "referenceId": "MSN-00010",
+        "referenceDataset": "05-missions",
+        "description": "Mission utilizing this resource category."
+      }
+    ],
+    "generatedBy": "SVITLO Enterprise Reporting Engine v1.0.0",
+    "lastUpdated": "2026-08-07T21:50:00Z"
+  },
+  {
+    "id": "RSR-0004",
+    "reportNumber": "RSR-0004",
+    "reportVersion": "1.0.0",
+    "reportType": "Resource Report",
+    "reportCategory": "Resource",
+    "resourceType": "Battery Units",
+    "title": "Resource Report — Battery Units",
+    "summary": "Battery Units: 1 available of 7, 71.4% utilization.",
+    "description": "Fleet and operational analytics for Battery Units deployed across active missions.",
+    "generatedAt": "2026-08-07T21:50:00Z",
+    "reportPeriod": "Last 24 Hours",
+    "estimatedReadingTime": "2 min",
+    "status": "Generated",
+    "priority": "High",
+    "confidence": 84.4,
+    "tags": [
+      "Logistics",
+      "Infrastructure"
+    ],
+    "sourceDatasets": [
+      "02-resources",
+      "05-missions",
+      "07-analytics"
+    ],
+    "relatedObjects": {
+      "resourceAnalyticsId": "RSA-004",
+      "resources": [
+        "BAT-KYV-01",
+        "BAT-KYV-02",
+        "BAT-KYV-03",
+        "BAT-KYV-04",
+        "BAT-KYV-05",
+        "BAT-KHA-01",
+        "BAT-KHA-02",
+        "BAT-KHA-03",
+        "BAT-DNI-01",
+        "BAT-DNI-02",
+        "BAT-DNI-03",
+        "BAT-ODE-01",
+        "BAT-ODE-02",
+        "BAT-ODE-03",
+        "BAT-ZAP-01",
+        "BAT-ZAP-02",
+        "BAT-LVI-01",
+        "BAT-LVI-02",
+        "BAT-LVI-03",
+        "BAT-MYK-01",
+        "BAT-MYK-02",
+        "BAT-CHE-01",
+        "BAT-CHE-02",
+        "BAT-SUM-01",
+        "BAT-KHE-01"
+      ],
+      "resourceAssignments": [
+        "RA-00045",
+        "RA-00054",
+        "RA-00055",
+        "RA-00066",
+        "RA-00073",
+        "RA-00083",
+        "RA-00093",
+        "RA-00094",
+        "RA-00101"
+      ],
+      "missions": [
+        "MSN-00028",
+        "MSN-00033",
+        "MSN-00034",
+        "MSN-00042",
+        "MSN-00046",
+        "MSN-00052",
+        "MSN-00059",
+        "MSN-00060",
+        "MSN-00065"
+      ]
+    },
+    "sections": [
+      {
+        "id": "RSR-0004-SEC-01",
+        "title": "Resource Summary",
+        "description": "Fleet status, availability and operational readiness for this resource category.",
+        "content": {
+          "fleetStatus": "1 available / 5 busy / 1 in maintenance / 0 offline",
+          "availability": 14.3,
+          "utilization": 71.4,
+          "operationalReadiness": 83.3,
+          "missionParticipation": 11.2,
+          "maintenanceStatus": "Improving"
+        },
+        "importance": "high",
+        "relatedObjects": [
+          "BAT-KYV-01",
+          "BAT-KYV-02",
+          "BAT-KYV-03",
+          "BAT-KYV-04",
+          "BAT-KYV-05",
+          "BAT-KHA-01",
+          "BAT-KHA-02",
+          "BAT-KHA-03",
+          "BAT-DNI-01",
+          "BAT-DNI-02",
+          "BAT-DNI-03",
+          "BAT-ODE-01",
+          "BAT-ODE-02",
+          "BAT-ODE-03",
+          "BAT-ZAP-01",
+          "BAT-ZAP-02",
+          "BAT-LVI-01",
+          "BAT-LVI-02",
+          "BAT-LVI-03",
+          "BAT-MYK-01",
+          "BAT-MYK-02",
+          "BAT-CHE-01",
+          "BAT-CHE-02",
+          "BAT-SUM-01",
+          "BAT-KHE-01"
+        ],
+        "visualization": {
+          "preferredChart": "Gauge",
+          "compatibleCharts": [
+            "Gauge",
+            "KPI Card"
+          ]
+        }
+      },
+      {
+        "id": "RSR-0004-SEC-02",
+        "title": "Performance",
+        "description": "Mission participation, response time and cost performance for this resource category.",
+        "content": {
+          "missionCount": 9,
+          "averageMissionDuration": 55.0,
+          "responseTime": 20.0,
+          "recoveryContribution": 20.3,
+          "fuelUsage": 1.46,
+          "operationalCost": 9254.63
+        },
+        "importance": "high",
+        "relatedObjects": [
+          "MSN-00028",
+          "MSN-00033",
+          "MSN-00034",
+          "MSN-00042",
+          "MSN-00046",
+          "MSN-00052",
+          "MSN-00059",
+          "MSN-00060",
+          "MSN-00065"
+        ],
+        "visualization": {
+          "preferredChart": "Bar Chart",
+          "compatibleCharts": [
+            "Bar Chart",
+            "Comparison Card"
+          ]
+        }
+      },
+      {
+        "id": "RSR-0004-SEC-03",
+        "title": "Maintenance",
+        "description": "Scheduled, completed and pending maintenance for this resource category.",
+        "content": {
+          "scheduledMaintenance": 1,
+          "completedMaintenance": null,
+          "pendingMaintenance": 1,
+          "failureRate": 7.0
+        },
+        "importance": "medium",
+        "relatedObjects": [
+          "BAT-KYV-01",
+          "BAT-KYV-02",
+          "BAT-KYV-03",
+          "BAT-KYV-04",
+          "BAT-KYV-05",
+          "BAT-KHA-01",
+          "BAT-KHA-02",
+          "BAT-KHA-03",
+          "BAT-DNI-01",
+          "BAT-DNI-02",
+          "BAT-DNI-03",
+          "BAT-ODE-01",
+          "BAT-ODE-02",
+          "BAT-ODE-03",
+          "BAT-ZAP-01",
+          "BAT-ZAP-02",
+          "BAT-LVI-01",
+          "BAT-LVI-02",
+          "BAT-LVI-03",
+          "BAT-MYK-01",
+          "BAT-MYK-02",
+          "BAT-CHE-01",
+          "BAT-CHE-02",
+          "BAT-SUM-01",
+          "BAT-KHE-01"
+        ],
+        "visualization": {
+          "preferredChart": "Statistic Card",
+          "compatibleCharts": [
+            "Statistic Card"
+          ]
+        }
+      },
+      {
+        "id": "RSR-0004-SEC-04",
+        "title": "Utilization",
+        "description": "Idle vs busy time, dispatch and return performance for this resource category.",
+        "content": {
+          "idleTime": 23.7,
+          "busyTime": 71.4,
+          "dispatchPerformance": 14.8,
+          "returnPerformance": 24.9,
+          "resourceEfficiency": 70.6
+        },
+        "importance": "medium",
+        "relatedObjects": [
+          "RSA-004"
+        ],
+        "visualization": {
+          "preferredChart": "Donut Chart",
+          "compatibleCharts": [
+            "Donut Chart",
+            "Bar Chart"
+          ]
+        }
+      }
+    ],
+    "recommendations": [
+      {
+        "id": "RSR-0004-REC-01",
+        "title": "Increase Battery Units fleet capacity",
+        "description": "Availability rate is 14.3% against a benchmark of 70.0%.",
+        "priority": "High",
+        "category": "Resource Management",
+        "expectedImpact": "Improved deployment rate toward target of 85.0%",
+        "relatedObjects": [
+          "RSA-004"
+        ],
+        "sourceReference": "RSA-004"
+      }
+    ],
+    "attachments": [
+      {
+        "id": "RSR-0004-ATT-01",
+        "type": "analytics",
+        "title": "Battery Units Resource Analytics",
+        "referenceId": "RSA-004",
+        "referenceDataset": "07-analytics",
+        "description": "Source resource analytics record."
+      },
+      {
+        "id": "RSR-0004-ATT-M01",
+        "type": "mission",
+        "title": "Mission MSN-00028",
+        "referenceId": "MSN-00028",
+        "referenceDataset": "05-missions",
+        "description": "Mission utilizing this resource category."
+      },
+      {
+        "id": "RSR-0004-ATT-M02",
+        "type": "mission",
+        "title": "Mission MSN-00033",
+        "referenceId": "MSN-00033",
+        "referenceDataset": "05-missions",
+        "description": "Mission utilizing this resource category."
+      },
+      {
+        "id": "RSR-0004-ATT-M03",
+        "type": "mission",
+        "title": "Mission MSN-00034",
+        "referenceId": "MSN-00034",
+        "referenceDataset": "05-missions",
+        "description": "Mission utilizing this resource category."
+      }
+    ],
+    "generatedBy": "SVITLO Enterprise Reporting Engine v1.0.0",
+    "lastUpdated": "2026-08-07T21:50:00Z"
+  },
+  {
+    "id": "RSR-0005",
+    "reportNumber": "RSR-0005",
+    "reportVersion": "1.0.0",
+    "reportType": "Resource Report",
+    "reportCategory": "Resource",
+    "resourceType": "Medical Teams",
+    "title": "Resource Report — Medical Teams",
+    "summary": "Medical Teams: 0 available of 6, 100.0% utilization.",
+    "description": "Fleet and operational analytics for Medical Teams deployed across active missions.",
+    "generatedAt": "2026-08-07T21:50:00Z",
+    "reportPeriod": "Last 24 Hours",
+    "estimatedReadingTime": "2 min",
+    "status": "Generated",
+    "priority": "High",
+    "confidence": 91.3,
+    "tags": [
+      "Logistics",
+      "Infrastructure"
+    ],
+    "sourceDatasets": [
+      "02-resources",
+      "05-missions",
+      "07-analytics"
+    ],
+    "relatedObjects": {
+      "resourceAnalyticsId": "RSA-005",
+      "resources": [],
+      "resourceAssignments": [],
+      "missions": []
+    },
+    "sections": [
+      {
+        "id": "RSR-0005-SEC-01",
+        "title": "Resource Summary",
+        "description": "Fleet status, availability and operational readiness for this resource category.",
+        "content": {
+          "fleetStatus": "0 available / 6 busy / 1 in maintenance / 0 offline",
+          "availability": 0.0,
+          "utilization": 100.0,
+          "operationalReadiness": 89.7,
+          "missionParticipation": 11.2,
+          "maintenanceStatus": "Improving"
+        },
+        "importance": "high",
+        "relatedObjects": [],
+        "visualization": {
+          "preferredChart": "Gauge",
+          "compatibleCharts": [
+            "Gauge",
+            "KPI Card"
+          ]
+        }
+      },
+      {
+        "id": "RSR-0005-SEC-02",
+        "title": "Performance",
+        "description": "Mission participation, response time and cost performance for this resource category.",
+        "content": {
+          "missionCount": 0,
+          "averageMissionDuration": 180.0,
+          "responseTime": 20.0,
+          "recoveryContribution": 49.2,
+          "fuelUsage": 2.25,
+          "operationalCost": 12771.76
+        },
+        "importance": "high",
+        "relatedObjects": [],
+        "visualization": {
+          "preferredChart": "Bar Chart",
+          "compatibleCharts": [
+            "Bar Chart",
+            "Comparison Card"
+          ]
+        }
+      },
+      {
+        "id": "RSR-0005-SEC-03",
+        "title": "Maintenance",
+        "description": "Scheduled, completed and pending maintenance for this resource category.",
+        "content": {
+          "scheduledMaintenance": 1,
+          "completedMaintenance": null,
+          "pendingMaintenance": 1,
+          "failureRate": 3.3
+        },
+        "importance": "medium",
+        "relatedObjects": [],
+        "visualization": {
+          "preferredChart": "Statistic Card",
+          "compatibleCharts": [
+            "Statistic Card"
+          ]
+        }
+      },
+      {
+        "id": "RSR-0005-SEC-04",
+        "title": "Utilization",
+        "description": "Idle vs busy time, dispatch and return performance for this resource category.",
+        "content": {
+          "idleTime": 0.0,
+          "busyTime": 100.0,
+          "dispatchPerformance": 14.1,
+          "returnPerformance": 17.1,
+          "resourceEfficiency": 100.0
+        },
+        "importance": "medium",
+        "relatedObjects": [
+          "RSA-005"
+        ],
+        "visualization": {
+          "preferredChart": "Donut Chart",
+          "compatibleCharts": [
+            "Donut Chart",
+            "Bar Chart"
+          ]
+        }
+      }
+    ],
+    "recommendations": [
+      {
+        "id": "RSR-0005-REC-01",
+        "title": "Increase Medical Teams fleet capacity",
+        "description": "Availability rate is 0.0% against a benchmark of 70.0%.",
+        "priority": "High",
+        "category": "Resource Management",
+        "expectedImpact": "Improved deployment rate toward target of 85.0%",
+        "relatedObjects": [
+          "RSA-005"
+        ],
+        "sourceReference": "RSA-005"
+      }
+    ],
+    "attachments": [
+      {
+        "id": "RSR-0005-ATT-01",
+        "type": "analytics",
+        "title": "Medical Teams Resource Analytics",
+        "referenceId": "RSA-005",
+        "referenceDataset": "07-analytics",
+        "description": "Source resource analytics record."
+      }
+    ],
+    "generatedBy": "SVITLO Enterprise Reporting Engine v1.0.0",
+    "lastUpdated": "2026-08-07T21:50:00Z"
+  },
+  {
+    "id": "RSR-0006",
+    "reportNumber": "RSR-0006",
+    "reportVersion": "1.0.0",
+    "reportType": "Resource Report",
+    "reportCategory": "Resource",
+    "resourceType": "Communication Teams",
+    "title": "Resource Report — Communication Teams",
+    "summary": "Communication Teams: 0 available of 3, 100.0% utilization.",
+    "description": "Fleet and operational analytics for Communication Teams deployed across active missions.",
+    "generatedAt": "2026-08-07T21:50:00Z",
+    "reportPeriod": "Last 24 Hours",
+    "estimatedReadingTime": "2 min",
+    "status": "Generated",
+    "priority": "High",
+    "confidence": 86.7,
+    "tags": [
+      "Logistics",
+      "Infrastructure"
+    ],
+    "sourceDatasets": [
+      "02-resources",
+      "05-missions",
+      "07-analytics"
+    ],
+    "relatedObjects": {
+      "resourceAnalyticsId": "RSA-006",
+      "resources": [],
+      "resourceAssignments": [],
+      "missions": []
+    },
+    "sections": [
+      {
+        "id": "RSR-0006-SEC-01",
+        "title": "Resource Summary",
+        "description": "Fleet status, availability and operational readiness for this resource category.",
+        "content": {
+          "fleetStatus": "0 available / 3 busy / 0 in maintenance / 0 offline",
+          "availability": 0.0,
+          "utilization": 100.0,
+          "operationalReadiness": 89.7,
+          "missionParticipation": 6.2,
+          "maintenanceStatus": "Improving"
+        },
+        "importance": "high",
+        "relatedObjects": [],
+        "visualization": {
+          "preferredChart": "Gauge",
+          "compatibleCharts": [
+            "Gauge",
+            "KPI Card"
+          ]
+        }
+      },
+      {
+        "id": "RSR-0006-SEC-02",
+        "title": "Performance",
+        "description": "Mission participation, response time and cost performance for this resource category.",
+        "content": {
+          "missionCount": 0,
+          "averageMissionDuration": 75.0,
+          "responseTime": 20.0,
+          "recoveryContribution": 27.7,
+          "fuelUsage": 2.88,
+          "operationalCost": 19829.09
+        },
+        "importance": "high",
+        "relatedObjects": [],
+        "visualization": {
+          "preferredChart": "Bar Chart",
+          "compatibleCharts": [
+            "Bar Chart",
+            "Comparison Card"
+          ]
+        }
+      },
+      {
+        "id": "RSR-0006-SEC-03",
+        "title": "Maintenance",
+        "description": "Scheduled, completed and pending maintenance for this resource category.",
+        "content": {
+          "scheduledMaintenance": 0,
+          "completedMaintenance": null,
+          "pendingMaintenance": 0,
+          "failureRate": 3.9
+        },
+        "importance": "medium",
+        "relatedObjects": [],
+        "visualization": {
+          "preferredChart": "Statistic Card",
+          "compatibleCharts": [
+            "Statistic Card"
+          ]
+        }
+      },
+      {
+        "id": "RSR-0006-SEC-04",
+        "title": "Utilization",
+        "description": "Idle vs busy time, dispatch and return performance for this resource category.",
+        "content": {
+          "idleTime": 0.0,
+          "busyTime": 100.0,
+          "dispatchPerformance": 11.5,
+          "returnPerformance": 17.5,
+          "resourceEfficiency": 100.0
+        },
+        "importance": "medium",
+        "relatedObjects": [
+          "RSA-006"
+        ],
+        "visualization": {
+          "preferredChart": "Donut Chart",
+          "compatibleCharts": [
+            "Donut Chart",
+            "Bar Chart"
+          ]
+        }
+      }
+    ],
+    "recommendations": [
+      {
+        "id": "RSR-0006-REC-01",
+        "title": "Increase Communication Teams fleet capacity",
+        "description": "Availability rate is 0.0% against a benchmark of 70.0%.",
+        "priority": "High",
+        "category": "Resource Management",
+        "expectedImpact": "Improved deployment rate toward target of 85.0%",
+        "relatedObjects": [
+          "RSA-006"
+        ],
+        "sourceReference": "RSA-006"
+      }
+    ],
+    "attachments": [
+      {
+        "id": "RSR-0006-ATT-01",
+        "type": "analytics",
+        "title": "Communication Teams Resource Analytics",
+        "referenceId": "RSA-006",
+        "referenceDataset": "07-analytics",
+        "description": "Source resource analytics record."
+      }
+    ],
+    "generatedBy": "SVITLO Enterprise Reporting Engine v1.0.0",
+    "lastUpdated": "2026-08-07T21:50:00Z"
+  },
+  {
+    "id": "RSR-0007",
+    "reportNumber": "RSR-0007",
+    "reportVersion": "1.0.0",
+    "reportType": "Resource Report",
+    "reportCategory": "Resource",
+    "resourceType": "Drone Teams",
+    "title": "Resource Report — Drone Teams",
+    "summary": "Drone Teams: 6 available of 6, 0.0% utilization.",
+    "description": "Fleet and operational analytics for Drone Teams deployed across active missions.",
+    "generatedAt": "2026-08-07T21:50:00Z",
+    "reportPeriod": "Last 24 Hours",
+    "estimatedReadingTime": "2 min",
+    "status": "Generated",
+    "priority": "Medium",
+    "confidence": 84.8,
+    "tags": [
+      "Logistics",
+      "Infrastructure"
+    ],
+    "sourceDatasets": [
+      "02-resources",
+      "05-missions",
+      "07-analytics"
+    ],
+    "relatedObjects": {
+      "resourceAnalyticsId": "RSA-007",
+      "resources": [],
+      "resourceAssignments": [],
+      "missions": []
+    },
+    "sections": [
+      {
+        "id": "RSR-0007-SEC-01",
+        "title": "Resource Summary",
+        "description": "Fleet status, availability and operational readiness for this resource category.",
+        "content": {
+          "fleetStatus": "6 available / 0 busy / 0 in maintenance / 0 offline",
+          "availability": 100.0,
+          "utilization": 0.0,
+          "operationalReadiness": 89.8,
+          "missionParticipation": 12.5,
+          "maintenanceStatus": "Declining"
+        },
+        "importance": "high",
+        "relatedObjects": [],
+        "visualization": {
+          "preferredChart": "Gauge",
+          "compatibleCharts": [
+            "Gauge",
+            "KPI Card"
+          ]
+        }
+      },
+      {
+        "id": "RSR-0007-SEC-02",
+        "title": "Performance",
+        "description": "Mission participation, response time and cost performance for this resource category.",
+        "content": {
+          "missionCount": 0,
+          "averageMissionDuration": 90.0,
+          "responseTime": 20.0,
+          "recoveryContribution": 15.0,
+          "fuelUsage": 1.79,
+          "operationalCost": 25834.77
+        },
+        "importance": "high",
+        "relatedObjects": [],
+        "visualization": {
+          "preferredChart": "Bar Chart",
+          "compatibleCharts": [
+            "Bar Chart",
+            "Comparison Card"
+          ]
+        }
+      },
+      {
+        "id": "RSR-0007-SEC-03",
+        "title": "Maintenance",
+        "description": "Scheduled, completed and pending maintenance for this resource category.",
+        "content": {
+          "scheduledMaintenance": 0,
+          "completedMaintenance": null,
+          "pendingMaintenance": 0,
+          "failureRate": 7.6
+        },
+        "importance": "medium",
+        "relatedObjects": [],
+        "visualization": {
+          "preferredChart": "Statistic Card",
+          "compatibleCharts": [
+            "Statistic Card"
+          ]
+        }
+      },
+      {
+        "id": "RSR-0007-SEC-04",
+        "title": "Utilization",
+        "description": "Idle vs busy time, dispatch and return performance for this resource category.",
+        "content": {
+          "idleTime": 94.9,
+          "busyTime": 0.0,
+          "dispatchPerformance": 11.5,
+          "returnPerformance": 23.9,
+          "resourceEfficiency": 0.0
+        },
+        "importance": "medium",
+        "relatedObjects": [
+          "RSA-007"
+        ],
+        "visualization": {
+          "preferredChart": "Donut Chart",
+          "compatibleCharts": [
+            "Donut Chart",
+            "Bar Chart"
+          ]
+        }
+      }
+    ],
+    "recommendations": [
+      {
+        "id": "RSR-0007-REC-01",
+        "title": "Maintain current Drone Teams fleet allocation",
+        "description": "Availability rate is 100.0% against a benchmark of 70.0%.",
+        "priority": "Medium",
+        "category": "Resource Management",
+        "expectedImpact": "Improved deployment rate toward target of 85.0%",
+        "relatedObjects": [
+          "RSA-007"
+        ],
+        "sourceReference": "RSA-007"
+      }
+    ],
+    "attachments": [
+      {
+        "id": "RSR-0007-ATT-01",
+        "type": "analytics",
+        "title": "Drone Teams Resource Analytics",
+        "referenceId": "RSA-007",
+        "referenceDataset": "07-analytics",
+        "description": "Source resource analytics record."
+      }
+    ],
+    "generatedBy": "SVITLO Enterprise Reporting Engine v1.0.0",
+    "lastUpdated": "2026-08-07T21:50:00Z"
+  },
+  {
+    "id": "RSR-0008",
+    "reportNumber": "RSR-0008",
+    "reportVersion": "1.0.0",
+    "reportType": "Resource Report",
+    "reportCategory": "Resource",
+    "resourceType": "Warehouses",
+    "title": "Resource Report — Warehouses",
+    "summary": "Warehouses: 3 available of 7, 42.9% utilization.",
+    "description": "Fleet and operational analytics for Warehouses deployed across active missions.",
+    "generatedAt": "2026-08-07T21:50:00Z",
+    "reportPeriod": "Last 24 Hours",
+    "estimatedReadingTime": "2 min",
+    "status": "Generated",
+    "priority": "Medium",
+    "confidence": 83.0,
+    "tags": [
+      "Logistics",
+      "Infrastructure"
+    ],
+    "sourceDatasets": [
+      "02-resources",
+      "05-missions",
+      "07-analytics"
+    ],
+    "relatedObjects": {
+      "resourceAnalyticsId": "RSA-008",
+      "resources": [
+        "WH-KYV-01",
+        "WH-KYV-02",
+        "WH-KHA-01",
+        "WH-DNI-01",
+        "WH-ODE-01",
+        "WH-ZAP-01",
+        "WH-LVI-01",
+        "WH-MYK-01",
+        "WH-CHE-01"
+      ],
+      "resourceAssignments": [
+        "RA-00038",
+        "RA-00053",
+        "RA-00068",
+        "RA-00072",
+        "RA-00081",
+        "RA-00082",
+        "RA-00092",
+        "RA-00104",
+        "RA-00107",
+        "RA-00108",
+        "RA-00115",
+        "RA-00117",
+        "RA-00118",
+        "RA-00120"
+      ],
+      "missions": [
+        "MSN-00023",
+        "MSN-00032",
+        "MSN-00043",
+        "MSN-00046",
+        "MSN-00051",
+        "MSN-00052",
+        "MSN-00059",
+        "MSN-00067",
+        "MSN-00068",
+        "MSN-00069",
+        "MSN-00075",
+        "MSN-00076",
+        "MSN-00077",
+        "MSN-00078"
+      ]
+    },
+    "sections": [
+      {
+        "id": "RSR-0008-SEC-01",
+        "title": "Resource Summary",
+        "description": "Fleet status, availability and operational readiness for this resource category.",
+        "content": {
+          "fleetStatus": "3 available / 3 busy / 1 in maintenance / 0 offline",
+          "availability": 42.9,
+          "utilization": 42.9,
+          "operationalReadiness": 90.7,
+          "missionParticipation": 12.5,
+          "maintenanceStatus": "Declining"
+        },
+        "importance": "high",
+        "relatedObjects": [
+          "WH-KYV-01",
+          "WH-KYV-02",
+          "WH-KHA-01",
+          "WH-DNI-01",
+          "WH-ODE-01",
+          "WH-ZAP-01",
+          "WH-LVI-01",
+          "WH-MYK-01",
+          "WH-CHE-01"
+        ],
+        "visualization": {
+          "preferredChart": "Gauge",
+          "compatibleCharts": [
+            "Gauge",
+            "KPI Card"
+          ]
+        }
+      },
+      {
+        "id": "RSR-0008-SEC-02",
+        "title": "Performance",
+        "description": "Mission participation, response time and cost performance for this resource category.",
+        "content": {
+          "missionCount": 14,
+          "averageMissionDuration": 95.0,
+          "responseTime": 20.0,
+          "recoveryContribution": 14.5,
+          "fuelUsage": 0.67,
+          "operationalCost": 10328.59
+        },
+        "importance": "high",
+        "relatedObjects": [
+          "MSN-00023",
+          "MSN-00032",
+          "MSN-00043",
+          "MSN-00046",
+          "MSN-00051",
+          "MSN-00052",
+          "MSN-00059",
+          "MSN-00067",
+          "MSN-00068",
+          "MSN-00069"
+        ],
+        "visualization": {
+          "preferredChart": "Bar Chart",
+          "compatibleCharts": [
+            "Bar Chart",
+            "Comparison Card"
+          ]
+        }
+      },
+      {
+        "id": "RSR-0008-SEC-03",
+        "title": "Maintenance",
+        "description": "Scheduled, completed and pending maintenance for this resource category.",
+        "content": {
+          "scheduledMaintenance": 1,
+          "completedMaintenance": null,
+          "pendingMaintenance": 1,
+          "failureRate": 7.1
+        },
+        "importance": "medium",
+        "relatedObjects": [
+          "WH-KYV-01",
+          "WH-KYV-02",
+          "WH-KHA-01",
+          "WH-DNI-01",
+          "WH-ODE-01",
+          "WH-ZAP-01",
+          "WH-LVI-01",
+          "WH-MYK-01",
+          "WH-CHE-01"
+        ],
+        "visualization": {
+          "preferredChart": "Statistic Card",
+          "compatibleCharts": [
+            "Statistic Card"
+          ]
+        }
+      },
+      {
+        "id": "RSR-0008-SEC-04",
+        "title": "Utilization",
+        "description": "Idle vs busy time, dispatch and return performance for this resource category.",
+        "content": {
+          "idleTime": 56.9,
+          "busyTime": 42.9,
+          "dispatchPerformance": 15.3,
+          "returnPerformance": 20.8,
+          "resourceEfficiency": 48.6
+        },
+        "importance": "medium",
+        "relatedObjects": [
+          "RSA-008"
+        ],
+        "visualization": {
+          "preferredChart": "Donut Chart",
+          "compatibleCharts": [
+            "Donut Chart",
+            "Bar Chart"
+          ]
+        }
+      }
+    ],
+    "recommendations": [
+      {
+        "id": "RSR-0008-REC-01",
+        "title": "Maintain current Warehouses fleet allocation",
+        "description": "Availability rate is 42.9% against a benchmark of 70.0%.",
+        "priority": "Medium",
+        "category": "Resource Management",
+        "expectedImpact": "Improved deployment rate toward target of 85.0%",
+        "relatedObjects": [
+          "RSA-008"
+        ],
+        "sourceReference": "RSA-008"
+      }
+    ],
+    "attachments": [
+      {
+        "id": "RSR-0008-ATT-01",
+        "type": "analytics",
+        "title": "Warehouses Resource Analytics",
+        "referenceId": "RSA-008",
+        "referenceDataset": "07-analytics",
+        "description": "Source resource analytics record."
+      },
+      {
+        "id": "RSR-0008-ATT-M01",
+        "type": "mission",
+        "title": "Mission MSN-00023",
+        "referenceId": "MSN-00023",
+        "referenceDataset": "05-missions",
+        "description": "Mission utilizing this resource category."
+      },
+      {
+        "id": "RSR-0008-ATT-M02",
+        "type": "mission",
+        "title": "Mission MSN-00032",
+        "referenceId": "MSN-00032",
+        "referenceDataset": "05-missions",
+        "description": "Mission utilizing this resource category."
+      },
+      {
+        "id": "RSR-0008-ATT-M03",
+        "type": "mission",
+        "title": "Mission MSN-00043",
+        "referenceId": "MSN-00043",
+        "referenceDataset": "05-missions",
+        "description": "Mission utilizing this resource category."
+      }
+    ],
+    "generatedBy": "SVITLO Enterprise Reporting Engine v1.0.0",
+    "lastUpdated": "2026-08-07T21:50:00Z"
+  }
+]

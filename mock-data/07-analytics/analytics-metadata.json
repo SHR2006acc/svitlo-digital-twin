@@ -1,0 +1,122 @@
+{
+  "version": "7.0.0",
+  "generatedAt": "2026-08-07T21:00:00Z",
+  "timezone": "Europe/Kyiv",
+  "locale": "en-UA",
+  "refreshIntervalSeconds": 60,
+  "analyticsEngineVersion": "SVITLO-BI-2.3.0",
+  "supportedLanguages": [
+    "en",
+    "uk"
+  ],
+  "supportedCharts": [
+    "Line Chart",
+    "Area Chart",
+    "Bar Chart",
+    "Stacked Bar",
+    "Pie Chart",
+    "Donut Chart",
+    "Radar Chart",
+    "Gauge",
+    "Heatmap",
+    "Treemap",
+    "Scatter Plot",
+    "Timeline"
+  ],
+  "supportedWidgets": [
+    "KPI Card",
+    "Statistic Card",
+    "Trend Card",
+    "Gauge Card",
+    "Comparison Card",
+    "Ranking Card",
+    "Forecast Card",
+    "Alert Card",
+    "Mission Card",
+    "AI Card"
+  ],
+  "supportedUnits": [
+    "%",
+    "MWh",
+    "MW",
+    "minutes",
+    "hours",
+    "km",
+    "L",
+    "USD",
+    "people",
+    "count",
+    "index",
+    "ms"
+  ],
+  "supportedTimeRanges": [
+    "Last Hour",
+    "Last 6 Hours",
+    "Last 24 Hours",
+    "Last 7 Days",
+    "Last 30 Days",
+    "Custom Range"
+  ],
+  "defaultDashboard": "Executive Dashboard",
+  "defaultCity": "CTY-KYV",
+  "defaultRegion": "Central",
+  "defaultFilters": {
+    "timeRange": "Last 24 Hours",
+    "region": "All",
+    "status": "All",
+    "priority": "All"
+  },
+  "colorThresholds": {
+    "critical": {
+      "min": 0,
+      "max": 40,
+      "color": "#e63946"
+    },
+    "watch": {
+      "min": 40,
+      "max": 65,
+      "color": "#f4a261"
+    },
+    "onTarget": {
+      "min": 65,
+      "max": 85,
+      "color": "#2a9d8f"
+    },
+    "excellent": {
+      "min": 85,
+      "max": 100,
+      "color": "#264653"
+    }
+  },
+  "exportFormats": [
+    "CSV",
+    "Excel",
+    "PDF",
+    "PNG",
+    "JSON"
+  ],
+  "dataLineage": {
+    "datasetRegistry": {
+      "01": "Infrastructure",
+      "02": "Operational Resources",
+      "03": "Telemetry",
+      "04": "Incident Management",
+      "05": "Mission Management",
+      "06": "AI Decision Engine",
+      "07": "Analytics & Business Intelligence Engine"
+    }
+  },
+  "fileRegistry": [
+    "dashboard-kpis.json",
+    "city-analytics.json",
+    "infrastructure-analytics.json",
+    "mission-analytics.json",
+    "resource-analytics.json",
+    "ai-analytics.json",
+    "timeline-analytics.json",
+    "forecast-analytics.json",
+    "executive-dashboard.json"
+  ],
+  "lastRefresh": "2026-08-07T20:59:00Z",
+  "nextRefresh": "2026-08-07T21:01:00Z"
+}

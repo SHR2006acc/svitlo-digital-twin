@@ -1,0 +1,2680 @@
+[
+  {
+    "id": "DOR-0001",
+    "reportNumber": "DOR-0001",
+    "reportVersion": "1.0.0",
+    "reportType": "Daily Operational Report",
+    "reportCategory": "Operational",
+    "title": "Daily Operational Report — Chernihiv",
+    "summary": "Chernihiv reports an overall health of 88.8%, risk score of 41.4, and operational readiness of 72.8%. 4 incident(s) remain open out of 4 recorded, with 3 mission(s) currently active and 2 completed.",
+    "description": "Consolidated daily operational status for Chernihiv, covering missions, incidents and alerts over the last 24 hours.",
+    "generatedAt": "2026-08-07T21:50:00Z",
+    "reportPeriod": "Last 24 Hours",
+    "estimatedReadingTime": "1 min",
+    "status": "Generated",
+    "priority": "Critical",
+    "confidence": 90.0,
+    "tags": [
+      "Infrastructure",
+      "Power Grid",
+      "Critical"
+    ],
+    "sourceDatasets": [
+      "01-infrastructure",
+      "04-alerts",
+      "05-missions",
+      "07-analytics"
+    ],
+    "relatedObjects": {
+      "city": "CTY-CHE",
+      "missions": [
+        "MSN-00031",
+        "MSN-00032",
+        "MSN-00033",
+        "MSN-00057",
+        "MSN-00058",
+        "MSN-00059"
+      ],
+      "incidents": [
+        "INC-00013",
+        "INC-00016",
+        "INC-00034",
+        "INC-00041"
+      ],
+      "alerts": [
+        "ALR-00051",
+        "ALR-00052",
+        "ALR-00053",
+        "ALR-00054",
+        "ALR-00064",
+        "ALR-00065",
+        "ALR-00066",
+        "ALR-00067",
+        "ALR-00137",
+        "ALR-00138"
+      ],
+      "cityAnalytics": "CTA-001"
+    },
+    "sections": [
+      {
+        "id": "DOR-0001-SEC-01",
+        "title": "Situation Overview",
+        "description": "Daily operational snapshot for Chernihiv covering the last 24 hours.",
+        "content": "Chernihiv reports an overall health of 88.8%, risk score of 41.4, and operational readiness of 72.8%. 4 incident(s) remain open out of 4 recorded, with 3 mission(s) currently active and 2 completed.",
+        "importance": "high",
+        "relatedObjects": [
+          "CTY-CHE"
+        ],
+        "visualization": {
+          "preferredChart": "Line Chart",
+          "compatibleCharts": [
+            "Line Chart",
+            "Gauge"
+          ]
+        }
+      },
+      {
+        "id": "DOR-0001-SEC-02",
+        "title": "Operational Status",
+        "description": "Mission execution status across the reporting period.",
+        "content": {
+          "totalMissions": 6,
+          "activeMissions": 3,
+          "completedMissions": 2,
+          "missionIds": [
+            "MSN-00031",
+            "MSN-00032",
+            "MSN-00033",
+            "MSN-00057",
+            "MSN-00058",
+            "MSN-00059"
+          ]
+        },
+        "importance": "high",
+        "relatedObjects": [
+          "MSN-00031",
+          "MSN-00032",
+          "MSN-00033",
+          "MSN-00057",
+          "MSN-00058",
+          "MSN-00059"
+        ],
+        "visualization": {
+          "preferredChart": "Stacked Bar",
+          "compatibleCharts": [
+            "Stacked Bar",
+            "Bar Chart"
+          ]
+        }
+      },
+      {
+        "id": "DOR-0001-SEC-03",
+        "title": "Incident Summary",
+        "description": "Incidents affecting this city during the reporting period.",
+        "content": [
+          {
+            "incidentId": "INC-00013",
+            "title": "Power Station Failure - Chernihiv",
+            "severity": "high",
+            "status": "Resources Dispatched"
+          },
+          {
+            "incidentId": "INC-00016",
+            "title": "Power Station Failure - Chernihiv",
+            "severity": "high",
+            "status": "Mitigation In Progress"
+          },
+          {
+            "incidentId": "INC-00034",
+            "title": "Power Station Failure - Chernihiv",
+            "severity": "medium",
+            "status": "Mitigation In Progress"
+          },
+          {
+            "incidentId": "INC-00041",
+            "title": "Warehouse Fuel Shortage Cascade - Chernihiv",
+            "severity": "low",
+            "status": "Detected"
+          }
+        ],
+        "importance": "critical",
+        "relatedObjects": [
+          "INC-00013",
+          "INC-00016",
+          "INC-00034",
+          "INC-00041"
+        ],
+        "visualization": {
+          "preferredChart": "Alert Card",
+          "compatibleCharts": [
+            "Alert Card",
+            "Heatmap"
+          ]
+        }
+      },
+      {
+        "id": "DOR-0001-SEC-04",
+        "title": "Appendix",
+        "description": "Supporting analytics reference for this operational report.",
+        "content": {
+          "cityAnalyticsId": "CTA-001",
+          "trend": "Improving",
+          "change24Hours": -0.4
+        },
+        "importance": "low",
+        "relatedObjects": [
+          "CTA-001"
+        ],
+        "visualization": {
+          "preferredChart": "Line Chart",
+          "compatibleCharts": [
+            "Line Chart"
+          ]
+        }
+      }
+    ],
+    "recommendations": [
+      {
+        "id": "DOR-0001-REC-01",
+        "title": "Prioritize resolution of Power Station Failure - Chernihiv",
+        "description": "Incident INC-00013 remains in status 'Resources Dispatched' and requires continued operational focus to protect affected infrastructure.",
+        "priority": "high",
+        "category": "Operational",
+        "expectedImpact": "Reduced population and infrastructure exposure",
+        "relatedObjects": [
+          "INC-00013"
+        ],
+        "sourceReference": "INC-00013"
+      },
+      {
+        "id": "DOR-0001-REC-02",
+        "title": "Maintain current resource allocation posture",
+        "description": "Based on a improving 24-hour trend (-0.4) in overall health.",
+        "priority": "Medium",
+        "category": "Resource Management",
+        "expectedImpact": "Sustained or improved operational readiness",
+        "relatedObjects": [
+          "CTA-001"
+        ],
+        "sourceReference": "CTA-001"
+      }
+    ],
+    "attachments": [
+      {
+        "id": "DOR-0001-ATT-01",
+        "type": "analytics",
+        "title": "Chernihiv City Analytics",
+        "referenceId": "CTA-001",
+        "referenceDataset": "07-analytics",
+        "description": "City-level analytics composite used as the primary data source."
+      },
+      {
+        "id": "DOR-0001-ATT-02",
+        "type": "incident",
+        "title": "Power Station Failure - Chernihiv",
+        "referenceId": "INC-00013",
+        "referenceDataset": "04-alerts",
+        "description": "Incident referenced in this daily operational report."
+      },
+      {
+        "id": "DOR-0001-ATT-03",
+        "type": "incident",
+        "title": "Power Station Failure - Chernihiv",
+        "referenceId": "INC-00016",
+        "referenceDataset": "04-alerts",
+        "description": "Incident referenced in this daily operational report."
+      },
+      {
+        "id": "DOR-0001-ATT-04",
+        "type": "incident",
+        "title": "Power Station Failure - Chernihiv",
+        "referenceId": "INC-00034",
+        "referenceDataset": "04-alerts",
+        "description": "Incident referenced in this daily operational report."
+      },
+      {
+        "id": "DOR-0001-ATT-05",
+        "type": "incident",
+        "title": "Warehouse Fuel Shortage Cascade - Chernihiv",
+        "referenceId": "INC-00041",
+        "referenceDataset": "04-alerts",
+        "description": "Incident referenced in this daily operational report."
+      }
+    ],
+    "generatedBy": "SVITLO Enterprise Reporting Engine v1.0.0",
+    "lastUpdated": "2026-08-07T21:50:00Z"
+  },
+  {
+    "id": "DOR-0002",
+    "reportNumber": "DOR-0002",
+    "reportVersion": "1.0.0",
+    "reportType": "Daily Operational Report",
+    "reportCategory": "Operational",
+    "title": "Daily Operational Report — Dnipro",
+    "summary": "Dnipro reports an overall health of 88.4%, risk score of 42.1, and operational readiness of 71.8%. 11 incident(s) remain open out of 12 recorded, with 4 mission(s) currently active and 4 completed.",
+    "description": "Consolidated daily operational status for Dnipro, covering missions, incidents and alerts over the last 24 hours.",
+    "generatedAt": "2026-08-07T21:50:00Z",
+    "reportPeriod": "Last 24 Hours",
+    "estimatedReadingTime": "1 min",
+    "status": "Generated",
+    "priority": "Critical",
+    "confidence": 89.7,
+    "tags": [
+      "Infrastructure",
+      "Power Grid",
+      "Critical"
+    ],
+    "sourceDatasets": [
+      "01-infrastructure",
+      "04-alerts",
+      "05-missions",
+      "07-analytics"
+    ],
+    "relatedObjects": {
+      "city": "CTY-DNI",
+      "missions": [
+        "MSN-00012",
+        "MSN-00013",
+        "MSN-00014",
+        "MSN-00046",
+        "MSN-00047",
+        "MSN-00048",
+        "MSN-00049",
+        "MSN-00078",
+        "MSN-00079",
+        "MSN-00080"
+      ],
+      "incidents": [
+        "INC-00005",
+        "INC-00006",
+        "INC-00024",
+        "INC-00025",
+        "INC-00029",
+        "INC-00032",
+        "INC-00036",
+        "INC-00037",
+        "INC-00038",
+        "INC-00042",
+        "INC-00053",
+        "INC-00055"
+      ],
+      "alerts": [
+        "ALR-00017",
+        "ALR-00018",
+        "ALR-00019",
+        "ALR-00020",
+        "ALR-00021",
+        "ALR-00022",
+        "ALR-00023",
+        "ALR-00024",
+        "ALR-00025",
+        "ALR-00026"
+      ],
+      "cityAnalytics": "CTA-002"
+    },
+    "sections": [
+      {
+        "id": "DOR-0002-SEC-01",
+        "title": "Situation Overview",
+        "description": "Daily operational snapshot for Dnipro covering the last 24 hours.",
+        "content": "Dnipro reports an overall health of 88.4%, risk score of 42.1, and operational readiness of 71.8%. 11 incident(s) remain open out of 12 recorded, with 4 mission(s) currently active and 4 completed.",
+        "importance": "high",
+        "relatedObjects": [
+          "CTY-DNI"
+        ],
+        "visualization": {
+          "preferredChart": "Line Chart",
+          "compatibleCharts": [
+            "Line Chart",
+            "Gauge"
+          ]
+        }
+      },
+      {
+        "id": "DOR-0002-SEC-02",
+        "title": "Operational Status",
+        "description": "Mission execution status across the reporting period.",
+        "content": {
+          "totalMissions": 10,
+          "activeMissions": 4,
+          "completedMissions": 4,
+          "missionIds": [
+            "MSN-00012",
+            "MSN-00013",
+            "MSN-00014",
+            "MSN-00046",
+            "MSN-00047",
+            "MSN-00048",
+            "MSN-00049",
+            "MSN-00078",
+            "MSN-00079",
+            "MSN-00080"
+          ]
+        },
+        "importance": "high",
+        "relatedObjects": [
+          "MSN-00012",
+          "MSN-00013",
+          "MSN-00014",
+          "MSN-00046",
+          "MSN-00047",
+          "MSN-00048",
+          "MSN-00049",
+          "MSN-00078",
+          "MSN-00079",
+          "MSN-00080"
+        ],
+        "visualization": {
+          "preferredChart": "Stacked Bar",
+          "compatibleCharts": [
+            "Stacked Bar",
+            "Bar Chart"
+          ]
+        }
+      },
+      {
+        "id": "DOR-0002-SEC-03",
+        "title": "Incident Summary",
+        "description": "Incidents affecting this city during the reporting period.",
+        "content": [
+          {
+            "incidentId": "INC-00005",
+            "title": "Power Station Failure - Dnipro",
+            "severity": "critical",
+            "status": "Investigating"
+          },
+          {
+            "incidentId": "INC-00006",
+            "title": "Power Station Failure - Dnipro",
+            "severity": "critical",
+            "status": "Resources Dispatched"
+          },
+          {
+            "incidentId": "INC-00024",
+            "title": "Power Station Failure - Dnipro",
+            "severity": "medium",
+            "status": "Investigating"
+          },
+          {
+            "incidentId": "INC-00025",
+            "title": "Power Station Failure - Dnipro",
+            "severity": "medium",
+            "status": "Resources Dispatched"
+          },
+          {
+            "incidentId": "INC-00029",
+            "title": "Power Station Failure - Dnipro",
+            "severity": "critical",
+            "status": "Investigating"
+          },
+          {
+            "incidentId": "INC-00032",
+            "title": "Power Station Failure - Dnipro",
+            "severity": "critical",
+            "status": "Resources Dispatched"
+          },
+          {
+            "incidentId": "INC-00036",
+            "title": "Power Station Failure - Dnipro",
+            "severity": "critical",
+            "status": "Resources Dispatched"
+          },
+          {
+            "incidentId": "INC-00037",
+            "title": "Severe Weather Power Disruption - Dnipro",
+            "severity": "high",
+            "status": "Mitigation In Progress"
+          },
+          {
+            "incidentId": "INC-00038",
+            "title": "Power Station Failure - Dnipro",
+            "severity": "medium",
+            "status": "Detected"
+          },
+          {
+            "incidentId": "INC-00042",
+            "title": "Warehouse Fuel Shortage Cascade - Dnipro",
+            "severity": "low",
+            "status": "Detected"
+          },
+          {
+            "incidentId": "INC-00053",
+            "title": "Severe Weather Power Disruption - Dnipro",
+            "severity": "low",
+            "status": "Resolved"
+          },
+          {
+            "incidentId": "INC-00055",
+            "title": "Severe Weather Power Disruption - Dnipro",
+            "severity": "low",
+            "status": "Mitigation In Progress"
+          }
+        ],
+        "importance": "critical",
+        "relatedObjects": [
+          "INC-00005",
+          "INC-00006",
+          "INC-00024",
+          "INC-00025",
+          "INC-00029",
+          "INC-00032",
+          "INC-00036",
+          "INC-00037",
+          "INC-00038",
+          "INC-00042",
+          "INC-00053",
+          "INC-00055"
+        ],
+        "visualization": {
+          "preferredChart": "Alert Card",
+          "compatibleCharts": [
+            "Alert Card",
+            "Heatmap"
+          ]
+        }
+      },
+      {
+        "id": "DOR-0002-SEC-04",
+        "title": "Appendix",
+        "description": "Supporting analytics reference for this operational report.",
+        "content": {
+          "cityAnalyticsId": "CTA-002",
+          "trend": "Improving",
+          "change24Hours": -0.0
+        },
+        "importance": "low",
+        "relatedObjects": [
+          "CTA-002"
+        ],
+        "visualization": {
+          "preferredChart": "Line Chart",
+          "compatibleCharts": [
+            "Line Chart"
+          ]
+        }
+      }
+    ],
+    "recommendations": [
+      {
+        "id": "DOR-0002-REC-01",
+        "title": "Prioritize resolution of Power Station Failure - Dnipro",
+        "description": "Incident INC-00005 remains in status 'Investigating' and requires continued operational focus to protect affected infrastructure.",
+        "priority": "critical",
+        "category": "Operational",
+        "expectedImpact": "Reduced population and infrastructure exposure",
+        "relatedObjects": [
+          "INC-00005"
+        ],
+        "sourceReference": "INC-00005"
+      },
+      {
+        "id": "DOR-0002-REC-02",
+        "title": "Maintain current resource allocation posture",
+        "description": "Based on a improving 24-hour trend (-0.0) in overall health.",
+        "priority": "Medium",
+        "category": "Resource Management",
+        "expectedImpact": "Sustained or improved operational readiness",
+        "relatedObjects": [
+          "CTA-002"
+        ],
+        "sourceReference": "CTA-002"
+      }
+    ],
+    "attachments": [
+      {
+        "id": "DOR-0002-ATT-01",
+        "type": "analytics",
+        "title": "Dnipro City Analytics",
+        "referenceId": "CTA-002",
+        "referenceDataset": "07-analytics",
+        "description": "City-level analytics composite used as the primary data source."
+      },
+      {
+        "id": "DOR-0002-ATT-02",
+        "type": "incident",
+        "title": "Power Station Failure - Dnipro",
+        "referenceId": "INC-00005",
+        "referenceDataset": "04-alerts",
+        "description": "Incident referenced in this daily operational report."
+      },
+      {
+        "id": "DOR-0002-ATT-03",
+        "type": "incident",
+        "title": "Power Station Failure - Dnipro",
+        "referenceId": "INC-00006",
+        "referenceDataset": "04-alerts",
+        "description": "Incident referenced in this daily operational report."
+      },
+      {
+        "id": "DOR-0002-ATT-04",
+        "type": "incident",
+        "title": "Power Station Failure - Dnipro",
+        "referenceId": "INC-00024",
+        "referenceDataset": "04-alerts",
+        "description": "Incident referenced in this daily operational report."
+      },
+      {
+        "id": "DOR-0002-ATT-05",
+        "type": "incident",
+        "title": "Power Station Failure - Dnipro",
+        "referenceId": "INC-00025",
+        "referenceDataset": "04-alerts",
+        "description": "Incident referenced in this daily operational report."
+      },
+      {
+        "id": "DOR-0002-ATT-06",
+        "type": "incident",
+        "title": "Power Station Failure - Dnipro",
+        "referenceId": "INC-00029",
+        "referenceDataset": "04-alerts",
+        "description": "Incident referenced in this daily operational report."
+      }
+    ],
+    "generatedBy": "SVITLO Enterprise Reporting Engine v1.0.0",
+    "lastUpdated": "2026-08-07T21:50:00Z"
+  },
+  {
+    "id": "DOR-0003",
+    "reportNumber": "DOR-0003",
+    "reportVersion": "1.0.0",
+    "reportType": "Daily Operational Report",
+    "reportCategory": "Operational",
+    "title": "Daily Operational Report — Kharkiv",
+    "summary": "Kharkiv reports an overall health of 88.2%, risk score of 37.6, and operational readiness of 78.2%. 7 incident(s) remain open out of 7 recorded, with 8 mission(s) currently active and 0 completed.",
+    "description": "Consolidated daily operational status for Kharkiv, covering missions, incidents and alerts over the last 24 hours.",
+    "generatedAt": "2026-08-07T21:50:00Z",
+    "reportPeriod": "Last 24 Hours",
+    "estimatedReadingTime": "1 min",
+    "status": "Generated",
+    "priority": "Critical",
+    "confidence": 89.4,
+    "tags": [
+      "Infrastructure",
+      "Power Grid",
+      "Critical"
+    ],
+    "sourceDatasets": [
+      "01-infrastructure",
+      "04-alerts",
+      "05-missions",
+      "07-analytics"
+    ],
+    "relatedObjects": {
+      "city": "CTY-KHA",
+      "missions": [
+        "MSN-00018",
+        "MSN-00019",
+        "MSN-00020",
+        "MSN-00028",
+        "MSN-00029",
+        "MSN-00030",
+        "MSN-00054",
+        "MSN-00055",
+        "MSN-00056"
+      ],
+      "incidents": [
+        "INC-00011",
+        "INC-00012",
+        "INC-00022",
+        "INC-00028",
+        "INC-00047",
+        "INC-00050",
+        "INC-00058"
+      ],
+      "alerts": [
+        "ALR-00043",
+        "ALR-00044",
+        "ALR-00045",
+        "ALR-00046",
+        "ALR-00047",
+        "ALR-00048",
+        "ALR-00049",
+        "ALR-00050",
+        "ALR-00088",
+        "ALR-00089"
+      ],
+      "cityAnalytics": "CTA-003"
+    },
+    "sections": [
+      {
+        "id": "DOR-0003-SEC-01",
+        "title": "Situation Overview",
+        "description": "Daily operational snapshot for Kharkiv covering the last 24 hours.",
+        "content": "Kharkiv reports an overall health of 88.2%, risk score of 37.6, and operational readiness of 78.2%. 7 incident(s) remain open out of 7 recorded, with 8 mission(s) currently active and 0 completed.",
+        "importance": "high",
+        "relatedObjects": [
+          "CTY-KHA"
+        ],
+        "visualization": {
+          "preferredChart": "Line Chart",
+          "compatibleCharts": [
+            "Line Chart",
+            "Gauge"
+          ]
+        }
+      },
+      {
+        "id": "DOR-0003-SEC-02",
+        "title": "Operational Status",
+        "description": "Mission execution status across the reporting period.",
+        "content": {
+          "totalMissions": 9,
+          "activeMissions": 8,
+          "completedMissions": 0,
+          "missionIds": [
+            "MSN-00018",
+            "MSN-00019",
+            "MSN-00020",
+            "MSN-00028",
+            "MSN-00029",
+            "MSN-00030",
+            "MSN-00054",
+            "MSN-00055",
+            "MSN-00056"
+          ]
+        },
+        "importance": "high",
+        "relatedObjects": [
+          "MSN-00018",
+          "MSN-00019",
+          "MSN-00020",
+          "MSN-00028",
+          "MSN-00029",
+          "MSN-00030",
+          "MSN-00054",
+          "MSN-00055",
+          "MSN-00056"
+        ],
+        "visualization": {
+          "preferredChart": "Stacked Bar",
+          "compatibleCharts": [
+            "Stacked Bar",
+            "Bar Chart"
+          ]
+        }
+      },
+      {
+        "id": "DOR-0003-SEC-03",
+        "title": "Incident Summary",
+        "description": "Incidents affecting this city during the reporting period.",
+        "content": [
+          {
+            "incidentId": "INC-00011",
+            "title": "Power Station Failure - Kharkiv",
+            "severity": "critical",
+            "status": "Resources Dispatched"
+          },
+          {
+            "incidentId": "INC-00012",
+            "title": "Power Station Failure - Kharkiv",
+            "severity": "high",
+            "status": "Resources Dispatched"
+          },
+          {
+            "incidentId": "INC-00022",
+            "title": "Power Station Failure - Kharkiv",
+            "severity": "high",
+            "status": "Investigating"
+          },
+          {
+            "incidentId": "INC-00028",
+            "title": "Power Station Failure - Kharkiv",
+            "severity": "medium",
+            "status": "Resources Dispatched"
+          },
+          {
+            "incidentId": "INC-00047",
+            "title": "Power Station Failure - Kharkiv",
+            "severity": "medium",
+            "status": "Mitigation In Progress"
+          },
+          {
+            "incidentId": "INC-00050",
+            "title": "Power Station Failure - Kharkiv",
+            "severity": "medium",
+            "status": "Resources Dispatched"
+          },
+          {
+            "incidentId": "INC-00058",
+            "title": "Power Station Failure - Kharkiv",
+            "severity": "low",
+            "status": "Mitigation In Progress"
+          }
+        ],
+        "importance": "critical",
+        "relatedObjects": [
+          "INC-00011",
+          "INC-00012",
+          "INC-00022",
+          "INC-00028",
+          "INC-00047",
+          "INC-00050",
+          "INC-00058"
+        ],
+        "visualization": {
+          "preferredChart": "Alert Card",
+          "compatibleCharts": [
+            "Alert Card",
+            "Heatmap"
+          ]
+        }
+      },
+      {
+        "id": "DOR-0003-SEC-04",
+        "title": "Appendix",
+        "description": "Supporting analytics reference for this operational report.",
+        "content": {
+          "cityAnalyticsId": "CTA-003",
+          "trend": "Improving",
+          "change24Hours": -1.0
+        },
+        "importance": "low",
+        "relatedObjects": [
+          "CTA-003"
+        ],
+        "visualization": {
+          "preferredChart": "Line Chart",
+          "compatibleCharts": [
+            "Line Chart"
+          ]
+        }
+      }
+    ],
+    "recommendations": [
+      {
+        "id": "DOR-0003-REC-01",
+        "title": "Prioritize resolution of Power Station Failure - Kharkiv",
+        "description": "Incident INC-00011 remains in status 'Resources Dispatched' and requires continued operational focus to protect affected infrastructure.",
+        "priority": "critical",
+        "category": "Operational",
+        "expectedImpact": "Reduced population and infrastructure exposure",
+        "relatedObjects": [
+          "INC-00011"
+        ],
+        "sourceReference": "INC-00011"
+      },
+      {
+        "id": "DOR-0003-REC-02",
+        "title": "Maintain current resource allocation posture",
+        "description": "Based on a improving 24-hour trend (-1.0) in overall health.",
+        "priority": "Medium",
+        "category": "Resource Management",
+        "expectedImpact": "Sustained or improved operational readiness",
+        "relatedObjects": [
+          "CTA-003"
+        ],
+        "sourceReference": "CTA-003"
+      }
+    ],
+    "attachments": [
+      {
+        "id": "DOR-0003-ATT-01",
+        "type": "analytics",
+        "title": "Kharkiv City Analytics",
+        "referenceId": "CTA-003",
+        "referenceDataset": "07-analytics",
+        "description": "City-level analytics composite used as the primary data source."
+      },
+      {
+        "id": "DOR-0003-ATT-02",
+        "type": "incident",
+        "title": "Power Station Failure - Kharkiv",
+        "referenceId": "INC-00011",
+        "referenceDataset": "04-alerts",
+        "description": "Incident referenced in this daily operational report."
+      },
+      {
+        "id": "DOR-0003-ATT-03",
+        "type": "incident",
+        "title": "Power Station Failure - Kharkiv",
+        "referenceId": "INC-00012",
+        "referenceDataset": "04-alerts",
+        "description": "Incident referenced in this daily operational report."
+      },
+      {
+        "id": "DOR-0003-ATT-04",
+        "type": "incident",
+        "title": "Power Station Failure - Kharkiv",
+        "referenceId": "INC-00022",
+        "referenceDataset": "04-alerts",
+        "description": "Incident referenced in this daily operational report."
+      },
+      {
+        "id": "DOR-0003-ATT-05",
+        "type": "incident",
+        "title": "Power Station Failure - Kharkiv",
+        "referenceId": "INC-00028",
+        "referenceDataset": "04-alerts",
+        "description": "Incident referenced in this daily operational report."
+      },
+      {
+        "id": "DOR-0003-ATT-06",
+        "type": "incident",
+        "title": "Power Station Failure - Kharkiv",
+        "referenceId": "INC-00047",
+        "referenceDataset": "04-alerts",
+        "description": "Incident referenced in this daily operational report."
+      }
+    ],
+    "generatedBy": "SVITLO Enterprise Reporting Engine v1.0.0",
+    "lastUpdated": "2026-08-07T21:50:00Z"
+  },
+  {
+    "id": "DOR-0004",
+    "reportNumber": "DOR-0004",
+    "reportVersion": "1.0.0",
+    "reportType": "Daily Operational Report",
+    "reportCategory": "Operational",
+    "title": "Daily Operational Report — Kherson",
+    "summary": "Kherson reports an overall health of 88.3%, risk score of 37.6, and operational readiness of 75.6%. 3 incident(s) remain open out of 3 recorded, with 5 mission(s) currently active and 0 completed.",
+    "description": "Consolidated daily operational status for Kherson, covering missions, incidents and alerts over the last 24 hours.",
+    "generatedAt": "2026-08-07T21:50:00Z",
+    "reportPeriod": "Last 24 Hours",
+    "estimatedReadingTime": "1 min",
+    "status": "Generated",
+    "priority": "Critical",
+    "confidence": 90.0,
+    "tags": [
+      "Infrastructure",
+      "Power Grid",
+      "Critical"
+    ],
+    "sourceDatasets": [
+      "01-infrastructure",
+      "04-alerts",
+      "05-missions",
+      "07-analytics"
+    ],
+    "relatedObjects": {
+      "city": "CTY-KHE",
+      "missions": [
+        "MSN-00025",
+        "MSN-00026",
+        "MSN-00027",
+        "MSN-00060",
+        "MSN-00061",
+        "MSN-00062"
+      ],
+      "incidents": [
+        "INC-00010",
+        "INC-00043",
+        "INC-00052"
+      ],
+      "alerts": [
+        "ALR-00039",
+        "ALR-00040",
+        "ALR-00041",
+        "ALR-00042",
+        "ALR-00172",
+        "ALR-00173",
+        "ALR-00174",
+        "ALR-00175",
+        "ALR-00205",
+        "ALR-00206"
+      ],
+      "cityAnalytics": "CTA-004"
+    },
+    "sections": [
+      {
+        "id": "DOR-0004-SEC-01",
+        "title": "Situation Overview",
+        "description": "Daily operational snapshot for Kherson covering the last 24 hours.",
+        "content": "Kherson reports an overall health of 88.3%, risk score of 37.6, and operational readiness of 75.6%. 3 incident(s) remain open out of 3 recorded, with 5 mission(s) currently active and 0 completed.",
+        "importance": "high",
+        "relatedObjects": [
+          "CTY-KHE"
+        ],
+        "visualization": {
+          "preferredChart": "Line Chart",
+          "compatibleCharts": [
+            "Line Chart",
+            "Gauge"
+          ]
+        }
+      },
+      {
+        "id": "DOR-0004-SEC-02",
+        "title": "Operational Status",
+        "description": "Mission execution status across the reporting period.",
+        "content": {
+          "totalMissions": 6,
+          "activeMissions": 5,
+          "completedMissions": 0,
+          "missionIds": [
+            "MSN-00025",
+            "MSN-00026",
+            "MSN-00027",
+            "MSN-00060",
+            "MSN-00061",
+            "MSN-00062"
+          ]
+        },
+        "importance": "high",
+        "relatedObjects": [
+          "MSN-00025",
+          "MSN-00026",
+          "MSN-00027",
+          "MSN-00060",
+          "MSN-00061",
+          "MSN-00062"
+        ],
+        "visualization": {
+          "preferredChart": "Stacked Bar",
+          "compatibleCharts": [
+            "Stacked Bar",
+            "Bar Chart"
+          ]
+        }
+      },
+      {
+        "id": "DOR-0004-SEC-03",
+        "title": "Incident Summary",
+        "description": "Incidents affecting this city during the reporting period.",
+        "content": [
+          {
+            "incidentId": "INC-00010",
+            "title": "Power Station Failure - Kherson",
+            "severity": "high",
+            "status": "Mitigation In Progress"
+          },
+          {
+            "incidentId": "INC-00043",
+            "title": "Power Station Failure - Kherson",
+            "severity": "medium",
+            "status": "Investigating"
+          },
+          {
+            "incidentId": "INC-00052",
+            "title": "Power Station Failure - Kherson",
+            "severity": "low",
+            "status": "Detected"
+          }
+        ],
+        "importance": "critical",
+        "relatedObjects": [
+          "INC-00010",
+          "INC-00043",
+          "INC-00052"
+        ],
+        "visualization": {
+          "preferredChart": "Alert Card",
+          "compatibleCharts": [
+            "Alert Card",
+            "Heatmap"
+          ]
+        }
+      },
+      {
+        "id": "DOR-0004-SEC-04",
+        "title": "Appendix",
+        "description": "Supporting analytics reference for this operational report.",
+        "content": {
+          "cityAnalyticsId": "CTA-004",
+          "trend": "Improving",
+          "change24Hours": -1.1
+        },
+        "importance": "low",
+        "relatedObjects": [
+          "CTA-004"
+        ],
+        "visualization": {
+          "preferredChart": "Line Chart",
+          "compatibleCharts": [
+            "Line Chart"
+          ]
+        }
+      }
+    ],
+    "recommendations": [
+      {
+        "id": "DOR-0004-REC-01",
+        "title": "Prioritize resolution of Power Station Failure - Kherson",
+        "description": "Incident INC-00010 remains in status 'Mitigation In Progress' and requires continued operational focus to protect affected infrastructure.",
+        "priority": "high",
+        "category": "Operational",
+        "expectedImpact": "Reduced population and infrastructure exposure",
+        "relatedObjects": [
+          "INC-00010"
+        ],
+        "sourceReference": "INC-00010"
+      },
+      {
+        "id": "DOR-0004-REC-02",
+        "title": "Maintain current resource allocation posture",
+        "description": "Based on a improving 24-hour trend (-1.1) in overall health.",
+        "priority": "Medium",
+        "category": "Resource Management",
+        "expectedImpact": "Sustained or improved operational readiness",
+        "relatedObjects": [
+          "CTA-004"
+        ],
+        "sourceReference": "CTA-004"
+      }
+    ],
+    "attachments": [
+      {
+        "id": "DOR-0004-ATT-01",
+        "type": "analytics",
+        "title": "Kherson City Analytics",
+        "referenceId": "CTA-004",
+        "referenceDataset": "07-analytics",
+        "description": "City-level analytics composite used as the primary data source."
+      },
+      {
+        "id": "DOR-0004-ATT-02",
+        "type": "incident",
+        "title": "Power Station Failure - Kherson",
+        "referenceId": "INC-00010",
+        "referenceDataset": "04-alerts",
+        "description": "Incident referenced in this daily operational report."
+      },
+      {
+        "id": "DOR-0004-ATT-03",
+        "type": "incident",
+        "title": "Power Station Failure - Kherson",
+        "referenceId": "INC-00043",
+        "referenceDataset": "04-alerts",
+        "description": "Incident referenced in this daily operational report."
+      },
+      {
+        "id": "DOR-0004-ATT-04",
+        "type": "incident",
+        "title": "Power Station Failure - Kherson",
+        "referenceId": "INC-00052",
+        "referenceDataset": "04-alerts",
+        "description": "Incident referenced in this daily operational report."
+      }
+    ],
+    "generatedBy": "SVITLO Enterprise Reporting Engine v1.0.0",
+    "lastUpdated": "2026-08-07T21:50:00Z"
+  },
+  {
+    "id": "DOR-0005",
+    "reportNumber": "DOR-0005",
+    "reportVersion": "1.0.0",
+    "reportType": "Daily Operational Report",
+    "reportCategory": "Operational",
+    "title": "Daily Operational Report — Kyiv",
+    "summary": "Kyiv reports an overall health of 89.2%, risk score of 35.3, and operational readiness of 78.4%. 9 incident(s) remain open out of 9 recorded, with 5 mission(s) currently active and 1 completed.",
+    "description": "Consolidated daily operational status for Kyiv, covering missions, incidents and alerts over the last 24 hours.",
+    "generatedAt": "2026-08-07T21:50:00Z",
+    "reportPeriod": "Last 24 Hours",
+    "estimatedReadingTime": "1 min",
+    "status": "Generated",
+    "priority": "Critical",
+    "confidence": 89.7,
+    "tags": [
+      "Infrastructure",
+      "Power Grid",
+      "Critical"
+    ],
+    "sourceDatasets": [
+      "01-infrastructure",
+      "04-alerts",
+      "05-missions",
+      "07-analytics"
+    ],
+    "relatedObjects": {
+      "city": "CTY-KYV",
+      "missions": [
+        "MSN-00005",
+        "MSN-00006",
+        "MSN-00007",
+        "MSN-00008",
+        "MSN-00050",
+        "MSN-00051",
+        "MSN-00052",
+        "MSN-00053"
+      ],
+      "incidents": [
+        "INC-00002",
+        "INC-00003",
+        "INC-00017",
+        "INC-00023",
+        "INC-00026",
+        "INC-00027",
+        "INC-00033",
+        "INC-00044",
+        "INC-00049"
+      ],
+      "alerts": [
+        "ALR-00005",
+        "ALR-00006",
+        "ALR-00007",
+        "ALR-00008",
+        "ALR-00009",
+        "ALR-00010",
+        "ALR-00011",
+        "ALR-00012",
+        "ALR-00068",
+        "ALR-00069"
+      ],
+      "cityAnalytics": "CTA-005"
+    },
+    "sections": [
+      {
+        "id": "DOR-0005-SEC-01",
+        "title": "Situation Overview",
+        "description": "Daily operational snapshot for Kyiv covering the last 24 hours.",
+        "content": "Kyiv reports an overall health of 89.2%, risk score of 35.3, and operational readiness of 78.4%. 9 incident(s) remain open out of 9 recorded, with 5 mission(s) currently active and 1 completed.",
+        "importance": "high",
+        "relatedObjects": [
+          "CTY-KYV"
+        ],
+        "visualization": {
+          "preferredChart": "Line Chart",
+          "compatibleCharts": [
+            "Line Chart",
+            "Gauge"
+          ]
+        }
+      },
+      {
+        "id": "DOR-0005-SEC-02",
+        "title": "Operational Status",
+        "description": "Mission execution status across the reporting period.",
+        "content": {
+          "totalMissions": 8,
+          "activeMissions": 5,
+          "completedMissions": 1,
+          "missionIds": [
+            "MSN-00005",
+            "MSN-00006",
+            "MSN-00007",
+            "MSN-00008",
+            "MSN-00050",
+            "MSN-00051",
+            "MSN-00052",
+            "MSN-00053"
+          ]
+        },
+        "importance": "high",
+        "relatedObjects": [
+          "MSN-00005",
+          "MSN-00006",
+          "MSN-00007",
+          "MSN-00008",
+          "MSN-00050",
+          "MSN-00051",
+          "MSN-00052",
+          "MSN-00053"
+        ],
+        "visualization": {
+          "preferredChart": "Stacked Bar",
+          "compatibleCharts": [
+            "Stacked Bar",
+            "Bar Chart"
+          ]
+        }
+      },
+      {
+        "id": "DOR-0005-SEC-03",
+        "title": "Incident Summary",
+        "description": "Incidents affecting this city during the reporting period.",
+        "content": [
+          {
+            "incidentId": "INC-00002",
+            "title": "Power Station Failure - Kyiv",
+            "severity": "critical",
+            "status": "Mitigation In Progress"
+          },
+          {
+            "incidentId": "INC-00003",
+            "title": "Power Station Failure - Kyiv",
+            "severity": "critical",
+            "status": "Mitigation In Progress"
+          },
+          {
+            "incidentId": "INC-00017",
+            "title": "Warehouse Fuel Shortage Cascade - Kyiv",
+            "severity": "critical",
+            "status": "Investigating"
+          },
+          {
+            "incidentId": "INC-00023",
+            "title": "Power Station Failure - Kyiv",
+            "severity": "high",
+            "status": "Mitigation In Progress"
+          },
+          {
+            "incidentId": "INC-00026",
+            "title": "Power Station Failure - Kyiv",
+            "severity": "medium",
+            "status": "Detected"
+          },
+          {
+            "incidentId": "INC-00027",
+            "title": "Power Station Failure - Kyiv",
+            "severity": "high",
+            "status": "Resources Dispatched"
+          },
+          {
+            "incidentId": "INC-00033",
+            "title": "Warehouse Fuel Shortage Cascade - Kyiv",
+            "severity": "high",
+            "status": "Detected"
+          },
+          {
+            "incidentId": "INC-00044",
+            "title": "Power Station Failure - Kyiv",
+            "severity": "medium",
+            "status": "Resources Dispatched"
+          },
+          {
+            "incidentId": "INC-00049",
+            "title": "Power Station Failure - Kyiv",
+            "severity": "medium",
+            "status": "Detected"
+          }
+        ],
+        "importance": "critical",
+        "relatedObjects": [
+          "INC-00002",
+          "INC-00003",
+          "INC-00017",
+          "INC-00023",
+          "INC-00026",
+          "INC-00027",
+          "INC-00033",
+          "INC-00044",
+          "INC-00049"
+        ],
+        "visualization": {
+          "preferredChart": "Alert Card",
+          "compatibleCharts": [
+            "Alert Card",
+            "Heatmap"
+          ]
+        }
+      },
+      {
+        "id": "DOR-0005-SEC-04",
+        "title": "Appendix",
+        "description": "Supporting analytics reference for this operational report.",
+        "content": {
+          "cityAnalyticsId": "CTA-005",
+          "trend": "Improving",
+          "change24Hours": 0.4
+        },
+        "importance": "low",
+        "relatedObjects": [
+          "CTA-005"
+        ],
+        "visualization": {
+          "preferredChart": "Line Chart",
+          "compatibleCharts": [
+            "Line Chart"
+          ]
+        }
+      }
+    ],
+    "recommendations": [
+      {
+        "id": "DOR-0005-REC-01",
+        "title": "Prioritize resolution of Power Station Failure - Kyiv",
+        "description": "Incident INC-00002 remains in status 'Mitigation In Progress' and requires continued operational focus to protect affected infrastructure.",
+        "priority": "critical",
+        "category": "Operational",
+        "expectedImpact": "Reduced population and infrastructure exposure",
+        "relatedObjects": [
+          "INC-00002"
+        ],
+        "sourceReference": "INC-00002"
+      },
+      {
+        "id": "DOR-0005-REC-02",
+        "title": "Maintain current resource allocation posture",
+        "description": "Based on a improving 24-hour trend (+0.4) in overall health.",
+        "priority": "Medium",
+        "category": "Resource Management",
+        "expectedImpact": "Sustained or improved operational readiness",
+        "relatedObjects": [
+          "CTA-005"
+        ],
+        "sourceReference": "CTA-005"
+      }
+    ],
+    "attachments": [
+      {
+        "id": "DOR-0005-ATT-01",
+        "type": "analytics",
+        "title": "Kyiv City Analytics",
+        "referenceId": "CTA-005",
+        "referenceDataset": "07-analytics",
+        "description": "City-level analytics composite used as the primary data source."
+      },
+      {
+        "id": "DOR-0005-ATT-02",
+        "type": "incident",
+        "title": "Power Station Failure - Kyiv",
+        "referenceId": "INC-00002",
+        "referenceDataset": "04-alerts",
+        "description": "Incident referenced in this daily operational report."
+      },
+      {
+        "id": "DOR-0005-ATT-03",
+        "type": "incident",
+        "title": "Power Station Failure - Kyiv",
+        "referenceId": "INC-00003",
+        "referenceDataset": "04-alerts",
+        "description": "Incident referenced in this daily operational report."
+      },
+      {
+        "id": "DOR-0005-ATT-04",
+        "type": "incident",
+        "title": "Warehouse Fuel Shortage Cascade - Kyiv",
+        "referenceId": "INC-00017",
+        "referenceDataset": "04-alerts",
+        "description": "Incident referenced in this daily operational report."
+      },
+      {
+        "id": "DOR-0005-ATT-05",
+        "type": "incident",
+        "title": "Power Station Failure - Kyiv",
+        "referenceId": "INC-00023",
+        "referenceDataset": "04-alerts",
+        "description": "Incident referenced in this daily operational report."
+      },
+      {
+        "id": "DOR-0005-ATT-06",
+        "type": "incident",
+        "title": "Power Station Failure - Kyiv",
+        "referenceId": "INC-00026",
+        "referenceDataset": "04-alerts",
+        "description": "Incident referenced in this daily operational report."
+      }
+    ],
+    "generatedBy": "SVITLO Enterprise Reporting Engine v1.0.0",
+    "lastUpdated": "2026-08-07T21:50:00Z"
+  },
+  {
+    "id": "DOR-0006",
+    "reportNumber": "DOR-0006",
+    "reportVersion": "1.0.0",
+    "reportType": "Daily Operational Report",
+    "reportCategory": "Operational",
+    "title": "Daily Operational Report — Lviv",
+    "summary": "Lviv reports an overall health of 88.9%, risk score of 35.2, and operational readiness of 79.8%. 5 incident(s) remain open out of 5 recorded, with 3 mission(s) currently active and 3 completed.",
+    "description": "Consolidated daily operational status for Lviv, covering missions, incidents and alerts over the last 24 hours.",
+    "generatedAt": "2026-08-07T21:50:00Z",
+    "reportPeriod": "Last 24 Hours",
+    "estimatedReadingTime": "1 min",
+    "status": "Generated",
+    "priority": "Critical",
+    "confidence": 89.4,
+    "tags": [
+      "Infrastructure",
+      "Power Grid",
+      "Critical"
+    ],
+    "sourceDatasets": [
+      "01-infrastructure",
+      "04-alerts",
+      "05-missions",
+      "07-analytics"
+    ],
+    "relatedObjects": {
+      "city": "CTY-LVI",
+      "missions": [
+        "MSN-00009",
+        "MSN-00010",
+        "MSN-00011",
+        "MSN-00040",
+        "MSN-00041",
+        "MSN-00042"
+      ],
+      "incidents": [
+        "INC-00004",
+        "INC-00020",
+        "INC-00031",
+        "INC-00046",
+        "INC-00056"
+      ],
+      "alerts": [
+        "ALR-00013",
+        "ALR-00014",
+        "ALR-00015",
+        "ALR-00016",
+        "ALR-00080",
+        "ALR-00081",
+        "ALR-00082",
+        "ALR-00083",
+        "ALR-00125",
+        "ALR-00126"
+      ],
+      "cityAnalytics": "CTA-006"
+    },
+    "sections": [
+      {
+        "id": "DOR-0006-SEC-01",
+        "title": "Situation Overview",
+        "description": "Daily operational snapshot for Lviv covering the last 24 hours.",
+        "content": "Lviv reports an overall health of 88.9%, risk score of 35.2, and operational readiness of 79.8%. 5 incident(s) remain open out of 5 recorded, with 3 mission(s) currently active and 3 completed.",
+        "importance": "high",
+        "relatedObjects": [
+          "CTY-LVI"
+        ],
+        "visualization": {
+          "preferredChart": "Line Chart",
+          "compatibleCharts": [
+            "Line Chart",
+            "Gauge"
+          ]
+        }
+      },
+      {
+        "id": "DOR-0006-SEC-02",
+        "title": "Operational Status",
+        "description": "Mission execution status across the reporting period.",
+        "content": {
+          "totalMissions": 6,
+          "activeMissions": 3,
+          "completedMissions": 3,
+          "missionIds": [
+            "MSN-00009",
+            "MSN-00010",
+            "MSN-00011",
+            "MSN-00040",
+            "MSN-00041",
+            "MSN-00042"
+          ]
+        },
+        "importance": "high",
+        "relatedObjects": [
+          "MSN-00009",
+          "MSN-00010",
+          "MSN-00011",
+          "MSN-00040",
+          "MSN-00041",
+          "MSN-00042"
+        ],
+        "visualization": {
+          "preferredChart": "Stacked Bar",
+          "compatibleCharts": [
+            "Stacked Bar",
+            "Bar Chart"
+          ]
+        }
+      },
+      {
+        "id": "DOR-0006-SEC-03",
+        "title": "Incident Summary",
+        "description": "Incidents affecting this city during the reporting period.",
+        "content": [
+          {
+            "incidentId": "INC-00004",
+            "title": "Power Station Failure - Lviv",
+            "severity": "critical",
+            "status": "Resources Dispatched"
+          },
+          {
+            "incidentId": "INC-00020",
+            "title": "Power Station Failure - Lviv",
+            "severity": "high",
+            "status": "Resources Dispatched"
+          },
+          {
+            "incidentId": "INC-00031",
+            "title": "Power Station Failure - Lviv",
+            "severity": "high",
+            "status": "Resources Dispatched"
+          },
+          {
+            "incidentId": "INC-00046",
+            "title": "Power Station Failure - Lviv",
+            "severity": "medium",
+            "status": "Resources Dispatched"
+          },
+          {
+            "incidentId": "INC-00056",
+            "title": "Power Station Failure - Lviv",
+            "severity": "low",
+            "status": "Mitigation In Progress"
+          }
+        ],
+        "importance": "critical",
+        "relatedObjects": [
+          "INC-00004",
+          "INC-00020",
+          "INC-00031",
+          "INC-00046",
+          "INC-00056"
+        ],
+        "visualization": {
+          "preferredChart": "Alert Card",
+          "compatibleCharts": [
+            "Alert Card",
+            "Heatmap"
+          ]
+        }
+      },
+      {
+        "id": "DOR-0006-SEC-04",
+        "title": "Appendix",
+        "description": "Supporting analytics reference for this operational report.",
+        "content": {
+          "cityAnalyticsId": "CTA-006",
+          "trend": "Improving",
+          "change24Hours": -0.5
+        },
+        "importance": "low",
+        "relatedObjects": [
+          "CTA-006"
+        ],
+        "visualization": {
+          "preferredChart": "Line Chart",
+          "compatibleCharts": [
+            "Line Chart"
+          ]
+        }
+      }
+    ],
+    "recommendations": [
+      {
+        "id": "DOR-0006-REC-01",
+        "title": "Prioritize resolution of Power Station Failure - Lviv",
+        "description": "Incident INC-00004 remains in status 'Resources Dispatched' and requires continued operational focus to protect affected infrastructure.",
+        "priority": "critical",
+        "category": "Operational",
+        "expectedImpact": "Reduced population and infrastructure exposure",
+        "relatedObjects": [
+          "INC-00004"
+        ],
+        "sourceReference": "INC-00004"
+      },
+      {
+        "id": "DOR-0006-REC-02",
+        "title": "Maintain current resource allocation posture",
+        "description": "Based on a improving 24-hour trend (-0.5) in overall health.",
+        "priority": "Medium",
+        "category": "Resource Management",
+        "expectedImpact": "Sustained or improved operational readiness",
+        "relatedObjects": [
+          "CTA-006"
+        ],
+        "sourceReference": "CTA-006"
+      }
+    ],
+    "attachments": [
+      {
+        "id": "DOR-0006-ATT-01",
+        "type": "analytics",
+        "title": "Lviv City Analytics",
+        "referenceId": "CTA-006",
+        "referenceDataset": "07-analytics",
+        "description": "City-level analytics composite used as the primary data source."
+      },
+      {
+        "id": "DOR-0006-ATT-02",
+        "type": "incident",
+        "title": "Power Station Failure - Lviv",
+        "referenceId": "INC-00004",
+        "referenceDataset": "04-alerts",
+        "description": "Incident referenced in this daily operational report."
+      },
+      {
+        "id": "DOR-0006-ATT-03",
+        "type": "incident",
+        "title": "Power Station Failure - Lviv",
+        "referenceId": "INC-00020",
+        "referenceDataset": "04-alerts",
+        "description": "Incident referenced in this daily operational report."
+      },
+      {
+        "id": "DOR-0006-ATT-04",
+        "type": "incident",
+        "title": "Power Station Failure - Lviv",
+        "referenceId": "INC-00031",
+        "referenceDataset": "04-alerts",
+        "description": "Incident referenced in this daily operational report."
+      },
+      {
+        "id": "DOR-0006-ATT-05",
+        "type": "incident",
+        "title": "Power Station Failure - Lviv",
+        "referenceId": "INC-00046",
+        "referenceDataset": "04-alerts",
+        "description": "Incident referenced in this daily operational report."
+      },
+      {
+        "id": "DOR-0006-ATT-06",
+        "type": "incident",
+        "title": "Power Station Failure - Lviv",
+        "referenceId": "INC-00056",
+        "referenceDataset": "04-alerts",
+        "description": "Incident referenced in this daily operational report."
+      }
+    ],
+    "generatedBy": "SVITLO Enterprise Reporting Engine v1.0.0",
+    "lastUpdated": "2026-08-07T21:50:00Z"
+  },
+  {
+    "id": "DOR-0007",
+    "reportNumber": "DOR-0007",
+    "reportVersion": "1.0.0",
+    "reportType": "Daily Operational Report",
+    "reportCategory": "Operational",
+    "title": "Daily Operational Report — Mykolaiv",
+    "summary": "Mykolaiv reports an overall health of 88.6%, risk score of 37.9, and operational readiness of 76.5%. 3 incident(s) remain open out of 3 recorded, with 4 mission(s) currently active and 2 completed.",
+    "description": "Consolidated daily operational status for Mykolaiv, covering missions, incidents and alerts over the last 24 hours.",
+    "generatedAt": "2026-08-07T21:50:00Z",
+    "reportPeriod": "Last 24 Hours",
+    "estimatedReadingTime": "1 min",
+    "status": "Generated",
+    "priority": "Critical",
+    "confidence": 89.5,
+    "tags": [
+      "Infrastructure",
+      "Power Grid",
+      "Critical"
+    ],
+    "sourceDatasets": [
+      "01-infrastructure",
+      "04-alerts",
+      "05-missions",
+      "07-analytics"
+    ],
+    "relatedObjects": {
+      "city": "CTY-MYK",
+      "missions": [
+        "MSN-00015",
+        "MSN-00016",
+        "MSN-00017",
+        "MSN-00043",
+        "MSN-00044",
+        "MSN-00045"
+      ],
+      "incidents": [
+        "INC-00008",
+        "INC-00021",
+        "INC-00048"
+      ],
+      "alerts": [
+        "ALR-00031",
+        "ALR-00032",
+        "ALR-00033",
+        "ALR-00034",
+        "ALR-00084",
+        "ALR-00085",
+        "ALR-00086",
+        "ALR-00087",
+        "ALR-00192",
+        "ALR-00193"
+      ],
+      "cityAnalytics": "CTA-007"
+    },
+    "sections": [
+      {
+        "id": "DOR-0007-SEC-01",
+        "title": "Situation Overview",
+        "description": "Daily operational snapshot for Mykolaiv covering the last 24 hours.",
+        "content": "Mykolaiv reports an overall health of 88.6%, risk score of 37.9, and operational readiness of 76.5%. 3 incident(s) remain open out of 3 recorded, with 4 mission(s) currently active and 2 completed.",
+        "importance": "high",
+        "relatedObjects": [
+          "CTY-MYK"
+        ],
+        "visualization": {
+          "preferredChart": "Line Chart",
+          "compatibleCharts": [
+            "Line Chart",
+            "Gauge"
+          ]
+        }
+      },
+      {
+        "id": "DOR-0007-SEC-02",
+        "title": "Operational Status",
+        "description": "Mission execution status across the reporting period.",
+        "content": {
+          "totalMissions": 6,
+          "activeMissions": 4,
+          "completedMissions": 2,
+          "missionIds": [
+            "MSN-00015",
+            "MSN-00016",
+            "MSN-00017",
+            "MSN-00043",
+            "MSN-00044",
+            "MSN-00045"
+          ]
+        },
+        "importance": "high",
+        "relatedObjects": [
+          "MSN-00015",
+          "MSN-00016",
+          "MSN-00017",
+          "MSN-00043",
+          "MSN-00044",
+          "MSN-00045"
+        ],
+        "visualization": {
+          "preferredChart": "Stacked Bar",
+          "compatibleCharts": [
+            "Stacked Bar",
+            "Bar Chart"
+          ]
+        }
+      },
+      {
+        "id": "DOR-0007-SEC-03",
+        "title": "Incident Summary",
+        "description": "Incidents affecting this city during the reporting period.",
+        "content": [
+          {
+            "incidentId": "INC-00008",
+            "title": "Power Station Failure - Mykolaiv",
+            "severity": "critical",
+            "status": "Detected"
+          },
+          {
+            "incidentId": "INC-00021",
+            "title": "Power Station Failure - Mykolaiv",
+            "severity": "high",
+            "status": "Resources Dispatched"
+          },
+          {
+            "incidentId": "INC-00048",
+            "title": "Power Station Failure - Mykolaiv",
+            "severity": "medium",
+            "status": "Mitigation In Progress"
+          }
+        ],
+        "importance": "critical",
+        "relatedObjects": [
+          "INC-00008",
+          "INC-00021",
+          "INC-00048"
+        ],
+        "visualization": {
+          "preferredChart": "Alert Card",
+          "compatibleCharts": [
+            "Alert Card",
+            "Heatmap"
+          ]
+        }
+      },
+      {
+        "id": "DOR-0007-SEC-04",
+        "title": "Appendix",
+        "description": "Supporting analytics reference for this operational report.",
+        "content": {
+          "cityAnalyticsId": "CTA-007",
+          "trend": "Improving",
+          "change24Hours": -0.1
+        },
+        "importance": "low",
+        "relatedObjects": [
+          "CTA-007"
+        ],
+        "visualization": {
+          "preferredChart": "Line Chart",
+          "compatibleCharts": [
+            "Line Chart"
+          ]
+        }
+      }
+    ],
+    "recommendations": [
+      {
+        "id": "DOR-0007-REC-01",
+        "title": "Prioritize resolution of Power Station Failure - Mykolaiv",
+        "description": "Incident INC-00008 remains in status 'Detected' and requires continued operational focus to protect affected infrastructure.",
+        "priority": "critical",
+        "category": "Operational",
+        "expectedImpact": "Reduced population and infrastructure exposure",
+        "relatedObjects": [
+          "INC-00008"
+        ],
+        "sourceReference": "INC-00008"
+      },
+      {
+        "id": "DOR-0007-REC-02",
+        "title": "Maintain current resource allocation posture",
+        "description": "Based on a improving 24-hour trend (-0.1) in overall health.",
+        "priority": "Medium",
+        "category": "Resource Management",
+        "expectedImpact": "Sustained or improved operational readiness",
+        "relatedObjects": [
+          "CTA-007"
+        ],
+        "sourceReference": "CTA-007"
+      }
+    ],
+    "attachments": [
+      {
+        "id": "DOR-0007-ATT-01",
+        "type": "analytics",
+        "title": "Mykolaiv City Analytics",
+        "referenceId": "CTA-007",
+        "referenceDataset": "07-analytics",
+        "description": "City-level analytics composite used as the primary data source."
+      },
+      {
+        "id": "DOR-0007-ATT-02",
+        "type": "incident",
+        "title": "Power Station Failure - Mykolaiv",
+        "referenceId": "INC-00008",
+        "referenceDataset": "04-alerts",
+        "description": "Incident referenced in this daily operational report."
+      },
+      {
+        "id": "DOR-0007-ATT-03",
+        "type": "incident",
+        "title": "Power Station Failure - Mykolaiv",
+        "referenceId": "INC-00021",
+        "referenceDataset": "04-alerts",
+        "description": "Incident referenced in this daily operational report."
+      },
+      {
+        "id": "DOR-0007-ATT-04",
+        "type": "incident",
+        "title": "Power Station Failure - Mykolaiv",
+        "referenceId": "INC-00048",
+        "referenceDataset": "04-alerts",
+        "description": "Incident referenced in this daily operational report."
+      }
+    ],
+    "generatedBy": "SVITLO Enterprise Reporting Engine v1.0.0",
+    "lastUpdated": "2026-08-07T21:50:00Z"
+  },
+  {
+    "id": "DOR-0008",
+    "reportNumber": "DOR-0008",
+    "reportVersion": "1.0.0",
+    "reportType": "Daily Operational Report",
+    "reportCategory": "Operational",
+    "title": "Daily Operational Report — Odesa",
+    "summary": "Odesa reports an overall health of 88.0%, risk score of 32.4, and operational readiness of 78.2%. 6 incident(s) remain open out of 7 recorded, with 11 mission(s) currently active and 0 completed.",
+    "description": "Consolidated daily operational status for Odesa, covering missions, incidents and alerts over the last 24 hours.",
+    "generatedAt": "2026-08-07T21:50:00Z",
+    "reportPeriod": "Last 24 Hours",
+    "estimatedReadingTime": "1 min",
+    "status": "Generated",
+    "priority": "Critical",
+    "confidence": 89.4,
+    "tags": [
+      "Infrastructure",
+      "Power Grid",
+      "Critical"
+    ],
+    "sourceDatasets": [
+      "01-infrastructure",
+      "04-alerts",
+      "05-missions",
+      "07-analytics"
+    ],
+    "relatedObjects": {
+      "city": "CTY-ODE",
+      "missions": [
+        "MSN-00001",
+        "MSN-00002",
+        "MSN-00003",
+        "MSN-00004",
+        "MSN-00037",
+        "MSN-00038",
+        "MSN-00039",
+        "MSN-00063",
+        "MSN-00064",
+        "MSN-00065",
+        "MSN-00066",
+        "MSN-00067",
+        "MSN-00068",
+        "MSN-00069"
+      ],
+      "incidents": [
+        "INC-00001",
+        "INC-00007",
+        "INC-00019",
+        "INC-00030",
+        "INC-00039",
+        "INC-00045",
+        "INC-00054"
+      ],
+      "alerts": [
+        "ALR-00001",
+        "ALR-00002",
+        "ALR-00003",
+        "ALR-00004",
+        "ALR-00027",
+        "ALR-00028",
+        "ALR-00029",
+        "ALR-00030",
+        "ALR-00076",
+        "ALR-00077"
+      ],
+      "cityAnalytics": "CTA-008"
+    },
+    "sections": [
+      {
+        "id": "DOR-0008-SEC-01",
+        "title": "Situation Overview",
+        "description": "Daily operational snapshot for Odesa covering the last 24 hours.",
+        "content": "Odesa reports an overall health of 88.0%, risk score of 32.4, and operational readiness of 78.2%. 6 incident(s) remain open out of 7 recorded, with 11 mission(s) currently active and 0 completed.",
+        "importance": "high",
+        "relatedObjects": [
+          "CTY-ODE"
+        ],
+        "visualization": {
+          "preferredChart": "Line Chart",
+          "compatibleCharts": [
+            "Line Chart",
+            "Gauge"
+          ]
+        }
+      },
+      {
+        "id": "DOR-0008-SEC-02",
+        "title": "Operational Status",
+        "description": "Mission execution status across the reporting period.",
+        "content": {
+          "totalMissions": 14,
+          "activeMissions": 11,
+          "completedMissions": 0,
+          "missionIds": [
+            "MSN-00001",
+            "MSN-00002",
+            "MSN-00003",
+            "MSN-00004",
+            "MSN-00037",
+            "MSN-00038",
+            "MSN-00039",
+            "MSN-00063",
+            "MSN-00064",
+            "MSN-00065",
+            "MSN-00066",
+            "MSN-00067",
+            "MSN-00068",
+            "MSN-00069"
+          ]
+        },
+        "importance": "high",
+        "relatedObjects": [
+          "MSN-00001",
+          "MSN-00002",
+          "MSN-00003",
+          "MSN-00004",
+          "MSN-00037",
+          "MSN-00038",
+          "MSN-00039",
+          "MSN-00063",
+          "MSN-00064",
+          "MSN-00065",
+          "MSN-00066",
+          "MSN-00067",
+          "MSN-00068",
+          "MSN-00069"
+        ],
+        "visualization": {
+          "preferredChart": "Stacked Bar",
+          "compatibleCharts": [
+            "Stacked Bar",
+            "Bar Chart"
+          ]
+        }
+      },
+      {
+        "id": "DOR-0008-SEC-03",
+        "title": "Incident Summary",
+        "description": "Incidents affecting this city during the reporting period.",
+        "content": [
+          {
+            "incidentId": "INC-00001",
+            "title": "Power Station Failure - Odesa",
+            "severity": "critical",
+            "status": "Resources Dispatched"
+          },
+          {
+            "incidentId": "INC-00007",
+            "title": "Power Station Failure - Odesa",
+            "severity": "critical",
+            "status": "Mitigation In Progress"
+          },
+          {
+            "incidentId": "INC-00019",
+            "title": "Power Station Failure - Odesa",
+            "severity": "high",
+            "status": "Resources Dispatched"
+          },
+          {
+            "incidentId": "INC-00030",
+            "title": "Power Station Failure - Odesa",
+            "severity": "high",
+            "status": "Detected"
+          },
+          {
+            "incidentId": "INC-00039",
+            "title": "Power Station Failure - Odesa",
+            "severity": "low",
+            "status": "Mitigation In Progress"
+          },
+          {
+            "incidentId": "INC-00045",
+            "title": "Power Station Failure - Odesa",
+            "severity": "medium",
+            "status": "Investigating"
+          },
+          {
+            "incidentId": "INC-00054",
+            "title": "Power Station Failure - Odesa",
+            "severity": "low",
+            "status": "Resolved"
+          }
+        ],
+        "importance": "critical",
+        "relatedObjects": [
+          "INC-00001",
+          "INC-00007",
+          "INC-00019",
+          "INC-00030",
+          "INC-00039",
+          "INC-00045",
+          "INC-00054"
+        ],
+        "visualization": {
+          "preferredChart": "Alert Card",
+          "compatibleCharts": [
+            "Alert Card",
+            "Heatmap"
+          ]
+        }
+      },
+      {
+        "id": "DOR-0008-SEC-04",
+        "title": "Appendix",
+        "description": "Supporting analytics reference for this operational report.",
+        "content": {
+          "cityAnalyticsId": "CTA-008",
+          "trend": "Improving",
+          "change24Hours": -0.8
+        },
+        "importance": "low",
+        "relatedObjects": [
+          "CTA-008"
+        ],
+        "visualization": {
+          "preferredChart": "Line Chart",
+          "compatibleCharts": [
+            "Line Chart"
+          ]
+        }
+      }
+    ],
+    "recommendations": [
+      {
+        "id": "DOR-0008-REC-01",
+        "title": "Prioritize resolution of Power Station Failure - Odesa",
+        "description": "Incident INC-00001 remains in status 'Resources Dispatched' and requires continued operational focus to protect affected infrastructure.",
+        "priority": "critical",
+        "category": "Operational",
+        "expectedImpact": "Reduced population and infrastructure exposure",
+        "relatedObjects": [
+          "INC-00001"
+        ],
+        "sourceReference": "INC-00001"
+      },
+      {
+        "id": "DOR-0008-REC-02",
+        "title": "Maintain current resource allocation posture",
+        "description": "Based on a improving 24-hour trend (-0.8) in overall health.",
+        "priority": "Medium",
+        "category": "Resource Management",
+        "expectedImpact": "Sustained or improved operational readiness",
+        "relatedObjects": [
+          "CTA-008"
+        ],
+        "sourceReference": "CTA-008"
+      }
+    ],
+    "attachments": [
+      {
+        "id": "DOR-0008-ATT-01",
+        "type": "analytics",
+        "title": "Odesa City Analytics",
+        "referenceId": "CTA-008",
+        "referenceDataset": "07-analytics",
+        "description": "City-level analytics composite used as the primary data source."
+      },
+      {
+        "id": "DOR-0008-ATT-02",
+        "type": "incident",
+        "title": "Power Station Failure - Odesa",
+        "referenceId": "INC-00001",
+        "referenceDataset": "04-alerts",
+        "description": "Incident referenced in this daily operational report."
+      },
+      {
+        "id": "DOR-0008-ATT-03",
+        "type": "incident",
+        "title": "Power Station Failure - Odesa",
+        "referenceId": "INC-00007",
+        "referenceDataset": "04-alerts",
+        "description": "Incident referenced in this daily operational report."
+      },
+      {
+        "id": "DOR-0008-ATT-04",
+        "type": "incident",
+        "title": "Power Station Failure - Odesa",
+        "referenceId": "INC-00019",
+        "referenceDataset": "04-alerts",
+        "description": "Incident referenced in this daily operational report."
+      },
+      {
+        "id": "DOR-0008-ATT-05",
+        "type": "incident",
+        "title": "Power Station Failure - Odesa",
+        "referenceId": "INC-00030",
+        "referenceDataset": "04-alerts",
+        "description": "Incident referenced in this daily operational report."
+      },
+      {
+        "id": "DOR-0008-ATT-06",
+        "type": "incident",
+        "title": "Power Station Failure - Odesa",
+        "referenceId": "INC-00039",
+        "referenceDataset": "04-alerts",
+        "description": "Incident referenced in this daily operational report."
+      }
+    ],
+    "generatedBy": "SVITLO Enterprise Reporting Engine v1.0.0",
+    "lastUpdated": "2026-08-07T21:50:00Z"
+  },
+  {
+    "id": "DOR-0009",
+    "reportNumber": "DOR-0009",
+    "reportVersion": "1.0.0",
+    "reportType": "Daily Operational Report",
+    "reportCategory": "Operational",
+    "title": "Daily Operational Report — Sumy",
+    "summary": "Sumy reports an overall health of 88.2%, risk score of 35.7, and operational readiness of 81.3%. 3 incident(s) remain open out of 3 recorded, with 1 mission(s) currently active and 3 completed.",
+    "description": "Consolidated daily operational status for Sumy, covering missions, incidents and alerts over the last 24 hours.",
+    "generatedAt": "2026-08-07T21:50:00Z",
+    "reportPeriod": "Last 24 Hours",
+    "estimatedReadingTime": "1 min",
+    "status": "Generated",
+    "priority": "Critical",
+    "confidence": 89.8,
+    "tags": [
+      "Infrastructure",
+      "Power Grid",
+      "Critical"
+    ],
+    "sourceDatasets": [
+      "01-infrastructure",
+      "04-alerts",
+      "05-missions",
+      "07-analytics"
+    ],
+    "relatedObjects": {
+      "city": "CTY-SUM",
+      "missions": [
+        "MSN-00034",
+        "MSN-00035",
+        "MSN-00036",
+        "MSN-00070",
+        "MSN-00071",
+        "MSN-00072",
+        "MSN-00073"
+      ],
+      "incidents": [
+        "INC-00014",
+        "INC-00018",
+        "INC-00040"
+      ],
+      "alerts": [
+        "ALR-00055",
+        "ALR-00056",
+        "ALR-00057",
+        "ALR-00058",
+        "ALR-00059",
+        "ALR-00072",
+        "ALR-00073",
+        "ALR-00074",
+        "ALR-00075",
+        "ALR-00161"
+      ],
+      "cityAnalytics": "CTA-009"
+    },
+    "sections": [
+      {
+        "id": "DOR-0009-SEC-01",
+        "title": "Situation Overview",
+        "description": "Daily operational snapshot for Sumy covering the last 24 hours.",
+        "content": "Sumy reports an overall health of 88.2%, risk score of 35.7, and operational readiness of 81.3%. 3 incident(s) remain open out of 3 recorded, with 1 mission(s) currently active and 3 completed.",
+        "importance": "high",
+        "relatedObjects": [
+          "CTY-SUM"
+        ],
+        "visualization": {
+          "preferredChart": "Line Chart",
+          "compatibleCharts": [
+            "Line Chart",
+            "Gauge"
+          ]
+        }
+      },
+      {
+        "id": "DOR-0009-SEC-02",
+        "title": "Operational Status",
+        "description": "Mission execution status across the reporting period.",
+        "content": {
+          "totalMissions": 7,
+          "activeMissions": 1,
+          "completedMissions": 3,
+          "missionIds": [
+            "MSN-00034",
+            "MSN-00035",
+            "MSN-00036",
+            "MSN-00070",
+            "MSN-00071",
+            "MSN-00072",
+            "MSN-00073"
+          ]
+        },
+        "importance": "high",
+        "relatedObjects": [
+          "MSN-00034",
+          "MSN-00035",
+          "MSN-00036",
+          "MSN-00070",
+          "MSN-00071",
+          "MSN-00072",
+          "MSN-00073"
+        ],
+        "visualization": {
+          "preferredChart": "Stacked Bar",
+          "compatibleCharts": [
+            "Stacked Bar",
+            "Bar Chart"
+          ]
+        }
+      },
+      {
+        "id": "DOR-0009-SEC-03",
+        "title": "Incident Summary",
+        "description": "Incidents affecting this city during the reporting period.",
+        "content": [
+          {
+            "incidentId": "INC-00014",
+            "title": "Power Station Failure - Sumy",
+            "severity": "high",
+            "status": "Resources Dispatched"
+          },
+          {
+            "incidentId": "INC-00018",
+            "title": "Power Station Failure - Sumy",
+            "severity": "high",
+            "status": "Resources Dispatched"
+          },
+          {
+            "incidentId": "INC-00040",
+            "title": "Power Station Failure - Sumy",
+            "severity": "low",
+            "status": "Mitigation In Progress"
+          }
+        ],
+        "importance": "critical",
+        "relatedObjects": [
+          "INC-00014",
+          "INC-00018",
+          "INC-00040"
+        ],
+        "visualization": {
+          "preferredChart": "Alert Card",
+          "compatibleCharts": [
+            "Alert Card",
+            "Heatmap"
+          ]
+        }
+      },
+      {
+        "id": "DOR-0009-SEC-04",
+        "title": "Appendix",
+        "description": "Supporting analytics reference for this operational report.",
+        "content": {
+          "cityAnalyticsId": "CTA-009",
+          "trend": "Improving",
+          "change24Hours": 0.2
+        },
+        "importance": "low",
+        "relatedObjects": [
+          "CTA-009"
+        ],
+        "visualization": {
+          "preferredChart": "Line Chart",
+          "compatibleCharts": [
+            "Line Chart"
+          ]
+        }
+      }
+    ],
+    "recommendations": [
+      {
+        "id": "DOR-0009-REC-01",
+        "title": "Prioritize resolution of Power Station Failure - Sumy",
+        "description": "Incident INC-00014 remains in status 'Resources Dispatched' and requires continued operational focus to protect affected infrastructure.",
+        "priority": "high",
+        "category": "Operational",
+        "expectedImpact": "Reduced population and infrastructure exposure",
+        "relatedObjects": [
+          "INC-00014"
+        ],
+        "sourceReference": "INC-00014"
+      },
+      {
+        "id": "DOR-0009-REC-02",
+        "title": "Maintain current resource allocation posture",
+        "description": "Based on a improving 24-hour trend (+0.2) in overall health.",
+        "priority": "Medium",
+        "category": "Resource Management",
+        "expectedImpact": "Sustained or improved operational readiness",
+        "relatedObjects": [
+          "CTA-009"
+        ],
+        "sourceReference": "CTA-009"
+      }
+    ],
+    "attachments": [
+      {
+        "id": "DOR-0009-ATT-01",
+        "type": "analytics",
+        "title": "Sumy City Analytics",
+        "referenceId": "CTA-009",
+        "referenceDataset": "07-analytics",
+        "description": "City-level analytics composite used as the primary data source."
+      },
+      {
+        "id": "DOR-0009-ATT-02",
+        "type": "incident",
+        "title": "Power Station Failure - Sumy",
+        "referenceId": "INC-00014",
+        "referenceDataset": "04-alerts",
+        "description": "Incident referenced in this daily operational report."
+      },
+      {
+        "id": "DOR-0009-ATT-03",
+        "type": "incident",
+        "title": "Power Station Failure - Sumy",
+        "referenceId": "INC-00018",
+        "referenceDataset": "04-alerts",
+        "description": "Incident referenced in this daily operational report."
+      },
+      {
+        "id": "DOR-0009-ATT-04",
+        "type": "incident",
+        "title": "Power Station Failure - Sumy",
+        "referenceId": "INC-00040",
+        "referenceDataset": "04-alerts",
+        "description": "Incident referenced in this daily operational report."
+      }
+    ],
+    "generatedBy": "SVITLO Enterprise Reporting Engine v1.0.0",
+    "lastUpdated": "2026-08-07T21:50:00Z"
+  },
+  {
+    "id": "DOR-0010",
+    "reportNumber": "DOR-0010",
+    "reportVersion": "1.0.0",
+    "reportType": "Daily Operational Report",
+    "reportCategory": "Operational",
+    "title": "Daily Operational Report — Zaporizhzhia",
+    "summary": "Zaporizhzhia reports an overall health of 88.3%, risk score of 39.8, and operational readiness of 73.9%. 4 incident(s) remain open out of 5 recorded, with 4 mission(s) currently active and 1 completed.",
+    "description": "Consolidated daily operational status for Zaporizhzhia, covering missions, incidents and alerts over the last 24 hours.",
+    "generatedAt": "2026-08-07T21:50:00Z",
+    "reportPeriod": "Last 24 Hours",
+    "estimatedReadingTime": "1 min",
+    "status": "Generated",
+    "priority": "Critical",
+    "confidence": 89.4,
+    "tags": [
+      "Infrastructure",
+      "Power Grid",
+      "Critical"
+    ],
+    "sourceDatasets": [
+      "01-infrastructure",
+      "04-alerts",
+      "05-missions",
+      "07-analytics"
+    ],
+    "relatedObjects": {
+      "city": "CTY-ZAP",
+      "missions": [
+        "MSN-00021",
+        "MSN-00022",
+        "MSN-00023",
+        "MSN-00024",
+        "MSN-00074",
+        "MSN-00075",
+        "MSN-00076",
+        "MSN-00077"
+      ],
+      "incidents": [
+        "INC-00009",
+        "INC-00015",
+        "INC-00035",
+        "INC-00051",
+        "INC-00057"
+      ],
+      "alerts": [
+        "ALR-00035",
+        "ALR-00036",
+        "ALR-00037",
+        "ALR-00038",
+        "ALR-00060",
+        "ALR-00061",
+        "ALR-00062",
+        "ALR-00063",
+        "ALR-00141",
+        "ALR-00142"
+      ],
+      "cityAnalytics": "CTA-010"
+    },
+    "sections": [
+      {
+        "id": "DOR-0010-SEC-01",
+        "title": "Situation Overview",
+        "description": "Daily operational snapshot for Zaporizhzhia covering the last 24 hours.",
+        "content": "Zaporizhzhia reports an overall health of 88.3%, risk score of 39.8, and operational readiness of 73.9%. 4 incident(s) remain open out of 5 recorded, with 4 mission(s) currently active and 1 completed.",
+        "importance": "high",
+        "relatedObjects": [
+          "CTY-ZAP"
+        ],
+        "visualization": {
+          "preferredChart": "Line Chart",
+          "compatibleCharts": [
+            "Line Chart",
+            "Gauge"
+          ]
+        }
+      },
+      {
+        "id": "DOR-0010-SEC-02",
+        "title": "Operational Status",
+        "description": "Mission execution status across the reporting period.",
+        "content": {
+          "totalMissions": 8,
+          "activeMissions": 4,
+          "completedMissions": 1,
+          "missionIds": [
+            "MSN-00021",
+            "MSN-00022",
+            "MSN-00023",
+            "MSN-00024",
+            "MSN-00074",
+            "MSN-00075",
+            "MSN-00076",
+            "MSN-00077"
+          ]
+        },
+        "importance": "high",
+        "relatedObjects": [
+          "MSN-00021",
+          "MSN-00022",
+          "MSN-00023",
+          "MSN-00024",
+          "MSN-00074",
+          "MSN-00075",
+          "MSN-00076",
+          "MSN-00077"
+        ],
+        "visualization": {
+          "preferredChart": "Stacked Bar",
+          "compatibleCharts": [
+            "Stacked Bar",
+            "Bar Chart"
+          ]
+        }
+      },
+      {
+        "id": "DOR-0010-SEC-03",
+        "title": "Incident Summary",
+        "description": "Incidents affecting this city during the reporting period.",
+        "content": [
+          {
+            "incidentId": "INC-00009",
+            "title": "Power Station Failure - Zaporizhzhia",
+            "severity": "high",
+            "status": "Mitigation In Progress"
+          },
+          {
+            "incidentId": "INC-00015",
+            "title": "Power Station Failure - Zaporizhzhia",
+            "severity": "high",
+            "status": "Resources Dispatched"
+          },
+          {
+            "incidentId": "INC-00035",
+            "title": "Power Station Failure - Zaporizhzhia",
+            "severity": "medium",
+            "status": "Resources Dispatched"
+          },
+          {
+            "incidentId": "INC-00051",
+            "title": "Power Station Failure - Zaporizhzhia",
+            "severity": "low",
+            "status": "Detected"
+          },
+          {
+            "incidentId": "INC-00057",
+            "title": "Power Station Failure - Zaporizhzhia",
+            "severity": "low",
+            "status": "Resolved"
+          }
+        ],
+        "importance": "critical",
+        "relatedObjects": [
+          "INC-00009",
+          "INC-00015",
+          "INC-00035",
+          "INC-00051",
+          "INC-00057"
+        ],
+        "visualization": {
+          "preferredChart": "Alert Card",
+          "compatibleCharts": [
+            "Alert Card",
+            "Heatmap"
+          ]
+        }
+      },
+      {
+        "id": "DOR-0010-SEC-04",
+        "title": "Appendix",
+        "description": "Supporting analytics reference for this operational report.",
+        "content": {
+          "cityAnalyticsId": "CTA-010",
+          "trend": "Improving",
+          "change24Hours": 0.4
+        },
+        "importance": "low",
+        "relatedObjects": [
+          "CTA-010"
+        ],
+        "visualization": {
+          "preferredChart": "Line Chart",
+          "compatibleCharts": [
+            "Line Chart"
+          ]
+        }
+      }
+    ],
+    "recommendations": [
+      {
+        "id": "DOR-0010-REC-01",
+        "title": "Prioritize resolution of Power Station Failure - Zaporizhzhia",
+        "description": "Incident INC-00009 remains in status 'Mitigation In Progress' and requires continued operational focus to protect affected infrastructure.",
+        "priority": "high",
+        "category": "Operational",
+        "expectedImpact": "Reduced population and infrastructure exposure",
+        "relatedObjects": [
+          "INC-00009"
+        ],
+        "sourceReference": "INC-00009"
+      },
+      {
+        "id": "DOR-0010-REC-02",
+        "title": "Maintain current resource allocation posture",
+        "description": "Based on a improving 24-hour trend (+0.4) in overall health.",
+        "priority": "Medium",
+        "category": "Resource Management",
+        "expectedImpact": "Sustained or improved operational readiness",
+        "relatedObjects": [
+          "CTA-010"
+        ],
+        "sourceReference": "CTA-010"
+      }
+    ],
+    "attachments": [
+      {
+        "id": "DOR-0010-ATT-01",
+        "type": "analytics",
+        "title": "Zaporizhzhia City Analytics",
+        "referenceId": "CTA-010",
+        "referenceDataset": "07-analytics",
+        "description": "City-level analytics composite used as the primary data source."
+      },
+      {
+        "id": "DOR-0010-ATT-02",
+        "type": "incident",
+        "title": "Power Station Failure - Zaporizhzhia",
+        "referenceId": "INC-00009",
+        "referenceDataset": "04-alerts",
+        "description": "Incident referenced in this daily operational report."
+      },
+      {
+        "id": "DOR-0010-ATT-03",
+        "type": "incident",
+        "title": "Power Station Failure - Zaporizhzhia",
+        "referenceId": "INC-00015",
+        "referenceDataset": "04-alerts",
+        "description": "Incident referenced in this daily operational report."
+      },
+      {
+        "id": "DOR-0010-ATT-04",
+        "type": "incident",
+        "title": "Power Station Failure - Zaporizhzhia",
+        "referenceId": "INC-00035",
+        "referenceDataset": "04-alerts",
+        "description": "Incident referenced in this daily operational report."
+      },
+      {
+        "id": "DOR-0010-ATT-05",
+        "type": "incident",
+        "title": "Power Station Failure - Zaporizhzhia",
+        "referenceId": "INC-00051",
+        "referenceDataset": "04-alerts",
+        "description": "Incident referenced in this daily operational report."
+      },
+      {
+        "id": "DOR-0010-ATT-06",
+        "type": "incident",
+        "title": "Power Station Failure - Zaporizhzhia",
+        "referenceId": "INC-00057",
+        "referenceDataset": "04-alerts",
+        "description": "Incident referenced in this daily operational report."
+      }
+    ],
+    "generatedBy": "SVITLO Enterprise Reporting Engine v1.0.0",
+    "lastUpdated": "2026-08-07T21:50:00Z"
+  }
+]

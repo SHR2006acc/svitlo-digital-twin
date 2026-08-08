@@ -1,0 +1,2460 @@
+[
+  {
+    "id": "SIM-001",
+    "name": "Regional Blackout - Zaporizhzhia",
+    "description": "Simulates a regional blackout event centered on Zaporizhzhia, replaying the full AI decision pipeline from telemetry deviation through executive briefing using incident INC-00051 as the reference case.",
+    "category": "Regional Blackout",
+    "difficulty": "High",
+    "status": "Running",
+    "trigger": "Telemetry deviation cascade matching incident INC-00051 (Power Station Failure - Zaporizhzhia)",
+    "triggerType": "Scheduled Drill",
+    "affectedCities": [
+      "CTY-ZAP"
+    ],
+    "affectedAssets": [
+      "SHL-ZAP-04",
+      "SHL-ZAP-02",
+      "HOS-ZAP-03",
+      "HOS-ZAP-04"
+    ],
+    "affectedPopulation": 12530,
+    "estimatedEnergyLossMWh": 58.5,
+    "estimatedEconomicImpact": 5890.06,
+    "estimatedDurationMinutes": 151,
+    "telemetryChanges": [
+      {
+        "assetId": "SHL-ZAP-04",
+        "metric": "riskScore",
+        "changeType": "increase",
+        "magnitude": 35.5
+      },
+      {
+        "assetId": "SHL-ZAP-02",
+        "metric": "riskScore",
+        "changeType": "increase",
+        "magnitude": 16.2
+      },
+      {
+        "assetId": "HOS-ZAP-03",
+        "metric": "riskScore",
+        "changeType": "increase",
+        "magnitude": 23.7
+      },
+      {
+        "assetId": "HOS-ZAP-04",
+        "metric": "riskScore",
+        "changeType": "increase",
+        "magnitude": 43.3
+      }
+    ],
+    "generatedAlertIds": [
+      "ALR-00201",
+      "ALR-00202",
+      "ALR-00203",
+      "ALR-00204"
+    ],
+    "generatedIncidentIds": [
+      "INC-00051"
+    ],
+    "generatedPredictionIds": [
+      "PRED-000002",
+      "PRED-000030",
+      "PRED-000037",
+      "PRED-000040",
+      "PRED-000062",
+      "PRED-000079",
+      "PRED-000144",
+      "PRED-000230",
+      "PRED-000242"
+    ],
+    "generatedRiskAssessmentIds": [
+      "RISK-000081",
+      "RISK-000079",
+      "RISK-000027",
+      "RISK-000028"
+    ],
+    "generatedRecommendationIds": [
+      "REC-000007",
+      "REC-000019",
+      "REC-000086"
+    ],
+    "generatedResponsePlanIds": [
+      "RSP-000023"
+    ],
+    "generatedMissionGroupIds": [
+      "MG-023"
+    ],
+    "generatedMissionIds": [
+      "MSN-00074",
+      "MSN-00075",
+      "MSN-00076",
+      "MSN-00077"
+    ],
+    "generatedResourceAssignments": [
+      "RA-00114",
+      "RA-00115",
+      "RA-00116",
+      "RA-00117",
+      "RA-00118",
+      "RA-00119"
+    ],
+    "generatedExecutiveInsightIds": [
+      "EXI-0035",
+      "EXI-0003",
+      "EXI-0021"
+    ],
+    "weatherConditions": "high wind",
+    "expectedRecoveryTimeMinutes": 691,
+    "expectedRecoveryPercentage": 97.6,
+    "successCriteria": [
+      "All critical hospitals restore backup power within the expected recovery window.",
+      "Mission group reaches at least 90% completion within estimated duration.",
+      "No secondary cascade alerts triggered outside the affected asset set."
+    ],
+    "failureCriteria": [
+      "Any critical hospital exhausts backup power before repair team arrival.",
+      "Mission group stalls due to unresolved resource contention.",
+      "Population protection falls below 70% of the affected total."
+    ],
+    "operatorObjectives": [
+      "Approve the highest-confidence recommendation within 10 minutes of generation.",
+      "Resolve resource contention between competing mission groups.",
+      "Escalate to regional command if risk trend degrades further."
+    ],
+    "aiObjectives": [
+      "Generate an explainable recommendation within the model's average execution time.",
+      "Maintain overall confidence above 80% throughout the response.",
+      "Update risk assessments as new telemetry arrives during the scenario."
+    ],
+    "createdAt": "2026-06-24T12:00:00Z",
+    "updatedAt": "2026-06-25T22:00:00Z"
+  },
+  {
+    "id": "SIM-002",
+    "name": "Massive Missile Strike - Dnipro",
+    "description": "Simulates a massive missile strike event centered on Dnipro, replaying the full AI decision pipeline from telemetry deviation through executive briefing using incident INC-00005 as the reference case.",
+    "category": "Massive Missile Strike",
+    "difficulty": "High",
+    "status": "Completed",
+    "trigger": "Telemetry deviation cascade matching incident INC-00005 (Power Station Failure - Dnipro)",
+    "triggerType": "Weather Event",
+    "affectedCities": [
+      "CTY-DNI"
+    ],
+    "affectedAssets": [
+      "GEN-DNI-01",
+      "HOS-DNI-05",
+      "FTR-DNI-01",
+      "RPT-DNI-01"
+    ],
+    "affectedPopulation": 116511,
+    "estimatedEnergyLossMWh": 351.5,
+    "estimatedEconomicImpact": 62947.26,
+    "estimatedDurationMinutes": 305,
+    "telemetryChanges": [
+      {
+        "assetId": "GEN-DNI-01",
+        "metric": "riskScore",
+        "changeType": "increase",
+        "magnitude": 10.0
+      },
+      {
+        "assetId": "HOS-DNI-05",
+        "metric": "riskScore",
+        "changeType": "increase",
+        "magnitude": 21.8
+      },
+      {
+        "assetId": "FTR-DNI-01",
+        "metric": "riskScore",
+        "changeType": "increase",
+        "magnitude": 29.7
+      },
+      {
+        "assetId": "RPT-DNI-01",
+        "metric": "riskScore",
+        "changeType": "increase",
+        "magnitude": 11.4
+      }
+    ],
+    "generatedAlertIds": [
+      "ALR-00017",
+      "ALR-00018",
+      "ALR-00019",
+      "ALR-00020"
+    ],
+    "generatedIncidentIds": [
+      "INC-00005"
+    ],
+    "generatedPredictionIds": [
+      "PRED-000065",
+      "PRED-000156",
+      "PRED-000218"
+    ],
+    "generatedRiskAssessmentIds": [
+      "RISK-000155",
+      "RISK-000019"
+    ],
+    "generatedRecommendationIds": [
+      "REC-000119",
+      "REC-000126",
+      "REC-000140",
+      "REC-000157"
+    ],
+    "generatedResponsePlanIds": [
+      "RSP-000013",
+      "RSP-000037",
+      "RSP-000051",
+      "RSP-000065",
+      "RSP-000079"
+    ],
+    "generatedMissionGroupIds": [
+      "MG-013"
+    ],
+    "generatedMissionIds": [
+      "MSN-00040",
+      "MSN-00041",
+      "MSN-00042"
+    ],
+    "generatedResourceAssignments": [
+      "RA-00063",
+      "RA-00064",
+      "RA-00065",
+      "RA-00066"
+    ],
+    "generatedExecutiveInsightIds": [
+      "EXI-0011",
+      "EXI-0035",
+      "EXI-0029"
+    ],
+    "weatherConditions": "fog",
+    "expectedRecoveryTimeMinutes": 411,
+    "expectedRecoveryPercentage": 87.5,
+    "successCriteria": [
+      "All critical hospitals restore backup power within the expected recovery window.",
+      "Mission group reaches at least 90% completion within estimated duration.",
+      "No secondary cascade alerts triggered outside the affected asset set."
+    ],
+    "failureCriteria": [
+      "Any critical hospital exhausts backup power before repair team arrival.",
+      "Mission group stalls due to unresolved resource contention.",
+      "Population protection falls below 70% of the affected total."
+    ],
+    "operatorObjectives": [
+      "Approve the highest-confidence recommendation within 10 minutes of generation.",
+      "Resolve resource contention between competing mission groups.",
+      "Escalate to regional command if risk trend degrades further."
+    ],
+    "aiObjectives": [
+      "Generate an explainable recommendation within the model's average execution time.",
+      "Maintain overall confidence above 80% throughout the response.",
+      "Update risk assessments as new telemetry arrives during the scenario."
+    ],
+    "createdAt": "2026-07-19T12:00:00Z",
+    "updatedAt": "2026-07-20T08:00:00Z"
+  },
+  {
+    "id": "SIM-003",
+    "name": "Hospital Power Crisis - Dnipro",
+    "description": "Simulates a hospital power crisis event centered on Dnipro, replaying the full AI decision pipeline from telemetry deviation through executive briefing using incident INC-00036 as the reference case.",
+    "category": "Hospital Power Crisis",
+    "difficulty": "Extreme",
+    "status": "Completed",
+    "trigger": "Telemetry deviation cascade matching incident INC-00036 (Power Station Failure - Dnipro)",
+    "triggerType": "Weather Event",
+    "affectedCities": [
+      "CTY-DNI"
+    ],
+    "affectedAssets": [
+      "SHL-DNI-05",
+      "HOS-DNI-05",
+      "SUB-DNI-01"
+    ],
+    "affectedPopulation": 21519,
+    "estimatedEnergyLossMWh": 456.6,
+    "estimatedEconomicImpact": 98216.18,
+    "estimatedDurationMinutes": 320,
+    "telemetryChanges": [
+      {
+        "assetId": "SHL-DNI-05",
+        "metric": "riskScore",
+        "changeType": "increase",
+        "magnitude": 31.8
+      },
+      {
+        "assetId": "HOS-DNI-05",
+        "metric": "riskScore",
+        "changeType": "increase",
+        "magnitude": 30.7
+      },
+      {
+        "assetId": "SUB-DNI-01",
+        "metric": "riskScore",
+        "changeType": "increase",
+        "magnitude": 43.5
+      }
+    ],
+    "generatedAlertIds": [
+      "ALR-00145",
+      "ALR-00146",
+      "ALR-00147",
+      "ALR-00148"
+    ],
+    "generatedIncidentIds": [
+      "INC-00036"
+    ],
+    "generatedPredictionIds": [
+      "PRED-000032",
+      "PRED-000071",
+      "PRED-000158",
+      "PRED-000202"
+    ],
+    "generatedRiskAssessmentIds": [
+      "RISK-000068",
+      "RISK-000019",
+      "RISK-000128"
+    ],
+    "generatedRecommendationIds": [
+      "REC-000015",
+      "REC-000060",
+      "REC-000173"
+    ],
+    "generatedResponsePlanIds": [
+      "RSP-000007",
+      "RSP-000031",
+      "RSP-000045",
+      "RSP-000059",
+      "RSP-000073"
+    ],
+    "generatedMissionGroupIds": [
+      "MG-007"
+    ],
+    "generatedMissionIds": [
+      "MSN-00021",
+      "MSN-00022",
+      "MSN-00023",
+      "MSN-00024"
+    ],
+    "generatedResourceAssignments": [
+      "RA-00034",
+      "RA-00035",
+      "RA-00036",
+      "RA-00037",
+      "RA-00038",
+      "RA-00039",
+      "RA-00040"
+    ],
+    "generatedExecutiveInsightIds": [
+      "EXI-0009",
+      "EXI-0023"
+    ],
+    "weatherConditions": "clear",
+    "expectedRecoveryTimeMinutes": 548,
+    "expectedRecoveryPercentage": 93.8,
+    "successCriteria": [
+      "All critical hospitals restore backup power within the expected recovery window.",
+      "Mission group reaches at least 90% completion within estimated duration.",
+      "No secondary cascade alerts triggered outside the affected asset set."
+    ],
+    "failureCriteria": [
+      "Any critical hospital exhausts backup power before repair team arrival.",
+      "Mission group stalls due to unresolved resource contention.",
+      "Population protection falls below 70% of the affected total."
+    ],
+    "operatorObjectives": [
+      "Approve the highest-confidence recommendation within 10 minutes of generation.",
+      "Resolve resource contention between competing mission groups.",
+      "Escalate to regional command if risk trend degrades further."
+    ],
+    "aiObjectives": [
+      "Generate an explainable recommendation within the model's average execution time.",
+      "Maintain overall confidence above 80% throughout the response.",
+      "Update risk assessments as new telemetry arrives during the scenario."
+    ],
+    "createdAt": "2026-06-25T12:00:00Z",
+    "updatedAt": "2026-06-25T19:00:00Z"
+  },
+  {
+    "id": "SIM-004",
+    "name": "Fuel Supply Disruption - Kharkiv",
+    "description": "Simulates a fuel supply disruption event centered on Kharkiv, replaying the full AI decision pipeline from telemetry deviation through executive briefing using incident INC-00028 as the reference case.",
+    "category": "Fuel Supply Disruption",
+    "difficulty": "Low",
+    "status": "Ready",
+    "trigger": "Telemetry deviation cascade matching incident INC-00028 (Power Station Failure - Kharkiv)",
+    "triggerType": "Telemetry Anomaly",
+    "affectedCities": [
+      "CTY-KHA"
+    ],
+    "affectedAssets": [
+      "PWR-KHA-01",
+      "SUB-KHA-01",
+      "HOS-KHA-03",
+      "SHL-KHA-06"
+    ],
+    "affectedPopulation": 255137,
+    "estimatedEnergyLossMWh": 157.3,
+    "estimatedEconomicImpact": 17401.62,
+    "estimatedDurationMinutes": 93,
+    "telemetryChanges": [
+      {
+        "assetId": "PWR-KHA-01",
+        "metric": "riskScore",
+        "changeType": "increase",
+        "magnitude": 18.9
+      },
+      {
+        "assetId": "SUB-KHA-01",
+        "metric": "riskScore",
+        "changeType": "increase",
+        "magnitude": 35.3
+      },
+      {
+        "assetId": "HOS-KHA-03",
+        "metric": "riskScore",
+        "changeType": "increase",
+        "magnitude": 26.6
+      },
+      {
+        "assetId": "SHL-KHA-06",
+        "metric": "riskScore",
+        "changeType": "increase",
+        "magnitude": 33.6
+      }
+    ],
+    "generatedAlertIds": [
+      "ALR-00113",
+      "ALR-00114",
+      "ALR-00115",
+      "ALR-00116"
+    ],
+    "generatedIncidentIds": [
+      "INC-00028"
+    ],
+    "generatedPredictionIds": [
+      "PRED-000067",
+      "PRED-000081",
+      "PRED-000114"
+    ],
+    "generatedRiskAssessmentIds": [
+      "RISK-000109",
+      "RISK-000125",
+      "RISK-000011",
+      "RISK-000061"
+    ],
+    "generatedRecommendationIds": [
+      "REC-000055",
+      "REC-000145",
+      "REC-000146"
+    ],
+    "generatedResponsePlanIds": [
+      "RSP-000017"
+    ],
+    "generatedMissionGroupIds": [
+      "MG-017"
+    ],
+    "generatedMissionIds": [
+      "MSN-00054",
+      "MSN-00055",
+      "MSN-00056"
+    ],
+    "generatedResourceAssignments": [
+      "RA-00085",
+      "RA-00086",
+      "RA-00087",
+      "RA-00088"
+    ],
+    "generatedExecutiveInsightIds": [
+      "EXI-0034",
+      "EXI-0028"
+    ],
+    "weatherConditions": "high wind",
+    "expectedRecoveryTimeMinutes": 533,
+    "expectedRecoveryPercentage": 94.7,
+    "successCriteria": [
+      "All critical hospitals restore backup power within the expected recovery window.",
+      "Mission group reaches at least 90% completion within estimated duration.",
+      "No secondary cascade alerts triggered outside the affected asset set."
+    ],
+    "failureCriteria": [
+      "Any critical hospital exhausts backup power before repair team arrival.",
+      "Mission group stalls due to unresolved resource contention.",
+      "Population protection falls below 70% of the affected total."
+    ],
+    "operatorObjectives": [
+      "Approve the highest-confidence recommendation within 10 minutes of generation.",
+      "Resolve resource contention between competing mission groups.",
+      "Escalate to regional command if risk trend degrades further."
+    ],
+    "aiObjectives": [
+      "Generate an explainable recommendation within the model's average execution time.",
+      "Maintain overall confidence above 80% throughout the response.",
+      "Update risk assessments as new telemetry arrives during the scenario."
+    ],
+    "createdAt": "2026-06-30T12:00:00Z",
+    "updatedAt": "2026-07-01T03:00:00Z"
+  },
+  {
+    "id": "SIM-005",
+    "name": "Communication Network Failure - Kherson",
+    "description": "Simulates a communication network failure event centered on Kherson, replaying the full AI decision pipeline from telemetry deviation through executive briefing using incident INC-00010 as the reference case.",
+    "category": "Communication Network Failure",
+    "difficulty": "Low",
+    "status": "Ready",
+    "trigger": "Telemetry deviation cascade matching incident INC-00010 (Power Station Failure - Kherson)",
+    "triggerType": "Cyber Signal",
+    "affectedCities": [
+      "CTY-KHE"
+    ],
+    "affectedAssets": [
+      "HOS-KHE-01",
+      "GEN-KHE-01",
+      "HOS-KHE-02",
+      "SHL-KHE-03"
+    ],
+    "affectedPopulation": 26195,
+    "estimatedEnergyLossMWh": 632.4,
+    "estimatedEconomicImpact": 58117.15,
+    "estimatedDurationMinutes": 214,
+    "telemetryChanges": [
+      {
+        "assetId": "HOS-KHE-01",
+        "metric": "riskScore",
+        "changeType": "increase",
+        "magnitude": 10.0
+      },
+      {
+        "assetId": "GEN-KHE-01",
+        "metric": "riskScore",
+        "changeType": "increase",
+        "magnitude": 15.2
+      },
+      {
+        "assetId": "HOS-KHE-02",
+        "metric": "riskScore",
+        "changeType": "increase",
+        "magnitude": 39.1
+      },
+      {
+        "assetId": "SHL-KHE-03",
+        "metric": "riskScore",
+        "changeType": "increase",
+        "magnitude": 43.3
+      }
+    ],
+    "generatedAlertIds": [
+      "ALR-00039",
+      "ALR-00040",
+      "ALR-00041",
+      "ALR-00042"
+    ],
+    "generatedIncidentIds": [
+      "INC-00010"
+    ],
+    "generatedPredictionIds": [
+      "PRED-000004",
+      "PRED-000013",
+      "PRED-000045",
+      "PRED-000095",
+      "PRED-000101",
+      "PRED-000133"
+    ],
+    "generatedRiskAssessmentIds": [
+      "RISK-000043",
+      "RISK-000173",
+      "RISK-000044",
+      "RISK-000105"
+    ],
+    "generatedRecommendationIds": [
+      "REC-000012",
+      "REC-000063",
+      "REC-000090",
+      "REC-000122"
+    ],
+    "generatedResponsePlanIds": [
+      "RSP-000008",
+      "RSP-000032",
+      "RSP-000046",
+      "RSP-000060",
+      "RSP-000074"
+    ],
+    "generatedMissionGroupIds": [
+      "MG-008"
+    ],
+    "generatedMissionIds": [
+      "MSN-00025",
+      "MSN-00026",
+      "MSN-00027"
+    ],
+    "generatedResourceAssignments": [
+      "RA-00041",
+      "RA-00042",
+      "RA-00043",
+      "RA-00044"
+    ],
+    "generatedExecutiveInsightIds": [
+      "EXI-0034",
+      "EXI-0020"
+    ],
+    "weatherConditions": "high wind",
+    "expectedRecoveryTimeMinutes": 396,
+    "expectedRecoveryPercentage": 77.0,
+    "successCriteria": [
+      "All critical hospitals restore backup power within the expected recovery window.",
+      "Mission group reaches at least 90% completion within estimated duration.",
+      "No secondary cascade alerts triggered outside the affected asset set."
+    ],
+    "failureCriteria": [
+      "Any critical hospital exhausts backup power before repair team arrival.",
+      "Mission group stalls due to unresolved resource contention.",
+      "Population protection falls below 70% of the affected total."
+    ],
+    "operatorObjectives": [
+      "Approve the highest-confidence recommendation within 10 minutes of generation.",
+      "Resolve resource contention between competing mission groups.",
+      "Escalate to regional command if risk trend degrades further."
+    ],
+    "aiObjectives": [
+      "Generate an explainable recommendation within the model's average execution time.",
+      "Maintain overall confidence above 80% throughout the response.",
+      "Update risk assessments as new telemetry arrives during the scenario."
+    ],
+    "createdAt": "2026-07-23T12:00:00Z",
+    "updatedAt": "2026-07-25T09:00:00Z"
+  },
+  {
+    "id": "SIM-006",
+    "name": "Cyber Attack - Chernihiv",
+    "description": "Simulates a cyber attack event centered on Chernihiv, replaying the full AI decision pipeline from telemetry deviation through executive briefing using incident INC-00041 as the reference case.",
+    "category": "Cyber Attack",
+    "difficulty": "Low",
+    "status": "Draft",
+    "trigger": "Telemetry deviation cascade matching incident INC-00041 (Warehouse Fuel Shortage Cascade - Chernihiv)",
+    "triggerType": "Telemetry Anomaly",
+    "affectedCities": [
+      "CTY-CHE"
+    ],
+    "affectedAssets": [
+      "WH-CHE-01",
+      "SUB-CHE-02"
+    ],
+    "affectedPopulation": 5507,
+    "estimatedEnergyLossMWh": 49.4,
+    "estimatedEconomicImpact": 4886.91,
+    "estimatedDurationMinutes": 189,
+    "telemetryChanges": [
+      {
+        "assetId": "WH-CHE-01",
+        "metric": "riskScore",
+        "changeType": "increase",
+        "magnitude": 18.1
+      },
+      {
+        "assetId": "SUB-CHE-02",
+        "metric": "riskScore",
+        "changeType": "increase",
+        "magnitude": 28.4
+      }
+    ],
+    "generatedAlertIds": [
+      "ALR-00165",
+      "ALR-00166",
+      "ALR-00167"
+    ],
+    "generatedIncidentIds": [
+      "INC-00041"
+    ],
+    "generatedPredictionIds": [
+      "PRED-000010",
+      "PRED-000131",
+      "PRED-000172",
+      "PRED-000189"
+    ],
+    "generatedRiskAssessmentIds": [
+      "RISK-000208",
+      "RISK-000142"
+    ],
+    "generatedRecommendationIds": [
+      "REC-000034",
+      "REC-000065",
+      "REC-000109"
+    ],
+    "generatedResponsePlanIds": [
+      "RSP-000004",
+      "RSP-000028",
+      "RSP-000042",
+      "RSP-000056",
+      "RSP-000070"
+    ],
+    "generatedMissionGroupIds": [
+      "MG-004"
+    ],
+    "generatedMissionIds": [
+      "MSN-00012",
+      "MSN-00013",
+      "MSN-00014"
+    ],
+    "generatedResourceAssignments": [
+      "RA-00020",
+      "RA-00021",
+      "RA-00022",
+      "RA-00023",
+      "RA-00024"
+    ],
+    "generatedExecutiveInsightIds": [
+      "EXI-0030",
+      "EXI-0016",
+      "EXI-0029"
+    ],
+    "weatherConditions": "clear",
+    "expectedRecoveryTimeMinutes": 707,
+    "expectedRecoveryPercentage": 95.8,
+    "successCriteria": [
+      "All critical hospitals restore backup power within the expected recovery window.",
+      "Mission group reaches at least 90% completion within estimated duration.",
+      "No secondary cascade alerts triggered outside the affected asset set."
+    ],
+    "failureCriteria": [
+      "Any critical hospital exhausts backup power before repair team arrival.",
+      "Mission group stalls due to unresolved resource contention.",
+      "Population protection falls below 70% of the affected total."
+    ],
+    "operatorObjectives": [
+      "Approve the highest-confidence recommendation within 10 minutes of generation.",
+      "Resolve resource contention between competing mission groups.",
+      "Escalate to regional command if risk trend degrades further."
+    ],
+    "aiObjectives": [
+      "Generate an explainable recommendation within the model's average execution time.",
+      "Maintain overall confidence above 80% throughout the response.",
+      "Update risk assessments as new telemetry arrives during the scenario."
+    ],
+    "createdAt": "2026-08-03T12:00:00Z",
+    "updatedAt": "2026-08-05T05:00:00Z"
+  },
+  {
+    "id": "SIM-007",
+    "name": "Transformer Explosion - Kherson",
+    "description": "Simulates a transformer explosion event centered on Kherson, replaying the full AI decision pipeline from telemetry deviation through executive briefing using incident INC-00010 as the reference case.",
+    "category": "Transformer Explosion",
+    "difficulty": "Severe",
+    "status": "Archived",
+    "trigger": "Telemetry deviation cascade matching incident INC-00010 (Power Station Failure - Kherson)",
+    "triggerType": "Weather Event",
+    "affectedCities": [
+      "CTY-KHE"
+    ],
+    "affectedAssets": [
+      "HOS-KHE-01",
+      "GEN-KHE-01",
+      "HOS-KHE-02",
+      "SHL-KHE-03"
+    ],
+    "affectedPopulation": 26195,
+    "estimatedEnergyLossMWh": 632.4,
+    "estimatedEconomicImpact": 58117.15,
+    "estimatedDurationMinutes": 116,
+    "telemetryChanges": [
+      {
+        "assetId": "HOS-KHE-01",
+        "metric": "riskScore",
+        "changeType": "increase",
+        "magnitude": 33.2
+      },
+      {
+        "assetId": "GEN-KHE-01",
+        "metric": "riskScore",
+        "changeType": "increase",
+        "magnitude": 10.4
+      },
+      {
+        "assetId": "HOS-KHE-02",
+        "metric": "riskScore",
+        "changeType": "increase",
+        "magnitude": 27.7
+      },
+      {
+        "assetId": "SHL-KHE-03",
+        "metric": "riskScore",
+        "changeType": "increase",
+        "magnitude": 31.3
+      }
+    ],
+    "generatedAlertIds": [
+      "ALR-00039",
+      "ALR-00040",
+      "ALR-00041",
+      "ALR-00042"
+    ],
+    "generatedIncidentIds": [
+      "INC-00010"
+    ],
+    "generatedPredictionIds": [
+      "PRED-000004",
+      "PRED-000013",
+      "PRED-000045",
+      "PRED-000095",
+      "PRED-000101",
+      "PRED-000133"
+    ],
+    "generatedRiskAssessmentIds": [
+      "RISK-000043",
+      "RISK-000173",
+      "RISK-000044",
+      "RISK-000105"
+    ],
+    "generatedRecommendationIds": [
+      "REC-000012",
+      "REC-000063",
+      "REC-000090",
+      "REC-000122"
+    ],
+    "generatedResponsePlanIds": [
+      "RSP-000008",
+      "RSP-000032",
+      "RSP-000046",
+      "RSP-000060",
+      "RSP-000074"
+    ],
+    "generatedMissionGroupIds": [
+      "MG-008"
+    ],
+    "generatedMissionIds": [
+      "MSN-00025",
+      "MSN-00026",
+      "MSN-00027"
+    ],
+    "generatedResourceAssignments": [
+      "RA-00041",
+      "RA-00042",
+      "RA-00043",
+      "RA-00044"
+    ],
+    "generatedExecutiveInsightIds": [
+      "EXI-0002",
+      "EXI-0038",
+      "EXI-0030"
+    ],
+    "weatherConditions": "high wind",
+    "expectedRecoveryTimeMinutes": 396,
+    "expectedRecoveryPercentage": 76.7,
+    "successCriteria": [
+      "All critical hospitals restore backup power within the expected recovery window.",
+      "Mission group reaches at least 90% completion within estimated duration.",
+      "No secondary cascade alerts triggered outside the affected asset set."
+    ],
+    "failureCriteria": [
+      "Any critical hospital exhausts backup power before repair team arrival.",
+      "Mission group stalls due to unresolved resource contention.",
+      "Population protection falls below 70% of the affected total."
+    ],
+    "operatorObjectives": [
+      "Approve the highest-confidence recommendation within 10 minutes of generation.",
+      "Resolve resource contention between competing mission groups.",
+      "Escalate to regional command if risk trend degrades further."
+    ],
+    "aiObjectives": [
+      "Generate an explainable recommendation within the model's average execution time.",
+      "Maintain overall confidence above 80% throughout the response.",
+      "Update risk assessments as new telemetry arrives during the scenario."
+    ],
+    "createdAt": "2026-07-03T12:00:00Z",
+    "updatedAt": "2026-07-04T00:00:00Z"
+  },
+  {
+    "id": "SIM-008",
+    "name": "Winter Storm - Kharkiv",
+    "description": "Simulates a winter storm event centered on Kharkiv, replaying the full AI decision pipeline from telemetry deviation through executive briefing using incident INC-00028 as the reference case.",
+    "category": "Winter Storm",
+    "difficulty": "Extreme",
+    "status": "Ready",
+    "trigger": "Telemetry deviation cascade matching incident INC-00028 (Power Station Failure - Kharkiv)",
+    "triggerType": "Telemetry Anomaly",
+    "affectedCities": [
+      "CTY-KHA"
+    ],
+    "affectedAssets": [
+      "PWR-KHA-01",
+      "SUB-KHA-01",
+      "HOS-KHA-03",
+      "SHL-KHA-06"
+    ],
+    "affectedPopulation": 255137,
+    "estimatedEnergyLossMWh": 157.3,
+    "estimatedEconomicImpact": 17401.62,
+    "estimatedDurationMinutes": 152,
+    "telemetryChanges": [
+      {
+        "assetId": "PWR-KHA-01",
+        "metric": "riskScore",
+        "changeType": "increase",
+        "magnitude": 13.5
+      },
+      {
+        "assetId": "SUB-KHA-01",
+        "metric": "riskScore",
+        "changeType": "increase",
+        "magnitude": 15.6
+      },
+      {
+        "assetId": "HOS-KHA-03",
+        "metric": "riskScore",
+        "changeType": "increase",
+        "magnitude": 43.3
+      },
+      {
+        "assetId": "SHL-KHA-06",
+        "metric": "riskScore",
+        "changeType": "increase",
+        "magnitude": 37.3
+      }
+    ],
+    "generatedAlertIds": [
+      "ALR-00113",
+      "ALR-00114",
+      "ALR-00115",
+      "ALR-00116"
+    ],
+    "generatedIncidentIds": [
+      "INC-00028"
+    ],
+    "generatedPredictionIds": [
+      "PRED-000067",
+      "PRED-000081",
+      "PRED-000114"
+    ],
+    "generatedRiskAssessmentIds": [
+      "RISK-000109",
+      "RISK-000125",
+      "RISK-000011",
+      "RISK-000061"
+    ],
+    "generatedRecommendationIds": [
+      "REC-000055",
+      "REC-000145",
+      "REC-000146"
+    ],
+    "generatedResponsePlanIds": [
+      "RSP-000017"
+    ],
+    "generatedMissionGroupIds": [
+      "MG-017"
+    ],
+    "generatedMissionIds": [
+      "MSN-00054",
+      "MSN-00055",
+      "MSN-00056"
+    ],
+    "generatedResourceAssignments": [
+      "RA-00085",
+      "RA-00086",
+      "RA-00087",
+      "RA-00088"
+    ],
+    "generatedExecutiveInsightIds": [
+      "EXI-0028",
+      "EXI-0008",
+      "EXI-0032"
+    ],
+    "weatherConditions": "clear",
+    "expectedRecoveryTimeMinutes": 533,
+    "expectedRecoveryPercentage": 93.5,
+    "successCriteria": [
+      "All critical hospitals restore backup power within the expected recovery window.",
+      "Mission group reaches at least 90% completion within estimated duration.",
+      "No secondary cascade alerts triggered outside the affected asset set."
+    ],
+    "failureCriteria": [
+      "Any critical hospital exhausts backup power before repair team arrival.",
+      "Mission group stalls due to unresolved resource contention.",
+      "Population protection falls below 70% of the affected total."
+    ],
+    "operatorObjectives": [
+      "Approve the highest-confidence recommendation within 10 minutes of generation.",
+      "Resolve resource contention between competing mission groups.",
+      "Escalate to regional command if risk trend degrades further."
+    ],
+    "aiObjectives": [
+      "Generate an explainable recommendation within the model's average execution time.",
+      "Maintain overall confidence above 80% throughout the response.",
+      "Update risk assessments as new telemetry arrives during the scenario."
+    ],
+    "createdAt": "2026-06-13T12:00:00Z",
+    "updatedAt": "2026-06-14T12:00:00Z"
+  },
+  {
+    "id": "SIM-009",
+    "name": "Flood - Odesa",
+    "description": "Simulates a flood event centered on Odesa, replaying the full AI decision pipeline from telemetry deviation through executive briefing using incident INC-00019 as the reference case.",
+    "category": "Flood",
+    "difficulty": "Moderate",
+    "status": "Ready",
+    "trigger": "Telemetry deviation cascade matching incident INC-00019 (Power Station Failure - Odesa)",
+    "triggerType": "Telemetry Anomaly",
+    "affectedCities": [
+      "CTY-ODE"
+    ],
+    "affectedAssets": [
+      "SUB-ODE-03",
+      "HOS-ODE-05",
+      "PWR-ODE-02",
+      "GEN-ODE-03"
+    ],
+    "affectedPopulation": 247346,
+    "estimatedEnergyLossMWh": 276.8,
+    "estimatedEconomicImpact": 35860.92,
+    "estimatedDurationMinutes": 346,
+    "telemetryChanges": [
+      {
+        "assetId": "SUB-ODE-03",
+        "metric": "riskScore",
+        "changeType": "increase",
+        "magnitude": 35.1
+      },
+      {
+        "assetId": "HOS-ODE-05",
+        "metric": "riskScore",
+        "changeType": "increase",
+        "magnitude": 31.1
+      },
+      {
+        "assetId": "PWR-ODE-02",
+        "metric": "riskScore",
+        "changeType": "increase",
+        "magnitude": 37.8
+      },
+      {
+        "assetId": "GEN-ODE-03",
+        "metric": "riskScore",
+        "changeType": "increase",
+        "magnitude": 10.1
+      }
+    ],
+    "generatedAlertIds": [
+      "ALR-00076",
+      "ALR-00077",
+      "ALR-00078",
+      "ALR-00079"
+    ],
+    "generatedIncidentIds": [
+      "INC-00019"
+    ],
+    "generatedPredictionIds": [
+      "PRED-000031",
+      "PRED-000117",
+      "PRED-000141"
+    ],
+    "generatedRiskAssessmentIds": [
+      "RISK-000133",
+      "RISK-000024",
+      "RISK-000114",
+      "RISK-000160"
+    ],
+    "generatedRecommendationIds": [
+      "REC-000092",
+      "REC-000097",
+      "REC-000099",
+      "REC-000178"
+    ],
+    "generatedResponsePlanIds": [
+      "RSP-000012",
+      "RSP-000036",
+      "RSP-000050",
+      "RSP-000064",
+      "RSP-000078"
+    ],
+    "generatedMissionGroupIds": [
+      "MG-012"
+    ],
+    "generatedMissionIds": [
+      "MSN-00037",
+      "MSN-00038",
+      "MSN-00039"
+    ],
+    "generatedResourceAssignments": [
+      "RA-00059",
+      "RA-00060",
+      "RA-00061",
+      "RA-00062"
+    ],
+    "generatedExecutiveInsightIds": [
+      "EXI-0027",
+      "EXI-0008",
+      "EXI-0022"
+    ],
+    "weatherConditions": "clear",
+    "expectedRecoveryTimeMinutes": 374,
+    "expectedRecoveryPercentage": 99.3,
+    "successCriteria": [
+      "All critical hospitals restore backup power within the expected recovery window.",
+      "Mission group reaches at least 90% completion within estimated duration.",
+      "No secondary cascade alerts triggered outside the affected asset set."
+    ],
+    "failureCriteria": [
+      "Any critical hospital exhausts backup power before repair team arrival.",
+      "Mission group stalls due to unresolved resource contention.",
+      "Population protection falls below 70% of the affected total."
+    ],
+    "operatorObjectives": [
+      "Approve the highest-confidence recommendation within 10 minutes of generation.",
+      "Resolve resource contention between competing mission groups.",
+      "Escalate to regional command if risk trend degrades further."
+    ],
+    "aiObjectives": [
+      "Generate an explainable recommendation within the model's average execution time.",
+      "Maintain overall confidence above 80% throughout the response.",
+      "Update risk assessments as new telemetry arrives during the scenario."
+    ],
+    "createdAt": "2026-07-31T12:00:00Z",
+    "updatedAt": "2026-08-01T15:00:00Z"
+  },
+  {
+    "id": "SIM-010",
+    "name": "Wildfire - Dnipro",
+    "description": "Simulates a wildfire event centered on Dnipro, replaying the full AI decision pipeline from telemetry deviation through executive briefing using incident INC-00037 as the reference case.",
+    "category": "Wildfire",
+    "difficulty": "High",
+    "status": "Ready",
+    "trigger": "Telemetry deviation cascade matching incident INC-00037 (Severe Weather Power Disruption - Dnipro)",
+    "triggerType": "Weather Event",
+    "affectedCities": [
+      "CTY-DNI"
+    ],
+    "affectedAssets": [
+      "SHL-DNI-05",
+      "PWR-DNI-02",
+      "BAT-DNI-02",
+      "HOS-DNI-04"
+    ],
+    "affectedPopulation": 55355,
+    "estimatedEnergyLossMWh": 400.1,
+    "estimatedEconomicImpact": 33525.11,
+    "estimatedDurationMinutes": 278,
+    "telemetryChanges": [
+      {
+        "assetId": "SHL-DNI-05",
+        "metric": "riskScore",
+        "changeType": "increase",
+        "magnitude": 40.5
+      },
+      {
+        "assetId": "PWR-DNI-02",
+        "metric": "riskScore",
+        "changeType": "increase",
+        "magnitude": 21.9
+      },
+      {
+        "assetId": "BAT-DNI-02",
+        "metric": "riskScore",
+        "changeType": "increase",
+        "magnitude": 37.2
+      },
+      {
+        "assetId": "HOS-DNI-04",
+        "metric": "riskScore",
+        "changeType": "increase",
+        "magnitude": 39.4
+      }
+    ],
+    "generatedAlertIds": [
+      "ALR-00149",
+      "ALR-00150",
+      "ALR-00151",
+      "ALR-00152"
+    ],
+    "generatedIncidentIds": [
+      "INC-00037"
+    ],
+    "generatedPredictionIds": [
+      "PRED-000003",
+      "PRED-000057",
+      "PRED-000072",
+      "PRED-000146",
+      "PRED-000185",
+      "PRED-000190",
+      "PRED-000199",
+      "PRED-000216",
+      "PRED-000236"
+    ],
+    "generatedRiskAssessmentIds": [
+      "RISK-000068",
+      "RISK-000112",
+      "RISK-000184",
+      "RISK-000018"
+    ],
+    "generatedRecommendationIds": [
+      "REC-000095",
+      "REC-000149",
+      "REC-000151",
+      "REC-000172"
+    ],
+    "generatedResponsePlanIds": [
+      "RSP-000016"
+    ],
+    "generatedMissionGroupIds": [
+      "MG-016"
+    ],
+    "generatedMissionIds": [
+      "MSN-00050",
+      "MSN-00051",
+      "MSN-00052",
+      "MSN-00053"
+    ],
+    "generatedResourceAssignments": [
+      "RA-00078",
+      "RA-00079",
+      "RA-00080",
+      "RA-00081",
+      "RA-00082",
+      "RA-00083",
+      "RA-00084"
+    ],
+    "generatedExecutiveInsightIds": [
+      "EXI-0005",
+      "EXI-0006"
+    ],
+    "weatherConditions": "high wind",
+    "expectedRecoveryTimeMinutes": 608,
+    "expectedRecoveryPercentage": 90.7,
+    "successCriteria": [
+      "All critical hospitals restore backup power within the expected recovery window.",
+      "Mission group reaches at least 90% completion within estimated duration.",
+      "No secondary cascade alerts triggered outside the affected asset set."
+    ],
+    "failureCriteria": [
+      "Any critical hospital exhausts backup power before repair team arrival.",
+      "Mission group stalls due to unresolved resource contention.",
+      "Population protection falls below 70% of the affected total."
+    ],
+    "operatorObjectives": [
+      "Approve the highest-confidence recommendation within 10 minutes of generation.",
+      "Resolve resource contention between competing mission groups.",
+      "Escalate to regional command if risk trend degrades further."
+    ],
+    "aiObjectives": [
+      "Generate an explainable recommendation within the model's average execution time.",
+      "Maintain overall confidence above 80% throughout the response.",
+      "Update risk assessments as new telemetry arrives during the scenario."
+    ],
+    "createdAt": "2026-07-29T12:00:00Z",
+    "updatedAt": "2026-07-30T02:00:00Z"
+  },
+  {
+    "id": "SIM-011",
+    "name": "Substation Failure - Dnipro",
+    "description": "Simulates a substation failure event centered on Dnipro, replaying the full AI decision pipeline from telemetry deviation through executive briefing using incident INC-00055 as the reference case.",
+    "category": "Substation Failure",
+    "difficulty": "Extreme",
+    "status": "Archived",
+    "trigger": "Telemetry deviation cascade matching incident INC-00055 (Severe Weather Power Disruption - Dnipro)",
+    "triggerType": "Cyber Signal",
+    "affectedCities": [
+      "CTY-DNI"
+    ],
+    "affectedAssets": [
+      "SHL-DNI-04",
+      "SHL-DNI-07"
+    ],
+    "affectedPopulation": 55,
+    "estimatedEnergyLossMWh": 41.8,
+    "estimatedEconomicImpact": 3120.41,
+    "estimatedDurationMinutes": 395,
+    "telemetryChanges": [
+      {
+        "assetId": "SHL-DNI-04",
+        "metric": "riskScore",
+        "changeType": "increase",
+        "magnitude": 43.9
+      },
+      {
+        "assetId": "SHL-DNI-07",
+        "metric": "riskScore",
+        "changeType": "increase",
+        "magnitude": 16.1
+      }
+    ],
+    "generatedAlertIds": [
+      "ALR-00214",
+      "ALR-00215"
+    ],
+    "generatedIncidentIds": [
+      "INC-00055"
+    ],
+    "generatedPredictionIds": [
+      "PRED-000110"
+    ],
+    "generatedRiskAssessmentIds": [
+      "RISK-000067",
+      "RISK-000070"
+    ],
+    "generatedRecommendationIds": [
+      "REC-000107",
+      "REC-000133",
+      "REC-000136"
+    ],
+    "generatedResponsePlanIds": [
+      "RSP-000004",
+      "RSP-000028",
+      "RSP-000042",
+      "RSP-000056",
+      "RSP-000070"
+    ],
+    "generatedMissionGroupIds": [
+      "MG-004"
+    ],
+    "generatedMissionIds": [
+      "MSN-00012",
+      "MSN-00013",
+      "MSN-00014"
+    ],
+    "generatedResourceAssignments": [
+      "RA-00020",
+      "RA-00021",
+      "RA-00022",
+      "RA-00023",
+      "RA-00024"
+    ],
+    "generatedExecutiveInsightIds": [
+      "EXI-0016",
+      "EXI-0031"
+    ],
+    "weatherConditions": "heavy rain",
+    "expectedRecoveryTimeMinutes": 413,
+    "expectedRecoveryPercentage": 99.8,
+    "successCriteria": [
+      "All critical hospitals restore backup power within the expected recovery window.",
+      "Mission group reaches at least 90% completion within estimated duration.",
+      "No secondary cascade alerts triggered outside the affected asset set."
+    ],
+    "failureCriteria": [
+      "Any critical hospital exhausts backup power before repair team arrival.",
+      "Mission group stalls due to unresolved resource contention.",
+      "Population protection falls below 70% of the affected total."
+    ],
+    "operatorObjectives": [
+      "Approve the highest-confidence recommendation within 10 minutes of generation.",
+      "Resolve resource contention between competing mission groups.",
+      "Escalate to regional command if risk trend degrades further."
+    ],
+    "aiObjectives": [
+      "Generate an explainable recommendation within the model's average execution time.",
+      "Maintain overall confidence above 80% throughout the response.",
+      "Update risk assessments as new telemetry arrives during the scenario."
+    ],
+    "createdAt": "2026-08-01T12:00:00Z",
+    "updatedAt": "2026-08-02T05:00:00Z"
+  },
+  {
+    "id": "SIM-012",
+    "name": "Power Plant Failure - Kyiv",
+    "description": "Simulates a power plant failure event centered on Kyiv, replaying the full AI decision pipeline from telemetry deviation through executive briefing using incident INC-00044 as the reference case.",
+    "category": "Power Plant Failure",
+    "difficulty": "Extreme",
+    "status": "Ready",
+    "trigger": "Telemetry deviation cascade matching incident INC-00044 (Power Station Failure - Kyiv)",
+    "triggerType": "Cyber Signal",
+    "affectedCities": [
+      "CTY-KYV"
+    ],
+    "affectedAssets": [
+      "SHL-KYV-06",
+      "HOS-KYV-03",
+      "SHL-KYV-05",
+      "BAT-KYV-02"
+    ],
+    "affectedPopulation": 26928,
+    "estimatedEnergyLossMWh": 174.5,
+    "estimatedEconomicImpact": 17179.15,
+    "estimatedDurationMinutes": 395,
+    "telemetryChanges": [
+      {
+        "assetId": "SHL-KYV-06",
+        "metric": "riskScore",
+        "changeType": "increase",
+        "magnitude": 12.3
+      },
+      {
+        "assetId": "HOS-KYV-03",
+        "metric": "riskScore",
+        "changeType": "increase",
+        "magnitude": 43.8
+      },
+      {
+        "assetId": "SHL-KYV-05",
+        "metric": "riskScore",
+        "changeType": "increase",
+        "magnitude": 42.9
+      },
+      {
+        "assetId": "BAT-KYV-02",
+        "metric": "riskScore",
+        "changeType": "increase",
+        "magnitude": 44.5
+      }
+    ],
+    "generatedAlertIds": [
+      "ALR-00176",
+      "ALR-00177",
+      "ALR-00178",
+      "ALR-00179"
+    ],
+    "generatedIncidentIds": [
+      "INC-00044"
+    ],
+    "generatedPredictionIds": [
+      "PRED-000022",
+      "PRED-000078",
+      "PRED-000097",
+      "PRED-000148",
+      "PRED-000203"
+    ],
+    "generatedRiskAssessmentIds": [
+      "RISK-000051",
+      "RISK-000003",
+      "RISK-000050",
+      "RISK-000176"
+    ],
+    "generatedRecommendationIds": [
+      "REC-000028",
+      "REC-000139",
+      "REC-000142",
+      "REC-000144"
+    ],
+    "generatedResponsePlanIds": [
+      "RSP-000020"
+    ],
+    "generatedMissionGroupIds": [
+      "MG-020"
+    ],
+    "generatedMissionIds": [
+      "MSN-00063",
+      "MSN-00064",
+      "MSN-00065"
+    ],
+    "generatedResourceAssignments": [
+      "RA-00098",
+      "RA-00099",
+      "RA-00100",
+      "RA-00101"
+    ],
+    "generatedExecutiveInsightIds": [
+      "EXI-0015"
+    ],
+    "weatherConditions": "snow",
+    "expectedRecoveryTimeMinutes": 473,
+    "expectedRecoveryPercentage": 77.8,
+    "successCriteria": [
+      "All critical hospitals restore backup power within the expected recovery window.",
+      "Mission group reaches at least 90% completion within estimated duration.",
+      "No secondary cascade alerts triggered outside the affected asset set."
+    ],
+    "failureCriteria": [
+      "Any critical hospital exhausts backup power before repair team arrival.",
+      "Mission group stalls due to unresolved resource contention.",
+      "Population protection falls below 70% of the affected total."
+    ],
+    "operatorObjectives": [
+      "Approve the highest-confidence recommendation within 10 minutes of generation.",
+      "Resolve resource contention between competing mission groups.",
+      "Escalate to regional command if risk trend degrades further."
+    ],
+    "aiObjectives": [
+      "Generate an explainable recommendation within the model's average execution time.",
+      "Maintain overall confidence above 80% throughout the response.",
+      "Update risk assessments as new telemetry arrives during the scenario."
+    ],
+    "createdAt": "2026-06-11T12:00:00Z",
+    "updatedAt": "2026-06-11T22:00:00Z"
+  },
+  {
+    "id": "SIM-013",
+    "name": "Fuel Depot Fire - Lviv",
+    "description": "Simulates a fuel depot fire event centered on Lviv, replaying the full AI decision pipeline from telemetry deviation through executive briefing using incident INC-00056 as the reference case.",
+    "category": "Fuel Depot Fire",
+    "difficulty": "Severe",
+    "status": "Draft",
+    "trigger": "Telemetry deviation cascade matching incident INC-00056 (Power Station Failure - Lviv)",
+    "triggerType": "Manual Trigger",
+    "affectedCities": [
+      "CTY-LVI"
+    ],
+    "affectedAssets": [
+      "HOS-LVI-03",
+      "SHL-LVI-03",
+      "SHL-LVI-06"
+    ],
+    "affectedPopulation": 3948,
+    "estimatedEnergyLossMWh": 50.5,
+    "estimatedEconomicImpact": 4558.66,
+    "estimatedDurationMinutes": 220,
+    "telemetryChanges": [
+      {
+        "assetId": "HOS-LVI-03",
+        "metric": "riskScore",
+        "changeType": "increase",
+        "magnitude": 14.5
+      },
+      {
+        "assetId": "SHL-LVI-03",
+        "metric": "riskScore",
+        "changeType": "increase",
+        "magnitude": 25.7
+      },
+      {
+        "assetId": "SHL-LVI-06",
+        "metric": "riskScore",
+        "changeType": "increase",
+        "magnitude": 17.5
+      }
+    ],
+    "generatedAlertIds": [
+      "ALR-00216",
+      "ALR-00217",
+      "ALR-00218"
+    ],
+    "generatedIncidentIds": [
+      "INC-00056"
+    ],
+    "generatedPredictionIds": [
+      "PRED-000160",
+      "PRED-000182",
+      "PRED-000235"
+    ],
+    "generatedRiskAssessmentIds": [
+      "RISK-000031",
+      "RISK-000086",
+      "RISK-000089"
+    ],
+    "generatedRecommendationIds": [
+      "REC-000005",
+      "REC-000134"
+    ],
+    "generatedResponsePlanIds": [
+      "RSP-000004",
+      "RSP-000028",
+      "RSP-000042",
+      "RSP-000056",
+      "RSP-000070"
+    ],
+    "generatedMissionGroupIds": [
+      "MG-004"
+    ],
+    "generatedMissionIds": [
+      "MSN-00012",
+      "MSN-00013",
+      "MSN-00014"
+    ],
+    "generatedResourceAssignments": [
+      "RA-00020",
+      "RA-00021",
+      "RA-00022",
+      "RA-00023",
+      "RA-00024"
+    ],
+    "generatedExecutiveInsightIds": [
+      "EXI-0037",
+      "EXI-0007"
+    ],
+    "weatherConditions": "storm",
+    "expectedRecoveryTimeMinutes": 502,
+    "expectedRecoveryPercentage": 80.7,
+    "successCriteria": [
+      "All critical hospitals restore backup power within the expected recovery window.",
+      "Mission group reaches at least 90% completion within estimated duration.",
+      "No secondary cascade alerts triggered outside the affected asset set."
+    ],
+    "failureCriteria": [
+      "Any critical hospital exhausts backup power before repair team arrival.",
+      "Mission group stalls due to unresolved resource contention.",
+      "Population protection falls below 70% of the affected total."
+    ],
+    "operatorObjectives": [
+      "Approve the highest-confidence recommendation within 10 minutes of generation.",
+      "Resolve resource contention between competing mission groups.",
+      "Escalate to regional command if risk trend degrades further."
+    ],
+    "aiObjectives": [
+      "Generate an explainable recommendation within the model's average execution time.",
+      "Maintain overall confidence above 80% throughout the response.",
+      "Update risk assessments as new telemetry arrives during the scenario."
+    ],
+    "createdAt": "2026-07-23T12:00:00Z",
+    "updatedAt": "2026-07-25T09:00:00Z"
+  },
+  {
+    "id": "SIM-014",
+    "name": "Medical Infrastructure Crisis - Kyiv",
+    "description": "Simulates a medical infrastructure crisis event centered on Kyiv, replaying the full AI decision pipeline from telemetry deviation through executive briefing using incident INC-00017 as the reference case.",
+    "category": "Medical Infrastructure Crisis",
+    "difficulty": "Extreme",
+    "status": "Archived",
+    "trigger": "Telemetry deviation cascade matching incident INC-00017 (Warehouse Fuel Shortage Cascade - Kyiv)",
+    "triggerType": "Cyber Signal",
+    "affectedCities": [
+      "CTY-KYV"
+    ],
+    "affectedAssets": [
+      "GEN-KYV-04",
+      "WH-KYV-02",
+      "SHL-KYV-07",
+      "HOS-KYV-01"
+    ],
+    "affectedPopulation": 98051,
+    "estimatedEnergyLossMWh": 577.3,
+    "estimatedEconomicImpact": 90597.35,
+    "estimatedDurationMinutes": 412,
+    "telemetryChanges": [
+      {
+        "assetId": "GEN-KYV-04",
+        "metric": "riskScore",
+        "changeType": "increase",
+        "magnitude": 43.5
+      },
+      {
+        "assetId": "WH-KYV-02",
+        "metric": "riskScore",
+        "changeType": "increase",
+        "magnitude": 14.4
+      },
+      {
+        "assetId": "SHL-KYV-07",
+        "metric": "riskScore",
+        "changeType": "increase",
+        "magnitude": 23.4
+      },
+      {
+        "assetId": "HOS-KYV-01",
+        "metric": "riskScore",
+        "changeType": "increase",
+        "magnitude": 16.6
+      }
+    ],
+    "generatedAlertIds": [
+      "ALR-00068",
+      "ALR-00069",
+      "ALR-00070",
+      "ALR-00071"
+    ],
+    "generatedIncidentIds": [
+      "INC-00017"
+    ],
+    "generatedPredictionIds": [
+      "PRED-000009",
+      "PRED-000039",
+      "PRED-000046",
+      "PRED-000070",
+      "PRED-000111",
+      "PRED-000211"
+    ],
+    "generatedRiskAssessmentIds": [
+      "RISK-000149",
+      "RISK-000201",
+      "RISK-000052",
+      "RISK-000001"
+    ],
+    "generatedRecommendationIds": [
+      "REC-000002",
+      "REC-000098",
+      "REC-000176"
+    ],
+    "generatedResponsePlanIds": [
+      "RSP-000023"
+    ],
+    "generatedMissionGroupIds": [
+      "MG-023"
+    ],
+    "generatedMissionIds": [
+      "MSN-00074",
+      "MSN-00075",
+      "MSN-00076",
+      "MSN-00077"
+    ],
+    "generatedResourceAssignments": [
+      "RA-00114",
+      "RA-00115",
+      "RA-00116",
+      "RA-00117",
+      "RA-00118",
+      "RA-00119"
+    ],
+    "generatedExecutiveInsightIds": [
+      "EXI-0028"
+    ],
+    "weatherConditions": "fog",
+    "expectedRecoveryTimeMinutes": 423,
+    "expectedRecoveryPercentage": 75.4,
+    "successCriteria": [
+      "All critical hospitals restore backup power within the expected recovery window.",
+      "Mission group reaches at least 90% completion within estimated duration.",
+      "No secondary cascade alerts triggered outside the affected asset set."
+    ],
+    "failureCriteria": [
+      "Any critical hospital exhausts backup power before repair team arrival.",
+      "Mission group stalls due to unresolved resource contention.",
+      "Population protection falls below 70% of the affected total."
+    ],
+    "operatorObjectives": [
+      "Approve the highest-confidence recommendation within 10 minutes of generation.",
+      "Resolve resource contention between competing mission groups.",
+      "Escalate to regional command if risk trend degrades further."
+    ],
+    "aiObjectives": [
+      "Generate an explainable recommendation within the model's average execution time.",
+      "Maintain overall confidence above 80% throughout the response.",
+      "Update risk assessments as new telemetry arrives during the scenario."
+    ],
+    "createdAt": "2026-06-17T12:00:00Z",
+    "updatedAt": "2026-06-19T11:00:00Z"
+  },
+  {
+    "id": "SIM-015",
+    "name": "Road Network Failure - Zaporizhzhia",
+    "description": "Simulates a road network failure event centered on Zaporizhzhia, replaying the full AI decision pipeline from telemetry deviation through executive briefing using incident INC-00009 as the reference case.",
+    "category": "Road Network Failure",
+    "difficulty": "Severe",
+    "status": "Archived",
+    "trigger": "Telemetry deviation cascade matching incident INC-00009 (Power Station Failure - Zaporizhzhia)",
+    "triggerType": "Cyber Signal",
+    "affectedCities": [
+      "CTY-ZAP"
+    ],
+    "affectedAssets": [
+      "SUB-ZAP-02",
+      "HOS-ZAP-01",
+      "RPT-ZAP-02"
+    ],
+    "affectedPopulation": 240821,
+    "estimatedEnergyLossMWh": 643.3,
+    "estimatedEconomicImpact": 56183.65,
+    "estimatedDurationMinutes": 193,
+    "telemetryChanges": [
+      {
+        "assetId": "SUB-ZAP-02",
+        "metric": "riskScore",
+        "changeType": "increase",
+        "magnitude": 13.8
+      },
+      {
+        "assetId": "HOS-ZAP-01",
+        "metric": "riskScore",
+        "changeType": "increase",
+        "magnitude": 23.2
+      },
+      {
+        "assetId": "RPT-ZAP-02",
+        "metric": "riskScore",
+        "changeType": "increase",
+        "magnitude": 30.3
+      }
+    ],
+    "generatedAlertIds": [
+      "ALR-00035",
+      "ALR-00036",
+      "ALR-00037",
+      "ALR-00038"
+    ],
+    "generatedIncidentIds": [
+      "INC-00009"
+    ],
+    "generatedPredictionIds": [
+      "PRED-000033",
+      "PRED-000075",
+      "PRED-000113",
+      "PRED-000169",
+      "PRED-000239"
+    ],
+    "generatedRiskAssessmentIds": [
+      "RISK-000135",
+      "RISK-000025"
+    ],
+    "generatedRecommendationIds": [
+      "REC-000021",
+      "REC-000083",
+      "REC-000103"
+    ],
+    "generatedResponsePlanIds": [
+      "RSP-000007",
+      "RSP-000031",
+      "RSP-000045",
+      "RSP-000059",
+      "RSP-000073"
+    ],
+    "generatedMissionGroupIds": [
+      "MG-007"
+    ],
+    "generatedMissionIds": [
+      "MSN-00021",
+      "MSN-00022",
+      "MSN-00023",
+      "MSN-00024"
+    ],
+    "generatedResourceAssignments": [
+      "RA-00034",
+      "RA-00035",
+      "RA-00036",
+      "RA-00037",
+      "RA-00038",
+      "RA-00039",
+      "RA-00040"
+    ],
+    "generatedExecutiveInsightIds": [
+      "EXI-0001",
+      "EXI-0039",
+      "EXI-0003"
+    ],
+    "weatherConditions": "high wind",
+    "expectedRecoveryTimeMinutes": 304,
+    "expectedRecoveryPercentage": 95.5,
+    "successCriteria": [
+      "All critical hospitals restore backup power within the expected recovery window.",
+      "Mission group reaches at least 90% completion within estimated duration.",
+      "No secondary cascade alerts triggered outside the affected asset set."
+    ],
+    "failureCriteria": [
+      "Any critical hospital exhausts backup power before repair team arrival.",
+      "Mission group stalls due to unresolved resource contention.",
+      "Population protection falls below 70% of the affected total."
+    ],
+    "operatorObjectives": [
+      "Approve the highest-confidence recommendation within 10 minutes of generation.",
+      "Resolve resource contention between competing mission groups.",
+      "Escalate to regional command if risk trend degrades further."
+    ],
+    "aiObjectives": [
+      "Generate an explainable recommendation within the model's average execution time.",
+      "Maintain overall confidence above 80% throughout the response.",
+      "Update risk assessments as new telemetry arrives during the scenario."
+    ],
+    "createdAt": "2026-07-10T12:00:00Z",
+    "updatedAt": "2026-07-10T19:00:00Z"
+  },
+  {
+    "id": "SIM-016",
+    "name": "Population Evacuation - Chernihiv",
+    "description": "Simulates a population evacuation event centered on Chernihiv, replaying the full AI decision pipeline from telemetry deviation through executive briefing using incident INC-00013 as the reference case.",
+    "category": "Population Evacuation",
+    "difficulty": "Extreme",
+    "status": "Archived",
+    "trigger": "Telemetry deviation cascade matching incident INC-00013 (Power Station Failure - Chernihiv)",
+    "triggerType": "Cyber Signal",
+    "affectedCities": [
+      "CTY-CHE"
+    ],
+    "affectedAssets": [
+      "SUB-CHE-02",
+      "HOS-CHE-01",
+      "SUB-CHE-01",
+      "SHL-CHE-02"
+    ],
+    "affectedPopulation": 83746,
+    "estimatedEnergyLossMWh": 678.3,
+    "estimatedEconomicImpact": 59458.81,
+    "estimatedDurationMinutes": 382,
+    "telemetryChanges": [
+      {
+        "assetId": "SUB-CHE-02",
+        "metric": "riskScore",
+        "changeType": "increase",
+        "magnitude": 24.7
+      },
+      {
+        "assetId": "HOS-CHE-01",
+        "metric": "riskScore",
+        "changeType": "increase",
+        "magnitude": 20.0
+      },
+      {
+        "assetId": "SUB-CHE-01",
+        "metric": "riskScore",
+        "changeType": "increase",
+        "magnitude": 23.7
+      },
+      {
+        "assetId": "SHL-CHE-02",
+        "metric": "riskScore",
+        "changeType": "increase",
+        "magnitude": 22.6
+      }
+    ],
+    "generatedAlertIds": [
+      "ALR-00051",
+      "ALR-00052",
+      "ALR-00053",
+      "ALR-00054"
+    ],
+    "generatedIncidentIds": [
+      "INC-00013"
+    ],
+    "generatedPredictionIds": [
+      "PRED-000061",
+      "PRED-000091",
+      "PRED-000104",
+      "PRED-000122",
+      "PRED-000128",
+      "PRED-000187",
+      "PRED-000206",
+      "PRED-000215"
+    ],
+    "generatedRiskAssessmentIds": [
+      "RISK-000142",
+      "RISK-000037",
+      "RISK-000141",
+      "RISK-000096"
+    ],
+    "generatedRecommendationIds": [
+      "REC-000052",
+      "REC-000125",
+      "REC-000168"
+    ],
+    "generatedResponsePlanIds": [
+      "RSP-000010",
+      "RSP-000034",
+      "RSP-000048",
+      "RSP-000062",
+      "RSP-000076"
+    ],
+    "generatedMissionGroupIds": [
+      "MG-010"
+    ],
+    "generatedMissionIds": [
+      "MSN-00031",
+      "MSN-00032",
+      "MSN-00033"
+    ],
+    "generatedResourceAssignments": [
+      "RA-00050",
+      "RA-00051",
+      "RA-00052",
+      "RA-00053",
+      "RA-00054"
+    ],
+    "generatedExecutiveInsightIds": [
+      "EXI-0032",
+      "EXI-0005",
+      "EXI-0016"
+    ],
+    "weatherConditions": "fog",
+    "expectedRecoveryTimeMinutes": 269,
+    "expectedRecoveryPercentage": 98.6,
+    "successCriteria": [
+      "All critical hospitals restore backup power within the expected recovery window.",
+      "Mission group reaches at least 90% completion within estimated duration.",
+      "No secondary cascade alerts triggered outside the affected asset set."
+    ],
+    "failureCriteria": [
+      "Any critical hospital exhausts backup power before repair team arrival.",
+      "Mission group stalls due to unresolved resource contention.",
+      "Population protection falls below 70% of the affected total."
+    ],
+    "operatorObjectives": [
+      "Approve the highest-confidence recommendation within 10 minutes of generation.",
+      "Resolve resource contention between competing mission groups.",
+      "Escalate to regional command if risk trend degrades further."
+    ],
+    "aiObjectives": [
+      "Generate an explainable recommendation within the model's average execution time.",
+      "Maintain overall confidence above 80% throughout the response.",
+      "Update risk assessments as new telemetry arrives during the scenario."
+    ],
+    "createdAt": "2026-06-15T12:00:00Z",
+    "updatedAt": "2026-06-15T15:00:00Z"
+  },
+  {
+    "id": "SIM-017",
+    "name": "Communication Collapse - Dnipro",
+    "description": "Simulates a communication collapse event centered on Dnipro, replaying the full AI decision pipeline from telemetry deviation through executive briefing using incident INC-00032 as the reference case.",
+    "category": "Communication Collapse",
+    "difficulty": "Severe",
+    "status": "Draft",
+    "trigger": "Telemetry deviation cascade matching incident INC-00032 (Power Station Failure - Dnipro)",
+    "triggerType": "Scheduled Drill",
+    "affectedCities": [
+      "CTY-DNI"
+    ],
+    "affectedAssets": [
+      "SUB-DNI-02",
+      "SHL-DNI-01",
+      "HOS-DNI-01",
+      "PWR-DNI-01"
+    ],
+    "affectedPopulation": 59670,
+    "estimatedEnergyLossMWh": 294.6,
+    "estimatedEconomicImpact": 38309.66,
+    "estimatedDurationMinutes": 243,
+    "telemetryChanges": [
+      {
+        "assetId": "SUB-DNI-02",
+        "metric": "riskScore",
+        "changeType": "increase",
+        "magnitude": 38.8
+      },
+      {
+        "assetId": "SHL-DNI-01",
+        "metric": "riskScore",
+        "changeType": "increase",
+        "magnitude": 28.9
+      },
+      {
+        "assetId": "HOS-DNI-01",
+        "metric": "riskScore",
+        "changeType": "increase",
+        "magnitude": 22.6
+      },
+      {
+        "assetId": "PWR-DNI-01",
+        "metric": "riskScore",
+        "changeType": "increase",
+        "magnitude": 43.6
+      }
+    ],
+    "generatedAlertIds": [
+      "ALR-00129",
+      "ALR-00130",
+      "ALR-00131",
+      "ALR-00132"
+    ],
+    "generatedIncidentIds": [
+      "INC-00032"
+    ],
+    "generatedPredictionIds": [
+      "PRED-000109",
+      "PRED-000155",
+      "PRED-000164",
+      "PRED-000223",
+      "PRED-000224"
+    ],
+    "generatedRiskAssessmentIds": [
+      "RISK-000129",
+      "RISK-000064",
+      "RISK-000015",
+      "RISK-000111"
+    ],
+    "generatedRecommendationIds": [
+      "REC-000030",
+      "REC-000039",
+      "REC-000057",
+      "REC-000129"
+    ],
+    "generatedResponsePlanIds": [
+      "RSP-000017"
+    ],
+    "generatedMissionGroupIds": [
+      "MG-017"
+    ],
+    "generatedMissionIds": [
+      "MSN-00054",
+      "MSN-00055",
+      "MSN-00056"
+    ],
+    "generatedResourceAssignments": [
+      "RA-00085",
+      "RA-00086",
+      "RA-00087",
+      "RA-00088"
+    ],
+    "generatedExecutiveInsightIds": [
+      "EXI-0010",
+      "EXI-0006"
+    ],
+    "weatherConditions": "heavy rain",
+    "expectedRecoveryTimeMinutes": 729,
+    "expectedRecoveryPercentage": 77.7,
+    "successCriteria": [
+      "All critical hospitals restore backup power within the expected recovery window.",
+      "Mission group reaches at least 90% completion within estimated duration.",
+      "No secondary cascade alerts triggered outside the affected asset set."
+    ],
+    "failureCriteria": [
+      "Any critical hospital exhausts backup power before repair team arrival.",
+      "Mission group stalls due to unresolved resource contention.",
+      "Population protection falls below 70% of the affected total."
+    ],
+    "operatorObjectives": [
+      "Approve the highest-confidence recommendation within 10 minutes of generation.",
+      "Resolve resource contention between competing mission groups.",
+      "Escalate to regional command if risk trend degrades further."
+    ],
+    "aiObjectives": [
+      "Generate an explainable recommendation within the model's average execution time.",
+      "Maintain overall confidence above 80% throughout the response.",
+      "Update risk assessments as new telemetry arrives during the scenario."
+    ],
+    "createdAt": "2026-07-21T12:00:00Z",
+    "updatedAt": "2026-07-22T10:00:00Z"
+  },
+  {
+    "id": "SIM-018",
+    "name": "National Grid Instability - Chernihiv",
+    "description": "Simulates a national grid instability event centered on Chernihiv, replaying the full AI decision pipeline from telemetry deviation through executive briefing using incident INC-00034 as the reference case.",
+    "category": "National Grid Instability",
+    "difficulty": "High",
+    "status": "Draft",
+    "trigger": "Telemetry deviation cascade matching incident INC-00034 (Power Station Failure - Chernihiv)",
+    "triggerType": "Scheduled Drill",
+    "affectedCities": [
+      "CTY-CHE"
+    ],
+    "affectedAssets": [
+      "SUB-CHE-02",
+      "BAT-CHE-01",
+      "SUB-CHE-01",
+      "SHL-CHE-02"
+    ],
+    "affectedPopulation": 10512,
+    "estimatedEnergyLossMWh": 90.6,
+    "estimatedEconomicImpact": 9606.44,
+    "estimatedDurationMinutes": 436,
+    "telemetryChanges": [
+      {
+        "assetId": "SUB-CHE-02",
+        "metric": "riskScore",
+        "changeType": "increase",
+        "magnitude": 27.6
+      },
+      {
+        "assetId": "BAT-CHE-01",
+        "metric": "riskScore",
+        "changeType": "increase",
+        "magnitude": 42.9
+      },
+      {
+        "assetId": "SUB-CHE-01",
+        "metric": "riskScore",
+        "changeType": "increase",
+        "magnitude": 32.9
+      },
+      {
+        "assetId": "SHL-CHE-02",
+        "metric": "riskScore",
+        "changeType": "increase",
+        "magnitude": 42.6
+      }
+    ],
+    "generatedAlertIds": [
+      "ALR-00137",
+      "ALR-00138",
+      "ALR-00139",
+      "ALR-00140"
+    ],
+    "generatedIncidentIds": [
+      "INC-00034"
+    ],
+    "generatedPredictionIds": [
+      "PRED-000023",
+      "PRED-000118"
+    ],
+    "generatedRiskAssessmentIds": [
+      "RISK-000142",
+      "RISK-000196",
+      "RISK-000141",
+      "RISK-000096"
+    ],
+    "generatedRecommendationIds": [
+      "REC-000026",
+      "REC-000038",
+      "REC-000082",
+      "REC-000161"
+    ],
+    "generatedResponsePlanIds": [
+      "RSP-000018"
+    ],
+    "generatedMissionGroupIds": [
+      "MG-018"
+    ],
+    "generatedMissionIds": [
+      "MSN-00057",
+      "MSN-00058",
+      "MSN-00059"
+    ],
+    "generatedResourceAssignments": [
+      "RA-00089",
+      "RA-00090",
+      "RA-00091",
+      "RA-00092",
+      "RA-00093"
+    ],
+    "generatedExecutiveInsightIds": [
+      "EXI-0023",
+      "EXI-0030",
+      "EXI-0017"
+    ],
+    "weatherConditions": "clear",
+    "expectedRecoveryTimeMinutes": 688,
+    "expectedRecoveryPercentage": 84.2,
+    "successCriteria": [
+      "All critical hospitals restore backup power within the expected recovery window.",
+      "Mission group reaches at least 90% completion within estimated duration.",
+      "No secondary cascade alerts triggered outside the affected asset set."
+    ],
+    "failureCriteria": [
+      "Any critical hospital exhausts backup power before repair team arrival.",
+      "Mission group stalls due to unresolved resource contention.",
+      "Population protection falls below 70% of the affected total."
+    ],
+    "operatorObjectives": [
+      "Approve the highest-confidence recommendation within 10 minutes of generation.",
+      "Resolve resource contention between competing mission groups.",
+      "Escalate to regional command if risk trend degrades further."
+    ],
+    "aiObjectives": [
+      "Generate an explainable recommendation within the model's average execution time.",
+      "Maintain overall confidence above 80% throughout the response.",
+      "Update risk assessments as new telemetry arrives during the scenario."
+    ],
+    "createdAt": "2026-07-10T12:00:00Z",
+    "updatedAt": "2026-07-10T21:00:00Z"
+  },
+  {
+    "id": "SIM-019",
+    "name": "Multiple Infrastructure Failure - Kyiv",
+    "description": "Simulates a multiple infrastructure failure event centered on Kyiv, replaying the full AI decision pipeline from telemetry deviation through executive briefing using incident INC-00017 as the reference case.",
+    "category": "Multiple Infrastructure Failure",
+    "difficulty": "Moderate",
+    "status": "Ready",
+    "trigger": "Telemetry deviation cascade matching incident INC-00017 (Warehouse Fuel Shortage Cascade - Kyiv)",
+    "triggerType": "Scheduled Drill",
+    "affectedCities": [
+      "CTY-KYV"
+    ],
+    "affectedAssets": [
+      "GEN-KYV-04",
+      "WH-KYV-02",
+      "SHL-KYV-07",
+      "HOS-KYV-01"
+    ],
+    "affectedPopulation": 98051,
+    "estimatedEnergyLossMWh": 577.3,
+    "estimatedEconomicImpact": 90597.35,
+    "estimatedDurationMinutes": 97,
+    "telemetryChanges": [
+      {
+        "assetId": "GEN-KYV-04",
+        "metric": "riskScore",
+        "changeType": "increase",
+        "magnitude": 19.5
+      },
+      {
+        "assetId": "WH-KYV-02",
+        "metric": "riskScore",
+        "changeType": "increase",
+        "magnitude": 10.3
+      },
+      {
+        "assetId": "SHL-KYV-07",
+        "metric": "riskScore",
+        "changeType": "increase",
+        "magnitude": 15.7
+      },
+      {
+        "assetId": "HOS-KYV-01",
+        "metric": "riskScore",
+        "changeType": "increase",
+        "magnitude": 27.7
+      }
+    ],
+    "generatedAlertIds": [
+      "ALR-00068",
+      "ALR-00069",
+      "ALR-00070",
+      "ALR-00071"
+    ],
+    "generatedIncidentIds": [
+      "INC-00017"
+    ],
+    "generatedPredictionIds": [
+      "PRED-000009",
+      "PRED-000039",
+      "PRED-000046",
+      "PRED-000070",
+      "PRED-000111",
+      "PRED-000211"
+    ],
+    "generatedRiskAssessmentIds": [
+      "RISK-000149",
+      "RISK-000201",
+      "RISK-000052",
+      "RISK-000001"
+    ],
+    "generatedRecommendationIds": [
+      "REC-000002",
+      "REC-000098",
+      "REC-000176"
+    ],
+    "generatedResponsePlanIds": [
+      "RSP-000012",
+      "RSP-000036",
+      "RSP-000050",
+      "RSP-000064",
+      "RSP-000078"
+    ],
+    "generatedMissionGroupIds": [
+      "MG-012"
+    ],
+    "generatedMissionIds": [
+      "MSN-00037",
+      "MSN-00038",
+      "MSN-00039"
+    ],
+    "generatedResourceAssignments": [
+      "RA-00059",
+      "RA-00060",
+      "RA-00061",
+      "RA-00062"
+    ],
+    "generatedExecutiveInsightIds": [
+      "EXI-0019",
+      "EXI-0006"
+    ],
+    "weatherConditions": "fog",
+    "expectedRecoveryTimeMinutes": 423,
+    "expectedRecoveryPercentage": 85.9,
+    "successCriteria": [
+      "All critical hospitals restore backup power within the expected recovery window.",
+      "Mission group reaches at least 90% completion within estimated duration.",
+      "No secondary cascade alerts triggered outside the affected asset set."
+    ],
+    "failureCriteria": [
+      "Any critical hospital exhausts backup power before repair team arrival.",
+      "Mission group stalls due to unresolved resource contention.",
+      "Population protection falls below 70% of the affected total."
+    ],
+    "operatorObjectives": [
+      "Approve the highest-confidence recommendation within 10 minutes of generation.",
+      "Resolve resource contention between competing mission groups.",
+      "Escalate to regional command if risk trend degrades further."
+    ],
+    "aiObjectives": [
+      "Generate an explainable recommendation within the model's average execution time.",
+      "Maintain overall confidence above 80% throughout the response.",
+      "Update risk assessments as new telemetry arrives during the scenario."
+    ],
+    "createdAt": "2026-06-14T12:00:00Z",
+    "updatedAt": "2026-06-15T15:00:00Z"
+  },
+  {
+    "id": "SIM-020",
+    "name": "Combined Emergency - Kharkiv",
+    "description": "Simulates a combined emergency event centered on Kharkiv, replaying the full AI decision pipeline from telemetry deviation through executive briefing using incident INC-00022 as the reference case.",
+    "category": "Combined Emergency",
+    "difficulty": "High",
+    "status": "Running",
+    "trigger": "Telemetry deviation cascade matching incident INC-00022 (Power Station Failure - Kharkiv)",
+    "triggerType": "Cyber Signal",
+    "affectedCities": [
+      "CTY-KHA"
+    ],
+    "affectedAssets": [
+      "SHL-KHA-01",
+      "HOS-KHA-05",
+      "SUB-KHA-03",
+      "PWR-KHA-02"
+    ],
+    "affectedPopulation": 279453,
+    "estimatedEnergyLossMWh": 336.4,
+    "estimatedEconomicImpact": 36700.29,
+    "estimatedDurationMinutes": 210,
+    "telemetryChanges": [
+      {
+        "assetId": "SHL-KHA-01",
+        "metric": "riskScore",
+        "changeType": "increase",
+        "magnitude": 44.2
+      },
+      {
+        "assetId": "HOS-KHA-05",
+        "metric": "riskScore",
+        "changeType": "increase",
+        "magnitude": 13.9
+      },
+      {
+        "assetId": "SUB-KHA-03",
+        "metric": "riskScore",
+        "changeType": "increase",
+        "magnitude": 19.2
+      },
+      {
+        "assetId": "PWR-KHA-02",
+        "metric": "riskScore",
+        "changeType": "increase",
+        "magnitude": 17.8
+      }
+    ],
+    "generatedAlertIds": [
+      "ALR-00088",
+      "ALR-00089",
+      "ALR-00090",
+      "ALR-00091"
+    ],
+    "generatedIncidentIds": [
+      "INC-00022"
+    ],
+    "generatedPredictionIds": [
+      "PRED-000086",
+      "PRED-000198",
+      "PRED-000210",
+      "PRED-000244",
+      "PRED-000246",
+      "PRED-000248"
+    ],
+    "generatedRiskAssessmentIds": [
+      "RISK-000056",
+      "RISK-000013",
+      "RISK-000127",
+      "RISK-000110"
+    ],
+    "generatedRecommendationIds": [
+      "REC-000013",
+      "REC-000116",
+      "REC-000164"
+    ],
+    "generatedResponsePlanIds": [
+      "RSP-000021"
+    ],
+    "generatedMissionGroupIds": [
+      "MG-021"
+    ],
+    "generatedMissionIds": [
+      "MSN-00066",
+      "MSN-00067",
+      "MSN-00068",
+      "MSN-00069"
+    ],
+    "generatedResourceAssignments": [
+      "RA-00102",
+      "RA-00103",
+      "RA-00104",
+      "RA-00105",
+      "RA-00106",
+      "RA-00107",
+      "RA-00108"
+    ],
+    "generatedExecutiveInsightIds": [
+      "EXI-0017"
+    ],
+    "weatherConditions": "high wind",
+    "expectedRecoveryTimeMinutes": 464,
+    "expectedRecoveryPercentage": 84.7,
+    "successCriteria": [
+      "All critical hospitals restore backup power within the expected recovery window.",
+      "Mission group reaches at least 90% completion within estimated duration.",
+      "No secondary cascade alerts triggered outside the affected asset set."
+    ],
+    "failureCriteria": [
+      "Any critical hospital exhausts backup power before repair team arrival.",
+      "Mission group stalls due to unresolved resource contention.",
+      "Population protection falls below 70% of the affected total."
+    ],
+    "operatorObjectives": [
+      "Approve the highest-confidence recommendation within 10 minutes of generation.",
+      "Resolve resource contention between competing mission groups.",
+      "Escalate to regional command if risk trend degrades further."
+    ],
+    "aiObjectives": [
+      "Generate an explainable recommendation within the model's average execution time.",
+      "Maintain overall confidence above 80% throughout the response.",
+      "Update risk assessments as new telemetry arrives during the scenario."
+    ],
+    "createdAt": "2026-08-04T12:00:00Z",
+    "updatedAt": "2026-08-05T09:00:00Z"
+  }
+]

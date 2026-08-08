@@ -1,0 +1,3695 @@
+[
+  {
+    "incidentId": "INC-00001",
+    "title": "Power Station Failure - Odesa",
+    "description": "A generation failure at a regional power station is propagating through connected substations and dependent facilities.",
+    "rootCause": "Generation unit malfunction reducing power station output below safe operating capacity.",
+    "severity": "critical",
+    "priority": "critical",
+    "status": "Resources Dispatched",
+    "affectedCities": [
+      "CTY-ODE"
+    ],
+    "affectedAssets": [
+      "PWR-ODE-01",
+      "HOS-ODE-05",
+      "HOS-ODE-04",
+      "GEN-ODE-02"
+    ],
+    "relatedAlerts": [
+      "ALR-00001",
+      "ALR-00002",
+      "ALR-00003",
+      "ALR-00004"
+    ],
+    "timeline": [
+      {
+        "timestamp": "2026-08-06T09:00:00Z",
+        "event": "Hospital Power Failure",
+        "status": "Investigating",
+        "alertId": "ALR-00001"
+      },
+      {
+        "timestamp": "2026-08-06T09:00:00Z",
+        "event": "Hospital Load High",
+        "status": "Investigating",
+        "alertId": "ALR-00002"
+      },
+      {
+        "timestamp": "2026-08-06T09:00:00Z",
+        "event": "Hospital Power Failure",
+        "status": "Active",
+        "alertId": "ALR-00003"
+      },
+      {
+        "timestamp": "2026-08-06T09:00:00Z",
+        "event": "Hospital Power Failure",
+        "status": "Mission Assigned",
+        "alertId": "ALR-00004"
+      }
+    ],
+    "recommendedResponsePlan": "Deploy backup generator to hospital -> Deploy backup generator to reduce grid load -> Deploy backup generator to hospital -> Deploy backup generator to hospital",
+    "estimatedRecoveryTime": 155,
+    "affectedPopulation": 443387,
+    "estimatedEconomicImpact": 151935.73,
+    "estimatedEnergyLoss": 1211.0,
+    "currentStage": "Resolution",
+    "createdAt": "2026-08-06T09:00:00Z",
+    "updatedAt": "2026-08-06T09:00:00Z",
+    "rootCauseAnalysis": "Telemetry deviation on riskScore for asset HOS-ODE-05 (88.7 vs threshold 75) triggered a 4-stage cascade across Odesa infrastructure.",
+    "recommendedResources": [
+      "BAT-ODE-03",
+      "GEN-ODE-03",
+      "RPT-ODE-02"
+    ],
+    "confidenceScore": 74.0,
+    "riskScore": 60.9
+  },
+  {
+    "incidentId": "INC-00002",
+    "title": "Power Station Failure - Kyiv",
+    "description": "A generation failure at a regional power station is propagating through connected substations and dependent facilities.",
+    "rootCause": "Generation unit malfunction reducing power station output below safe operating capacity.",
+    "severity": "critical",
+    "priority": "critical",
+    "status": "Mitigation In Progress",
+    "affectedCities": [
+      "CTY-KYV"
+    ],
+    "affectedAssets": [
+      "RPT-KYV-02",
+      "GEN-KYV-04",
+      "HOS-KYV-03",
+      "FTR-KYV-01"
+    ],
+    "relatedAlerts": [
+      "ALR-00005",
+      "ALR-00006",
+      "ALR-00007",
+      "ALR-00008"
+    ],
+    "timeline": [
+      {
+        "timestamp": "2026-08-06T09:00:00Z",
+        "event": "Hospital Power Failure",
+        "status": "Investigating",
+        "alertId": "ALR-00005"
+      },
+      {
+        "timestamp": "2026-08-06T09:00:00Z",
+        "event": "Critical Asset Health",
+        "status": "In Progress",
+        "alertId": "ALR-00006"
+      },
+      {
+        "timestamp": "2026-08-06T09:00:00Z",
+        "event": "Repair Team Required",
+        "status": "Investigating",
+        "alertId": "ALR-00007"
+      },
+      {
+        "timestamp": "2026-08-06T09:00:00Z",
+        "event": "Infrastructure Risk Elevated",
+        "status": "Dismissed",
+        "alertId": "ALR-00008"
+      }
+    ],
+    "recommendedResponsePlan": "Deploy backup generator to hospital -> Dispatch repair team immediately -> Dispatch nearest available repair team -> Increase inspection frequency",
+    "estimatedRecoveryTime": 401,
+    "affectedPopulation": 266833,
+    "estimatedEconomicImpact": 96490.12,
+    "estimatedEnergyLoss": 906.6,
+    "currentStage": "Resolution",
+    "createdAt": "2026-08-06T09:00:00Z",
+    "updatedAt": "2026-08-06T09:00:00Z",
+    "rootCauseAnalysis": "Telemetry deviation on riskScore for asset HOS-KYV-03 (87.0 vs threshold 75) triggered a 4-stage cascade across Kyiv infrastructure.",
+    "recommendedResources": [
+      "RPT-KYV-03"
+    ],
+    "confidenceScore": 95.2,
+    "riskScore": 82.6
+  },
+  {
+    "incidentId": "INC-00003",
+    "title": "Power Station Failure - Kyiv",
+    "description": "A generation failure at a regional power station is propagating through connected substations and dependent facilities.",
+    "rootCause": "Generation unit malfunction reducing power station output below safe operating capacity.",
+    "severity": "critical",
+    "priority": "critical",
+    "status": "Mitigation In Progress",
+    "affectedCities": [
+      "CTY-KYV"
+    ],
+    "affectedAssets": [
+      "HOS-KYV-08",
+      "RPT-KYV-01",
+      "GEN-KYV-04",
+      "BAT-KYV-02"
+    ],
+    "relatedAlerts": [
+      "ALR-00009",
+      "ALR-00010",
+      "ALR-00011",
+      "ALR-00012"
+    ],
+    "timeline": [
+      {
+        "timestamp": "2026-08-06T09:00:00Z",
+        "event": "Hospital Power Failure",
+        "status": "In Progress",
+        "alertId": "ALR-00009"
+      },
+      {
+        "timestamp": "2026-08-06T09:00:00Z",
+        "event": "Hospital Load High",
+        "status": "Investigating",
+        "alertId": "ALR-00010"
+      },
+      {
+        "timestamp": "2026-08-06T09:00:00Z",
+        "event": "Infrastructure Risk Elevated",
+        "status": "Dismissed",
+        "alertId": "ALR-00011"
+      },
+      {
+        "timestamp": "2026-08-06T09:00:00Z",
+        "event": "Critical Asset Health",
+        "status": "Investigating",
+        "alertId": "ALR-00012"
+      }
+    ],
+    "recommendedResponsePlan": "Deploy backup generator to hospital -> Deploy backup generator to reduce grid load -> Increase inspection frequency -> Dispatch repair team immediately",
+    "estimatedRecoveryTime": 357,
+    "affectedPopulation": 168149,
+    "estimatedEconomicImpact": 115567.81,
+    "estimatedEnergyLoss": 674.2,
+    "currentStage": "Resolution",
+    "createdAt": "2026-08-06T09:00:00Z",
+    "updatedAt": "2026-08-06T09:00:00Z",
+    "rootCauseAnalysis": "Telemetry deviation on riskScore for asset HOS-KYV-08 (84.5 vs threshold 75) triggered a 4-stage cascade across Kyiv infrastructure.",
+    "recommendedResources": [
+      "BAT-KYV-04",
+      "GEN-KYV-05",
+      "RPT-KYV-02"
+    ],
+    "confidenceScore": 70.2,
+    "riskScore": 47.9
+  },
+  {
+    "incidentId": "INC-00004",
+    "title": "Power Station Failure - Lviv",
+    "description": "A generation failure at a regional power station is propagating through connected substations and dependent facilities.",
+    "rootCause": "Generation unit malfunction reducing power station output below safe operating capacity.",
+    "severity": "critical",
+    "priority": "critical",
+    "status": "Resources Dispatched",
+    "affectedCities": [
+      "CTY-LVI"
+    ],
+    "affectedAssets": [
+      "HOS-LVI-03",
+      "GEN-LVI-01",
+      "HOS-LVI-04",
+      "FTR-LVI-01"
+    ],
+    "relatedAlerts": [
+      "ALR-00013",
+      "ALR-00014",
+      "ALR-00015",
+      "ALR-00016"
+    ],
+    "timeline": [
+      {
+        "timestamp": "2026-08-06T09:00:00Z",
+        "event": "Hospital Power Failure",
+        "status": "Mission Assigned",
+        "alertId": "ALR-00013"
+      },
+      {
+        "timestamp": "2026-08-06T09:00:00Z",
+        "event": "Generator Fuel Low",
+        "status": "Acknowledged",
+        "alertId": "ALR-00014"
+      },
+      {
+        "timestamp": "2026-08-06T09:00:00Z",
+        "event": "Signal Strength Degraded",
+        "status": "Active",
+        "alertId": "ALR-00015"
+      },
+      {
+        "timestamp": "2026-08-06T09:00:00Z",
+        "event": "Hospital Power Failure",
+        "status": "In Progress",
+        "alertId": "ALR-00016"
+      }
+    ],
+    "recommendedResponsePlan": "Deploy backup generator to hospital -> Dispatch fuel truck to generator -> Inspect communication network -> Deploy backup generator to hospital",
+    "estimatedRecoveryTime": 266,
+    "affectedPopulation": 90161,
+    "estimatedEconomicImpact": 118424.51,
+    "estimatedEnergyLoss": 917.9,
+    "currentStage": "Resolution",
+    "createdAt": "2026-08-06T09:00:00Z",
+    "updatedAt": "2026-08-06T09:00:00Z",
+    "rootCauseAnalysis": "Telemetry deviation on riskScore for asset HOS-LVI-04 (89.7 vs threshold 75) triggered a 4-stage cascade across Lviv infrastructure.",
+    "recommendedResources": [
+      "BAT-LVI-02",
+      "BAT-LVI-03",
+      "GEN-LVI-01",
+      "GEN-LVI-03",
+      "RPT-LVI-01"
+    ],
+    "confidenceScore": 92.7,
+    "riskScore": 50.2
+  },
+  {
+    "incidentId": "INC-00005",
+    "title": "Power Station Failure - Dnipro",
+    "description": "A generation failure at a regional power station is propagating through connected substations and dependent facilities.",
+    "rootCause": "Generation unit malfunction reducing power station output below safe operating capacity.",
+    "severity": "critical",
+    "priority": "critical",
+    "status": "Investigating",
+    "affectedCities": [
+      "CTY-DNI"
+    ],
+    "affectedAssets": [
+      "GEN-DNI-01",
+      "HOS-DNI-05",
+      "FTR-DNI-01",
+      "RPT-DNI-01"
+    ],
+    "relatedAlerts": [
+      "ALR-00017",
+      "ALR-00018",
+      "ALR-00019",
+      "ALR-00020"
+    ],
+    "timeline": [
+      {
+        "timestamp": "2026-08-06T09:00:00Z",
+        "event": "Hospital Power Failure",
+        "status": "Investigating",
+        "alertId": "ALR-00017"
+      },
+      {
+        "timestamp": "2026-08-06T09:00:00Z",
+        "event": "Generator Maintenance Required",
+        "status": "Investigating",
+        "alertId": "ALR-00018"
+      },
+      {
+        "timestamp": "2026-08-06T09:00:00Z",
+        "event": "Fuel Truck Low Fuel",
+        "status": "Acknowledged",
+        "alertId": "ALR-00019"
+      },
+      {
+        "timestamp": "2026-08-06T09:00:00Z",
+        "event": "Infrastructure Risk Elevated",
+        "status": "Resolved",
+        "alertId": "ALR-00020"
+      }
+    ],
+    "recommendedResponsePlan": "Deploy backup generator to hospital -> Schedule generator maintenance -> Refuel truck at nearest depot -> Increase inspection frequency",
+    "estimatedRecoveryTime": 411,
+    "affectedPopulation": 116511,
+    "estimatedEconomicImpact": 62947.26,
+    "estimatedEnergyLoss": 351.5,
+    "currentStage": "Resolution",
+    "createdAt": "2026-08-06T09:00:00Z",
+    "updatedAt": "2026-08-06T09:00:00Z",
+    "rootCauseAnalysis": "Telemetry deviation on riskScore for asset HOS-DNI-05 (81.4 vs threshold 75) triggered a 4-stage cascade across Dnipro infrastructure.",
+    "recommendedResources": [
+      "RPT-DNI-02"
+    ],
+    "confidenceScore": 76.7,
+    "riskScore": 78.6
+  },
+  {
+    "incidentId": "INC-00006",
+    "title": "Power Station Failure - Dnipro",
+    "description": "A generation failure at a regional power station is propagating through connected substations and dependent facilities.",
+    "rootCause": "Generation unit malfunction reducing power station output below safe operating capacity.",
+    "severity": "critical",
+    "priority": "critical",
+    "status": "Resources Dispatched",
+    "affectedCities": [
+      "CTY-DNI"
+    ],
+    "affectedAssets": [
+      "HOS-DNI-02",
+      "GEN-DNI-02",
+      "PWR-DNI-01",
+      "FTR-DNI-02",
+      "RPT-DNI-02",
+      "SUB-DNI-03"
+    ],
+    "relatedAlerts": [
+      "ALR-00021",
+      "ALR-00022",
+      "ALR-00023",
+      "ALR-00024",
+      "ALR-00025",
+      "ALR-00026"
+    ],
+    "timeline": [
+      {
+        "timestamp": "2026-08-06T09:00:00Z",
+        "event": "Hospital Power Failure",
+        "status": "Investigating",
+        "alertId": "ALR-00021"
+      },
+      {
+        "timestamp": "2026-08-06T09:00:00Z",
+        "event": "Substation Overload",
+        "status": "Acknowledged",
+        "alertId": "ALR-00022"
+      },
+      {
+        "timestamp": "2026-08-06T09:00:00Z",
+        "event": "Hospital Load High",
+        "status": "In Progress",
+        "alertId": "ALR-00023"
+      },
+      {
+        "timestamp": "2026-08-06T09:00:00Z",
+        "event": "Generator Maintenance Required",
+        "status": "Mission Assigned",
+        "alertId": "ALR-00024"
+      },
+      {
+        "timestamp": "2026-08-06T09:00:00Z",
+        "event": "Weather Watch",
+        "status": "Dismissed",
+        "alertId": "ALR-00025"
+      },
+      {
+        "timestamp": "2026-08-06T09:00:00Z",
+        "event": "Signal Strength Degraded",
+        "status": "Dismissed",
+        "alertId": "ALR-00026"
+      }
+    ],
+    "recommendedResponsePlan": "Deploy backup generator to hospital -> Redistribute load across substations -> Deploy backup generator to reduce grid load -> Schedule generator maintenance -> Continue routine weather monitoring -> Inspect communication network",
+    "estimatedRecoveryTime": 602,
+    "affectedPopulation": 518113,
+    "estimatedEconomicImpact": 88542.92,
+    "estimatedEnergyLoss": 749.3,
+    "currentStage": "Resolution",
+    "createdAt": "2026-08-06T09:00:00Z",
+    "updatedAt": "2026-08-06T09:00:00Z",
+    "rootCauseAnalysis": "Telemetry deviation on loadPercentage for asset PWR-DNI-01 (97.0 vs threshold 90) triggered a 6-stage cascade across Dnipro infrastructure.",
+    "recommendedResources": [
+      "BAT-DNI-02",
+      "FTR-DNI-02",
+      "GEN-DNI-03",
+      "RPT-DNI-01"
+    ],
+    "confidenceScore": 83.7,
+    "riskScore": 70.5
+  },
+  {
+    "incidentId": "INC-00007",
+    "title": "Power Station Failure - Odesa",
+    "description": "A generation failure at a regional power station is propagating through connected substations and dependent facilities.",
+    "rootCause": "Generation unit malfunction reducing power station output below safe operating capacity.",
+    "severity": "critical",
+    "priority": "critical",
+    "status": "Mitigation In Progress",
+    "affectedCities": [
+      "CTY-ODE"
+    ],
+    "affectedAssets": [
+      "SUB-ODE-03",
+      "HOS-ODE-05",
+      "SHL-ODE-05",
+      "GEN-ODE-03"
+    ],
+    "relatedAlerts": [
+      "ALR-00027",
+      "ALR-00028",
+      "ALR-00029",
+      "ALR-00030"
+    ],
+    "timeline": [
+      {
+        "timestamp": "2026-08-06T09:00:00Z",
+        "event": "Substation Overload",
+        "status": "Active",
+        "alertId": "ALR-00027"
+      },
+      {
+        "timestamp": "2026-08-06T09:00:00Z",
+        "event": "Hospital Backup Runtime Reduced",
+        "status": "In Progress",
+        "alertId": "ALR-00028"
+      },
+      {
+        "timestamp": "2026-08-06T09:00:00Z",
+        "event": "Hospital Load High",
+        "status": "In Progress",
+        "alertId": "ALR-00029"
+      },
+      {
+        "timestamp": "2026-08-06T09:00:00Z",
+        "event": "Critical Asset Health",
+        "status": "In Progress",
+        "alertId": "ALR-00030"
+      }
+    ],
+    "recommendedResponsePlan": "Redistribute load across substations -> Prioritize fuel delivery to hospital generator -> Deploy backup generator to reduce grid load -> Dispatch repair team immediately",
+    "estimatedRecoveryTime": 300,
+    "affectedPopulation": 114764,
+    "estimatedEconomicImpact": 93311.72,
+    "estimatedEnergyLoss": 750.8,
+    "currentStage": "Resolution",
+    "createdAt": "2026-08-06T09:00:00Z",
+    "updatedAt": "2026-08-06T09:00:00Z",
+    "rootCauseAnalysis": "Telemetry deviation on loadPercentage for asset SUB-ODE-03 (94.7 vs threshold 90) triggered a 4-stage cascade across Odesa infrastructure.",
+    "recommendedResources": [
+      "BAT-ODE-02",
+      "BAT-ODE-03",
+      "GEN-ODE-02",
+      "RPT-ODE-01"
+    ],
+    "confidenceScore": 95.5,
+    "riskScore": 82.7
+  },
+  {
+    "incidentId": "INC-00008",
+    "title": "Power Station Failure - Mykolaiv",
+    "description": "A generation failure at a regional power station is propagating through connected substations and dependent facilities.",
+    "rootCause": "Generation unit malfunction reducing power station output below safe operating capacity.",
+    "severity": "critical",
+    "priority": "critical",
+    "status": "Detected",
+    "affectedCities": [
+      "CTY-MYK"
+    ],
+    "affectedAssets": [
+      "HOS-MYK-01",
+      "GEN-MYK-02",
+      "FTR-MYK-01"
+    ],
+    "relatedAlerts": [
+      "ALR-00031",
+      "ALR-00032",
+      "ALR-00033",
+      "ALR-00034"
+    ],
+    "timeline": [
+      {
+        "timestamp": "2026-08-06T09:00:00Z",
+        "event": "Hospital Load High",
+        "status": "Acknowledged",
+        "alertId": "ALR-00031"
+      },
+      {
+        "timestamp": "2026-08-06T09:00:00Z",
+        "event": "Critical Asset Health",
+        "status": "Active",
+        "alertId": "ALR-00032"
+      },
+      {
+        "timestamp": "2026-08-06T09:00:00Z",
+        "event": "Signal Strength Degraded",
+        "status": "Dismissed",
+        "alertId": "ALR-00033"
+      },
+      {
+        "timestamp": "2026-08-06T09:00:00Z",
+        "event": "Hospital Load High",
+        "status": "Acknowledged",
+        "alertId": "ALR-00034"
+      }
+    ],
+    "recommendedResponsePlan": "Deploy backup generator to reduce grid load -> Dispatch repair team immediately -> Inspect communication network -> Deploy backup generator to reduce grid load",
+    "estimatedRecoveryTime": 322,
+    "affectedPopulation": 13844,
+    "estimatedEconomicImpact": 74609.95,
+    "estimatedEnergyLoss": 622.7,
+    "currentStage": "Resolution",
+    "createdAt": "2026-08-06T09:00:00Z",
+    "updatedAt": "2026-08-06T09:00:00Z",
+    "rootCauseAnalysis": "Telemetry deviation on riskScore for asset HOS-MYK-01 (83.9 vs threshold 75) triggered a 4-stage cascade across Mykolaiv infrastructure.",
+    "recommendedResources": [],
+    "confidenceScore": 72.3,
+    "riskScore": 89.0
+  },
+  {
+    "incidentId": "INC-00009",
+    "title": "Power Station Failure - Zaporizhzhia",
+    "description": "A generation failure at a regional power station is propagating through connected substations and dependent facilities.",
+    "rootCause": "Generation unit malfunction reducing power station output below safe operating capacity.",
+    "severity": "high",
+    "priority": "high",
+    "status": "Mitigation In Progress",
+    "affectedCities": [
+      "CTY-ZAP"
+    ],
+    "affectedAssets": [
+      "SUB-ZAP-02",
+      "HOS-ZAP-01",
+      "RPT-ZAP-02"
+    ],
+    "relatedAlerts": [
+      "ALR-00035",
+      "ALR-00036",
+      "ALR-00037",
+      "ALR-00038"
+    ],
+    "timeline": [
+      {
+        "timestamp": "2026-08-06T09:00:00Z",
+        "event": "Substation Overload",
+        "status": "In Progress",
+        "alertId": "ALR-00035"
+      },
+      {
+        "timestamp": "2026-08-06T09:00:00Z",
+        "event": "Hospital Load High",
+        "status": "Acknowledged",
+        "alertId": "ALR-00036"
+      },
+      {
+        "timestamp": "2026-08-06T09:00:00Z",
+        "event": "Signal Strength Degraded",
+        "status": "Active",
+        "alertId": "ALR-00037"
+      },
+      {
+        "timestamp": "2026-08-06T09:00:00Z",
+        "event": "Substation Overload",
+        "status": "Investigating",
+        "alertId": "ALR-00038"
+      }
+    ],
+    "recommendedResponsePlan": "Redistribute load across substations -> Deploy backup generator to reduce grid load -> Inspect communication network -> Redistribute load across substations",
+    "estimatedRecoveryTime": 304,
+    "affectedPopulation": 240821,
+    "estimatedEconomicImpact": 56183.65,
+    "estimatedEnergyLoss": 643.3,
+    "currentStage": "Resolution",
+    "createdAt": "2026-08-06T09:00:00Z",
+    "updatedAt": "2026-08-06T09:00:00Z",
+    "rootCauseAnalysis": "Telemetry deviation on loadPercentage for asset SUB-ZAP-02 (93.1 vs threshold 90) triggered a 4-stage cascade across Zaporizhzhia infrastructure.",
+    "recommendedResources": [
+      "GEN-ZAP-02",
+      "RPT-ZAP-01"
+    ],
+    "confidenceScore": 75.3,
+    "riskScore": 72.9
+  },
+  {
+    "incidentId": "INC-00010",
+    "title": "Power Station Failure - Kherson",
+    "description": "A generation failure at a regional power station is propagating through connected substations and dependent facilities.",
+    "rootCause": "Generation unit malfunction reducing power station output below safe operating capacity.",
+    "severity": "high",
+    "priority": "high",
+    "status": "Mitigation In Progress",
+    "affectedCities": [
+      "CTY-KHE"
+    ],
+    "affectedAssets": [
+      "HOS-KHE-01",
+      "GEN-KHE-01",
+      "HOS-KHE-02",
+      "SHL-KHE-03"
+    ],
+    "relatedAlerts": [
+      "ALR-00039",
+      "ALR-00040",
+      "ALR-00041",
+      "ALR-00042"
+    ],
+    "timeline": [
+      {
+        "timestamp": "2026-08-06T09:00:00Z",
+        "event": "Hospital Load High",
+        "status": "In Progress",
+        "alertId": "ALR-00039"
+      },
+      {
+        "timestamp": "2026-08-06T09:00:00Z",
+        "event": "Infrastructure Risk Elevated",
+        "status": "Resolved",
+        "alertId": "ALR-00040"
+      },
+      {
+        "timestamp": "2026-08-06T09:00:00Z",
+        "event": "Repair Team Required",
+        "status": "Investigating",
+        "alertId": "ALR-00041"
+      },
+      {
+        "timestamp": "2026-08-06T09:00:00Z",
+        "event": "Hospital Load High",
+        "status": "Investigating",
+        "alertId": "ALR-00042"
+      }
+    ],
+    "recommendedResponsePlan": "Deploy backup generator to reduce grid load -> Increase inspection frequency -> Dispatch nearest available repair team -> Deploy backup generator to reduce grid load",
+    "estimatedRecoveryTime": 396,
+    "affectedPopulation": 26195,
+    "estimatedEconomicImpact": 58117.15,
+    "estimatedEnergyLoss": 632.4,
+    "currentStage": "Resolution",
+    "createdAt": "2026-08-06T09:00:00Z",
+    "updatedAt": "2026-08-06T09:00:00Z",
+    "rootCauseAnalysis": "Telemetry deviation on riskScore for asset HOS-KHE-02 (84.0 vs threshold 75) triggered a 4-stage cascade across Kherson infrastructure.",
+    "recommendedResources": [
+      "BAT-KHE-01",
+      "GEN-KHE-02",
+      "RPT-KHE-01"
+    ],
+    "confidenceScore": 76.0,
+    "riskScore": 35.4
+  },
+  {
+    "incidentId": "INC-00011",
+    "title": "Power Station Failure - Kharkiv",
+    "description": "A generation failure at a regional power station is propagating through connected substations and dependent facilities.",
+    "rootCause": "Generation unit malfunction reducing power station output below safe operating capacity.",
+    "severity": "critical",
+    "priority": "critical",
+    "status": "Resources Dispatched",
+    "affectedCities": [
+      "CTY-KHA"
+    ],
+    "affectedAssets": [
+      "BAT-KHA-02",
+      "SHL-KHA-08",
+      "HOS-KHA-04",
+      "GEN-KHA-03"
+    ],
+    "relatedAlerts": [
+      "ALR-00043",
+      "ALR-00044",
+      "ALR-00045",
+      "ALR-00046"
+    ],
+    "timeline": [
+      {
+        "timestamp": "2026-08-06T09:00:00Z",
+        "event": "Hospital Load High",
+        "status": "Mission Assigned",
+        "alertId": "ALR-00043"
+      },
+      {
+        "timestamp": "2026-08-06T09:00:00Z",
+        "event": "Generator Runtime Exceeded",
+        "status": "In Progress",
+        "alertId": "ALR-00044"
+      },
+      {
+        "timestamp": "2026-08-06T09:00:00Z",
+        "event": "Critical Asset Health",
+        "status": "Mission Assigned",
+        "alertId": "ALR-00045"
+      },
+      {
+        "timestamp": "2026-08-06T09:00:00Z",
+        "event": "Critical Asset Health",
+        "status": "Mission Assigned",
+        "alertId": "ALR-00046"
+      }
+    ],
+    "recommendedResponsePlan": "Deploy backup generator to reduce grid load -> Schedule generator maintenance -> Dispatch repair team immediately -> Dispatch repair team immediately",
+    "estimatedRecoveryTime": 363,
+    "affectedPopulation": 68772,
+    "estimatedEconomicImpact": 100826.2,
+    "estimatedEnergyLoss": 1041.2,
+    "currentStage": "Resolution",
+    "createdAt": "2026-08-06T09:00:00Z",
+    "updatedAt": "2026-08-06T09:00:00Z",
+    "rootCauseAnalysis": "Telemetry deviation on riskScore for asset HOS-KHA-04 (77.3 vs threshold 75) triggered a 4-stage cascade across Kharkiv infrastructure.",
+    "recommendedResources": [
+      "BAT-KHA-02",
+      "FTR-KHA-01",
+      "GEN-KHA-01",
+      "RPT-KHA-01",
+      "RPT-KHA-02"
+    ],
+    "confidenceScore": 86.5,
+    "riskScore": 48.7
+  },
+  {
+    "incidentId": "INC-00012",
+    "title": "Power Station Failure - Kharkiv",
+    "description": "A generation failure at a regional power station is propagating through connected substations and dependent facilities.",
+    "rootCause": "Generation unit malfunction reducing power station output below safe operating capacity.",
+    "severity": "high",
+    "priority": "high",
+    "status": "Resources Dispatched",
+    "affectedCities": [
+      "CTY-KHA"
+    ],
+    "affectedAssets": [
+      "HOS-KHA-01",
+      "SHL-KHA-04",
+      "GEN-KHA-01",
+      "BAT-KHA-02"
+    ],
+    "relatedAlerts": [
+      "ALR-00047",
+      "ALR-00048",
+      "ALR-00049",
+      "ALR-00050"
+    ],
+    "timeline": [
+      {
+        "timestamp": "2026-08-06T09:00:00Z",
+        "event": "Hospital Load High",
+        "status": "In Progress",
+        "alertId": "ALR-00047"
+      },
+      {
+        "timestamp": "2026-08-06T09:00:00Z",
+        "event": "Infrastructure Risk Elevated",
+        "status": "Active",
+        "alertId": "ALR-00048"
+      },
+      {
+        "timestamp": "2026-08-06T09:00:00Z",
+        "event": "Repair Team Required",
+        "status": "Acknowledged",
+        "alertId": "ALR-00049"
+      },
+      {
+        "timestamp": "2026-08-06T09:00:00Z",
+        "event": "Repair Team Required",
+        "status": "Mission Assigned",
+        "alertId": "ALR-00050"
+      }
+    ],
+    "recommendedResponsePlan": "Deploy backup generator to reduce grid load -> Increase inspection frequency -> Dispatch nearest available repair team -> Dispatch nearest available repair team",
+    "estimatedRecoveryTime": 443,
+    "affectedPopulation": 89865,
+    "estimatedEconomicImpact": 46317.4,
+    "estimatedEnergyLoss": 523.7,
+    "currentStage": "Resolution",
+    "createdAt": "2026-08-06T09:00:00Z",
+    "updatedAt": "2026-08-06T09:00:00Z",
+    "rootCauseAnalysis": "Telemetry deviation on riskScore for asset HOS-KHA-01 (76.4 vs threshold 75) triggered a 4-stage cascade across Kharkiv infrastructure.",
+    "recommendedResources": [
+      "BAT-KHA-01",
+      "GEN-KHA-01",
+      "RPT-KHA-01",
+      "RPT-KHA-02"
+    ],
+    "confidenceScore": 70.7,
+    "riskScore": 65.4
+  },
+  {
+    "incidentId": "INC-00013",
+    "title": "Power Station Failure - Chernihiv",
+    "description": "A generation failure at a regional power station is propagating through connected substations and dependent facilities.",
+    "rootCause": "Generation unit malfunction reducing power station output below safe operating capacity.",
+    "severity": "high",
+    "priority": "high",
+    "status": "Resources Dispatched",
+    "affectedCities": [
+      "CTY-CHE"
+    ],
+    "affectedAssets": [
+      "SUB-CHE-02",
+      "HOS-CHE-01",
+      "SUB-CHE-01",
+      "SHL-CHE-02"
+    ],
+    "relatedAlerts": [
+      "ALR-00051",
+      "ALR-00052",
+      "ALR-00053",
+      "ALR-00054"
+    ],
+    "timeline": [
+      {
+        "timestamp": "2026-08-06T09:00:00Z",
+        "event": "Substation Overload",
+        "status": "Mission Assigned",
+        "alertId": "ALR-00051"
+      },
+      {
+        "timestamp": "2026-08-06T09:00:00Z",
+        "event": "Hospital Load High",
+        "status": "In Progress",
+        "alertId": "ALR-00052"
+      },
+      {
+        "timestamp": "2026-08-06T09:00:00Z",
+        "event": "Repair Team Required",
+        "status": "In Progress",
+        "alertId": "ALR-00053"
+      },
+      {
+        "timestamp": "2026-08-06T09:00:00Z",
+        "event": "Substation Overload",
+        "status": "Mission Assigned",
+        "alertId": "ALR-00054"
+      }
+    ],
+    "recommendedResponsePlan": "Redistribute load across substations -> Deploy backup generator to reduce grid load -> Dispatch nearest available repair team -> Redistribute load across substations",
+    "estimatedRecoveryTime": 269,
+    "affectedPopulation": 83746,
+    "estimatedEconomicImpact": 59458.81,
+    "estimatedEnergyLoss": 678.3,
+    "currentStage": "Resolution",
+    "createdAt": "2026-08-06T09:00:00Z",
+    "updatedAt": "2026-08-06T09:00:00Z",
+    "rootCauseAnalysis": "Telemetry deviation on riskScore for asset SUB-CHE-01 (79.5 vs threshold 75) triggered a 4-stage cascade across Chernihiv infrastructure.",
+    "recommendedResources": [
+      "BAT-CHE-01",
+      "GEN-CHE-01",
+      "GEN-CHE-02",
+      "RPT-CHE-01"
+    ],
+    "confidenceScore": 74.0,
+    "riskScore": 85.6
+  },
+  {
+    "incidentId": "INC-00014",
+    "title": "Power Station Failure - Sumy",
+    "description": "A generation failure at a regional power station is propagating through connected substations and dependent facilities.",
+    "rootCause": "Generation unit malfunction reducing power station output below safe operating capacity.",
+    "severity": "high",
+    "priority": "high",
+    "status": "Resources Dispatched",
+    "affectedCities": [
+      "CTY-SUM"
+    ],
+    "affectedAssets": [
+      "FTR-SUM-01",
+      "GEN-SUM-01",
+      "SUB-SUM-01",
+      "PWR-SUM-01",
+      "HOS-SUM-01"
+    ],
+    "relatedAlerts": [
+      "ALR-00055",
+      "ALR-00056",
+      "ALR-00057",
+      "ALR-00058",
+      "ALR-00059"
+    ],
+    "timeline": [
+      {
+        "timestamp": "2026-08-06T09:00:00Z",
+        "event": "Hospital Load High",
+        "status": "Mission Assigned",
+        "alertId": "ALR-00055"
+      },
+      {
+        "timestamp": "2026-08-06T09:00:00Z",
+        "event": "Substation Overload",
+        "status": "Active",
+        "alertId": "ALR-00056"
+      },
+      {
+        "timestamp": "2026-08-06T09:00:00Z",
+        "event": "Hospital Backup Runtime Reduced",
+        "status": "Acknowledged",
+        "alertId": "ALR-00057"
+      },
+      {
+        "timestamp": "2026-08-06T09:00:00Z",
+        "event": "Hospital Backup Runtime Reduced",
+        "status": "In Progress",
+        "alertId": "ALR-00058"
+      },
+      {
+        "timestamp": "2026-08-06T09:00:00Z",
+        "event": "Fuel Truck Delay",
+        "status": "Resolved",
+        "alertId": "ALR-00059"
+      }
+    ],
+    "recommendedResponsePlan": "Deploy backup generator to reduce grid load -> Redistribute load across substations -> Prioritize fuel delivery to hospital generator -> Prioritize fuel delivery to hospital generator -> Monitor fuel truck route progress",
+    "estimatedRecoveryTime": 364,
+    "affectedPopulation": 106920,
+    "estimatedEconomicImpact": 50235.12,
+    "estimatedEnergyLoss": 458.2,
+    "currentStage": "Resolution",
+    "createdAt": "2026-08-06T09:00:00Z",
+    "updatedAt": "2026-08-06T09:00:00Z",
+    "rootCauseAnalysis": "Telemetry deviation on loadPercentage for asset PWR-SUM-01 (96.6 vs threshold 90) triggered a 5-stage cascade across Sumy infrastructure.",
+    "recommendedResources": [
+      "BAT-SUM-01",
+      "FTR-SUM-01",
+      "GEN-SUM-01",
+      "GEN-SUM-02",
+      "RPT-SUM-01"
+    ],
+    "confidenceScore": 95.8,
+    "riskScore": 43.3
+  },
+  {
+    "incidentId": "INC-00015",
+    "title": "Power Station Failure - Zaporizhzhia",
+    "description": "A generation failure at a regional power station is propagating through connected substations and dependent facilities.",
+    "rootCause": "Generation unit malfunction reducing power station output below safe operating capacity.",
+    "severity": "high",
+    "priority": "high",
+    "status": "Resources Dispatched",
+    "affectedCities": [
+      "CTY-ZAP"
+    ],
+    "affectedAssets": [
+      "SHL-ZAP-05",
+      "SUB-ZAP-02",
+      "HOS-ZAP-02",
+      "HOS-ZAP-04"
+    ],
+    "relatedAlerts": [
+      "ALR-00060",
+      "ALR-00061",
+      "ALR-00062",
+      "ALR-00063"
+    ],
+    "timeline": [
+      {
+        "timestamp": "2026-08-06T09:00:00Z",
+        "event": "Hospital Load High",
+        "status": "Mission Assigned",
+        "alertId": "ALR-00060"
+      },
+      {
+        "timestamp": "2026-08-06T09:00:00Z",
+        "event": "Shelter Battery Low",
+        "status": "Resolved",
+        "alertId": "ALR-00061"
+      },
+      {
+        "timestamp": "2026-08-06T09:00:00Z",
+        "event": "Generator Maintenance Required",
+        "status": "In Progress",
+        "alertId": "ALR-00062"
+      },
+      {
+        "timestamp": "2026-08-06T09:00:00Z",
+        "event": "Hospital Backup Runtime Reduced",
+        "status": "Dismissed",
+        "alertId": "ALR-00063"
+      }
+    ],
+    "recommendedResponsePlan": "Deploy backup generator to reduce grid load -> Schedule shelter battery recharge -> Schedule generator maintenance -> Prioritize fuel delivery to hospital generator",
+    "estimatedRecoveryTime": 390,
+    "affectedPopulation": 126111,
+    "estimatedEconomicImpact": 42516.19,
+    "estimatedEnergyLoss": 268.6,
+    "currentStage": "Resolution",
+    "createdAt": "2026-08-06T09:00:00Z",
+    "updatedAt": "2026-08-06T09:00:00Z",
+    "rootCauseAnalysis": "Telemetry deviation on riskScore for asset HOS-ZAP-04 (74.1 vs threshold 75) triggered a 4-stage cascade across Zaporizhzhia infrastructure.",
+    "recommendedResources": [
+      "BAT-ZAP-01",
+      "FTR-ZAP-02",
+      "GEN-ZAP-02",
+      "GEN-ZAP-03",
+      "RPT-ZAP-01"
+    ],
+    "confidenceScore": 85.0,
+    "riskScore": 51.2
+  },
+  {
+    "incidentId": "INC-00016",
+    "title": "Power Station Failure - Chernihiv",
+    "description": "A generation failure at a regional power station is propagating through connected substations and dependent facilities.",
+    "rootCause": "Generation unit malfunction reducing power station output below safe operating capacity.",
+    "severity": "high",
+    "priority": "high",
+    "status": "Mitigation In Progress",
+    "affectedCities": [
+      "CTY-CHE"
+    ],
+    "affectedAssets": [
+      "SUB-CHE-02",
+      "HOS-CHE-01",
+      "SHL-CHE-03",
+      "BAT-CHE-02"
+    ],
+    "relatedAlerts": [
+      "ALR-00064",
+      "ALR-00065",
+      "ALR-00066",
+      "ALR-00067"
+    ],
+    "timeline": [
+      {
+        "timestamp": "2026-08-06T09:00:00Z",
+        "event": "Substation Overload",
+        "status": "Acknowledged",
+        "alertId": "ALR-00064"
+      },
+      {
+        "timestamp": "2026-08-06T09:00:00Z",
+        "event": "Hospital Battery Advisory",
+        "status": "Active",
+        "alertId": "ALR-00065"
+      },
+      {
+        "timestamp": "2026-08-06T09:00:00Z",
+        "event": "Shelter Battery Low",
+        "status": "In Progress",
+        "alertId": "ALR-00066"
+      },
+      {
+        "timestamp": "2026-08-06T09:00:00Z",
+        "event": "Battery Unit Low Charge",
+        "status": "Dismissed",
+        "alertId": "ALR-00067"
+      }
+    ],
+    "recommendedResponsePlan": "Redistribute load across substations -> Monitor hospital battery trend -> Schedule shelter battery recharge -> Route battery unit to charging station",
+    "estimatedRecoveryTime": 411,
+    "affectedPopulation": 40140,
+    "estimatedEconomicImpact": 30728.64,
+    "estimatedEnergyLoss": 283.1,
+    "currentStage": "Resolution",
+    "createdAt": "2026-08-06T09:00:00Z",
+    "updatedAt": "2026-08-06T09:00:00Z",
+    "rootCauseAnalysis": "Telemetry deviation on riskScore for asset SUB-CHE-02 (76.4 vs threshold 75) triggered a 4-stage cascade across Chernihiv infrastructure.",
+    "recommendedResources": [
+      "BAT-CHE-01"
+    ],
+    "confidenceScore": 82.9,
+    "riskScore": 56.8
+  },
+  {
+    "incidentId": "INC-00017",
+    "title": "Warehouse Fuel Shortage Cascade - Kyiv",
+    "description": "Depleted fuel reserves at a logistics warehouse are delaying resupply missions to dependent generators and hospitals.",
+    "rootCause": "Warehouse fuel stock depleted below restock threshold, delaying downstream fuel deliveries.",
+    "severity": "critical",
+    "priority": "critical",
+    "status": "Investigating",
+    "affectedCities": [
+      "CTY-KYV"
+    ],
+    "affectedAssets": [
+      "GEN-KYV-04",
+      "WH-KYV-02",
+      "SHL-KYV-07",
+      "HOS-KYV-01"
+    ],
+    "relatedAlerts": [
+      "ALR-00068",
+      "ALR-00069",
+      "ALR-00070",
+      "ALR-00071"
+    ],
+    "timeline": [
+      {
+        "timestamp": "2026-08-06T09:00:00Z",
+        "event": "Repair Team Required",
+        "status": "Investigating",
+        "alertId": "ALR-00068"
+      },
+      {
+        "timestamp": "2026-08-06T09:00:00Z",
+        "event": "Generator Maintenance Required",
+        "status": "Acknowledged",
+        "alertId": "ALR-00069"
+      },
+      {
+        "timestamp": "2026-08-06T09:00:00Z",
+        "event": "Hospital Backup Runtime Reduced",
+        "status": "Investigating",
+        "alertId": "ALR-00070"
+      },
+      {
+        "timestamp": "2026-08-06T09:00:00Z",
+        "event": "Critical Asset Health",
+        "status": "Investigating",
+        "alertId": "ALR-00071"
+      }
+    ],
+    "recommendedResponsePlan": "Dispatch nearest available repair team -> Schedule generator maintenance -> Prioritize fuel delivery to hospital generator -> Dispatch repair team immediately",
+    "estimatedRecoveryTime": 423,
+    "affectedPopulation": 98051,
+    "estimatedEconomicImpact": 90597.35,
+    "estimatedEnergyLoss": 577.3,
+    "currentStage": "Resolution",
+    "createdAt": "2026-08-06T09:00:00Z",
+    "updatedAt": "2026-08-06T09:00:00Z",
+    "rootCauseAnalysis": "Telemetry deviation on fuelPercentage for asset WH-KYV-02 (17.6 vs threshold 15) triggered a 4-stage cascade across Kyiv infrastructure.",
+    "recommendedResources": [],
+    "confidenceScore": 77.0,
+    "riskScore": 40.2
+  },
+  {
+    "incidentId": "INC-00018",
+    "title": "Power Station Failure - Sumy",
+    "description": "A generation failure at a regional power station is propagating through connected substations and dependent facilities.",
+    "rootCause": "Generation unit malfunction reducing power station output below safe operating capacity.",
+    "severity": "high",
+    "priority": "high",
+    "status": "Resources Dispatched",
+    "affectedCities": [
+      "CTY-SUM"
+    ],
+    "affectedAssets": [
+      "SHL-SUM-04",
+      "SUB-SUM-01",
+      "PWR-SUM-01",
+      "HOS-SUM-03"
+    ],
+    "relatedAlerts": [
+      "ALR-00072",
+      "ALR-00073",
+      "ALR-00074",
+      "ALR-00075"
+    ],
+    "timeline": [
+      {
+        "timestamp": "2026-08-06T09:00:00Z",
+        "event": "Substation Overload",
+        "status": "In Progress",
+        "alertId": "ALR-00072"
+      },
+      {
+        "timestamp": "2026-08-06T09:00:00Z",
+        "event": "Hospital Backup Runtime Reduced",
+        "status": "Investigating",
+        "alertId": "ALR-00073"
+      },
+      {
+        "timestamp": "2026-08-06T09:00:00Z",
+        "event": "Repair Team Required",
+        "status": "Mission Assigned",
+        "alertId": "ALR-00074"
+      },
+      {
+        "timestamp": "2026-08-06T09:00:00Z",
+        "event": "Infrastructure Risk Elevated",
+        "status": "In Progress",
+        "alertId": "ALR-00075"
+      }
+    ],
+    "recommendedResponsePlan": "Redistribute load across substations -> Prioritize fuel delivery to hospital generator -> Dispatch nearest available repair team -> Increase inspection frequency",
+    "estimatedRecoveryTime": 455,
+    "affectedPopulation": 45637,
+    "estimatedEconomicImpact": 50877.32,
+    "estimatedEnergyLoss": 381.8,
+    "currentStage": "Resolution",
+    "createdAt": "2026-08-06T09:00:00Z",
+    "updatedAt": "2026-08-06T09:00:00Z",
+    "rootCauseAnalysis": "Telemetry deviation on riskScore for asset SUB-SUM-01 (74.7 vs threshold 75) triggered a 4-stage cascade across Sumy infrastructure.",
+    "recommendedResources": [
+      "GEN-SUM-01",
+      "RPT-SUM-01"
+    ],
+    "confidenceScore": 86.2,
+    "riskScore": 44.9
+  },
+  {
+    "incidentId": "INC-00019",
+    "title": "Power Station Failure - Odesa",
+    "description": "A generation failure at a regional power station is propagating through connected substations and dependent facilities.",
+    "rootCause": "Generation unit malfunction reducing power station output below safe operating capacity.",
+    "severity": "high",
+    "priority": "high",
+    "status": "Resources Dispatched",
+    "affectedCities": [
+      "CTY-ODE"
+    ],
+    "affectedAssets": [
+      "SUB-ODE-03",
+      "HOS-ODE-05",
+      "PWR-ODE-02",
+      "GEN-ODE-03"
+    ],
+    "relatedAlerts": [
+      "ALR-00076",
+      "ALR-00077",
+      "ALR-00078",
+      "ALR-00079"
+    ],
+    "timeline": [
+      {
+        "timestamp": "2026-08-06T09:00:00Z",
+        "event": "Hospital Load High",
+        "status": "Investigating",
+        "alertId": "ALR-00076"
+      },
+      {
+        "timestamp": "2026-08-06T09:00:00Z",
+        "event": "Generator Maintenance Required",
+        "status": "Resolved",
+        "alertId": "ALR-00077"
+      },
+      {
+        "timestamp": "2026-08-06T09:00:00Z",
+        "event": "Hospital Backup Runtime Reduced",
+        "status": "Mission Assigned",
+        "alertId": "ALR-00078"
+      },
+      {
+        "timestamp": "2026-08-06T09:00:00Z",
+        "event": "Generator Runtime Exceeded",
+        "status": "Resolved",
+        "alertId": "ALR-00079"
+      }
+    ],
+    "recommendedResponsePlan": "Deploy backup generator to reduce grid load -> Schedule generator maintenance -> Prioritize fuel delivery to hospital generator -> Schedule generator maintenance",
+    "estimatedRecoveryTime": 374,
+    "affectedPopulation": 247346,
+    "estimatedEconomicImpact": 35860.92,
+    "estimatedEnergyLoss": 276.8,
+    "currentStage": "Resolution",
+    "createdAt": "2026-08-06T09:00:00Z",
+    "updatedAt": "2026-08-06T09:00:00Z",
+    "rootCauseAnalysis": "Telemetry deviation on loadPercentage for asset PWR-ODE-02 (87.5 vs threshold 90) triggered a 4-stage cascade across Odesa infrastructure.",
+    "recommendedResources": [
+      "BAT-ODE-02",
+      "FTR-ODE-01",
+      "FTR-ODE-02",
+      "GEN-ODE-02",
+      "RPT-ODE-02"
+    ],
+    "confidenceScore": 78.7,
+    "riskScore": 66.3
+  },
+  {
+    "incidentId": "INC-00020",
+    "title": "Power Station Failure - Lviv",
+    "description": "A generation failure at a regional power station is propagating through connected substations and dependent facilities.",
+    "rootCause": "Generation unit malfunction reducing power station output below safe operating capacity.",
+    "severity": "high",
+    "priority": "high",
+    "status": "Resources Dispatched",
+    "affectedCities": [
+      "CTY-LVI"
+    ],
+    "affectedAssets": [
+      "GEN-LVI-01",
+      "SUB-LVI-02",
+      "HOS-LVI-04",
+      "PWR-LVI-01"
+    ],
+    "relatedAlerts": [
+      "ALR-00080",
+      "ALR-00081",
+      "ALR-00082",
+      "ALR-00083"
+    ],
+    "timeline": [
+      {
+        "timestamp": "2026-08-06T09:00:00Z",
+        "event": "Hospital Load High",
+        "status": "Mission Assigned",
+        "alertId": "ALR-00080"
+      },
+      {
+        "timestamp": "2026-08-06T09:00:00Z",
+        "event": "Generator Maintenance Required",
+        "status": "Resolved",
+        "alertId": "ALR-00081"
+      },
+      {
+        "timestamp": "2026-08-06T09:00:00Z",
+        "event": "Hospital Backup Runtime Reduced",
+        "status": "Investigating",
+        "alertId": "ALR-00082"
+      },
+      {
+        "timestamp": "2026-08-06T09:00:00Z",
+        "event": "Generator Maintenance Required",
+        "status": "Resolved",
+        "alertId": "ALR-00083"
+      }
+    ],
+    "recommendedResponsePlan": "Deploy backup generator to reduce grid load -> Schedule generator maintenance -> Prioritize fuel delivery to hospital generator -> Schedule generator maintenance",
+    "estimatedRecoveryTime": 413,
+    "affectedPopulation": 220733,
+    "estimatedEconomicImpact": 30470.81,
+    "estimatedEnergyLoss": 336.5,
+    "currentStage": "Resolution",
+    "createdAt": "2026-08-06T09:00:00Z",
+    "updatedAt": "2026-08-06T09:00:00Z",
+    "rootCauseAnalysis": "Telemetry deviation on loadPercentage for asset PWR-LVI-01 (89.0 vs threshold 90) triggered a 4-stage cascade across Lviv infrastructure.",
+    "recommendedResources": [
+      "BAT-LVI-02",
+      "FTR-LVI-01",
+      "FTR-LVI-02",
+      "GEN-LVI-01",
+      "GEN-LVI-03",
+      "RPT-LVI-01"
+    ],
+    "confidenceScore": 77.1,
+    "riskScore": 71.6
+  },
+  {
+    "incidentId": "INC-00021",
+    "title": "Power Station Failure - Mykolaiv",
+    "description": "A generation failure at a regional power station is propagating through connected substations and dependent facilities.",
+    "rootCause": "Generation unit malfunction reducing power station output below safe operating capacity.",
+    "severity": "high",
+    "priority": "high",
+    "status": "Resources Dispatched",
+    "affectedCities": [
+      "CTY-MYK"
+    ],
+    "affectedAssets": [
+      "HOS-MYK-01",
+      "PWR-MYK-01",
+      "GEN-MYK-01",
+      "SUB-MYK-02"
+    ],
+    "relatedAlerts": [
+      "ALR-00084",
+      "ALR-00085",
+      "ALR-00086",
+      "ALR-00087"
+    ],
+    "timeline": [
+      {
+        "timestamp": "2026-08-06T09:00:00Z",
+        "event": "Hospital Load High",
+        "status": "Mission Assigned",
+        "alertId": "ALR-00084"
+      },
+      {
+        "timestamp": "2026-08-06T09:00:00Z",
+        "event": "Generator Maintenance Required",
+        "status": "Acknowledged",
+        "alertId": "ALR-00085"
+      },
+      {
+        "timestamp": "2026-08-06T09:00:00Z",
+        "event": "Hospital Backup Runtime Reduced",
+        "status": "In Progress",
+        "alertId": "ALR-00086"
+      },
+      {
+        "timestamp": "2026-08-06T09:00:00Z",
+        "event": "Generator Fuel Low",
+        "status": "Investigating",
+        "alertId": "ALR-00087"
+      }
+    ],
+    "recommendedResponsePlan": "Deploy backup generator to reduce grid load -> Schedule generator maintenance -> Prioritize fuel delivery to hospital generator -> Dispatch fuel truck to generator",
+    "estimatedRecoveryTime": 336,
+    "affectedPopulation": 147168,
+    "estimatedEconomicImpact": 48058.26,
+    "estimatedEnergyLoss": 408.2,
+    "currentStage": "Resolution",
+    "createdAt": "2026-08-06T09:00:00Z",
+    "updatedAt": "2026-08-06T09:00:00Z",
+    "rootCauseAnalysis": "Telemetry deviation on loadPercentage for asset PWR-MYK-01 (89.4 vs threshold 90) triggered a 4-stage cascade across Mykolaiv infrastructure.",
+    "recommendedResources": [
+      "BAT-MYK-01",
+      "BAT-MYK-02",
+      "GEN-MYK-01",
+      "GEN-MYK-02",
+      "RPT-MYK-01"
+    ],
+    "confidenceScore": 89.2,
+    "riskScore": 56.7
+  },
+  {
+    "incidentId": "INC-00022",
+    "title": "Power Station Failure - Kharkiv",
+    "description": "A generation failure at a regional power station is propagating through connected substations and dependent facilities.",
+    "rootCause": "Generation unit malfunction reducing power station output below safe operating capacity.",
+    "severity": "high",
+    "priority": "high",
+    "status": "Investigating",
+    "affectedCities": [
+      "CTY-KHA"
+    ],
+    "affectedAssets": [
+      "SHL-KHA-01",
+      "HOS-KHA-05",
+      "SUB-KHA-03",
+      "PWR-KHA-02"
+    ],
+    "relatedAlerts": [
+      "ALR-00088",
+      "ALR-00089",
+      "ALR-00090",
+      "ALR-00091"
+    ],
+    "timeline": [
+      {
+        "timestamp": "2026-08-06T09:00:00Z",
+        "event": "Generator Maintenance Required",
+        "status": "Investigating",
+        "alertId": "ALR-00088"
+      },
+      {
+        "timestamp": "2026-08-06T09:00:00Z",
+        "event": "Generator Maintenance Required",
+        "status": "Resolved",
+        "alertId": "ALR-00089"
+      },
+      {
+        "timestamp": "2026-08-06T09:00:00Z",
+        "event": "Hospital Backup Runtime Reduced",
+        "status": "Resolved",
+        "alertId": "ALR-00090"
+      },
+      {
+        "timestamp": "2026-08-06T09:00:00Z",
+        "event": "Repair Team Required",
+        "status": "Acknowledged",
+        "alertId": "ALR-00091"
+      }
+    ],
+    "recommendedResponsePlan": "Schedule generator maintenance -> Schedule generator maintenance -> Prioritize fuel delivery to hospital generator -> Dispatch nearest available repair team",
+    "estimatedRecoveryTime": 464,
+    "affectedPopulation": 279453,
+    "estimatedEconomicImpact": 36700.29,
+    "estimatedEnergyLoss": 336.4,
+    "currentStage": "Resolution",
+    "createdAt": "2026-08-06T09:00:00Z",
+    "updatedAt": "2026-08-06T09:00:00Z",
+    "rootCauseAnalysis": "Telemetry deviation on riskScore for asset PWR-KHA-02 (70.3 vs threshold 75) triggered a 4-stage cascade across Kharkiv infrastructure.",
+    "recommendedResources": [
+      "BAT-KHA-01",
+      "FTR-KHA-02",
+      "GEN-KHA-04",
+      "RPT-KHA-02"
+    ],
+    "confidenceScore": 77.5,
+    "riskScore": 49.9
+  },
+  {
+    "incidentId": "INC-00023",
+    "title": "Power Station Failure - Kyiv",
+    "description": "A generation failure at a regional power station is propagating through connected substations and dependent facilities.",
+    "rootCause": "Generation unit malfunction reducing power station output below safe operating capacity.",
+    "severity": "high",
+    "priority": "high",
+    "status": "Mitigation In Progress",
+    "affectedCities": [
+      "CTY-KYV"
+    ],
+    "affectedAssets": [
+      "GEN-KYV-01",
+      "BAT-KYV-01",
+      "HOS-KYV-03",
+      "SUB-KYV-02"
+    ],
+    "relatedAlerts": [
+      "ALR-00092",
+      "ALR-00093",
+      "ALR-00094",
+      "ALR-00095"
+    ],
+    "timeline": [
+      {
+        "timestamp": "2026-08-06T09:00:00Z",
+        "event": "Generator Maintenance Required",
+        "status": "In Progress",
+        "alertId": "ALR-00092"
+      },
+      {
+        "timestamp": "2026-08-06T09:00:00Z",
+        "event": "Hospital Backup Runtime Reduced",
+        "status": "Investigating",
+        "alertId": "ALR-00093"
+      },
+      {
+        "timestamp": "2026-08-06T09:00:00Z",
+        "event": "Generator Runtime Exceeded",
+        "status": "Resolved",
+        "alertId": "ALR-00094"
+      },
+      {
+        "timestamp": "2026-08-06T09:00:00Z",
+        "event": "Battery Unit Offline",
+        "status": "In Progress",
+        "alertId": "ALR-00095"
+      }
+    ],
+    "recommendedResponsePlan": "Schedule generator maintenance -> Prioritize fuel delivery to hospital generator -> Schedule generator maintenance -> Inspect and reconnect battery unit",
+    "estimatedRecoveryTime": 402,
+    "affectedPopulation": 209439,
+    "estimatedEconomicImpact": 36928.7,
+    "estimatedEnergyLoss": 356.7,
+    "currentStage": "Resolution",
+    "createdAt": "2026-08-06T09:00:00Z",
+    "updatedAt": "2026-08-06T09:00:00Z",
+    "rootCauseAnalysis": "Telemetry deviation on loadPercentage for asset SUB-KYV-02 (85.9 vs threshold 90) triggered a 4-stage cascade across Kyiv infrastructure.",
+    "recommendedResources": [
+      "BAT-KYV-02",
+      "FTR-KYV-01",
+      "GEN-KYV-01"
+    ],
+    "confidenceScore": 76.5,
+    "riskScore": 72.4
+  },
+  {
+    "incidentId": "INC-00024",
+    "title": "Power Station Failure - Dnipro",
+    "description": "A generation failure at a regional power station is propagating through connected substations and dependent facilities.",
+    "rootCause": "Generation unit malfunction reducing power station output below safe operating capacity.",
+    "severity": "medium",
+    "priority": "medium",
+    "status": "Investigating",
+    "affectedCities": [
+      "CTY-DNI"
+    ],
+    "affectedAssets": [
+      "FTR-DNI-01",
+      "RPT-DNI-02",
+      "HOS-DNI-05",
+      "SUB-DNI-03",
+      "GEN-DNI-03"
+    ],
+    "relatedAlerts": [
+      "ALR-00096",
+      "ALR-00097",
+      "ALR-00098",
+      "ALR-00099",
+      "ALR-00100"
+    ],
+    "timeline": [
+      {
+        "timestamp": "2026-08-06T09:00:00Z",
+        "event": "Generator Maintenance Required",
+        "status": "Investigating",
+        "alertId": "ALR-00096"
+      },
+      {
+        "timestamp": "2026-08-06T09:00:00Z",
+        "event": "Hospital Backup Runtime Reduced",
+        "status": "Investigating",
+        "alertId": "ALR-00097"
+      },
+      {
+        "timestamp": "2026-08-06T09:00:00Z",
+        "event": "Weather Watch",
+        "status": "Dismissed",
+        "alertId": "ALR-00098"
+      },
+      {
+        "timestamp": "2026-08-06T09:00:00Z",
+        "event": "Signal Strength Degraded",
+        "status": "Active",
+        "alertId": "ALR-00099"
+      },
+      {
+        "timestamp": "2026-08-06T09:00:00Z",
+        "event": "Weather Watch",
+        "status": "Resolved",
+        "alertId": "ALR-00100"
+      }
+    ],
+    "recommendedResponsePlan": "Schedule generator maintenance -> Prioritize fuel delivery to hospital generator -> Continue routine weather monitoring -> Inspect communication network -> Continue routine weather monitoring",
+    "estimatedRecoveryTime": 763,
+    "affectedPopulation": 85298,
+    "estimatedEconomicImpact": 16313.68,
+    "estimatedEnergyLoss": 195.1,
+    "currentStage": "Resolution",
+    "createdAt": "2026-08-06T09:00:00Z",
+    "updatedAt": "2026-08-06T09:00:00Z",
+    "rootCauseAnalysis": "Telemetry deviation on loadPercentage for asset SUB-DNI-03 (85.9 vs threshold 90) triggered a 5-stage cascade across Dnipro infrastructure.",
+    "recommendedResources": [],
+    "confidenceScore": 91.8,
+    "riskScore": 69.2
+  },
+  {
+    "incidentId": "INC-00025",
+    "title": "Power Station Failure - Dnipro",
+    "description": "A generation failure at a regional power station is propagating through connected substations and dependent facilities.",
+    "rootCause": "Generation unit malfunction reducing power station output below safe operating capacity.",
+    "severity": "medium",
+    "priority": "medium",
+    "status": "Resources Dispatched",
+    "affectedCities": [
+      "CTY-DNI"
+    ],
+    "affectedAssets": [
+      "SUB-DNI-02",
+      "RPT-DNI-01",
+      "HOS-DNI-02",
+      "GEN-DNI-02"
+    ],
+    "relatedAlerts": [
+      "ALR-00101",
+      "ALR-00102",
+      "ALR-00103",
+      "ALR-00104"
+    ],
+    "timeline": [
+      {
+        "timestamp": "2026-08-06T09:00:00Z",
+        "event": "Generator Maintenance Required",
+        "status": "Resolved",
+        "alertId": "ALR-00101"
+      },
+      {
+        "timestamp": "2026-08-06T09:00:00Z",
+        "event": "Hospital Backup Runtime Reduced",
+        "status": "Mission Assigned",
+        "alertId": "ALR-00102"
+      },
+      {
+        "timestamp": "2026-08-06T09:00:00Z",
+        "event": "Weather Watch",
+        "status": "Dismissed",
+        "alertId": "ALR-00103"
+      },
+      {
+        "timestamp": "2026-08-06T09:00:00Z",
+        "event": "Weather Watch",
+        "status": "Resolved",
+        "alertId": "ALR-00104"
+      }
+    ],
+    "recommendedResponsePlan": "Schedule generator maintenance -> Prioritize fuel delivery to hospital generator -> Continue routine weather monitoring -> Continue routine weather monitoring",
+    "estimatedRecoveryTime": 647,
+    "affectedPopulation": 62399,
+    "estimatedEconomicImpact": 15524.65,
+    "estimatedEnergyLoss": 160.9,
+    "currentStage": "Resolution",
+    "createdAt": "2026-08-06T09:00:00Z",
+    "updatedAt": "2026-08-06T09:00:00Z",
+    "rootCauseAnalysis": "Telemetry deviation on riskScore for asset SUB-DNI-02 (68.9 vs threshold 75) triggered a 4-stage cascade across Dnipro infrastructure.",
+    "recommendedResources": [
+      "BAT-DNI-01",
+      "FTR-DNI-02",
+      "GEN-DNI-01",
+      "GEN-DNI-03",
+      "RPT-DNI-01"
+    ],
+    "confidenceScore": 94.8,
+    "riskScore": 80.6
+  },
+  {
+    "incidentId": "INC-00026",
+    "title": "Power Station Failure - Kyiv",
+    "description": "A generation failure at a regional power station is propagating through connected substations and dependent facilities.",
+    "rootCause": "Generation unit malfunction reducing power station output below safe operating capacity.",
+    "severity": "medium",
+    "priority": "medium",
+    "status": "Detected",
+    "affectedCities": [
+      "CTY-KYV"
+    ],
+    "affectedAssets": [
+      "HOS-KYV-08",
+      "GEN-KYV-02",
+      "SUB-KYV-01",
+      "PWR-KYV-02"
+    ],
+    "relatedAlerts": [
+      "ALR-00105",
+      "ALR-00106",
+      "ALR-00107",
+      "ALR-00108"
+    ],
+    "timeline": [
+      {
+        "timestamp": "2026-08-06T09:00:00Z",
+        "event": "Hospital Backup Runtime Reduced",
+        "status": "Resolved",
+        "alertId": "ALR-00105"
+      },
+      {
+        "timestamp": "2026-08-06T09:00:00Z",
+        "event": "Infrastructure Risk Elevated",
+        "status": "Dismissed",
+        "alertId": "ALR-00106"
+      },
+      {
+        "timestamp": "2026-08-06T09:00:00Z",
+        "event": "Hospital Backup Runtime Reduced",
+        "status": "Acknowledged",
+        "alertId": "ALR-00107"
+      },
+      {
+        "timestamp": "2026-08-06T09:00:00Z",
+        "event": "Hospital Backup Runtime Reduced",
+        "status": "Dismissed",
+        "alertId": "ALR-00108"
+      }
+    ],
+    "recommendedResponsePlan": "Prioritize fuel delivery to hospital generator -> Increase inspection frequency -> Prioritize fuel delivery to hospital generator -> Prioritize fuel delivery to hospital generator",
+    "estimatedRecoveryTime": 477,
+    "affectedPopulation": 645575,
+    "estimatedEconomicImpact": 16214.48,
+    "estimatedEnergyLoss": 238.0,
+    "currentStage": "Resolution",
+    "createdAt": "2026-08-06T09:00:00Z",
+    "updatedAt": "2026-08-06T09:00:00Z",
+    "rootCauseAnalysis": "Telemetry deviation on loadPercentage for asset PWR-KYV-02 (84.3 vs threshold 90) triggered a 4-stage cascade across Kyiv infrastructure.",
+    "recommendedResources": [
+      "BAT-KYV-01",
+      "GEN-KYV-01",
+      "RPT-KYV-02"
+    ],
+    "confidenceScore": 86.0,
+    "riskScore": 64.8
+  },
+  {
+    "incidentId": "INC-00027",
+    "title": "Power Station Failure - Kyiv",
+    "description": "A generation failure at a regional power station is propagating through connected substations and dependent facilities.",
+    "rootCause": "Generation unit malfunction reducing power station output below safe operating capacity.",
+    "severity": "high",
+    "priority": "high",
+    "status": "Resources Dispatched",
+    "affectedCities": [
+      "CTY-KYV"
+    ],
+    "affectedAssets": [
+      "BAT-KYV-05",
+      "BAT-KYV-01",
+      "PWR-KYV-01",
+      "HOS-KYV-02"
+    ],
+    "relatedAlerts": [
+      "ALR-00109",
+      "ALR-00110",
+      "ALR-00111",
+      "ALR-00112"
+    ],
+    "timeline": [
+      {
+        "timestamp": "2026-08-06T09:00:00Z",
+        "event": "Hospital Backup Runtime Reduced",
+        "status": "Investigating",
+        "alertId": "ALR-00109"
+      },
+      {
+        "timestamp": "2026-08-06T09:00:00Z",
+        "event": "Hospital Backup Runtime Reduced",
+        "status": "Investigating",
+        "alertId": "ALR-00110"
+      },
+      {
+        "timestamp": "2026-08-06T09:00:00Z",
+        "event": "Repair Team Required",
+        "status": "Mission Assigned",
+        "alertId": "ALR-00111"
+      },
+      {
+        "timestamp": "2026-08-06T09:00:00Z",
+        "event": "Battery Unit Offline",
+        "status": "In Progress",
+        "alertId": "ALR-00112"
+      }
+    ],
+    "recommendedResponsePlan": "Prioritize fuel delivery to hospital generator -> Prioritize fuel delivery to hospital generator -> Dispatch nearest available repair team -> Inspect and reconnect battery unit",
+    "estimatedRecoveryTime": 351,
+    "affectedPopulation": 397653,
+    "estimatedEconomicImpact": 43277.02,
+    "estimatedEnergyLoss": 534.0,
+    "currentStage": "Resolution",
+    "createdAt": "2026-08-06T09:00:00Z",
+    "updatedAt": "2026-08-06T09:00:00Z",
+    "rootCauseAnalysis": "Telemetry deviation on loadPercentage for asset PWR-KYV-01 (83.4 vs threshold 90) triggered a 4-stage cascade across Kyiv infrastructure.",
+    "recommendedResources": [
+      "BAT-KYV-01",
+      "RPT-KYV-01"
+    ],
+    "confidenceScore": 89.9,
+    "riskScore": 57.7
+  },
+  {
+    "incidentId": "INC-00028",
+    "title": "Power Station Failure - Kharkiv",
+    "description": "A generation failure at a regional power station is propagating through connected substations and dependent facilities.",
+    "rootCause": "Generation unit malfunction reducing power station output below safe operating capacity.",
+    "severity": "medium",
+    "priority": "medium",
+    "status": "Resources Dispatched",
+    "affectedCities": [
+      "CTY-KHA"
+    ],
+    "affectedAssets": [
+      "PWR-KHA-01",
+      "SUB-KHA-01",
+      "HOS-KHA-03",
+      "SHL-KHA-06"
+    ],
+    "relatedAlerts": [
+      "ALR-00113",
+      "ALR-00114",
+      "ALR-00115",
+      "ALR-00116"
+    ],
+    "timeline": [
+      {
+        "timestamp": "2026-08-06T09:00:00Z",
+        "event": "Hospital Backup Runtime Reduced",
+        "status": "Resolved",
+        "alertId": "ALR-00113"
+      },
+      {
+        "timestamp": "2026-08-06T09:00:00Z",
+        "event": "Infrastructure Risk Elevated",
+        "status": "Acknowledged",
+        "alertId": "ALR-00114"
+      },
+      {
+        "timestamp": "2026-08-06T09:00:00Z",
+        "event": "Hospital Backup Runtime Reduced",
+        "status": "Mission Assigned",
+        "alertId": "ALR-00115"
+      },
+      {
+        "timestamp": "2026-08-06T09:00:00Z",
+        "event": "Shelter Battery Low",
+        "status": "In Progress",
+        "alertId": "ALR-00116"
+      }
+    ],
+    "recommendedResponsePlan": "Prioritize fuel delivery to hospital generator -> Increase inspection frequency -> Prioritize fuel delivery to hospital generator -> Schedule shelter battery recharge",
+    "estimatedRecoveryTime": 533,
+    "affectedPopulation": 255137,
+    "estimatedEconomicImpact": 17401.62,
+    "estimatedEnergyLoss": 157.3,
+    "currentStage": "Resolution",
+    "createdAt": "2026-08-06T09:00:00Z",
+    "updatedAt": "2026-08-06T09:00:00Z",
+    "rootCauseAnalysis": "Telemetry deviation on loadPercentage for asset PWR-KHA-01 (83.3 vs threshold 90) triggered a 4-stage cascade across Kharkiv infrastructure.",
+    "recommendedResources": [
+      "BAT-KHA-01",
+      "BAT-KHA-02",
+      "BAT-KHA-03",
+      "GEN-KHA-01",
+      "GEN-KHA-02",
+      "RPT-KHA-02"
+    ],
+    "confidenceScore": 85.9,
+    "riskScore": 48.9
+  },
+  {
+    "incidentId": "INC-00029",
+    "title": "Power Station Failure - Dnipro",
+    "description": "A generation failure at a regional power station is propagating through connected substations and dependent facilities.",
+    "rootCause": "Generation unit malfunction reducing power station output below safe operating capacity.",
+    "severity": "critical",
+    "priority": "critical",
+    "status": "Investigating",
+    "affectedCities": [
+      "CTY-DNI"
+    ],
+    "affectedAssets": [
+      "HOS-DNI-02",
+      "GEN-DNI-01",
+      "BAT-DNI-02",
+      "SUB-DNI-01"
+    ],
+    "relatedAlerts": [
+      "ALR-00117",
+      "ALR-00118",
+      "ALR-00119",
+      "ALR-00120"
+    ],
+    "timeline": [
+      {
+        "timestamp": "2026-08-06T09:00:00Z",
+        "event": "Generator Maintenance Required",
+        "status": "Acknowledged",
+        "alertId": "ALR-00117"
+      },
+      {
+        "timestamp": "2026-08-06T09:00:00Z",
+        "event": "Hospital Battery Advisory",
+        "status": "Acknowledged",
+        "alertId": "ALR-00118"
+      },
+      {
+        "timestamp": "2026-08-06T09:00:00Z",
+        "event": "Weather Watch",
+        "status": "Dismissed",
+        "alertId": "ALR-00119"
+      },
+      {
+        "timestamp": "2026-08-06T09:00:00Z",
+        "event": "Critical Asset Health",
+        "status": "Investigating",
+        "alertId": "ALR-00120"
+      }
+    ],
+    "recommendedResponsePlan": "Schedule generator maintenance -> Monitor hospital battery trend -> Continue routine weather monitoring -> Dispatch repair team immediately",
+    "estimatedRecoveryTime": 568,
+    "affectedPopulation": 38994,
+    "estimatedEconomicImpact": 51980.4,
+    "estimatedEnergyLoss": 525.0,
+    "currentStage": "Resolution",
+    "createdAt": "2026-08-06T09:00:00Z",
+    "updatedAt": "2026-08-06T09:00:00Z",
+    "rootCauseAnalysis": "Telemetry deviation on riskScore for asset SUB-DNI-01 (63.2 vs threshold 75) triggered a 4-stage cascade across Dnipro infrastructure.",
+    "recommendedResources": [],
+    "confidenceScore": 73.3,
+    "riskScore": 55.9
+  },
+  {
+    "incidentId": "INC-00030",
+    "title": "Power Station Failure - Odesa",
+    "description": "A generation failure at a regional power station is propagating through connected substations and dependent facilities.",
+    "rootCause": "Generation unit malfunction reducing power station output below safe operating capacity.",
+    "severity": "high",
+    "priority": "high",
+    "status": "Detected",
+    "affectedCities": [
+      "CTY-ODE"
+    ],
+    "affectedAssets": [
+      "SUB-ODE-01",
+      "HOS-ODE-04",
+      "BAT-ODE-02",
+      "GEN-ODE-02"
+    ],
+    "relatedAlerts": [
+      "ALR-00121",
+      "ALR-00122",
+      "ALR-00123",
+      "ALR-00124"
+    ],
+    "timeline": [
+      {
+        "timestamp": "2026-08-06T09:00:00Z",
+        "event": "Infrastructure Risk Elevated",
+        "status": "Dismissed",
+        "alertId": "ALR-00121"
+      },
+      {
+        "timestamp": "2026-08-06T09:00:00Z",
+        "event": "Hospital Backup Runtime Reduced",
+        "status": "Acknowledged",
+        "alertId": "ALR-00122"
+      },
+      {
+        "timestamp": "2026-08-06T09:00:00Z",
+        "event": "Infrastructure Risk Elevated",
+        "status": "Active",
+        "alertId": "ALR-00123"
+      },
+      {
+        "timestamp": "2026-08-06T09:00:00Z",
+        "event": "Battery Unit Offline",
+        "status": "Active",
+        "alertId": "ALR-00124"
+      }
+    ],
+    "recommendedResponsePlan": "Increase inspection frequency -> Prioritize fuel delivery to hospital generator -> Increase inspection frequency -> Inspect and reconnect battery unit",
+    "estimatedRecoveryTime": 577,
+    "affectedPopulation": 43189,
+    "estimatedEconomicImpact": 25775.66,
+    "estimatedEnergyLoss": 300.6,
+    "currentStage": "Resolution",
+    "createdAt": "2026-08-06T09:00:00Z",
+    "updatedAt": "2026-08-06T09:00:00Z",
+    "rootCauseAnalysis": "Telemetry deviation on loadPercentage for asset SUB-ODE-01 (80.8 vs threshold 90) triggered a 4-stage cascade across Odesa infrastructure.",
+    "recommendedResources": [],
+    "confidenceScore": 79.9,
+    "riskScore": 90.5
+  },
+  {
+    "incidentId": "INC-00031",
+    "title": "Power Station Failure - Lviv",
+    "description": "A generation failure at a regional power station is propagating through connected substations and dependent facilities.",
+    "rootCause": "Generation unit malfunction reducing power station output below safe operating capacity.",
+    "severity": "high",
+    "priority": "high",
+    "status": "Resources Dispatched",
+    "affectedCities": [
+      "CTY-LVI"
+    ],
+    "affectedAssets": [
+      "GEN-LVI-02",
+      "BAT-LVI-02",
+      "HOS-LVI-03",
+      "PWR-LVI-01"
+    ],
+    "relatedAlerts": [
+      "ALR-00125",
+      "ALR-00126",
+      "ALR-00127",
+      "ALR-00128"
+    ],
+    "timeline": [
+      {
+        "timestamp": "2026-08-06T09:00:00Z",
+        "event": "Infrastructure Risk Elevated",
+        "status": "Active",
+        "alertId": "ALR-00125"
+      },
+      {
+        "timestamp": "2026-08-06T09:00:00Z",
+        "event": "Hospital Backup Runtime Reduced",
+        "status": "In Progress",
+        "alertId": "ALR-00126"
+      },
+      {
+        "timestamp": "2026-08-06T09:00:00Z",
+        "event": "Generator Maintenance Required",
+        "status": "In Progress",
+        "alertId": "ALR-00127"
+      },
+      {
+        "timestamp": "2026-08-06T09:00:00Z",
+        "event": "Battery Unit Offline",
+        "status": "Mission Assigned",
+        "alertId": "ALR-00128"
+      }
+    ],
+    "recommendedResponsePlan": "Increase inspection frequency -> Prioritize fuel delivery to hospital generator -> Schedule generator maintenance -> Inspect and reconnect battery unit",
+    "estimatedRecoveryTime": 518,
+    "affectedPopulation": 35967,
+    "estimatedEconomicImpact": 34218.21,
+    "estimatedEnergyLoss": 204.6,
+    "currentStage": "Resolution",
+    "createdAt": "2026-08-06T09:00:00Z",
+    "updatedAt": "2026-08-06T09:00:00Z",
+    "rootCauseAnalysis": "Telemetry deviation on riskScore for asset PWR-LVI-01 (63.4 vs threshold 75) triggered a 4-stage cascade across Lviv infrastructure.",
+    "recommendedResources": [
+      "BAT-LVI-02",
+      "BAT-LVI-03",
+      "FTR-LVI-01",
+      "GEN-LVI-01",
+      "GEN-LVI-03",
+      "RPT-LVI-01"
+    ],
+    "confidenceScore": 70.4,
+    "riskScore": 65.0
+  },
+  {
+    "incidentId": "INC-00032",
+    "title": "Power Station Failure - Dnipro",
+    "description": "A generation failure at a regional power station is propagating through connected substations and dependent facilities.",
+    "rootCause": "Generation unit malfunction reducing power station output below safe operating capacity.",
+    "severity": "critical",
+    "priority": "critical",
+    "status": "Resources Dispatched",
+    "affectedCities": [
+      "CTY-DNI"
+    ],
+    "affectedAssets": [
+      "SUB-DNI-02",
+      "SHL-DNI-01",
+      "HOS-DNI-01",
+      "PWR-DNI-01"
+    ],
+    "relatedAlerts": [
+      "ALR-00129",
+      "ALR-00130",
+      "ALR-00131",
+      "ALR-00132"
+    ],
+    "timeline": [
+      {
+        "timestamp": "2026-08-06T09:00:00Z",
+        "event": "Infrastructure Risk Elevated",
+        "status": "Resolved",
+        "alertId": "ALR-00129"
+      },
+      {
+        "timestamp": "2026-08-06T09:00:00Z",
+        "event": "Weather Watch",
+        "status": "Resolved",
+        "alertId": "ALR-00130"
+      },
+      {
+        "timestamp": "2026-08-06T09:00:00Z",
+        "event": "Weather Watch",
+        "status": "Active",
+        "alertId": "ALR-00131"
+      },
+      {
+        "timestamp": "2026-08-06T09:00:00Z",
+        "event": "Critical Asset Health",
+        "status": "Mission Assigned",
+        "alertId": "ALR-00132"
+      }
+    ],
+    "recommendedResponsePlan": "Increase inspection frequency -> Continue routine weather monitoring -> Continue routine weather monitoring -> Dispatch repair team immediately",
+    "estimatedRecoveryTime": 729,
+    "affectedPopulation": 59670,
+    "estimatedEconomicImpact": 38309.66,
+    "estimatedEnergyLoss": 294.6,
+    "currentStage": "Resolution",
+    "createdAt": "2026-08-06T09:00:00Z",
+    "updatedAt": "2026-08-06T09:00:00Z",
+    "rootCauseAnalysis": "Telemetry deviation on predictedFailureProbability for asset PWR-DNI-01 (28.6 vs threshold 45) triggered a 4-stage cascade across Dnipro infrastructure.",
+    "recommendedResources": [
+      "RPT-DNI-01"
+    ],
+    "confidenceScore": 73.5,
+    "riskScore": 62.6
+  },
+  {
+    "incidentId": "INC-00033",
+    "title": "Warehouse Fuel Shortage Cascade - Kyiv",
+    "description": "Depleted fuel reserves at a logistics warehouse are delaying resupply missions to dependent generators and hospitals.",
+    "rootCause": "Warehouse fuel stock depleted below restock threshold, delaying downstream fuel deliveries.",
+    "severity": "high",
+    "priority": "high",
+    "status": "Detected",
+    "affectedCities": [
+      "CTY-KYV"
+    ],
+    "affectedAssets": [
+      "BAT-KYV-04",
+      "WH-KYV-01",
+      "BAT-KYV-02",
+      "HOS-KYV-01"
+    ],
+    "relatedAlerts": [
+      "ALR-00133",
+      "ALR-00134",
+      "ALR-00135",
+      "ALR-00136"
+    ],
+    "timeline": [
+      {
+        "timestamp": "2026-08-06T09:00:00Z",
+        "event": "Warehouse Inventory Low",
+        "status": "Active",
+        "alertId": "ALR-00133"
+      },
+      {
+        "timestamp": "2026-08-06T09:00:00Z",
+        "event": "Hospital Battery Advisory",
+        "status": "Acknowledged",
+        "alertId": "ALR-00134"
+      },
+      {
+        "timestamp": "2026-08-06T09:00:00Z",
+        "event": "Battery Unit Offline",
+        "status": "Acknowledged",
+        "alertId": "ALR-00135"
+      },
+      {
+        "timestamp": "2026-08-06T09:00:00Z",
+        "event": "Repair Team Required",
+        "status": "Acknowledged",
+        "alertId": "ALR-00136"
+      }
+    ],
+    "recommendedResponsePlan": "Review warehouse inventory levels -> Monitor hospital battery trend -> Inspect and reconnect battery unit -> Dispatch nearest available repair team",
+    "estimatedRecoveryTime": 540,
+    "affectedPopulation": 27958,
+    "estimatedEconomicImpact": 42545.23,
+    "estimatedEnergyLoss": 240.8,
+    "currentStage": "Resolution",
+    "createdAt": "2026-08-06T09:00:00Z",
+    "updatedAt": "2026-08-06T09:00:00Z",
+    "rootCauseAnalysis": "Telemetry deviation on healthScore for asset WH-KYV-01 (56.6 vs threshold 40) triggered a 4-stage cascade across Kyiv infrastructure.",
+    "recommendedResources": [],
+    "confidenceScore": 95.4,
+    "riskScore": 56.7
+  },
+  {
+    "incidentId": "INC-00034",
+    "title": "Power Station Failure - Chernihiv",
+    "description": "A generation failure at a regional power station is propagating through connected substations and dependent facilities.",
+    "rootCause": "Generation unit malfunction reducing power station output below safe operating capacity.",
+    "severity": "medium",
+    "priority": "medium",
+    "status": "Mitigation In Progress",
+    "affectedCities": [
+      "CTY-CHE"
+    ],
+    "affectedAssets": [
+      "SUB-CHE-02",
+      "BAT-CHE-01",
+      "SUB-CHE-01",
+      "SHL-CHE-02"
+    ],
+    "relatedAlerts": [
+      "ALR-00137",
+      "ALR-00138",
+      "ALR-00139",
+      "ALR-00140"
+    ],
+    "timeline": [
+      {
+        "timestamp": "2026-08-06T09:00:00Z",
+        "event": "Infrastructure Risk Elevated",
+        "status": "Resolved",
+        "alertId": "ALR-00137"
+      },
+      {
+        "timestamp": "2026-08-06T09:00:00Z",
+        "event": "Battery Unit Low Charge",
+        "status": "In Progress",
+        "alertId": "ALR-00138"
+      },
+      {
+        "timestamp": "2026-08-06T09:00:00Z",
+        "event": "Infrastructure Risk Elevated",
+        "status": "Dismissed",
+        "alertId": "ALR-00139"
+      },
+      {
+        "timestamp": "2026-08-06T09:00:00Z",
+        "event": "Shelter Capacity Advisory",
+        "status": "Resolved",
+        "alertId": "ALR-00140"
+      }
+    ],
+    "recommendedResponsePlan": "Increase inspection frequency -> Route battery unit to charging station -> Increase inspection frequency -> Monitor shelter occupancy levels",
+    "estimatedRecoveryTime": 688,
+    "affectedPopulation": 10512,
+    "estimatedEconomicImpact": 9606.44,
+    "estimatedEnergyLoss": 90.6,
+    "currentStage": "Resolution",
+    "createdAt": "2026-08-06T09:00:00Z",
+    "updatedAt": "2026-08-06T09:00:00Z",
+    "rootCauseAnalysis": "Telemetry deviation on predictedFailureProbability for asset SUB-CHE-02 (29.9 vs threshold 45) triggered a 4-stage cascade across Chernihiv infrastructure.",
+    "recommendedResources": [
+      "BAT-CHE-01",
+      "RPT-CHE-01"
+    ],
+    "confidenceScore": 91.7,
+    "riskScore": 43.8
+  },
+  {
+    "incidentId": "INC-00035",
+    "title": "Power Station Failure - Zaporizhzhia",
+    "description": "A generation failure at a regional power station is propagating through connected substations and dependent facilities.",
+    "rootCause": "Generation unit malfunction reducing power station output below safe operating capacity.",
+    "severity": "medium",
+    "priority": "medium",
+    "status": "Resources Dispatched",
+    "affectedCities": [
+      "CTY-ZAP"
+    ],
+    "affectedAssets": [
+      "HOS-ZAP-04",
+      "SUB-ZAP-02",
+      "HOS-ZAP-01",
+      "BAT-ZAP-02"
+    ],
+    "relatedAlerts": [
+      "ALR-00141",
+      "ALR-00142",
+      "ALR-00143",
+      "ALR-00144"
+    ],
+    "timeline": [
+      {
+        "timestamp": "2026-08-06T09:00:00Z",
+        "event": "Infrastructure Risk Elevated",
+        "status": "Dismissed",
+        "alertId": "ALR-00141"
+      },
+      {
+        "timestamp": "2026-08-06T09:00:00Z",
+        "event": "Hospital Backup Runtime Reduced",
+        "status": "Investigating",
+        "alertId": "ALR-00142"
+      },
+      {
+        "timestamp": "2026-08-06T09:00:00Z",
+        "event": "Battery Unit Low Charge",
+        "status": "Mission Assigned",
+        "alertId": "ALR-00143"
+      },
+      {
+        "timestamp": "2026-08-06T09:00:00Z",
+        "event": "Hospital Battery Advisory",
+        "status": "Dismissed",
+        "alertId": "ALR-00144"
+      }
+    ],
+    "recommendedResponsePlan": "Increase inspection frequency -> Prioritize fuel delivery to hospital generator -> Route battery unit to charging station -> Monitor hospital battery trend",
+    "estimatedRecoveryTime": 522,
+    "affectedPopulation": 44252,
+    "estimatedEconomicImpact": 16524.71,
+    "estimatedEnergyLoss": 177.2,
+    "currentStage": "Resolution",
+    "createdAt": "2026-08-06T09:00:00Z",
+    "updatedAt": "2026-08-06T09:00:00Z",
+    "rootCauseAnalysis": "Telemetry deviation on healthScore for asset SUB-ZAP-02 (58.0 vs threshold 40) triggered a 4-stage cascade across Zaporizhzhia infrastructure.",
+    "recommendedResources": [
+      "BAT-ZAP-01"
+    ],
+    "confidenceScore": 93.3,
+    "riskScore": 66.9
+  },
+  {
+    "incidentId": "INC-00036",
+    "title": "Power Station Failure - Dnipro",
+    "description": "A generation failure at a regional power station is propagating through connected substations and dependent facilities.",
+    "rootCause": "Generation unit malfunction reducing power station output below safe operating capacity.",
+    "severity": "critical",
+    "priority": "critical",
+    "status": "Resources Dispatched",
+    "affectedCities": [
+      "CTY-DNI"
+    ],
+    "affectedAssets": [
+      "SHL-DNI-05",
+      "HOS-DNI-05",
+      "SUB-DNI-01"
+    ],
+    "relatedAlerts": [
+      "ALR-00145",
+      "ALR-00146",
+      "ALR-00147",
+      "ALR-00148"
+    ],
+    "timeline": [
+      {
+        "timestamp": "2026-08-06T09:00:00Z",
+        "event": "Weather Watch",
+        "status": "Active",
+        "alertId": "ALR-00145"
+      },
+      {
+        "timestamp": "2026-08-06T09:00:00Z",
+        "event": "Hospital Battery Advisory",
+        "status": "Active",
+        "alertId": "ALR-00146"
+      },
+      {
+        "timestamp": "2026-08-06T09:00:00Z",
+        "event": "Critical Asset Health",
+        "status": "Mission Assigned",
+        "alertId": "ALR-00147"
+      },
+      {
+        "timestamp": "2026-08-06T09:00:00Z",
+        "event": "Critical Asset Health",
+        "status": "In Progress",
+        "alertId": "ALR-00148"
+      }
+    ],
+    "recommendedResponsePlan": "Continue routine weather monitoring -> Monitor hospital battery trend -> Dispatch repair team immediately -> Dispatch repair team immediately",
+    "estimatedRecoveryTime": 548,
+    "affectedPopulation": 21519,
+    "estimatedEconomicImpact": 98216.18,
+    "estimatedEnergyLoss": 456.6,
+    "currentStage": "Resolution",
+    "createdAt": "2026-08-06T09:00:00Z",
+    "updatedAt": "2026-08-06T09:00:00Z",
+    "rootCauseAnalysis": "Telemetry deviation on humidity for asset SUB-DNI-01 (72.6 vs threshold 85) triggered a 4-stage cascade across Dnipro infrastructure.",
+    "recommendedResources": [
+      "RPT-DNI-01",
+      "RPT-DNI-02"
+    ],
+    "confidenceScore": 86.3,
+    "riskScore": 77.8
+  },
+  {
+    "incidentId": "INC-00037",
+    "title": "Severe Weather Power Disruption - Dnipro",
+    "description": "Severe weather conditions are degrading power production and forcing dependent facilities onto battery and generator backup.",
+    "rootCause": "Adverse weather reducing power production and increasing load on battery-backed facilities.",
+    "severity": "high",
+    "priority": "high",
+    "status": "Mitigation In Progress",
+    "affectedCities": [
+      "CTY-DNI"
+    ],
+    "affectedAssets": [
+      "SHL-DNI-05",
+      "PWR-DNI-02",
+      "BAT-DNI-02",
+      "HOS-DNI-04"
+    ],
+    "relatedAlerts": [
+      "ALR-00149",
+      "ALR-00150",
+      "ALR-00151",
+      "ALR-00152"
+    ],
+    "timeline": [
+      {
+        "timestamp": "2026-08-06T09:00:00Z",
+        "event": "Weather Watch",
+        "status": "Resolved",
+        "alertId": "ALR-00149"
+      },
+      {
+        "timestamp": "2026-08-06T09:00:00Z",
+        "event": "Repair Team Required",
+        "status": "Investigating",
+        "alertId": "ALR-00150"
+      },
+      {
+        "timestamp": "2026-08-06T09:00:00Z",
+        "event": "Weather Watch",
+        "status": "Acknowledged",
+        "alertId": "ALR-00151"
+      },
+      {
+        "timestamp": "2026-08-06T09:00:00Z",
+        "event": "Repair Team Required",
+        "status": "In Progress",
+        "alertId": "ALR-00152"
+      }
+    ],
+    "recommendedResponsePlan": "Continue routine weather monitoring -> Dispatch nearest available repair team -> Continue routine weather monitoring -> Dispatch nearest available repair team",
+    "estimatedRecoveryTime": 608,
+    "affectedPopulation": 55355,
+    "estimatedEconomicImpact": 33525.11,
+    "estimatedEnergyLoss": 400.1,
+    "currentStage": "Resolution",
+    "createdAt": "2026-08-06T09:00:00Z",
+    "updatedAt": "2026-08-06T09:00:00Z",
+    "rootCauseAnalysis": "Telemetry deviation on humidity for asset PWR-DNI-02 (72.1 vs threshold 85) triggered a 4-stage cascade across Dnipro infrastructure.",
+    "recommendedResources": [
+      "RPT-DNI-01"
+    ],
+    "confidenceScore": 94.3,
+    "riskScore": 47.3
+  },
+  {
+    "incidentId": "INC-00038",
+    "title": "Power Station Failure - Dnipro",
+    "description": "A generation failure at a regional power station is propagating through connected substations and dependent facilities.",
+    "rootCause": "Generation unit malfunction reducing power station output below safe operating capacity.",
+    "severity": "medium",
+    "priority": "medium",
+    "status": "Detected",
+    "affectedCities": [
+      "CTY-DNI"
+    ],
+    "affectedAssets": [
+      "BAT-DNI-01",
+      "BAT-DNI-02",
+      "BAT-DNI-03",
+      "SUB-DNI-03"
+    ],
+    "relatedAlerts": [
+      "ALR-00153",
+      "ALR-00154",
+      "ALR-00155",
+      "ALR-00156"
+    ],
+    "timeline": [
+      {
+        "timestamp": "2026-08-06T09:00:00Z",
+        "event": "Infrastructure Risk Elevated",
+        "status": "Active",
+        "alertId": "ALR-00153"
+      },
+      {
+        "timestamp": "2026-08-06T09:00:00Z",
+        "event": "Battery Unit Low Charge",
+        "status": "Resolved",
+        "alertId": "ALR-00154"
+      },
+      {
+        "timestamp": "2026-08-06T09:00:00Z",
+        "event": "Battery Unit Low Charge",
+        "status": "Acknowledged",
+        "alertId": "ALR-00155"
+      },
+      {
+        "timestamp": "2026-08-06T09:00:00Z",
+        "event": "Infrastructure Risk Elevated",
+        "status": "Resolved",
+        "alertId": "ALR-00156"
+      }
+    ],
+    "recommendedResponsePlan": "Increase inspection frequency -> Route battery unit to charging station -> Route battery unit to charging station -> Increase inspection frequency",
+    "estimatedRecoveryTime": 597,
+    "affectedPopulation": 12720,
+    "estimatedEconomicImpact": 15413.76,
+    "estimatedEnergyLoss": 107.2,
+    "currentStage": "Resolution",
+    "createdAt": "2026-08-06T09:00:00Z",
+    "updatedAt": "2026-08-06T09:00:00Z",
+    "rootCauseAnalysis": "Telemetry deviation on healthScore for asset SUB-DNI-03 (59.0 vs threshold 40) triggered a 4-stage cascade across Dnipro infrastructure.",
+    "recommendedResources": [
+      "BAT-DNI-02",
+      "RPT-DNI-02"
+    ],
+    "confidenceScore": 70.6,
+    "riskScore": 38.0
+  },
+  {
+    "incidentId": "INC-00039",
+    "title": "Power Station Failure - Odesa",
+    "description": "A generation failure at a regional power station is propagating through connected substations and dependent facilities.",
+    "rootCause": "Generation unit malfunction reducing power station output below safe operating capacity.",
+    "severity": "low",
+    "priority": "low",
+    "status": "Mitigation In Progress",
+    "affectedCities": [
+      "CTY-ODE"
+    ],
+    "affectedAssets": [
+      "PWR-ODE-01",
+      "SUB-ODE-03",
+      "HOS-ODE-04",
+      "GEN-ODE-03"
+    ],
+    "relatedAlerts": [
+      "ALR-00157",
+      "ALR-00158",
+      "ALR-00159",
+      "ALR-00160"
+    ],
+    "timeline": [
+      {
+        "timestamp": "2026-08-06T09:00:00Z",
+        "event": "Infrastructure Risk Elevated",
+        "status": "Active",
+        "alertId": "ALR-00157"
+      },
+      {
+        "timestamp": "2026-08-06T09:00:00Z",
+        "event": "Infrastructure Risk Elevated",
+        "status": "Acknowledged",
+        "alertId": "ALR-00158"
+      },
+      {
+        "timestamp": "2026-08-06T09:00:00Z",
+        "event": "Hospital Battery Advisory",
+        "status": "Resolved",
+        "alertId": "ALR-00159"
+      },
+      {
+        "timestamp": "2026-08-06T09:00:00Z",
+        "event": "Infrastructure Risk Elevated",
+        "status": "In Progress",
+        "alertId": "ALR-00160"
+      }
+    ],
+    "recommendedResponsePlan": "Increase inspection frequency -> Increase inspection frequency -> Monitor hospital battery trend -> Increase inspection frequency",
+    "estimatedRecoveryTime": 763,
+    "affectedPopulation": 52230,
+    "estimatedEconomicImpact": 5686.38,
+    "estimatedEnergyLoss": 55.5,
+    "currentStage": "Resolution",
+    "createdAt": "2026-08-06T09:00:00Z",
+    "updatedAt": "2026-08-06T09:00:00Z",
+    "rootCauseAnalysis": "Telemetry deviation on predictedFailureProbability for asset PWR-ODE-01 (26.1 vs threshold 45) triggered a 4-stage cascade across Odesa infrastructure.",
+    "recommendedResources": [
+      "BAT-ODE-03",
+      "GEN-ODE-03",
+      "RPT-ODE-02"
+    ],
+    "confidenceScore": 74.9,
+    "riskScore": 62.6
+  },
+  {
+    "incidentId": "INC-00040",
+    "title": "Power Station Failure - Sumy",
+    "description": "A generation failure at a regional power station is propagating through connected substations and dependent facilities.",
+    "rootCause": "Generation unit malfunction reducing power station output below safe operating capacity.",
+    "severity": "low",
+    "priority": "low",
+    "status": "Mitigation In Progress",
+    "affectedCities": [
+      "CTY-SUM"
+    ],
+    "affectedAssets": [
+      "SUB-SUM-01",
+      "PWR-SUM-01",
+      "SHL-SUM-03",
+      "HOS-SUM-03"
+    ],
+    "relatedAlerts": [
+      "ALR-00161",
+      "ALR-00162",
+      "ALR-00163",
+      "ALR-00164"
+    ],
+    "timeline": [
+      {
+        "timestamp": "2026-08-06T09:00:00Z",
+        "event": "Infrastructure Risk Elevated",
+        "status": "Resolved",
+        "alertId": "ALR-00161"
+      },
+      {
+        "timestamp": "2026-08-06T09:00:00Z",
+        "event": "Infrastructure Risk Elevated",
+        "status": "Resolved",
+        "alertId": "ALR-00162"
+      },
+      {
+        "timestamp": "2026-08-06T09:00:00Z",
+        "event": "Hospital Battery Advisory",
+        "status": "Dismissed",
+        "alertId": "ALR-00163"
+      },
+      {
+        "timestamp": "2026-08-06T09:00:00Z",
+        "event": "Shelter Capacity Advisory",
+        "status": "In Progress",
+        "alertId": "ALR-00164"
+      }
+    ],
+    "recommendedResponsePlan": "Increase inspection frequency -> Increase inspection frequency -> Monitor hospital battery trend -> Monitor shelter occupancy levels",
+    "estimatedRecoveryTime": 734,
+    "affectedPopulation": 15326,
+    "estimatedEconomicImpact": 6649.31,
+    "estimatedEnergyLoss": 77.3,
+    "currentStage": "Resolution",
+    "createdAt": "2026-08-06T09:00:00Z",
+    "updatedAt": "2026-08-06T09:00:00Z",
+    "rootCauseAnalysis": "Telemetry deviation on powerFactor for asset PWR-SUM-01 (0.9 vs threshold 0.85) triggered a 4-stage cascade across Sumy infrastructure.",
+    "recommendedResources": [
+      "BAT-SUM-01",
+      "RPT-SUM-01"
+    ],
+    "confidenceScore": 95.1,
+    "riskScore": 53.0
+  },
+  {
+    "incidentId": "INC-00041",
+    "title": "Warehouse Fuel Shortage Cascade - Chernihiv",
+    "description": "Depleted fuel reserves at a logistics warehouse are delaying resupply missions to dependent generators and hospitals.",
+    "rootCause": "Warehouse fuel stock depleted below restock threshold, delaying downstream fuel deliveries.",
+    "severity": "low",
+    "priority": "low",
+    "status": "Detected",
+    "affectedCities": [
+      "CTY-CHE"
+    ],
+    "affectedAssets": [
+      "WH-CHE-01",
+      "SUB-CHE-02"
+    ],
+    "relatedAlerts": [
+      "ALR-00165",
+      "ALR-00166",
+      "ALR-00167"
+    ],
+    "timeline": [
+      {
+        "timestamp": "2026-08-06T09:00:00Z",
+        "event": "Warehouse Inventory Low",
+        "status": "Active",
+        "alertId": "ALR-00165"
+      },
+      {
+        "timestamp": "2026-08-06T09:00:00Z",
+        "event": "Infrastructure Risk Elevated",
+        "status": "Dismissed",
+        "alertId": "ALR-00166"
+      },
+      {
+        "timestamp": "2026-08-06T09:00:00Z",
+        "event": "Warehouse Inventory Low",
+        "status": "Resolved",
+        "alertId": "ALR-00167"
+      }
+    ],
+    "recommendedResponsePlan": "Review warehouse inventory levels -> Increase inspection frequency -> Review warehouse inventory levels",
+    "estimatedRecoveryTime": 707,
+    "affectedPopulation": 5507,
+    "estimatedEconomicImpact": 4886.91,
+    "estimatedEnergyLoss": 49.4,
+    "currentStage": "Resolution",
+    "createdAt": "2026-08-06T09:00:00Z",
+    "updatedAt": "2026-08-06T09:00:00Z",
+    "rootCauseAnalysis": "Telemetry deviation on fuelPercentage for asset WH-CHE-01 (29.8 vs threshold 15) triggered a 3-stage cascade across Chernihiv infrastructure.",
+    "recommendedResources": [
+      "FTR-CHE-01"
+    ],
+    "confidenceScore": 92.5,
+    "riskScore": 73.5
+  },
+  {
+    "incidentId": "INC-00042",
+    "title": "Warehouse Fuel Shortage Cascade - Dnipro",
+    "description": "Depleted fuel reserves at a logistics warehouse are delaying resupply missions to dependent generators and hospitals.",
+    "rootCause": "Warehouse fuel stock depleted below restock threshold, delaying downstream fuel deliveries.",
+    "severity": "low",
+    "priority": "low",
+    "status": "Detected",
+    "affectedCities": [
+      "CTY-DNI"
+    ],
+    "affectedAssets": [
+      "SHL-DNI-03",
+      "BAT-DNI-02",
+      "WH-DNI-01",
+      "SHL-DNI-01"
+    ],
+    "relatedAlerts": [
+      "ALR-00168",
+      "ALR-00169",
+      "ALR-00170",
+      "ALR-00171"
+    ],
+    "timeline": [
+      {
+        "timestamp": "2026-08-06T09:00:00Z",
+        "event": "Weather Watch",
+        "status": "Acknowledged",
+        "alertId": "ALR-00168"
+      },
+      {
+        "timestamp": "2026-08-06T09:00:00Z",
+        "event": "Weather Watch",
+        "status": "Resolved",
+        "alertId": "ALR-00169"
+      },
+      {
+        "timestamp": "2026-08-06T09:00:00Z",
+        "event": "Weather Watch",
+        "status": "Active",
+        "alertId": "ALR-00170"
+      },
+      {
+        "timestamp": "2026-08-06T09:00:00Z",
+        "event": "Shelter Capacity Advisory",
+        "status": "Resolved",
+        "alertId": "ALR-00171"
+      }
+    ],
+    "recommendedResponsePlan": "Continue routine weather monitoring -> Continue routine weather monitoring -> Continue routine weather monitoring -> Monitor shelter occupancy levels",
+    "estimatedRecoveryTime": 826,
+    "affectedPopulation": 70,
+    "estimatedEconomicImpact": 5673.17,
+    "estimatedEnergyLoss": 59.3,
+    "currentStage": "Resolution",
+    "createdAt": "2026-08-06T09:00:00Z",
+    "updatedAt": "2026-08-06T09:00:00Z",
+    "rootCauseAnalysis": "Telemetry deviation on humidity for asset WH-DNI-01 (71.4 vs threshold 85) triggered a 4-stage cascade across Dnipro infrastructure.",
+    "recommendedResources": [
+      "BAT-DNI-01"
+    ],
+    "confidenceScore": 82.6,
+    "riskScore": 74.6
+  },
+  {
+    "incidentId": "INC-00043",
+    "title": "Power Station Failure - Kherson",
+    "description": "A generation failure at a regional power station is propagating through connected substations and dependent facilities.",
+    "rootCause": "Generation unit malfunction reducing power station output below safe operating capacity.",
+    "severity": "medium",
+    "priority": "medium",
+    "status": "Investigating",
+    "affectedCities": [
+      "CTY-KHE"
+    ],
+    "affectedAssets": [
+      "GEN-KHE-02",
+      "SHL-KHE-01",
+      "SHL-KHE-04",
+      "HOS-KHE-02"
+    ],
+    "relatedAlerts": [
+      "ALR-00172",
+      "ALR-00173",
+      "ALR-00174",
+      "ALR-00175"
+    ],
+    "timeline": [
+      {
+        "timestamp": "2026-08-06T09:00:00Z",
+        "event": "Shelter Battery Low",
+        "status": "Investigating",
+        "alertId": "ALR-00172"
+      },
+      {
+        "timestamp": "2026-08-06T09:00:00Z",
+        "event": "Hospital Backup Runtime Reduced",
+        "status": "Resolved",
+        "alertId": "ALR-00173"
+      },
+      {
+        "timestamp": "2026-08-06T09:00:00Z",
+        "event": "Infrastructure Risk Elevated",
+        "status": "Dismissed",
+        "alertId": "ALR-00174"
+      },
+      {
+        "timestamp": "2026-08-06T09:00:00Z",
+        "event": "Shelter Capacity Advisory",
+        "status": "Resolved",
+        "alertId": "ALR-00175"
+      }
+    ],
+    "recommendedResponsePlan": "Schedule shelter battery recharge -> Prioritize fuel delivery to hospital generator -> Increase inspection frequency -> Monitor shelter occupancy levels",
+    "estimatedRecoveryTime": 618,
+    "affectedPopulation": 7105,
+    "estimatedEconomicImpact": 16092.85,
+    "estimatedEnergyLoss": 124.6,
+    "currentStage": "Resolution",
+    "createdAt": "2026-08-06T09:00:00Z",
+    "updatedAt": "2026-08-06T09:00:00Z",
+    "rootCauseAnalysis": "Telemetry deviation on riskScore for asset SHL-KHE-01 (72.6 vs threshold 75) triggered a 4-stage cascade across Kherson infrastructure.",
+    "recommendedResources": [
+      "BAT-KHE-01",
+      "GEN-KHE-02",
+      "RPT-KHE-01"
+    ],
+    "confidenceScore": 75.8,
+    "riskScore": 39.3
+  },
+  {
+    "incidentId": "INC-00044",
+    "title": "Power Station Failure - Kyiv",
+    "description": "A generation failure at a regional power station is propagating through connected substations and dependent facilities.",
+    "rootCause": "Generation unit malfunction reducing power station output below safe operating capacity.",
+    "severity": "medium",
+    "priority": "medium",
+    "status": "Resources Dispatched",
+    "affectedCities": [
+      "CTY-KYV"
+    ],
+    "affectedAssets": [
+      "SHL-KYV-06",
+      "HOS-KYV-03",
+      "SHL-KYV-05",
+      "BAT-KYV-02"
+    ],
+    "relatedAlerts": [
+      "ALR-00176",
+      "ALR-00177",
+      "ALR-00178",
+      "ALR-00179"
+    ],
+    "timeline": [
+      {
+        "timestamp": "2026-08-06T09:00:00Z",
+        "event": "Shelter Battery Low",
+        "status": "Resolved",
+        "alertId": "ALR-00176"
+      },
+      {
+        "timestamp": "2026-08-06T09:00:00Z",
+        "event": "Hospital Battery Advisory",
+        "status": "Active",
+        "alertId": "ALR-00177"
+      },
+      {
+        "timestamp": "2026-08-06T09:00:00Z",
+        "event": "Shelter Battery Low",
+        "status": "Mission Assigned",
+        "alertId": "ALR-00178"
+      },
+      {
+        "timestamp": "2026-08-06T09:00:00Z",
+        "event": "Battery Unit Low Charge",
+        "status": "Dismissed",
+        "alertId": "ALR-00179"
+      }
+    ],
+    "recommendedResponsePlan": "Schedule shelter battery recharge -> Monitor hospital battery trend -> Schedule shelter battery recharge -> Route battery unit to charging station",
+    "estimatedRecoveryTime": 473,
+    "affectedPopulation": 26928,
+    "estimatedEconomicImpact": 17179.15,
+    "estimatedEnergyLoss": 174.5,
+    "currentStage": "Resolution",
+    "createdAt": "2026-08-06T09:00:00Z",
+    "updatedAt": "2026-08-06T09:00:00Z",
+    "rootCauseAnalysis": "Telemetry deviation on riskScore for asset SHL-KYV-05 (69.9 vs threshold 75) triggered a 4-stage cascade across Kyiv infrastructure.",
+    "recommendedResources": [
+      "BAT-KYV-03"
+    ],
+    "confidenceScore": 77.6,
+    "riskScore": 83.5
+  },
+  {
+    "incidentId": "INC-00045",
+    "title": "Power Station Failure - Odesa",
+    "description": "A generation failure at a regional power station is propagating through connected substations and dependent facilities.",
+    "rootCause": "Generation unit malfunction reducing power station output below safe operating capacity.",
+    "severity": "medium",
+    "priority": "medium",
+    "status": "Investigating",
+    "affectedCities": [
+      "CTY-ODE"
+    ],
+    "affectedAssets": [
+      "GEN-ODE-01",
+      "SHL-ODE-05",
+      "BAT-ODE-02",
+      "SHL-ODE-06"
+    ],
+    "relatedAlerts": [
+      "ALR-00180",
+      "ALR-00181",
+      "ALR-00182",
+      "ALR-00183"
+    ],
+    "timeline": [
+      {
+        "timestamp": "2026-08-06T09:00:00Z",
+        "event": "Shelter Battery Low",
+        "status": "Acknowledged",
+        "alertId": "ALR-00180"
+      },
+      {
+        "timestamp": "2026-08-06T09:00:00Z",
+        "event": "Infrastructure Risk Elevated",
+        "status": "Resolved",
+        "alertId": "ALR-00181"
+      },
+      {
+        "timestamp": "2026-08-06T09:00:00Z",
+        "event": "Generator Maintenance Required",
+        "status": "Investigating",
+        "alertId": "ALR-00182"
+      },
+      {
+        "timestamp": "2026-08-06T09:00:00Z",
+        "event": "Shelter Battery Low",
+        "status": "Dismissed",
+        "alertId": "ALR-00183"
+      }
+    ],
+    "recommendedResponsePlan": "Schedule shelter battery recharge -> Increase inspection frequency -> Schedule generator maintenance -> Schedule shelter battery recharge",
+    "estimatedRecoveryTime": 528,
+    "affectedPopulation": 98,
+    "estimatedEconomicImpact": 20095.39,
+    "estimatedEnergyLoss": 204.7,
+    "currentStage": "Resolution",
+    "createdAt": "2026-08-06T09:00:00Z",
+    "updatedAt": "2026-08-06T09:00:00Z",
+    "rootCauseAnalysis": "Telemetry deviation on predictedFailureProbability for asset SHL-ODE-05 (38.4 vs threshold 45) triggered a 4-stage cascade across Odesa infrastructure.",
+    "recommendedResources": [
+      "RPT-ODE-02"
+    ],
+    "confidenceScore": 84.8,
+    "riskScore": 40.1
+  },
+  {
+    "incidentId": "INC-00046",
+    "title": "Power Station Failure - Lviv",
+    "description": "A generation failure at a regional power station is propagating through connected substations and dependent facilities.",
+    "rootCause": "Generation unit malfunction reducing power station output below safe operating capacity.",
+    "severity": "medium",
+    "priority": "medium",
+    "status": "Resources Dispatched",
+    "affectedCities": [
+      "CTY-LVI"
+    ],
+    "affectedAssets": [
+      "BAT-LVI-03",
+      "GEN-LVI-01",
+      "HOS-LVI-02",
+      "BAT-LVI-02"
+    ],
+    "relatedAlerts": [
+      "ALR-00184",
+      "ALR-00185",
+      "ALR-00186",
+      "ALR-00187"
+    ],
+    "timeline": [
+      {
+        "timestamp": "2026-08-06T09:00:00Z",
+        "event": "Generator Maintenance Required",
+        "status": "Mission Assigned",
+        "alertId": "ALR-00184"
+      },
+      {
+        "timestamp": "2026-08-06T09:00:00Z",
+        "event": "Hospital Battery Advisory",
+        "status": "Active",
+        "alertId": "ALR-00185"
+      },
+      {
+        "timestamp": "2026-08-06T09:00:00Z",
+        "event": "Generator Runtime Exceeded",
+        "status": "In Progress",
+        "alertId": "ALR-00186"
+      },
+      {
+        "timestamp": "2026-08-06T09:00:00Z",
+        "event": "Infrastructure Risk Elevated",
+        "status": "Resolved",
+        "alertId": "ALR-00187"
+      }
+    ],
+    "recommendedResponsePlan": "Schedule generator maintenance -> Monitor hospital battery trend -> Schedule generator maintenance -> Increase inspection frequency",
+    "estimatedRecoveryTime": 622,
+    "affectedPopulation": 6599,
+    "estimatedEconomicImpact": 14598.01,
+    "estimatedEnergyLoss": 112.0,
+    "currentStage": "Resolution",
+    "createdAt": "2026-08-06T09:00:00Z",
+    "updatedAt": "2026-08-06T09:00:00Z",
+    "rootCauseAnalysis": "Telemetry deviation on predictedFailureProbability for asset BAT-LVI-02 (40.1 vs threshold 45) triggered a 4-stage cascade across Lviv infrastructure.",
+    "recommendedResources": [
+      "FTR-LVI-01",
+      "FTR-LVI-02",
+      "GEN-LVI-01",
+      "GEN-LVI-02",
+      "RPT-LVI-02"
+    ],
+    "confidenceScore": 91.7,
+    "riskScore": 40.5
+  },
+  {
+    "incidentId": "INC-00047",
+    "title": "Power Station Failure - Kharkiv",
+    "description": "A generation failure at a regional power station is propagating through connected substations and dependent facilities.",
+    "rootCause": "Generation unit malfunction reducing power station output below safe operating capacity.",
+    "severity": "medium",
+    "priority": "medium",
+    "status": "Mitigation In Progress",
+    "affectedCities": [
+      "CTY-KHA"
+    ],
+    "affectedAssets": [
+      "BAT-KHA-03",
+      "HOS-KHA-04",
+      "BAT-KHA-02"
+    ],
+    "relatedAlerts": [
+      "ALR-00188",
+      "ALR-00189",
+      "ALR-00190",
+      "ALR-00191"
+    ],
+    "timeline": [
+      {
+        "timestamp": "2026-08-06T09:00:00Z",
+        "event": "Battery Unit Low Charge",
+        "status": "Acknowledged",
+        "alertId": "ALR-00188"
+      },
+      {
+        "timestamp": "2026-08-06T09:00:00Z",
+        "event": "Hospital Backup Runtime Reduced",
+        "status": "In Progress",
+        "alertId": "ALR-00189"
+      },
+      {
+        "timestamp": "2026-08-06T09:00:00Z",
+        "event": "Battery Unit Low Charge",
+        "status": "Investigating",
+        "alertId": "ALR-00190"
+      },
+      {
+        "timestamp": "2026-08-06T09:00:00Z",
+        "event": "Battery Unit Low Charge",
+        "status": "Resolved",
+        "alertId": "ALR-00191"
+      }
+    ],
+    "recommendedResponsePlan": "Route battery unit to charging station -> Prioritize fuel delivery to hospital generator -> Route battery unit to charging station -> Route battery unit to charging station",
+    "estimatedRecoveryTime": 384,
+    "affectedPopulation": 34311,
+    "estimatedEconomicImpact": 23540.62,
+    "estimatedEnergyLoss": 212.4,
+    "currentStage": "Resolution",
+    "createdAt": "2026-08-06T09:00:00Z",
+    "updatedAt": "2026-08-06T09:00:00Z",
+    "rootCauseAnalysis": "Telemetry deviation on batteryPercentage for asset BAT-KHA-03 (25.7 vs threshold 20) triggered a 4-stage cascade across Kharkiv infrastructure.",
+    "recommendedResources": [
+      "BAT-KHA-01",
+      "GEN-KHA-01",
+      "RPT-KHA-02"
+    ],
+    "confidenceScore": 89.6,
+    "riskScore": 76.7
+  },
+  {
+    "incidentId": "INC-00048",
+    "title": "Power Station Failure - Mykolaiv",
+    "description": "A generation failure at a regional power station is propagating through connected substations and dependent facilities.",
+    "rootCause": "Generation unit malfunction reducing power station output below safe operating capacity.",
+    "severity": "medium",
+    "priority": "medium",
+    "status": "Mitigation In Progress",
+    "affectedCities": [
+      "CTY-MYK"
+    ],
+    "affectedAssets": [
+      "GEN-MYK-02",
+      "HOS-MYK-02"
+    ],
+    "relatedAlerts": [
+      "ALR-00192",
+      "ALR-00193"
+    ],
+    "timeline": [
+      {
+        "timestamp": "2026-08-06T09:00:00Z",
+        "event": "Hospital Backup Runtime Reduced",
+        "status": "In Progress",
+        "alertId": "ALR-00192"
+      },
+      {
+        "timestamp": "2026-08-06T09:00:00Z",
+        "event": "Generator Runtime Exceeded",
+        "status": "Dismissed",
+        "alertId": "ALR-00193"
+      }
+    ],
+    "recommendedResponsePlan": "Prioritize fuel delivery to hospital generator -> Schedule generator maintenance",
+    "estimatedRecoveryTime": 192,
+    "affectedPopulation": 14843,
+    "estimatedEconomicImpact": 12173.12,
+    "estimatedEnergyLoss": 73.3,
+    "currentStage": "Downstream Consequence",
+    "createdAt": "2026-08-06T09:00:00Z",
+    "updatedAt": "2026-08-06T09:00:00Z",
+    "rootCauseAnalysis": "Telemetry deviation on batteryTemperature for asset HOS-MYK-02 (32.8 vs threshold 36) triggered a 2-stage cascade across Mykolaiv infrastructure.",
+    "recommendedResources": [
+      "BAT-MYK-02",
+      "GEN-MYK-01",
+      "RPT-MYK-01"
+    ],
+    "confidenceScore": 84.0,
+    "riskScore": 61.3
+  },
+  {
+    "incidentId": "INC-00049",
+    "title": "Power Station Failure - Kyiv",
+    "description": "A generation failure at a regional power station is propagating through connected substations and dependent facilities.",
+    "rootCause": "Generation unit malfunction reducing power station output below safe operating capacity.",
+    "severity": "medium",
+    "priority": "medium",
+    "status": "Detected",
+    "affectedCities": [
+      "CTY-KYV"
+    ],
+    "affectedAssets": [
+      "SHL-KYV-02",
+      "BAT-KYV-03",
+      "SHL-KYV-07"
+    ],
+    "relatedAlerts": [
+      "ALR-00194",
+      "ALR-00195",
+      "ALR-00196"
+    ],
+    "timeline": [
+      {
+        "timestamp": "2026-08-06T09:00:00Z",
+        "event": "Shelter Battery Low",
+        "status": "Resolved",
+        "alertId": "ALR-00194"
+      },
+      {
+        "timestamp": "2026-08-06T09:00:00Z",
+        "event": "Battery Unit Low Charge",
+        "status": "Acknowledged",
+        "alertId": "ALR-00195"
+      },
+      {
+        "timestamp": "2026-08-06T09:00:00Z",
+        "event": "Shelter Capacity Advisory",
+        "status": "Dismissed",
+        "alertId": "ALR-00196"
+      }
+    ],
+    "recommendedResponsePlan": "Schedule shelter battery recharge -> Route battery unit to charging station -> Monitor shelter occupancy levels",
+    "estimatedRecoveryTime": 376,
+    "affectedPopulation": 108,
+    "estimatedEconomicImpact": 14665.63,
+    "estimatedEnergyLoss": 98.9,
+    "currentStage": "Resolution",
+    "createdAt": "2026-08-06T09:00:00Z",
+    "updatedAt": "2026-08-06T09:00:00Z",
+    "rootCauseAnalysis": "Telemetry deviation on riskScore for asset SHL-KYV-02 (64.4 vs threshold 75) triggered a 3-stage cascade across Kyiv infrastructure.",
+    "recommendedResources": [
+      "BAT-KYV-04"
+    ],
+    "confidenceScore": 88.9,
+    "riskScore": 82.7
+  },
+  {
+    "incidentId": "INC-00050",
+    "title": "Power Station Failure - Kharkiv",
+    "description": "A generation failure at a regional power station is propagating through connected substations and dependent facilities.",
+    "rootCause": "Generation unit malfunction reducing power station output below safe operating capacity.",
+    "severity": "medium",
+    "priority": "medium",
+    "status": "Resources Dispatched",
+    "affectedCities": [
+      "CTY-KHA"
+    ],
+    "affectedAssets": [
+      "HOS-KHA-05",
+      "HOS-KHA-01",
+      "HOS-KHA-06",
+      "HOS-KHA-03"
+    ],
+    "relatedAlerts": [
+      "ALR-00197",
+      "ALR-00198",
+      "ALR-00199",
+      "ALR-00200"
+    ],
+    "timeline": [
+      {
+        "timestamp": "2026-08-06T09:00:00Z",
+        "event": "Hospital Backup Runtime Reduced",
+        "status": "Mission Assigned",
+        "alertId": "ALR-00197"
+      },
+      {
+        "timestamp": "2026-08-06T09:00:00Z",
+        "event": "Hospital Backup Runtime Reduced",
+        "status": "Investigating",
+        "alertId": "ALR-00198"
+      },
+      {
+        "timestamp": "2026-08-06T09:00:00Z",
+        "event": "Hospital Battery Advisory",
+        "status": "Dismissed",
+        "alertId": "ALR-00199"
+      },
+      {
+        "timestamp": "2026-08-06T09:00:00Z",
+        "event": "Hospital Battery Advisory",
+        "status": "In Progress",
+        "alertId": "ALR-00200"
+      }
+    ],
+    "recommendedResponsePlan": "Prioritize fuel delivery to hospital generator -> Prioritize fuel delivery to hospital generator -> Monitor hospital battery trend -> Monitor hospital battery trend",
+    "estimatedRecoveryTime": 498,
+    "affectedPopulation": 115202,
+    "estimatedEconomicImpact": 14901.91,
+    "estimatedEnergyLoss": 151.5,
+    "currentStage": "Resolution",
+    "createdAt": "2026-08-06T09:00:00Z",
+    "updatedAt": "2026-08-06T09:00:00Z",
+    "rootCauseAnalysis": "Telemetry deviation on batteryPercentage for asset HOS-KHA-03 (23.2 vs threshold 15) triggered a 4-stage cascade across Kharkiv infrastructure.",
+    "recommendedResources": [
+      "BAT-KHA-01",
+      "BAT-KHA-03",
+      "GEN-KHA-01",
+      "GEN-KHA-02",
+      "RPT-KHA-02"
+    ],
+    "confidenceScore": 91.0,
+    "riskScore": 50.9
+  },
+  {
+    "incidentId": "INC-00051",
+    "title": "Power Station Failure - Zaporizhzhia",
+    "description": "A generation failure at a regional power station is propagating through connected substations and dependent facilities.",
+    "rootCause": "Generation unit malfunction reducing power station output below safe operating capacity.",
+    "severity": "low",
+    "priority": "low",
+    "status": "Detected",
+    "affectedCities": [
+      "CTY-ZAP"
+    ],
+    "affectedAssets": [
+      "SHL-ZAP-04",
+      "SHL-ZAP-02",
+      "HOS-ZAP-03",
+      "HOS-ZAP-04"
+    ],
+    "relatedAlerts": [
+      "ALR-00201",
+      "ALR-00202",
+      "ALR-00203",
+      "ALR-00204"
+    ],
+    "timeline": [
+      {
+        "timestamp": "2026-08-06T09:00:00Z",
+        "event": "Hospital Battery Advisory",
+        "status": "Acknowledged",
+        "alertId": "ALR-00201"
+      },
+      {
+        "timestamp": "2026-08-06T09:00:00Z",
+        "event": "Hospital Battery Advisory",
+        "status": "Resolved",
+        "alertId": "ALR-00202"
+      },
+      {
+        "timestamp": "2026-08-06T09:00:00Z",
+        "event": "Shelter Capacity Advisory",
+        "status": "Acknowledged",
+        "alertId": "ALR-00203"
+      },
+      {
+        "timestamp": "2026-08-06T09:00:00Z",
+        "event": "Shelter Capacity Advisory",
+        "status": "Dismissed",
+        "alertId": "ALR-00204"
+      }
+    ],
+    "recommendedResponsePlan": "Monitor hospital battery trend -> Monitor hospital battery trend -> Monitor shelter occupancy levels -> Monitor shelter occupancy levels",
+    "estimatedRecoveryTime": 691,
+    "affectedPopulation": 12530,
+    "estimatedEconomicImpact": 5890.06,
+    "estimatedEnergyLoss": 58.5,
+    "currentStage": "Resolution",
+    "createdAt": "2026-08-06T09:00:00Z",
+    "updatedAt": "2026-08-06T09:00:00Z",
+    "rootCauseAnalysis": "Telemetry deviation on batteryTemperature for asset HOS-ZAP-03 (30.7 vs threshold 36) triggered a 4-stage cascade across Zaporizhzhia infrastructure.",
+    "recommendedResources": [
+      "BAT-ZAP-02",
+      "GEN-ZAP-02",
+      "RPT-ZAP-01"
+    ],
+    "confidenceScore": 80.5,
+    "riskScore": 50.1
+  },
+  {
+    "incidentId": "INC-00052",
+    "title": "Power Station Failure - Kherson",
+    "description": "A generation failure at a regional power station is propagating through connected substations and dependent facilities.",
+    "rootCause": "Generation unit malfunction reducing power station output below safe operating capacity.",
+    "severity": "low",
+    "priority": "low",
+    "status": "Detected",
+    "affectedCities": [
+      "CTY-KHE"
+    ],
+    "affectedAssets": [
+      "HOS-KHE-01",
+      "SHL-KHE-02",
+      "BAT-KHE-01"
+    ],
+    "relatedAlerts": [
+      "ALR-00205",
+      "ALR-00206",
+      "ALR-00207"
+    ],
+    "timeline": [
+      {
+        "timestamp": "2026-08-06T09:00:00Z",
+        "event": "Hospital Battery Advisory",
+        "status": "Resolved",
+        "alertId": "ALR-00205"
+      },
+      {
+        "timestamp": "2026-08-06T09:00:00Z",
+        "event": "Infrastructure Risk Elevated",
+        "status": "Acknowledged",
+        "alertId": "ALR-00206"
+      },
+      {
+        "timestamp": "2026-08-06T09:00:00Z",
+        "event": "Shelter Capacity Advisory",
+        "status": "Dismissed",
+        "alertId": "ALR-00207"
+      }
+    ],
+    "recommendedResponsePlan": "Monitor hospital battery trend -> Increase inspection frequency -> Monitor shelter occupancy levels",
+    "estimatedRecoveryTime": 541,
+    "affectedPopulation": 1748,
+    "estimatedEconomicImpact": 4371.88,
+    "estimatedEnergyLoss": 40.2,
+    "currentStage": "Resolution",
+    "createdAt": "2026-08-06T09:00:00Z",
+    "updatedAt": "2026-08-06T09:00:00Z",
+    "rootCauseAnalysis": "Telemetry deviation on healthScore for asset HOS-KHE-01 (54.6 vs threshold 40) triggered a 3-stage cascade across Kherson infrastructure.",
+    "recommendedResources": [
+      "BAT-KHE-01",
+      "GEN-KHE-01",
+      "RPT-KHE-01"
+    ],
+    "confidenceScore": 75.8,
+    "riskScore": 82.8
+  },
+  {
+    "incidentId": "INC-00053",
+    "title": "Severe Weather Power Disruption - Dnipro",
+    "description": "Severe weather conditions are degrading power production and forcing dependent facilities onto battery and generator backup.",
+    "rootCause": "Adverse weather reducing power production and increasing load on battery-backed facilities.",
+    "severity": "low",
+    "priority": "low",
+    "status": "Resolved",
+    "affectedCities": [
+      "CTY-DNI"
+    ],
+    "affectedAssets": [
+      "SHL-DNI-07",
+      "SHL-DNI-04",
+      "SHL-DNI-06",
+      "BAT-DNI-01"
+    ],
+    "relatedAlerts": [
+      "ALR-00208",
+      "ALR-00209",
+      "ALR-00210",
+      "ALR-00211"
+    ],
+    "timeline": [
+      {
+        "timestamp": "2026-08-06T09:00:00Z",
+        "event": "Weather Watch",
+        "status": "Resolved",
+        "alertId": "ALR-00208"
+      },
+      {
+        "timestamp": "2026-08-06T09:00:00Z",
+        "event": "Weather Watch",
+        "status": "Dismissed",
+        "alertId": "ALR-00209"
+      },
+      {
+        "timestamp": "2026-08-06T09:00:00Z",
+        "event": "Shelter Capacity Advisory",
+        "status": "Resolved",
+        "alertId": "ALR-00210"
+      },
+      {
+        "timestamp": "2026-08-06T09:00:00Z",
+        "event": "Weather Watch",
+        "status": "Dismissed",
+        "alertId": "ALR-00211"
+      }
+    ],
+    "recommendedResponsePlan": "Continue routine weather monitoring -> Continue routine weather monitoring -> Monitor shelter occupancy levels -> Continue routine weather monitoring",
+    "estimatedRecoveryTime": 809,
+    "affectedPopulation": 80,
+    "estimatedEconomicImpact": 6464.9,
+    "estimatedEnergyLoss": 53.4,
+    "currentStage": "Resolution",
+    "createdAt": "2026-08-06T09:00:00Z",
+    "updatedAt": "2026-08-06T09:00:00Z",
+    "rootCauseAnalysis": "Telemetry deviation on humidity for asset SHL-DNI-07 (72.8 vs threshold 85) triggered a 4-stage cascade across Dnipro infrastructure.",
+    "recommendedResources": [
+      "BAT-DNI-01"
+    ],
+    "confidenceScore": 76.5,
+    "riskScore": 49.9
+  },
+  {
+    "incidentId": "INC-00054",
+    "title": "Power Station Failure - Odesa",
+    "description": "A generation failure at a regional power station is propagating through connected substations and dependent facilities.",
+    "rootCause": "Generation unit malfunction reducing power station output below safe operating capacity.",
+    "severity": "low",
+    "priority": "low",
+    "status": "Resolved",
+    "affectedCities": [
+      "CTY-ODE"
+    ],
+    "affectedAssets": [
+      "SHL-ODE-06",
+      "BAT-ODE-01"
+    ],
+    "relatedAlerts": [
+      "ALR-00212",
+      "ALR-00213"
+    ],
+    "timeline": [
+      {
+        "timestamp": "2026-08-06T09:00:00Z",
+        "event": "Infrastructure Risk Elevated",
+        "status": "Dismissed",
+        "alertId": "ALR-00212"
+      },
+      {
+        "timestamp": "2026-08-06T09:00:00Z",
+        "event": "Shelter Capacity Advisory",
+        "status": "Dismissed",
+        "alertId": "ALR-00213"
+      }
+    ],
+    "recommendedResponsePlan": "Increase inspection frequency -> Monitor shelter occupancy levels",
+    "estimatedRecoveryTime": 374,
+    "affectedPopulation": 20,
+    "estimatedEconomicImpact": 3755.64,
+    "estimatedEnergyLoss": 23.9,
+    "currentStage": "Resolution",
+    "createdAt": "2026-08-06T09:00:00Z",
+    "updatedAt": "2026-08-06T09:00:00Z",
+    "rootCauseAnalysis": "Telemetry deviation on healthScore for asset BAT-ODE-01 (58.3 vs threshold 40) triggered a 2-stage cascade across Odesa infrastructure.",
+    "recommendedResources": [],
+    "confidenceScore": 94.8,
+    "riskScore": 53.6
+  },
+  {
+    "incidentId": "INC-00055",
+    "title": "Severe Weather Power Disruption - Dnipro",
+    "description": "Severe weather conditions are degrading power production and forcing dependent facilities onto battery and generator backup.",
+    "rootCause": "Adverse weather reducing power production and increasing load on battery-backed facilities.",
+    "severity": "low",
+    "priority": "low",
+    "status": "Mitigation In Progress",
+    "affectedCities": [
+      "CTY-DNI"
+    ],
+    "affectedAssets": [
+      "SHL-DNI-04",
+      "SHL-DNI-07"
+    ],
+    "relatedAlerts": [
+      "ALR-00214",
+      "ALR-00215"
+    ],
+    "timeline": [
+      {
+        "timestamp": "2026-08-06T09:00:00Z",
+        "event": "Weather Watch",
+        "status": "Resolved",
+        "alertId": "ALR-00214"
+      },
+      {
+        "timestamp": "2026-08-06T09:00:00Z",
+        "event": "Shelter Capacity Advisory",
+        "status": "In Progress",
+        "alertId": "ALR-00215"
+      }
+    ],
+    "recommendedResponsePlan": "Continue routine weather monitoring -> Monitor shelter occupancy levels",
+    "estimatedRecoveryTime": 413,
+    "affectedPopulation": 55,
+    "estimatedEconomicImpact": 3120.41,
+    "estimatedEnergyLoss": 41.8,
+    "currentStage": "Downstream Consequence",
+    "createdAt": "2026-08-06T09:00:00Z",
+    "updatedAt": "2026-08-06T09:00:00Z",
+    "rootCauseAnalysis": "Telemetry deviation on humidity for asset SHL-DNI-04 (72.5 vs threshold 85) triggered a 2-stage cascade across Dnipro infrastructure.",
+    "recommendedResources": [
+      "BAT-DNI-02"
+    ],
+    "confidenceScore": 85.2,
+    "riskScore": 56.5
+  },
+  {
+    "incidentId": "INC-00056",
+    "title": "Power Station Failure - Lviv",
+    "description": "A generation failure at a regional power station is propagating through connected substations and dependent facilities.",
+    "rootCause": "Generation unit malfunction reducing power station output below safe operating capacity.",
+    "severity": "low",
+    "priority": "low",
+    "status": "Mitigation In Progress",
+    "affectedCities": [
+      "CTY-LVI"
+    ],
+    "affectedAssets": [
+      "HOS-LVI-03",
+      "SHL-LVI-03",
+      "SHL-LVI-06"
+    ],
+    "relatedAlerts": [
+      "ALR-00216",
+      "ALR-00217",
+      "ALR-00218"
+    ],
+    "timeline": [
+      {
+        "timestamp": "2026-08-06T09:00:00Z",
+        "event": "Hospital Battery Advisory",
+        "status": "Resolved",
+        "alertId": "ALR-00216"
+      },
+      {
+        "timestamp": "2026-08-06T09:00:00Z",
+        "event": "Shelter Capacity Advisory",
+        "status": "Active",
+        "alertId": "ALR-00217"
+      },
+      {
+        "timestamp": "2026-08-06T09:00:00Z",
+        "event": "Shelter Capacity Advisory",
+        "status": "In Progress",
+        "alertId": "ALR-00218"
+      }
+    ],
+    "recommendedResponsePlan": "Monitor hospital battery trend -> Monitor shelter occupancy levels -> Monitor shelter occupancy levels",
+    "estimatedRecoveryTime": 502,
+    "affectedPopulation": 3948,
+    "estimatedEconomicImpact": 4558.66,
+    "estimatedEnergyLoss": 50.5,
+    "currentStage": "Resolution",
+    "createdAt": "2026-08-06T09:00:00Z",
+    "updatedAt": "2026-08-06T09:00:00Z",
+    "rootCauseAnalysis": "Telemetry deviation on batteryPercentage for asset HOS-LVI-03 (25.8 vs threshold 15) triggered a 3-stage cascade across Lviv infrastructure.",
+    "recommendedResources": [
+      "BAT-LVI-01",
+      "BAT-LVI-02",
+      "GEN-LVI-03",
+      "RPT-LVI-02"
+    ],
+    "confidenceScore": 88.8,
+    "riskScore": 48.0
+  },
+  {
+    "incidentId": "INC-00057",
+    "title": "Power Station Failure - Zaporizhzhia",
+    "description": "A generation failure at a regional power station is propagating through connected substations and dependent facilities.",
+    "rootCause": "Generation unit malfunction reducing power station output below safe operating capacity.",
+    "severity": "low",
+    "priority": "low",
+    "status": "Resolved",
+    "affectedCities": [
+      "CTY-ZAP"
+    ],
+    "affectedAssets": [
+      "SHL-ZAP-01"
+    ],
+    "relatedAlerts": [
+      "ALR-00219"
+    ],
+    "timeline": [
+      {
+        "timestamp": "2026-08-06T09:00:00Z",
+        "event": "Shelter Capacity Advisory",
+        "status": "Dismissed",
+        "alertId": "ALR-00219"
+      }
+    ],
+    "recommendedResponsePlan": "Monitor shelter occupancy levels",
+    "estimatedRecoveryTime": 181,
+    "affectedPopulation": 30,
+    "estimatedEconomicImpact": 1383.58,
+    "estimatedEnergyLoss": 20.6,
+    "currentStage": "Resolution",
+    "createdAt": "2026-08-06T09:00:00Z",
+    "updatedAt": "2026-08-06T09:00:00Z",
+    "rootCauseAnalysis": "Telemetry deviation on batteryPercentage for asset SHL-ZAP-01 (32.0 vs threshold 20) triggered a 1-stage cascade across Zaporizhzhia infrastructure.",
+    "recommendedResources": [],
+    "confidenceScore": 82.8,
+    "riskScore": 63.2
+  },
+  {
+    "incidentId": "INC-00058",
+    "title": "Power Station Failure - Kharkiv",
+    "description": "A generation failure at a regional power station is propagating through connected substations and dependent facilities.",
+    "rootCause": "Generation unit malfunction reducing power station output below safe operating capacity.",
+    "severity": "low",
+    "priority": "low",
+    "status": "Mitigation In Progress",
+    "affectedCities": [
+      "CTY-KHA"
+    ],
+    "affectedAssets": [
+      "SHL-KHA-08"
+    ],
+    "relatedAlerts": [
+      "ALR-00220"
+    ],
+    "timeline": [
+      {
+        "timestamp": "2026-08-06T09:00:00Z",
+        "event": "Shelter Capacity Advisory",
+        "status": "In Progress",
+        "alertId": "ALR-00220"
+      }
+    ],
+    "recommendedResponsePlan": "Monitor shelter occupancy levels",
+    "estimatedRecoveryTime": 195,
+    "affectedPopulation": 15,
+    "estimatedEconomicImpact": 1890.72,
+    "estimatedEnergyLoss": 9.3,
+    "currentStage": "Root Cause",
+    "createdAt": "2026-08-06T09:00:00Z",
+    "updatedAt": "2026-08-06T09:00:00Z",
+    "rootCauseAnalysis": "Telemetry deviation on healthScore for asset SHL-KHA-08 (59.8 vs threshold 40) triggered a 1-stage cascade across Kharkiv infrastructure.",
+    "recommendedResources": [
+      "BAT-KHA-02"
+    ],
+    "confidenceScore": 73.9,
+    "riskScore": 58.3
+  }
+]

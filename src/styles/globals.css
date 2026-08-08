@@ -1,0 +1,191 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --color-primary: #d4af37;
+  --color-background: #08111f;
+  --color-secondary-bg: #101826;
+  --color-card: #151f2f;
+  --color-border: rgba(255, 255, 255, 0.08);
+  --color-critical: #eb5757;
+  --color-warning: #f59e0b;
+  --color-success: #22c55e;
+  --color-info: #3b82f6;
+  --color-text-primary: #ffffff;
+  --color-text-secondary: #b7c0d1;
+  --color-text-muted: #6b7280;
+  --shadow-glow: rgba(212, 175, 55, 0.15);
+  --shadow-critical: rgba(235, 87, 87, 0.18);
+  --radius-card: 20px;
+  --radius-button: 14px;
+  --radius-input: 12px;
+  --radius-dialog: 24px;
+}
+
+* {
+  border-color: var(--color-border);
+}
+
+html {
+  background: var(--color-background);
+  color-scheme: dark;
+}
+
+body {
+  min-width: 320px;
+  min-height: 100vh;
+  margin: 0;
+  background: var(--color-background);
+  color: var(--color-text-primary);
+  font-family: Inter, ui-sans-serif, system-ui, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+
+button,
+a {
+  -webkit-tap-highlight-color: transparent;
+}
+
+a:focus-visible,
+button:focus-visible {
+  outline: 2px solid var(--color-primary);
+  outline-offset: 4px;
+}
+
+.landing-page,
+.status-screen {
+  position: relative;
+  display: grid;
+  min-height: 100vh;
+  place-items: center;
+  overflow: hidden;
+  padding: 24px;
+}
+
+.landing-page {
+  background:
+    radial-gradient(circle at 70% 30%, rgba(212, 175, 55, 0.12), transparent 33%),
+    radial-gradient(circle at 25% 75%, rgba(59, 130, 246, 0.11), transparent 28%),
+    var(--color-background);
+}
+
+.landing-grid {
+  position: absolute;
+  inset: 0;
+  opacity: 0.22;
+  background-image:
+    linear-gradient(var(--color-border) 1px, transparent 1px),
+    linear-gradient(90deg, var(--color-border) 1px, transparent 1px);
+  background-size: 64px 64px;
+  mask-image: radial-gradient(circle at center, black, transparent 78%);
+}
+
+.landing-content,
+.status-screen {
+  width: min(100%, 760px);
+  text-align: center;
+}
+
+.landing-content {
+  position: relative;
+  z-index: 1;
+}
+
+.brand-lockup {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 72px;
+  font-size: 1.1rem;
+  font-weight: 800;
+  letter-spacing: 0.1em;
+}
+
+.brand-mark {
+  display: grid;
+  width: 42px;
+  height: 42px;
+  place-items: center;
+  border: 1px solid color-mix(in srgb, var(--color-primary) 40%, transparent);
+  border-radius: 12px;
+  color: var(--color-primary);
+  box-shadow: 0 8px 28px var(--shadow-glow);
+}
+
+.eyebrow {
+  margin: 0 0 14px;
+  color: var(--color-primary);
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+}
+
+h1 {
+  margin: 0;
+  font-size: clamp(2.25rem, 7vw, 4.5rem);
+  line-height: 1.05;
+  letter-spacing: -0.04em;
+}
+
+.landing-copy,
+.status-screen > p:not(.eyebrow) {
+  max-width: 650px;
+  margin: 24px auto 32px;
+  color: var(--color-text-secondary);
+  font-size: 1.05rem;
+  line-height: 1.7;
+}
+
+.primary-action,
+.secondary-action {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  min-height: 48px;
+  padding: 0 20px;
+  border-radius: var(--radius-button);
+  font-weight: 700;
+  text-decoration: none;
+  transition:
+    transform 160ms ease,
+    box-shadow 160ms ease,
+    background-color 160ms ease;
+}
+
+.primary-action {
+  background: var(--color-primary);
+  color: var(--color-background);
+  box-shadow: 0 10px 32px var(--shadow-glow);
+}
+
+.secondary-action {
+  border: 1px solid var(--color-border);
+  color: var(--color-text-primary);
+  background: color-mix(in srgb, var(--color-card) 82%, transparent);
+}
+
+.primary-action:hover,
+.secondary-action:hover {
+  transform: translateY(-2px);
+}
+
+.primary-action:hover {
+  box-shadow: 0 14px 38px var(--shadow-glow);
+}
+
+.status-icon {
+  margin-bottom: 20px;
+  color: var(--color-primary);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    scroll-behavior: auto !important;
+    transition-duration: 0.01ms !important;
+  }
+}

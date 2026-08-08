@@ -1,0 +1,619 @@
+[
+  {
+    "id": "MT-001",
+    "name": "Deploy Generator",
+    "category": "Power Restoration",
+    "priority": "Critical",
+    "description": "Standard operational procedure for deploy generator in response to critical infrastructure incidents.",
+    "defaultDurationMinutes": 150,
+    "estimatedCost": 6008.91,
+    "requiredResources": [
+      "Generator"
+    ],
+    "requiredSkills": [
+      "Electrical Systems"
+    ],
+    "requiredPersonnel": 7,
+    "icon": "bolt",
+    "color": "#e76f51",
+    "defaultAIConfidence": 92,
+    "defaultRiskLevel": "high",
+    "defaultRecoveryImpact": "significant",
+    "status": "active",
+    "createdAt": "2026-07-01T00:00:00Z",
+    "updatedAt": "2026-08-01T00:00:00Z"
+  },
+  {
+    "id": "MT-002",
+    "name": "Deploy Battery Unit",
+    "category": "Battery Operations",
+    "priority": "High",
+    "description": "Standard operational procedure for deploy battery unit in response to critical infrastructure incidents.",
+    "defaultDurationMinutes": 60,
+    "estimatedCost": 10540.03,
+    "requiredResources": [
+      "Battery Unit"
+    ],
+    "requiredSkills": [
+      "Power Storage Systems"
+    ],
+    "requiredPersonnel": 7,
+    "icon": "battery",
+    "color": "#2a9d8f",
+    "defaultAIConfidence": 87,
+    "defaultRiskLevel": "medium",
+    "defaultRecoveryImpact": "low",
+    "status": "active",
+    "createdAt": "2026-07-01T00:00:00Z",
+    "updatedAt": "2026-08-01T00:00:00Z"
+  },
+  {
+    "id": "MT-003",
+    "name": "Dispatch Fuel Truck",
+    "category": "Fuel Operations",
+    "priority": "High",
+    "description": "Standard operational procedure for dispatch fuel truck in response to critical infrastructure incidents.",
+    "defaultDurationMinutes": 150,
+    "estimatedCost": 31497.04,
+    "requiredResources": [
+      "Fuel Truck"
+    ],
+    "requiredSkills": [
+      "Hazmat Handling",
+      "Logistics"
+    ],
+    "requiredPersonnel": 6,
+    "icon": "truck",
+    "color": "#f4a261",
+    "defaultAIConfidence": 87,
+    "defaultRiskLevel": "medium",
+    "defaultRecoveryImpact": "low",
+    "status": "active",
+    "createdAt": "2026-07-01T00:00:00Z",
+    "updatedAt": "2026-08-01T00:00:00Z"
+  },
+  {
+    "id": "MT-004",
+    "name": "Dispatch Repair Team",
+    "category": "Infrastructure Repair",
+    "priority": "High",
+    "description": "Standard operational procedure for dispatch repair team in response to critical infrastructure incidents.",
+    "defaultDurationMinutes": 120,
+    "estimatedCost": 18587.83,
+    "requiredResources": [
+      "Repair Team"
+    ],
+    "requiredSkills": [
+      "Structural Repair"
+    ],
+    "requiredPersonnel": 2,
+    "icon": "toolbox",
+    "color": "#457b9d",
+    "defaultAIConfidence": 87,
+    "defaultRiskLevel": "medium",
+    "defaultRecoveryImpact": "low",
+    "status": "active",
+    "createdAt": "2026-07-01T00:00:00Z",
+    "updatedAt": "2026-08-01T00:00:00Z"
+  },
+  {
+    "id": "MT-005",
+    "name": "Repair Power Station",
+    "category": "Infrastructure Repair",
+    "priority": "Critical",
+    "description": "Standard operational procedure for repair power station in response to critical infrastructure incidents.",
+    "defaultDurationMinutes": 60,
+    "estimatedCost": 10922.77,
+    "requiredResources": [
+      "Repair Team",
+      "Engineering Vehicle"
+    ],
+    "requiredSkills": [
+      "High Voltage Systems",
+      "Turbine Repair"
+    ],
+    "requiredPersonnel": 6,
+    "icon": "bolt",
+    "color": "#e63946",
+    "defaultAIConfidence": 92,
+    "defaultRiskLevel": "high",
+    "defaultRecoveryImpact": "low",
+    "status": "active",
+    "createdAt": "2026-07-01T00:00:00Z",
+    "updatedAt": "2026-08-01T00:00:00Z"
+  },
+  {
+    "id": "MT-006",
+    "name": "Repair Substation",
+    "category": "Infrastructure Repair",
+    "priority": "Critical",
+    "description": "Standard operational procedure for repair substation in response to critical infrastructure incidents.",
+    "defaultDurationMinutes": 120,
+    "estimatedCost": 9552.92,
+    "requiredResources": [
+      "Repair Team",
+      "Engineering Vehicle"
+    ],
+    "requiredSkills": [
+      "High Voltage Systems"
+    ],
+    "requiredPersonnel": 7,
+    "icon": "plug",
+    "color": "#f4a261",
+    "defaultAIConfidence": 92,
+    "defaultRiskLevel": "high",
+    "defaultRecoveryImpact": "severe",
+    "status": "active",
+    "createdAt": "2026-07-01T00:00:00Z",
+    "updatedAt": "2026-08-01T00:00:00Z"
+  },
+  {
+    "id": "MT-007",
+    "name": "Restore Communication Tower",
+    "category": "Communication",
+    "priority": "Medium",
+    "description": "Standard operational procedure for restore communication tower in response to critical infrastructure incidents.",
+    "defaultDurationMinutes": 60,
+    "estimatedCost": 19692.97,
+    "requiredResources": [
+      "Communication Vehicle",
+      "Repair Team"
+    ],
+    "requiredSkills": [
+      "Telecom Systems"
+    ],
+    "requiredPersonnel": 4,
+    "icon": "tower-broadcast",
+    "color": "#6d597a",
+    "defaultAIConfidence": 82,
+    "defaultRiskLevel": "medium",
+    "defaultRecoveryImpact": "low",
+    "status": "active",
+    "createdAt": "2026-07-01T00:00:00Z",
+    "updatedAt": "2026-08-01T00:00:00Z"
+  },
+  {
+    "id": "MT-008",
+    "name": "Inspect Infrastructure",
+    "category": "Inspection",
+    "priority": "Medium",
+    "description": "Standard operational procedure for inspect infrastructure in response to critical infrastructure incidents.",
+    "defaultDurationMinutes": 180,
+    "estimatedCost": 34135.68,
+    "requiredResources": [
+      "Engineering Vehicle"
+    ],
+    "requiredSkills": [
+      "Structural Assessment"
+    ],
+    "requiredPersonnel": 7,
+    "icon": "clipboard-check",
+    "color": "#457b9d",
+    "defaultAIConfidence": 82,
+    "defaultRiskLevel": "medium",
+    "defaultRecoveryImpact": "severe",
+    "status": "active",
+    "createdAt": "2026-07-01T00:00:00Z",
+    "updatedAt": "2026-08-01T00:00:00Z"
+  },
+  {
+    "id": "MT-009",
+    "name": "Hospital Support",
+    "category": "Medical Support",
+    "priority": "Critical",
+    "description": "Standard operational procedure for hospital support in response to critical infrastructure incidents.",
+    "defaultDurationMinutes": 75,
+    "estimatedCost": 12753.79,
+    "requiredResources": [
+      "Medical Unit",
+      "Generator"
+    ],
+    "requiredSkills": [
+      "Medical Logistics"
+    ],
+    "requiredPersonnel": 3,
+    "icon": "hospital",
+    "color": "#2a9d8f",
+    "defaultAIConfidence": 92,
+    "defaultRiskLevel": "high",
+    "defaultRecoveryImpact": "significant",
+    "status": "active",
+    "createdAt": "2026-07-01T00:00:00Z",
+    "updatedAt": "2026-08-01T00:00:00Z"
+  },
+  {
+    "id": "MT-010",
+    "name": "Shelter Support",
+    "category": "Emergency Support",
+    "priority": "Medium",
+    "description": "Standard operational procedure for shelter support in response to critical infrastructure incidents.",
+    "defaultDurationMinutes": 45,
+    "estimatedCost": 5256.21,
+    "requiredResources": [
+      "Warehouse",
+      "Battery Unit"
+    ],
+    "requiredSkills": [
+      "Emergency Logistics"
+    ],
+    "requiredPersonnel": 2,
+    "icon": "house",
+    "color": "#457b9d",
+    "defaultAIConfidence": 82,
+    "defaultRiskLevel": "medium",
+    "defaultRecoveryImpact": "significant",
+    "status": "active",
+    "createdAt": "2026-07-01T00:00:00Z",
+    "updatedAt": "2026-08-01T00:00:00Z"
+  },
+  {
+    "id": "MT-011",
+    "name": "Emergency Fuel Delivery",
+    "category": "Fuel Operations",
+    "priority": "Critical",
+    "description": "Standard operational procedure for emergency fuel delivery in response to critical infrastructure incidents.",
+    "defaultDurationMinutes": 180,
+    "estimatedCost": 15430.21,
+    "requiredResources": [
+      "Fuel Truck"
+    ],
+    "requiredSkills": [
+      "Hazmat Handling"
+    ],
+    "requiredPersonnel": 4,
+    "icon": "gas-pump",
+    "color": "#f4a261",
+    "defaultAIConfidence": 92,
+    "defaultRiskLevel": "high",
+    "defaultRecoveryImpact": "low",
+    "status": "active",
+    "createdAt": "2026-07-01T00:00:00Z",
+    "updatedAt": "2026-08-01T00:00:00Z"
+  },
+  {
+    "id": "MT-012",
+    "name": "Battery Replacement",
+    "category": "Battery Operations",
+    "priority": "Medium",
+    "description": "Standard operational procedure for battery replacement in response to critical infrastructure incidents.",
+    "defaultDurationMinutes": 150,
+    "estimatedCost": 20106.71,
+    "requiredResources": [
+      "Battery Unit"
+    ],
+    "requiredSkills": [
+      "Power Storage Systems"
+    ],
+    "requiredPersonnel": 2,
+    "icon": "battery",
+    "color": "#2a9d8f",
+    "defaultAIConfidence": 82,
+    "defaultRiskLevel": "medium",
+    "defaultRecoveryImpact": "severe",
+    "status": "active",
+    "createdAt": "2026-07-01T00:00:00Z",
+    "updatedAt": "2026-08-01T00:00:00Z"
+  },
+  {
+    "id": "MT-013",
+    "name": "Generator Maintenance",
+    "category": "Power Restoration",
+    "priority": "Low",
+    "description": "Standard operational procedure for generator maintenance in response to critical infrastructure incidents.",
+    "defaultDurationMinutes": 45,
+    "estimatedCost": 23857.65,
+    "requiredResources": [
+      "Generator",
+      "Repair Team"
+    ],
+    "requiredSkills": [
+      "Mechanical Maintenance"
+    ],
+    "requiredPersonnel": 8,
+    "icon": "wrench",
+    "color": "#e76f51",
+    "defaultAIConfidence": 78,
+    "defaultRiskLevel": "low",
+    "defaultRecoveryImpact": "significant",
+    "status": "active",
+    "createdAt": "2026-07-01T00:00:00Z",
+    "updatedAt": "2026-08-01T00:00:00Z"
+  },
+  {
+    "id": "MT-014",
+    "name": "Emergency Inspection",
+    "category": "Inspection",
+    "priority": "High",
+    "description": "Standard operational procedure for emergency inspection in response to critical infrastructure incidents.",
+    "defaultDurationMinutes": 120,
+    "estimatedCost": 9287.69,
+    "requiredResources": [
+      "Engineering Vehicle",
+      "Inspection Drone"
+    ],
+    "requiredSkills": [
+      "Structural Assessment"
+    ],
+    "requiredPersonnel": 2,
+    "icon": "magnifying-glass",
+    "color": "#457b9d",
+    "defaultAIConfidence": 87,
+    "defaultRiskLevel": "medium",
+    "defaultRecoveryImpact": "low",
+    "status": "active",
+    "createdAt": "2026-07-01T00:00:00Z",
+    "updatedAt": "2026-08-01T00:00:00Z"
+  },
+  {
+    "id": "MT-015",
+    "name": "Water Restoration",
+    "category": "Recovery",
+    "priority": "High",
+    "description": "Standard operational procedure for water restoration in response to critical infrastructure incidents.",
+    "defaultDurationMinutes": 150,
+    "estimatedCost": 10729.88,
+    "requiredResources": [
+      "Repair Team",
+      "Engineering Vehicle"
+    ],
+    "requiredSkills": [
+      "Utility Systems"
+    ],
+    "requiredPersonnel": 4,
+    "icon": "droplet",
+    "color": "#219ebc",
+    "defaultAIConfidence": 87,
+    "defaultRiskLevel": "medium",
+    "defaultRecoveryImpact": "low",
+    "status": "active",
+    "createdAt": "2026-07-01T00:00:00Z",
+    "updatedAt": "2026-08-01T00:00:00Z"
+  },
+  {
+    "id": "MT-016",
+    "name": "Medical Supply Delivery",
+    "category": "Medical Support",
+    "priority": "High",
+    "description": "Standard operational procedure for medical supply delivery in response to critical infrastructure incidents.",
+    "defaultDurationMinutes": 180,
+    "estimatedCost": 10928.03,
+    "requiredResources": [
+      "Medical Unit",
+      "Warehouse"
+    ],
+    "requiredSkills": [
+      "Medical Logistics"
+    ],
+    "requiredPersonnel": 2,
+    "icon": "briefcase-medical",
+    "color": "#2a9d8f",
+    "defaultAIConfidence": 87,
+    "defaultRiskLevel": "medium",
+    "defaultRecoveryImpact": "severe",
+    "status": "active",
+    "createdAt": "2026-07-01T00:00:00Z",
+    "updatedAt": "2026-08-01T00:00:00Z"
+  },
+  {
+    "id": "MT-017",
+    "name": "Communication Restoration",
+    "category": "Communication",
+    "priority": "High",
+    "description": "Standard operational procedure for communication restoration in response to critical infrastructure incidents.",
+    "defaultDurationMinutes": 75,
+    "estimatedCost": 19863.12,
+    "requiredResources": [
+      "Communication Vehicle",
+      "Repair Team"
+    ],
+    "requiredSkills": [
+      "Telecom Systems"
+    ],
+    "requiredPersonnel": 8,
+    "icon": "signal",
+    "color": "#6d597a",
+    "defaultAIConfidence": 87,
+    "defaultRiskLevel": "medium",
+    "defaultRecoveryImpact": "significant",
+    "status": "active",
+    "createdAt": "2026-07-01T00:00:00Z",
+    "updatedAt": "2026-08-01T00:00:00Z"
+  },
+  {
+    "id": "MT-018",
+    "name": "Warehouse Resupply",
+    "category": "Logistics",
+    "priority": "Low",
+    "description": "Standard operational procedure for warehouse resupply in response to critical infrastructure incidents.",
+    "defaultDurationMinutes": 60,
+    "estimatedCost": 16492.33,
+    "requiredResources": [
+      "Warehouse",
+      "Fuel Truck"
+    ],
+    "requiredSkills": [
+      "Inventory Management"
+    ],
+    "requiredPersonnel": 3,
+    "icon": "warehouse",
+    "color": "#6d597a",
+    "defaultAIConfidence": 78,
+    "defaultRiskLevel": "low",
+    "defaultRecoveryImpact": "significant",
+    "status": "active",
+    "createdAt": "2026-07-01T00:00:00Z",
+    "updatedAt": "2026-08-01T00:00:00Z"
+  },
+  {
+    "id": "MT-019",
+    "name": "Drone Inspection",
+    "category": "Inspection",
+    "priority": "Low",
+    "description": "Standard operational procedure for drone inspection in response to critical infrastructure incidents.",
+    "defaultDurationMinutes": 150,
+    "estimatedCost": 39434.51,
+    "requiredResources": [
+      "Inspection Drone"
+    ],
+    "requiredSkills": [
+      "Aerial Survey"
+    ],
+    "requiredPersonnel": 7,
+    "icon": "drone",
+    "color": "#457b9d",
+    "defaultAIConfidence": 78,
+    "defaultRiskLevel": "low",
+    "defaultRecoveryImpact": "low",
+    "status": "active",
+    "createdAt": "2026-07-01T00:00:00Z",
+    "updatedAt": "2026-08-01T00:00:00Z"
+  },
+  {
+    "id": "MT-020",
+    "name": "Cyber Incident Investigation",
+    "category": "Cyber Operations",
+    "priority": "High",
+    "description": "Standard operational procedure for cyber incident investigation in response to critical infrastructure incidents.",
+    "defaultDurationMinutes": 120,
+    "estimatedCost": 27216.62,
+    "requiredResources": [
+      "Mobile Command Vehicle"
+    ],
+    "requiredSkills": [
+      "Cybersecurity"
+    ],
+    "requiredPersonnel": 6,
+    "icon": "shield-halved",
+    "color": "#3a0ca3",
+    "defaultAIConfidence": 87,
+    "defaultRiskLevel": "medium",
+    "defaultRecoveryImpact": "moderate",
+    "status": "active",
+    "createdAt": "2026-07-01T00:00:00Z",
+    "updatedAt": "2026-08-01T00:00:00Z"
+  },
+  {
+    "id": "MT-021",
+    "name": "Grid Load Redistribution",
+    "category": "Power Restoration",
+    "priority": "Critical",
+    "description": "Standard operational procedure for grid load redistribution in response to critical infrastructure incidents.",
+    "defaultDurationMinutes": 60,
+    "estimatedCost": 20221.54,
+    "requiredResources": [
+      "Repair Team",
+      "Engineering Vehicle"
+    ],
+    "requiredSkills": [
+      "Grid Operations"
+    ],
+    "requiredPersonnel": 4,
+    "icon": "diagram-project",
+    "color": "#e63946",
+    "defaultAIConfidence": 92,
+    "defaultRiskLevel": "high",
+    "defaultRecoveryImpact": "moderate",
+    "status": "active",
+    "createdAt": "2026-07-01T00:00:00Z",
+    "updatedAt": "2026-08-01T00:00:00Z"
+  },
+  {
+    "id": "MT-022",
+    "name": "Evacuation Support",
+    "category": "Emergency Support",
+    "priority": "Critical",
+    "description": "Standard operational procedure for evacuation support in response to critical infrastructure incidents.",
+    "defaultDurationMinutes": 150,
+    "estimatedCost": 14633.45,
+    "requiredResources": [
+      "Mobile Command Vehicle",
+      "Medical Unit"
+    ],
+    "requiredSkills": [
+      "Crowd Management"
+    ],
+    "requiredPersonnel": 8,
+    "icon": "person-walking-arrow-right",
+    "color": "#e76f51",
+    "defaultAIConfidence": 92,
+    "defaultRiskLevel": "high",
+    "defaultRecoveryImpact": "low",
+    "status": "active",
+    "createdAt": "2026-07-01T00:00:00Z",
+    "updatedAt": "2026-08-01T00:00:00Z"
+  },
+  {
+    "id": "MT-023",
+    "name": "Road Clearance",
+    "category": "Logistics",
+    "priority": "Medium",
+    "description": "Standard operational procedure for road clearance in response to critical infrastructure incidents.",
+    "defaultDurationMinutes": 60,
+    "estimatedCost": 34783.01,
+    "requiredResources": [
+      "Engineering Vehicle",
+      "Repair Team"
+    ],
+    "requiredSkills": [
+      "Heavy Equipment Operation"
+    ],
+    "requiredPersonnel": 8,
+    "icon": "road",
+    "color": "#8d99ae",
+    "defaultAIConfidence": 82,
+    "defaultRiskLevel": "medium",
+    "defaultRecoveryImpact": "significant",
+    "status": "active",
+    "createdAt": "2026-07-01T00:00:00Z",
+    "updatedAt": "2026-08-01T00:00:00Z"
+  },
+  {
+    "id": "MT-024",
+    "name": "Mobile Command Deployment",
+    "category": "Emergency Support",
+    "priority": "Medium",
+    "description": "Standard operational procedure for mobile command deployment in response to critical infrastructure incidents.",
+    "defaultDurationMinutes": 90,
+    "estimatedCost": 12343.51,
+    "requiredResources": [
+      "Mobile Command Vehicle"
+    ],
+    "requiredSkills": [
+      "Incident Command"
+    ],
+    "requiredPersonnel": 3,
+    "icon": "tower-cell",
+    "color": "#3a0ca3",
+    "defaultAIConfidence": 82,
+    "defaultRiskLevel": "medium",
+    "defaultRecoveryImpact": "significant",
+    "status": "active",
+    "createdAt": "2026-07-01T00:00:00Z",
+    "updatedAt": "2026-08-01T00:00:00Z"
+  },
+  {
+    "id": "MT-025",
+    "name": "Emergency Infrastructure Assessment",
+    "category": "Inspection",
+    "priority": "High",
+    "description": "Standard operational procedure for emergency infrastructure assessment in response to critical infrastructure incidents.",
+    "defaultDurationMinutes": 60,
+    "estimatedCost": 28045.27,
+    "requiredResources": [
+      "Engineering Vehicle",
+      "Inspection Drone"
+    ],
+    "requiredSkills": [
+      "Structural Assessment"
+    ],
+    "requiredPersonnel": 5,
+    "icon": "clipboard-list",
+    "color": "#457b9d",
+    "defaultAIConfidence": 87,
+    "defaultRiskLevel": "medium",
+    "defaultRecoveryImpact": "severe",
+    "status": "active",
+    "createdAt": "2026-07-01T00:00:00Z",
+    "updatedAt": "2026-08-01T00:00:00Z"
+  }
+]

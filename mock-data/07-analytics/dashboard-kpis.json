@@ -1,0 +1,1682 @@
+[
+  {
+    "id": "KPI-001",
+    "title": "National Infrastructure Health",
+    "description": "Average operational health across all monitored infrastructure assets nationwide.",
+    "value": 88.5,
+    "unit": "%",
+    "benchmark": 82.0,
+    "target": 90.0,
+    "status": "Excellent",
+    "trend": "Improving",
+    "change24Hours": 1.2,
+    "change7Days": 3.1,
+    "change30Days": 5.3,
+    "confidence": 85.5,
+    "history": [
+      {
+        "timestamp": "2026-08-06T23:00:00Z",
+        "value": 90.1
+      },
+      {
+        "timestamp": "2026-08-07T01:00:00Z",
+        "value": 92.1
+      },
+      {
+        "timestamp": "2026-08-07T03:00:00Z",
+        "value": 92.4
+      },
+      {
+        "timestamp": "2026-08-07T05:00:00Z",
+        "value": 92.3
+      },
+      {
+        "timestamp": "2026-08-07T07:00:00Z",
+        "value": 91.5
+      },
+      {
+        "timestamp": "2026-08-07T09:00:00Z",
+        "value": 90.8
+      },
+      {
+        "timestamp": "2026-08-07T11:00:00Z",
+        "value": 90.0
+      },
+      {
+        "timestamp": "2026-08-07T13:00:00Z",
+        "value": 88.7
+      },
+      {
+        "timestamp": "2026-08-07T15:00:00Z",
+        "value": 87.4
+      },
+      {
+        "timestamp": "2026-08-07T17:00:00Z",
+        "value": 87.7
+      },
+      {
+        "timestamp": "2026-08-07T19:00:00Z",
+        "value": 88.6
+      },
+      {
+        "timestamp": "2026-08-07T21:00:00Z",
+        "value": 88.5
+      }
+    ],
+    "sourceDatasets": [
+      "01-infrastructure",
+      "03-telemetry",
+      "06-ai"
+    ],
+    "visualization": {
+      "preferredChart": "Gauge",
+      "compatibleCharts": [
+        "Gauge",
+        "Line Chart"
+      ],
+      "colorThresholds": {
+        "critical": 40,
+        "watch": 65,
+        "onTarget": 80,
+        "excellent": 92
+      },
+      "dashboardCompatibility": [
+        "Executive Dashboard",
+        "Operational Dashboard",
+        "Digital Twin Overview"
+      ]
+    },
+    "displayPriority": 1,
+    "thresholds": {
+      "critical": 40,
+      "watch": 65,
+      "onTarget": 80,
+      "excellent": 92
+    },
+    "lastUpdated": "2026-08-07T21:00:00Z"
+  },
+  {
+    "id": "KPI-002",
+    "title": "AI Prediction Accuracy",
+    "description": "Average prediction accuracy across all active AI models in the Decision Engine.",
+    "value": 92.2,
+    "unit": "%",
+    "benchmark": 88.0,
+    "target": 95.0,
+    "status": "Excellent",
+    "trend": "Improving",
+    "change24Hours": 0.9,
+    "change7Days": 2.3,
+    "change30Days": 6.8,
+    "confidence": 89.1,
+    "history": [
+      {
+        "timestamp": "2026-08-06T23:00:00Z",
+        "value": 94.4
+      },
+      {
+        "timestamp": "2026-08-07T01:00:00Z",
+        "value": 94.0
+      },
+      {
+        "timestamp": "2026-08-07T03:00:00Z",
+        "value": 93.2
+      },
+      {
+        "timestamp": "2026-08-07T05:00:00Z",
+        "value": 93.8
+      },
+      {
+        "timestamp": "2026-08-07T07:00:00Z",
+        "value": 93.9
+      },
+      {
+        "timestamp": "2026-08-07T09:00:00Z",
+        "value": 93.3
+      },
+      {
+        "timestamp": "2026-08-07T11:00:00Z",
+        "value": 93.9
+      },
+      {
+        "timestamp": "2026-08-07T13:00:00Z",
+        "value": 92.9
+      },
+      {
+        "timestamp": "2026-08-07T15:00:00Z",
+        "value": 93.6
+      },
+      {
+        "timestamp": "2026-08-07T17:00:00Z",
+        "value": 94.2
+      },
+      {
+        "timestamp": "2026-08-07T19:00:00Z",
+        "value": 93.1
+      },
+      {
+        "timestamp": "2026-08-07T21:00:00Z",
+        "value": 92.2
+      }
+    ],
+    "sourceDatasets": [
+      "06-ai"
+    ],
+    "visualization": {
+      "preferredChart": "Line Chart",
+      "compatibleCharts": [
+        "Line Chart"
+      ],
+      "colorThresholds": {
+        "critical": 40,
+        "watch": 65,
+        "onTarget": 80,
+        "excellent": 92
+      },
+      "dashboardCompatibility": [
+        "Executive Dashboard",
+        "Operational Dashboard",
+        "Digital Twin Overview"
+      ]
+    },
+    "displayPriority": 1,
+    "thresholds": {
+      "critical": 40,
+      "watch": 65,
+      "onTarget": 80,
+      "excellent": 92
+    },
+    "lastUpdated": "2026-08-07T21:00:00Z"
+  },
+  {
+    "id": "KPI-003",
+    "title": "Recommendation Acceptance Rate",
+    "description": "Share of AI-generated recommendations approved by human operators.",
+    "value": 80.8,
+    "unit": "%",
+    "benchmark": 75.0,
+    "target": 85.0,
+    "status": "Excellent",
+    "trend": "Improving",
+    "change24Hours": 1.1,
+    "change7Days": 2.8,
+    "change30Days": 5.8,
+    "confidence": 82.1,
+    "history": [
+      {
+        "timestamp": "2026-08-06T23:00:00Z",
+        "value": 82.6
+      },
+      {
+        "timestamp": "2026-08-07T01:00:00Z",
+        "value": 82.5
+      },
+      {
+        "timestamp": "2026-08-07T03:00:00Z",
+        "value": 80.9
+      },
+      {
+        "timestamp": "2026-08-07T05:00:00Z",
+        "value": 80.6
+      },
+      {
+        "timestamp": "2026-08-07T07:00:00Z",
+        "value": 81.1
+      },
+      {
+        "timestamp": "2026-08-07T09:00:00Z",
+        "value": 81.4
+      },
+      {
+        "timestamp": "2026-08-07T11:00:00Z",
+        "value": 81.9
+      },
+      {
+        "timestamp": "2026-08-07T13:00:00Z",
+        "value": 83.2
+      },
+      {
+        "timestamp": "2026-08-07T15:00:00Z",
+        "value": 83.9
+      },
+      {
+        "timestamp": "2026-08-07T17:00:00Z",
+        "value": 82.4
+      },
+      {
+        "timestamp": "2026-08-07T19:00:00Z",
+        "value": 81.3
+      },
+      {
+        "timestamp": "2026-08-07T21:00:00Z",
+        "value": 80.8
+      }
+    ],
+    "sourceDatasets": [
+      "06-ai"
+    ],
+    "visualization": {
+      "preferredChart": "Gauge",
+      "compatibleCharts": [
+        "Gauge"
+      ],
+      "colorThresholds": {
+        "critical": 40,
+        "watch": 65,
+        "onTarget": 80,
+        "excellent": 92
+      },
+      "dashboardCompatibility": [
+        "Executive Dashboard",
+        "Operational Dashboard",
+        "Digital Twin Overview"
+      ]
+    },
+    "displayPriority": 2,
+    "thresholds": {
+      "critical": 40,
+      "watch": 65,
+      "onTarget": 80,
+      "excellent": 92
+    },
+    "lastUpdated": "2026-08-07T21:00:00Z"
+  },
+  {
+    "id": "KPI-004",
+    "title": "Operator Trust Score",
+    "description": "Composite score reflecting operator confidence in AI Decision Engine outputs.",
+    "value": 91.9,
+    "unit": "%",
+    "benchmark": 85.0,
+    "target": 92.0,
+    "status": "Excellent",
+    "trend": "Declining",
+    "change24Hours": -0.5,
+    "change7Days": -1.2,
+    "change30Days": -2.2,
+    "confidence": 91.8,
+    "history": [
+      {
+        "timestamp": "2026-08-06T23:00:00Z",
+        "value": 97.7
+      },
+      {
+        "timestamp": "2026-08-07T01:00:00Z",
+        "value": 99.5
+      },
+      {
+        "timestamp": "2026-08-07T03:00:00Z",
+        "value": 98.6
+      },
+      {
+        "timestamp": "2026-08-07T05:00:00Z",
+        "value": 98.0
+      },
+      {
+        "timestamp": "2026-08-07T07:00:00Z",
+        "value": 98.5
+      },
+      {
+        "timestamp": "2026-08-07T09:00:00Z",
+        "value": 98.2
+      },
+      {
+        "timestamp": "2026-08-07T11:00:00Z",
+        "value": 97.0
+      },
+      {
+        "timestamp": "2026-08-07T13:00:00Z",
+        "value": 96.3
+      },
+      {
+        "timestamp": "2026-08-07T15:00:00Z",
+        "value": 95.5
+      },
+      {
+        "timestamp": "2026-08-07T17:00:00Z",
+        "value": 93.8
+      },
+      {
+        "timestamp": "2026-08-07T19:00:00Z",
+        "value": 93.3
+      },
+      {
+        "timestamp": "2026-08-07T21:00:00Z",
+        "value": 91.9
+      }
+    ],
+    "sourceDatasets": [
+      "06-ai"
+    ],
+    "visualization": {
+      "preferredChart": "Radar Chart",
+      "compatibleCharts": [
+        "Radar Chart"
+      ],
+      "colorThresholds": {
+        "critical": 40,
+        "watch": 65,
+        "onTarget": 80,
+        "excellent": 92
+      },
+      "dashboardCompatibility": [
+        "Executive Dashboard",
+        "Operational Dashboard",
+        "Digital Twin Overview"
+      ]
+    },
+    "displayPriority": 2,
+    "thresholds": {
+      "critical": 40,
+      "watch": 65,
+      "onTarget": 80,
+      "excellent": 92
+    },
+    "lastUpdated": "2026-08-07T21:00:00Z"
+  },
+  {
+    "id": "KPI-005",
+    "title": "Mission Success Rate",
+    "description": "Percentage of dispatched missions completed successfully versus cancelled.",
+    "value": 66.7,
+    "unit": "%",
+    "benchmark": 85.0,
+    "target": 92.0,
+    "status": "Critical",
+    "trend": "Declining",
+    "change24Hours": -0.4,
+    "change7Days": -0.9,
+    "change30Days": -1.8,
+    "confidence": 63.1,
+    "history": [
+      {
+        "timestamp": "2026-08-06T23:00:00Z",
+        "value": 66.6
+      },
+      {
+        "timestamp": "2026-08-07T01:00:00Z",
+        "value": 65.8
+      },
+      {
+        "timestamp": "2026-08-07T03:00:00Z",
+        "value": 64.5
+      },
+      {
+        "timestamp": "2026-08-07T05:00:00Z",
+        "value": 64.3
+      },
+      {
+        "timestamp": "2026-08-07T07:00:00Z",
+        "value": 65.0
+      },
+      {
+        "timestamp": "2026-08-07T09:00:00Z",
+        "value": 65.9
+      },
+      {
+        "timestamp": "2026-08-07T11:00:00Z",
+        "value": 67.0
+      },
+      {
+        "timestamp": "2026-08-07T13:00:00Z",
+        "value": 66.9
+      },
+      {
+        "timestamp": "2026-08-07T15:00:00Z",
+        "value": 68.0
+      },
+      {
+        "timestamp": "2026-08-07T17:00:00Z",
+        "value": 67.5
+      },
+      {
+        "timestamp": "2026-08-07T19:00:00Z",
+        "value": 66.1
+      },
+      {
+        "timestamp": "2026-08-07T21:00:00Z",
+        "value": 66.7
+      }
+    ],
+    "sourceDatasets": [
+      "05-missions"
+    ],
+    "visualization": {
+      "preferredChart": "Gauge",
+      "compatibleCharts": [
+        "Gauge"
+      ],
+      "colorThresholds": {
+        "critical": 40,
+        "watch": 65,
+        "onTarget": 80,
+        "excellent": 92
+      },
+      "dashboardCompatibility": [
+        "Executive Dashboard",
+        "Operational Dashboard",
+        "Digital Twin Overview"
+      ]
+    },
+    "displayPriority": 1,
+    "thresholds": {
+      "critical": 40,
+      "watch": 65,
+      "onTarget": 80,
+      "excellent": 92
+    },
+    "lastUpdated": "2026-08-07T21:00:00Z"
+  },
+  {
+    "id": "KPI-006",
+    "title": "Active Missions",
+    "description": "Number of missions currently executing, travelling, monitoring, or resource-assigned nationwide.",
+    "value": 40,
+    "unit": "count",
+    "benchmark": 30,
+    "target": 25,
+    "status": "Critical",
+    "trend": "Improving",
+    "change24Hours": -1.4,
+    "change7Days": -5.5,
+    "change30Days": -12.6,
+    "confidence": 60.0,
+    "history": [
+      {
+        "timestamp": "2026-08-06T23:00:00Z",
+        "value": 45.9
+      },
+      {
+        "timestamp": "2026-08-07T01:00:00Z",
+        "value": 48.6
+      },
+      {
+        "timestamp": "2026-08-07T03:00:00Z",
+        "value": 48.3
+      },
+      {
+        "timestamp": "2026-08-07T05:00:00Z",
+        "value": 46.7
+      },
+      {
+        "timestamp": "2026-08-07T07:00:00Z",
+        "value": 46.6
+      },
+      {
+        "timestamp": "2026-08-07T09:00:00Z",
+        "value": 47.5
+      },
+      {
+        "timestamp": "2026-08-07T11:00:00Z",
+        "value": 47.6
+      },
+      {
+        "timestamp": "2026-08-07T13:00:00Z",
+        "value": 46.4
+      },
+      {
+        "timestamp": "2026-08-07T15:00:00Z",
+        "value": 48.0
+      },
+      {
+        "timestamp": "2026-08-07T17:00:00Z",
+        "value": 44.2
+      },
+      {
+        "timestamp": "2026-08-07T19:00:00Z",
+        "value": 42.2
+      },
+      {
+        "timestamp": "2026-08-07T21:00:00Z",
+        "value": 40
+      }
+    ],
+    "sourceDatasets": [
+      "05-missions"
+    ],
+    "visualization": {
+      "preferredChart": "Bar Chart",
+      "compatibleCharts": [
+        "Bar Chart"
+      ],
+      "colorThresholds": {
+        "critical": 40,
+        "watch": 65,
+        "onTarget": 80,
+        "excellent": 92
+      },
+      "dashboardCompatibility": [
+        "Executive Dashboard",
+        "Operational Dashboard",
+        "Digital Twin Overview"
+      ]
+    },
+    "displayPriority": 1,
+    "thresholds": {
+      "critical": 40,
+      "watch": 65,
+      "onTarget": 80,
+      "excellent": 92
+    },
+    "lastUpdated": "2026-08-07T21:00:00Z"
+  },
+  {
+    "id": "KPI-007",
+    "title": "Average Mission Response Time",
+    "description": "Average time elapsed between mission creation and mission start across all missions.",
+    "value": 20.0,
+    "unit": "minutes",
+    "benchmark": 12.0,
+    "target": 8.0,
+    "status": "Critical",
+    "trend": "Improving",
+    "change24Hours": -0.6,
+    "change7Days": -1.2,
+    "change30Days": -1.9,
+    "confidence": 60.0,
+    "history": [
+      {
+        "timestamp": "2026-08-06T23:00:00Z",
+        "value": 20.2
+      },
+      {
+        "timestamp": "2026-08-07T01:00:00Z",
+        "value": 19.7
+      },
+      {
+        "timestamp": "2026-08-07T03:00:00Z",
+        "value": 20.1
+      },
+      {
+        "timestamp": "2026-08-07T05:00:00Z",
+        "value": 20.6
+      },
+      {
+        "timestamp": "2026-08-07T07:00:00Z",
+        "value": 20.8
+      },
+      {
+        "timestamp": "2026-08-07T09:00:00Z",
+        "value": 20.7
+      },
+      {
+        "timestamp": "2026-08-07T11:00:00Z",
+        "value": 20.5
+      },
+      {
+        "timestamp": "2026-08-07T13:00:00Z",
+        "value": 19.7
+      },
+      {
+        "timestamp": "2026-08-07T15:00:00Z",
+        "value": 19.3
+      },
+      {
+        "timestamp": "2026-08-07T17:00:00Z",
+        "value": 19.9
+      },
+      {
+        "timestamp": "2026-08-07T19:00:00Z",
+        "value": 19.5
+      },
+      {
+        "timestamp": "2026-08-07T21:00:00Z",
+        "value": 20.0
+      }
+    ],
+    "sourceDatasets": [
+      "05-missions"
+    ],
+    "visualization": {
+      "preferredChart": "Line Chart",
+      "compatibleCharts": [
+        "Line Chart"
+      ],
+      "colorThresholds": {
+        "critical": 40,
+        "watch": 65,
+        "onTarget": 80,
+        "excellent": 92
+      },
+      "dashboardCompatibility": [
+        "Executive Dashboard",
+        "Operational Dashboard",
+        "Digital Twin Overview"
+      ]
+    },
+    "displayPriority": 2,
+    "thresholds": {
+      "critical": 40,
+      "watch": 65,
+      "onTarget": 80,
+      "excellent": 92
+    },
+    "lastUpdated": "2026-08-07T21:00:00Z"
+  },
+  {
+    "id": "KPI-008",
+    "title": "Average Mission Recovery Time",
+    "description": "Average estimated recovery time across all active and completed missions.",
+    "value": 100.9,
+    "unit": "minutes",
+    "benchmark": 140.0,
+    "target": 110.0,
+    "status": "Excellent",
+    "trend": "Declining",
+    "change24Hours": 0.3,
+    "change7Days": 0.9,
+    "change30Days": 1.6,
+    "confidence": 99.0,
+    "history": [
+      {
+        "timestamp": "2026-08-06T23:00:00Z",
+        "value": 89.4
+      },
+      {
+        "timestamp": "2026-08-07T01:00:00Z",
+        "value": 94.1
+      },
+      {
+        "timestamp": "2026-08-07T03:00:00Z",
+        "value": 86.5
+      },
+      {
+        "timestamp": "2026-08-07T05:00:00Z",
+        "value": 87.0
+      },
+      {
+        "timestamp": "2026-08-07T07:00:00Z",
+        "value": 92.6
+      },
+      {
+        "timestamp": "2026-08-07T09:00:00Z",
+        "value": 92.0
+      },
+      {
+        "timestamp": "2026-08-07T11:00:00Z",
+        "value": 89.0
+      },
+      {
+        "timestamp": "2026-08-07T13:00:00Z",
+        "value": 86.3
+      },
+      {
+        "timestamp": "2026-08-07T15:00:00Z",
+        "value": 94.4
+      },
+      {
+        "timestamp": "2026-08-07T17:00:00Z",
+        "value": 98.3
+      },
+      {
+        "timestamp": "2026-08-07T19:00:00Z",
+        "value": 106.0
+      },
+      {
+        "timestamp": "2026-08-07T21:00:00Z",
+        "value": 100.9
+      }
+    ],
+    "sourceDatasets": [
+      "05-missions"
+    ],
+    "visualization": {
+      "preferredChart": "Bar Chart",
+      "compatibleCharts": [
+        "Bar Chart"
+      ],
+      "colorThresholds": {
+        "critical": 40,
+        "watch": 65,
+        "onTarget": 80,
+        "excellent": 92
+      },
+      "dashboardCompatibility": [
+        "Executive Dashboard",
+        "Operational Dashboard",
+        "Digital Twin Overview"
+      ]
+    },
+    "displayPriority": 2,
+    "thresholds": {
+      "critical": 40,
+      "watch": 65,
+      "onTarget": 80,
+      "excellent": 92
+    },
+    "lastUpdated": "2026-08-07T21:00:00Z"
+  },
+  {
+    "id": "KPI-009",
+    "title": "Population Protected",
+    "description": "Estimated cumulative population protected or supported by active mission operations.",
+    "value": 3650586,
+    "unit": "people",
+    "benchmark": 1500000,
+    "target": 2000000,
+    "status": "Excellent",
+    "trend": "Improving",
+    "change24Hours": 0.4,
+    "change7Days": 1.5,
+    "change30Days": 3.2,
+    "confidence": 99.0,
+    "history": [
+      {
+        "timestamp": "2026-08-06T23:00:00Z",
+        "value": 3636425.1
+      },
+      {
+        "timestamp": "2026-08-07T01:00:00Z",
+        "value": 3652865.9
+      },
+      {
+        "timestamp": "2026-08-07T03:00:00Z",
+        "value": 3645877.3
+      },
+      {
+        "timestamp": "2026-08-07T05:00:00Z",
+        "value": 3639115.1
+      },
+      {
+        "timestamp": "2026-08-07T07:00:00Z",
+        "value": 3655811.0
+      },
+      {
+        "timestamp": "2026-08-07T09:00:00Z",
+        "value": 3636433.8
+      },
+      {
+        "timestamp": "2026-08-07T11:00:00Z",
+        "value": 3647723.9
+      },
+      {
+        "timestamp": "2026-08-07T13:00:00Z",
+        "value": 3638387.0
+      },
+      {
+        "timestamp": "2026-08-07T15:00:00Z",
+        "value": 3652658.9
+      },
+      {
+        "timestamp": "2026-08-07T17:00:00Z",
+        "value": 3641565.6
+      },
+      {
+        "timestamp": "2026-08-07T19:00:00Z",
+        "value": 3662098.5
+      },
+      {
+        "timestamp": "2026-08-07T21:00:00Z",
+        "value": 3650586
+      }
+    ],
+    "sourceDatasets": [
+      "05-missions",
+      "04-incidents"
+    ],
+    "visualization": {
+      "preferredChart": "Area Chart",
+      "compatibleCharts": [
+        "Area Chart"
+      ],
+      "colorThresholds": {
+        "critical": 40,
+        "watch": 65,
+        "onTarget": 80,
+        "excellent": 92
+      },
+      "dashboardCompatibility": [
+        "Executive Dashboard",
+        "Operational Dashboard",
+        "Digital Twin Overview"
+      ]
+    },
+    "displayPriority": 1,
+    "thresholds": {
+      "critical": 40,
+      "watch": 65,
+      "onTarget": 80,
+      "excellent": 92
+    },
+    "lastUpdated": "2026-08-07T21:00:00Z"
+  },
+  {
+    "id": "KPI-010",
+    "title": "Energy Restored",
+    "description": "Cumulative energy recovery attributable to mission operations, in megawatt-hours.",
+    "value": 10661.8,
+    "unit": "MWh",
+    "benchmark": 15000.0,
+    "target": 20000.0,
+    "status": "Critical",
+    "trend": "Declining",
+    "change24Hours": -0.9,
+    "change7Days": -3.2,
+    "change30Days": -5.6,
+    "confidence": 99.0,
+    "history": [
+      {
+        "timestamp": "2026-08-06T23:00:00Z",
+        "value": 11226.6
+      },
+      {
+        "timestamp": "2026-08-07T01:00:00Z",
+        "value": 11266.7
+      },
+      {
+        "timestamp": "2026-08-07T03:00:00Z",
+        "value": 11396.3
+      },
+      {
+        "timestamp": "2026-08-07T05:00:00Z",
+        "value": 11389.7
+      },
+      {
+        "timestamp": "2026-08-07T07:00:00Z",
+        "value": 11241.8
+      },
+      {
+        "timestamp": "2026-08-07T09:00:00Z",
+        "value": 11194.8
+      },
+      {
+        "timestamp": "2026-08-07T11:00:00Z",
+        "value": 11117.1
+      },
+      {
+        "timestamp": "2026-08-07T13:00:00Z",
+        "value": 10797.3
+      },
+      {
+        "timestamp": "2026-08-07T15:00:00Z",
+        "value": 10672.4
+      },
+      {
+        "timestamp": "2026-08-07T17:00:00Z",
+        "value": 10496.0
+      },
+      {
+        "timestamp": "2026-08-07T19:00:00Z",
+        "value": 10396.8
+      },
+      {
+        "timestamp": "2026-08-07T21:00:00Z",
+        "value": 10661.8
+      }
+    ],
+    "sourceDatasets": [
+      "05-missions",
+      "01-infrastructure"
+    ],
+    "visualization": {
+      "preferredChart": "Area Chart",
+      "compatibleCharts": [
+        "Area Chart"
+      ],
+      "colorThresholds": {
+        "critical": 40,
+        "watch": 65,
+        "onTarget": 80,
+        "excellent": 92
+      },
+      "dashboardCompatibility": [
+        "Executive Dashboard",
+        "Operational Dashboard",
+        "Digital Twin Overview"
+      ]
+    },
+    "displayPriority": 2,
+    "thresholds": {
+      "critical": 40,
+      "watch": 65,
+      "onTarget": 80,
+      "excellent": 92
+    },
+    "lastUpdated": "2026-08-07T21:00:00Z"
+  },
+  {
+    "id": "KPI-011",
+    "title": "Economic Impact Avoided",
+    "description": "Estimated economic loss avoided due to mission interventions, in USD.",
+    "value": 1135946.7,
+    "unit": "USD",
+    "benchmark": 2000000.0,
+    "target": 3000000.0,
+    "status": "Critical",
+    "trend": "Improving",
+    "change24Hours": 0.2,
+    "change7Days": 0.8,
+    "change30Days": 2.0,
+    "confidence": 99.0,
+    "history": [
+      {
+        "timestamp": "2026-08-06T23:00:00Z",
+        "value": 1133610.6
+      },
+      {
+        "timestamp": "2026-08-07T01:00:00Z",
+        "value": 1128733.1
+      },
+      {
+        "timestamp": "2026-08-07T03:00:00Z",
+        "value": 1123538.7
+      },
+      {
+        "timestamp": "2026-08-07T05:00:00Z",
+        "value": 1132363.2
+      },
+      {
+        "timestamp": "2026-08-07T07:00:00Z",
+        "value": 1167178.3
+      },
+      {
+        "timestamp": "2026-08-07T09:00:00Z",
+        "value": 1163796.9
+      },
+      {
+        "timestamp": "2026-08-07T11:00:00Z",
+        "value": 1185330.9
+      },
+      {
+        "timestamp": "2026-08-07T13:00:00Z",
+        "value": 1172349.1
+      },
+      {
+        "timestamp": "2026-08-07T15:00:00Z",
+        "value": 1138908.4
+      },
+      {
+        "timestamp": "2026-08-07T17:00:00Z",
+        "value": 1134247.0
+      },
+      {
+        "timestamp": "2026-08-07T19:00:00Z",
+        "value": 1119738.4
+      },
+      {
+        "timestamp": "2026-08-07T21:00:00Z",
+        "value": 1135946.7
+      }
+    ],
+    "sourceDatasets": [
+      "05-missions"
+    ],
+    "visualization": {
+      "preferredChart": "Bar Chart",
+      "compatibleCharts": [
+        "Bar Chart"
+      ],
+      "colorThresholds": {
+        "critical": 40,
+        "watch": 65,
+        "onTarget": 80,
+        "excellent": 92
+      },
+      "dashboardCompatibility": [
+        "Executive Dashboard",
+        "Operational Dashboard",
+        "Digital Twin Overview"
+      ]
+    },
+    "displayPriority": 3,
+    "thresholds": {
+      "critical": 40,
+      "watch": 65,
+      "onTarget": 80,
+      "excellent": 92
+    },
+    "lastUpdated": "2026-08-07T21:00:00Z"
+  },
+  {
+    "id": "KPI-012",
+    "title": "National Risk Score",
+    "description": "Average composite operational risk score across active missions and assessed assets.",
+    "value": 48.7,
+    "unit": "index",
+    "benchmark": 55.0,
+    "target": 40.0,
+    "status": "Excellent",
+    "trend": "Improving",
+    "change24Hours": -0.5,
+    "change7Days": -1.5,
+    "change30Days": -4.5,
+    "confidence": 60.0,
+    "history": [
+      {
+        "timestamp": "2026-08-06T23:00:00Z",
+        "value": 50.8
+      },
+      {
+        "timestamp": "2026-08-07T01:00:00Z",
+        "value": 49.0
+      },
+      {
+        "timestamp": "2026-08-07T03:00:00Z",
+        "value": 49.8
+      },
+      {
+        "timestamp": "2026-08-07T05:00:00Z",
+        "value": 51.0
+      },
+      {
+        "timestamp": "2026-08-07T07:00:00Z",
+        "value": 49.3
+      },
+      {
+        "timestamp": "2026-08-07T09:00:00Z",
+        "value": 49.8
+      },
+      {
+        "timestamp": "2026-08-07T11:00:00Z",
+        "value": 47.8
+      },
+      {
+        "timestamp": "2026-08-07T13:00:00Z",
+        "value": 46.5
+      },
+      {
+        "timestamp": "2026-08-07T15:00:00Z",
+        "value": 45.1
+      },
+      {
+        "timestamp": "2026-08-07T17:00:00Z",
+        "value": 47.0
+      },
+      {
+        "timestamp": "2026-08-07T19:00:00Z",
+        "value": 46.5
+      },
+      {
+        "timestamp": "2026-08-07T21:00:00Z",
+        "value": 48.7
+      }
+    ],
+    "sourceDatasets": [
+      "06-ai",
+      "04-incidents"
+    ],
+    "visualization": {
+      "preferredChart": "Gauge",
+      "compatibleCharts": [
+        "Gauge"
+      ],
+      "colorThresholds": {
+        "critical": 40,
+        "watch": 65,
+        "onTarget": 80,
+        "excellent": 92
+      },
+      "dashboardCompatibility": [
+        "Executive Dashboard",
+        "Operational Dashboard",
+        "Digital Twin Overview"
+      ]
+    },
+    "displayPriority": 1,
+    "thresholds": {
+      "critical": 40,
+      "watch": 65,
+      "onTarget": 80,
+      "excellent": 92
+    },
+    "lastUpdated": "2026-08-07T21:00:00Z"
+  },
+  {
+    "id": "KPI-013",
+    "title": "Mission Group Progress",
+    "description": "Average completion progress across all active mission groups nationwide.",
+    "value": 47.6,
+    "unit": "%",
+    "benchmark": 55.0,
+    "target": 70.0,
+    "status": "Critical",
+    "trend": "Declining",
+    "change24Hours": -0.3,
+    "change7Days": -0.7,
+    "change30Days": -1.5,
+    "confidence": 60.0,
+    "history": [
+      {
+        "timestamp": "2026-08-06T23:00:00Z",
+        "value": 52.6
+      },
+      {
+        "timestamp": "2026-08-07T01:00:00Z",
+        "value": 50.9
+      },
+      {
+        "timestamp": "2026-08-07T03:00:00Z",
+        "value": 50.0
+      },
+      {
+        "timestamp": "2026-08-07T05:00:00Z",
+        "value": 50.3
+      },
+      {
+        "timestamp": "2026-08-07T07:00:00Z",
+        "value": 48.4
+      },
+      {
+        "timestamp": "2026-08-07T09:00:00Z",
+        "value": 48.8
+      },
+      {
+        "timestamp": "2026-08-07T11:00:00Z",
+        "value": 47.5
+      },
+      {
+        "timestamp": "2026-08-07T13:00:00Z",
+        "value": 47.8
+      },
+      {
+        "timestamp": "2026-08-07T15:00:00Z",
+        "value": 49.0
+      },
+      {
+        "timestamp": "2026-08-07T17:00:00Z",
+        "value": 48.3
+      },
+      {
+        "timestamp": "2026-08-07T19:00:00Z",
+        "value": 48.6
+      },
+      {
+        "timestamp": "2026-08-07T21:00:00Z",
+        "value": 47.6
+      }
+    ],
+    "sourceDatasets": [
+      "05-missions"
+    ],
+    "visualization": {
+      "preferredChart": "Line Chart",
+      "compatibleCharts": [
+        "Line Chart"
+      ],
+      "colorThresholds": {
+        "critical": 40,
+        "watch": 65,
+        "onTarget": 80,
+        "excellent": 92
+      },
+      "dashboardCompatibility": [
+        "Executive Dashboard",
+        "Operational Dashboard",
+        "Digital Twin Overview"
+      ]
+    },
+    "displayPriority": 2,
+    "thresholds": {
+      "critical": 40,
+      "watch": 65,
+      "onTarget": 80,
+      "excellent": 92
+    },
+    "lastUpdated": "2026-08-07T21:00:00Z"
+  },
+  {
+    "id": "KPI-014",
+    "title": "AI Decision Success Rate",
+    "description": "Share of AI Decision Engine decisions in the decision history that resulted in a successful outcome.",
+    "value": 3.0,
+    "unit": "%",
+    "benchmark": 80.0,
+    "target": 88.0,
+    "status": "Critical",
+    "trend": "Declining",
+    "change24Hours": -0.3,
+    "change7Days": -0.7,
+    "change30Days": -1.6,
+    "confidence": 60.0,
+    "history": [
+      {
+        "timestamp": "2026-08-06T23:00:00Z",
+        "value": 8.9
+      },
+      {
+        "timestamp": "2026-08-07T01:00:00Z",
+        "value": 8.5
+      },
+      {
+        "timestamp": "2026-08-07T03:00:00Z",
+        "value": 8.6
+      },
+      {
+        "timestamp": "2026-08-07T05:00:00Z",
+        "value": 6.8
+      },
+      {
+        "timestamp": "2026-08-07T07:00:00Z",
+        "value": 5.2
+      },
+      {
+        "timestamp": "2026-08-07T09:00:00Z",
+        "value": 5.2
+      },
+      {
+        "timestamp": "2026-08-07T11:00:00Z",
+        "value": 3.4
+      },
+      {
+        "timestamp": "2026-08-07T13:00:00Z",
+        "value": 4.0
+      },
+      {
+        "timestamp": "2026-08-07T15:00:00Z",
+        "value": 3.3
+      },
+      {
+        "timestamp": "2026-08-07T17:00:00Z",
+        "value": 3.3
+      },
+      {
+        "timestamp": "2026-08-07T19:00:00Z",
+        "value": 1.8
+      },
+      {
+        "timestamp": "2026-08-07T21:00:00Z",
+        "value": 3.0
+      }
+    ],
+    "sourceDatasets": [
+      "06-ai"
+    ],
+    "visualization": {
+      "preferredChart": "Gauge",
+      "compatibleCharts": [
+        "Gauge"
+      ],
+      "colorThresholds": {
+        "critical": 40,
+        "watch": 65,
+        "onTarget": 80,
+        "excellent": 92
+      },
+      "dashboardCompatibility": [
+        "Executive Dashboard",
+        "Operational Dashboard",
+        "Digital Twin Overview"
+      ]
+    },
+    "displayPriority": 1,
+    "thresholds": {
+      "critical": 40,
+      "watch": 65,
+      "onTarget": 80,
+      "excellent": 92
+    },
+    "lastUpdated": "2026-08-07T21:00:00Z"
+  },
+  {
+    "id": "KPI-015",
+    "title": "Average Decision Confidence",
+    "description": "Average confidence score across all AI Decision Engine decisions.",
+    "value": 86.9,
+    "unit": "%",
+    "benchmark": 85.0,
+    "target": 90.0,
+    "status": "On Target",
+    "trend": "Improving",
+    "change24Hours": 0.3,
+    "change7Days": 1.1,
+    "change30Days": 2.3,
+    "confidence": 87.0,
+    "history": [
+      {
+        "timestamp": "2026-08-06T23:00:00Z",
+        "value": 85.1
+      },
+      {
+        "timestamp": "2026-08-07T01:00:00Z",
+        "value": 86.2
+      },
+      {
+        "timestamp": "2026-08-07T03:00:00Z",
+        "value": 87.9
+      },
+      {
+        "timestamp": "2026-08-07T05:00:00Z",
+        "value": 87.0
+      },
+      {
+        "timestamp": "2026-08-07T07:00:00Z",
+        "value": 87.7
+      },
+      {
+        "timestamp": "2026-08-07T09:00:00Z",
+        "value": 87.5
+      },
+      {
+        "timestamp": "2026-08-07T11:00:00Z",
+        "value": 87.6
+      },
+      {
+        "timestamp": "2026-08-07T13:00:00Z",
+        "value": 88.0
+      },
+      {
+        "timestamp": "2026-08-07T15:00:00Z",
+        "value": 89.0
+      },
+      {
+        "timestamp": "2026-08-07T17:00:00Z",
+        "value": 88.7
+      },
+      {
+        "timestamp": "2026-08-07T19:00:00Z",
+        "value": 87.7
+      },
+      {
+        "timestamp": "2026-08-07T21:00:00Z",
+        "value": 86.9
+      }
+    ],
+    "sourceDatasets": [
+      "06-ai"
+    ],
+    "visualization": {
+      "preferredChart": "Line Chart",
+      "compatibleCharts": [
+        "Line Chart"
+      ],
+      "colorThresholds": {
+        "critical": 40,
+        "watch": 65,
+        "onTarget": 80,
+        "excellent": 92
+      },
+      "dashboardCompatibility": [
+        "Executive Dashboard",
+        "Operational Dashboard",
+        "Digital Twin Overview"
+      ]
+    },
+    "displayPriority": 2,
+    "thresholds": {
+      "critical": 40,
+      "watch": 65,
+      "onTarget": 80,
+      "excellent": 92
+    },
+    "lastUpdated": "2026-08-07T21:00:00Z"
+  },
+  {
+    "id": "KPI-016",
+    "title": "System Reliability",
+    "description": "Average system reliability across all active AI models powering the Decision Engine.",
+    "value": 97.4,
+    "unit": "%",
+    "benchmark": 96.0,
+    "target": 99.0,
+    "status": "On Target",
+    "trend": "Declining",
+    "change24Hours": -0.5,
+    "change7Days": -1.4,
+    "change30Days": -2.7,
+    "confidence": 99.0,
+    "history": [
+      {
+        "timestamp": "2026-08-06T23:00:00Z",
+        "value": 100.0
+      },
+      {
+        "timestamp": "2026-08-07T01:00:00Z",
+        "value": 99.4
+      },
+      {
+        "timestamp": "2026-08-07T03:00:00Z",
+        "value": 99.1
+      },
+      {
+        "timestamp": "2026-08-07T05:00:00Z",
+        "value": 100.0
+      },
+      {
+        "timestamp": "2026-08-07T07:00:00Z",
+        "value": 100.0
+      },
+      {
+        "timestamp": "2026-08-07T09:00:00Z",
+        "value": 100.0
+      },
+      {
+        "timestamp": "2026-08-07T11:00:00Z",
+        "value": 98.8
+      },
+      {
+        "timestamp": "2026-08-07T13:00:00Z",
+        "value": 97.9
+      },
+      {
+        "timestamp": "2026-08-07T15:00:00Z",
+        "value": 97.8
+      },
+      {
+        "timestamp": "2026-08-07T17:00:00Z",
+        "value": 98.3
+      },
+      {
+        "timestamp": "2026-08-07T19:00:00Z",
+        "value": 97.4
+      },
+      {
+        "timestamp": "2026-08-07T21:00:00Z",
+        "value": 97.4
+      }
+    ],
+    "sourceDatasets": [
+      "06-ai"
+    ],
+    "visualization": {
+      "preferredChart": "Gauge",
+      "compatibleCharts": [
+        "Gauge"
+      ],
+      "colorThresholds": {
+        "critical": 40,
+        "watch": 65,
+        "onTarget": 80,
+        "excellent": 92
+      },
+      "dashboardCompatibility": [
+        "Executive Dashboard",
+        "Operational Dashboard",
+        "Digital Twin Overview"
+      ]
+    },
+    "displayPriority": 3,
+    "thresholds": {
+      "critical": 40,
+      "watch": 65,
+      "onTarget": 80,
+      "excellent": 92
+    },
+    "lastUpdated": "2026-08-07T21:00:00Z"
+  },
+  {
+    "id": "KPI-017",
+    "title": "AI Model Uptime",
+    "description": "Average uptime percentage across all AI models over the current evaluation window.",
+    "value": 98.8,
+    "unit": "%",
+    "benchmark": 97.0,
+    "target": 99.5,
+    "status": "On Target",
+    "trend": "Improving",
+    "change24Hours": 0.9,
+    "change7Days": 3.0,
+    "change30Days": 7.7,
+    "confidence": 99.0,
+    "history": [
+      {
+        "timestamp": "2026-08-06T23:00:00Z",
+        "value": 99.8
+      },
+      {
+        "timestamp": "2026-08-07T01:00:00Z",
+        "value": 100.0
+      },
+      {
+        "timestamp": "2026-08-07T03:00:00Z",
+        "value": 100.0
+      },
+      {
+        "timestamp": "2026-08-07T05:00:00Z",
+        "value": 100.0
+      },
+      {
+        "timestamp": "2026-08-07T07:00:00Z",
+        "value": 100.0
+      },
+      {
+        "timestamp": "2026-08-07T09:00:00Z",
+        "value": 100.0
+      },
+      {
+        "timestamp": "2026-08-07T11:00:00Z",
+        "value": 100.0
+      },
+      {
+        "timestamp": "2026-08-07T13:00:00Z",
+        "value": 100.0
+      },
+      {
+        "timestamp": "2026-08-07T15:00:00Z",
+        "value": 99.1
+      },
+      {
+        "timestamp": "2026-08-07T17:00:00Z",
+        "value": 98.7
+      },
+      {
+        "timestamp": "2026-08-07T19:00:00Z",
+        "value": 97.4
+      },
+      {
+        "timestamp": "2026-08-07T21:00:00Z",
+        "value": 98.8
+      }
+    ],
+    "sourceDatasets": [
+      "06-ai"
+    ],
+    "visualization": {
+      "preferredChart": "Line Chart",
+      "compatibleCharts": [
+        "Line Chart"
+      ],
+      "colorThresholds": {
+        "critical": 40,
+        "watch": 65,
+        "onTarget": 80,
+        "excellent": 92
+      },
+      "dashboardCompatibility": [
+        "Executive Dashboard",
+        "Operational Dashboard",
+        "Digital Twin Overview"
+      ]
+    },
+    "displayPriority": 3,
+    "thresholds": {
+      "critical": 40,
+      "watch": 65,
+      "onTarget": 80,
+      "excellent": 92
+    },
+    "lastUpdated": "2026-08-07T21:00:00Z"
+  },
+  {
+    "id": "KPI-018",
+    "title": "Pending Mission Approvals",
+    "description": "Number of missions awaiting operator approval before dispatch.",
+    "value": 16,
+    "unit": "count",
+    "benchmark": 10,
+    "target": 5,
+    "status": "Critical",
+    "trend": "Improving",
+    "change24Hours": -0.9,
+    "change7Days": -1.9,
+    "change30Days": -3.2,
+    "confidence": 60.0,
+    "history": [
+      {
+        "timestamp": "2026-08-06T23:00:00Z",
+        "value": 14.7
+      },
+      {
+        "timestamp": "2026-08-07T01:00:00Z",
+        "value": 15.2
+      },
+      {
+        "timestamp": "2026-08-07T03:00:00Z",
+        "value": 14.9
+      },
+      {
+        "timestamp": "2026-08-07T05:00:00Z",
+        "value": 15.6
+      },
+      {
+        "timestamp": "2026-08-07T07:00:00Z",
+        "value": 15.0
+      },
+      {
+        "timestamp": "2026-08-07T09:00:00Z",
+        "value": 13.6
+      },
+      {
+        "timestamp": "2026-08-07T11:00:00Z",
+        "value": 14.0
+      },
+      {
+        "timestamp": "2026-08-07T13:00:00Z",
+        "value": 15.4
+      },
+      {
+        "timestamp": "2026-08-07T15:00:00Z",
+        "value": 13.0
+      },
+      {
+        "timestamp": "2026-08-07T17:00:00Z",
+        "value": 13.7
+      },
+      {
+        "timestamp": "2026-08-07T19:00:00Z",
+        "value": 16.2
+      },
+      {
+        "timestamp": "2026-08-07T21:00:00Z",
+        "value": 16
+      }
+    ],
+    "sourceDatasets": [
+      "05-missions"
+    ],
+    "visualization": {
+      "preferredChart": "Bar Chart",
+      "compatibleCharts": [
+        "Bar Chart"
+      ],
+      "colorThresholds": {
+        "critical": 40,
+        "watch": 65,
+        "onTarget": 80,
+        "excellent": 92
+      },
+      "dashboardCompatibility": [
+        "Executive Dashboard",
+        "Operational Dashboard",
+        "Digital Twin Overview"
+      ]
+    },
+    "displayPriority": 2,
+    "thresholds": {
+      "critical": 40,
+      "watch": 65,
+      "onTarget": 80,
+      "excellent": 92
+    },
+    "lastUpdated": "2026-08-07T21:00:00Z"
+  }
+]

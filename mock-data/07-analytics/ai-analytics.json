@@ -1,0 +1,2096 @@
+{
+  "kpis": [
+    {
+      "id": "AIA-001",
+      "category": "AI Performance",
+      "title": "Overall AI Confidence",
+      "description": "Average confidence score across all active AI models in the Decision Engine.",
+      "value": 90.3,
+      "unit": "%",
+      "benchmark": 85.0,
+      "target": 92.0,
+      "status": "Excellent",
+      "trend": "Stable",
+      "change24Hours": 0.1,
+      "change7Days": 0.2,
+      "change30Days": 0.6,
+      "confidence": 88.7,
+      "history": [
+        {
+          "timestamp": "2026-08-06T23:00:00Z",
+          "value": 95.3
+        },
+        {
+          "timestamp": "2026-08-07T01:00:00Z",
+          "value": 95.3
+        },
+        {
+          "timestamp": "2026-08-07T03:00:00Z",
+          "value": 96.6
+        },
+        {
+          "timestamp": "2026-08-07T05:00:00Z",
+          "value": 94.9
+        },
+        {
+          "timestamp": "2026-08-07T07:00:00Z",
+          "value": 94.2
+        },
+        {
+          "timestamp": "2026-08-07T09:00:00Z",
+          "value": 93.4
+        },
+        {
+          "timestamp": "2026-08-07T11:00:00Z",
+          "value": 93.9
+        },
+        {
+          "timestamp": "2026-08-07T13:00:00Z",
+          "value": 92.5
+        },
+        {
+          "timestamp": "2026-08-07T15:00:00Z",
+          "value": 92.3
+        },
+        {
+          "timestamp": "2026-08-07T17:00:00Z",
+          "value": 90.8
+        },
+        {
+          "timestamp": "2026-08-07T19:00:00Z",
+          "value": 90.3
+        },
+        {
+          "timestamp": "2026-08-07T21:00:00Z",
+          "value": 90.3
+        }
+      ],
+      "sourceDatasets": [
+        "06-ai"
+      ],
+      "visualization": {
+        "preferredChart": "Gauge",
+        "compatibleCharts": [
+          "Gauge"
+        ],
+        "colorThresholds": {
+          "critical": 40,
+          "watch": 65,
+          "onTarget": 80,
+          "excellent": 92
+        },
+        "dashboardCompatibility": [
+          "Executive Dashboard",
+          "Operational Dashboard",
+          "Digital Twin Overview"
+        ]
+      },
+      "displayPriority": 1,
+      "lastUpdated": "2026-08-07T21:00:00Z"
+    },
+    {
+      "id": "AIA-002",
+      "category": "AI Performance",
+      "title": "Prediction Accuracy",
+      "description": "Average prediction accuracy across all AI models generating forecasts and predictions.",
+      "value": 92.2,
+      "unit": "%",
+      "benchmark": 88.0,
+      "target": 95.0,
+      "status": "Excellent",
+      "trend": "Stable",
+      "change24Hours": -0.2,
+      "change7Days": -0.5,
+      "change30Days": -1.2,
+      "confidence": 94.3,
+      "history": [
+        {
+          "timestamp": "2026-08-06T23:00:00Z",
+          "value": 94.3
+        },
+        {
+          "timestamp": "2026-08-07T01:00:00Z",
+          "value": 94.1
+        },
+        {
+          "timestamp": "2026-08-07T03:00:00Z",
+          "value": 94.1
+        },
+        {
+          "timestamp": "2026-08-07T05:00:00Z",
+          "value": 93.2
+        },
+        {
+          "timestamp": "2026-08-07T07:00:00Z",
+          "value": 94.0
+        },
+        {
+          "timestamp": "2026-08-07T09:00:00Z",
+          "value": 95.1
+        },
+        {
+          "timestamp": "2026-08-07T11:00:00Z",
+          "value": 95.3
+        },
+        {
+          "timestamp": "2026-08-07T13:00:00Z",
+          "value": 93.7
+        },
+        {
+          "timestamp": "2026-08-07T15:00:00Z",
+          "value": 94.7
+        },
+        {
+          "timestamp": "2026-08-07T17:00:00Z",
+          "value": 93.8
+        },
+        {
+          "timestamp": "2026-08-07T19:00:00Z",
+          "value": 92.6
+        },
+        {
+          "timestamp": "2026-08-07T21:00:00Z",
+          "value": 92.2
+        }
+      ],
+      "sourceDatasets": [
+        "06-ai"
+      ],
+      "visualization": {
+        "preferredChart": "Line Chart",
+        "compatibleCharts": [
+          "Line Chart"
+        ],
+        "colorThresholds": {
+          "critical": 40,
+          "watch": 65,
+          "onTarget": 80,
+          "excellent": 92
+        },
+        "dashboardCompatibility": [
+          "Executive Dashboard",
+          "Operational Dashboard",
+          "Digital Twin Overview"
+        ]
+      },
+      "displayPriority": 1,
+      "lastUpdated": "2026-08-07T21:00:00Z"
+    },
+    {
+      "id": "AIA-003",
+      "category": "AI Performance",
+      "title": "Recommendation Accuracy",
+      "description": "Average recommendation acceptance-weighted accuracy across the AI Decision Engine.",
+      "value": 91.8,
+      "unit": "%",
+      "benchmark": 85.0,
+      "target": 92.0,
+      "status": "Excellent",
+      "trend": "Declining",
+      "change24Hours": -0.9,
+      "change7Days": -2.7,
+      "change30Days": -7.9,
+      "confidence": 94.4,
+      "history": [
+        {
+          "timestamp": "2026-08-06T23:00:00Z",
+          "value": 90.8
+        },
+        {
+          "timestamp": "2026-08-07T01:00:00Z",
+          "value": 91.3
+        },
+        {
+          "timestamp": "2026-08-07T03:00:00Z",
+          "value": 91.7
+        },
+        {
+          "timestamp": "2026-08-07T05:00:00Z",
+          "value": 90.9
+        },
+        {
+          "timestamp": "2026-08-07T07:00:00Z",
+          "value": 90.4
+        },
+        {
+          "timestamp": "2026-08-07T09:00:00Z",
+          "value": 91.4
+        },
+        {
+          "timestamp": "2026-08-07T11:00:00Z",
+          "value": 90.6
+        },
+        {
+          "timestamp": "2026-08-07T13:00:00Z",
+          "value": 91.5
+        },
+        {
+          "timestamp": "2026-08-07T15:00:00Z",
+          "value": 91.3
+        },
+        {
+          "timestamp": "2026-08-07T17:00:00Z",
+          "value": 91.8
+        },
+        {
+          "timestamp": "2026-08-07T19:00:00Z",
+          "value": 92.9
+        },
+        {
+          "timestamp": "2026-08-07T21:00:00Z",
+          "value": 91.8
+        }
+      ],
+      "sourceDatasets": [
+        "06-ai"
+      ],
+      "visualization": {
+        "preferredChart": "Line Chart",
+        "compatibleCharts": [
+          "Line Chart"
+        ],
+        "colorThresholds": {
+          "critical": 40,
+          "watch": 65,
+          "onTarget": 80,
+          "excellent": 92
+        },
+        "dashboardCompatibility": [
+          "Executive Dashboard",
+          "Operational Dashboard",
+          "Digital Twin Overview"
+        ]
+      },
+      "displayPriority": 2,
+      "lastUpdated": "2026-08-07T21:00:00Z"
+    },
+    {
+      "id": "AIA-004",
+      "category": "AI Performance",
+      "title": "Risk Assessment Accuracy",
+      "description": "Average accuracy of models responsible for generating risk assessments.",
+      "value": 93.9,
+      "unit": "%",
+      "benchmark": 86.0,
+      "target": 93.0,
+      "status": "Excellent",
+      "trend": "Stable",
+      "change24Hours": 0.1,
+      "change7Days": 0.4,
+      "change30Days": 1.0,
+      "confidence": 92.4,
+      "history": [
+        {
+          "timestamp": "2026-08-06T23:00:00Z",
+          "value": 88.7
+        },
+        {
+          "timestamp": "2026-08-07T01:00:00Z",
+          "value": 89.5
+        },
+        {
+          "timestamp": "2026-08-07T03:00:00Z",
+          "value": 90.2
+        },
+        {
+          "timestamp": "2026-08-07T05:00:00Z",
+          "value": 91.9
+        },
+        {
+          "timestamp": "2026-08-07T07:00:00Z",
+          "value": 92.4
+        },
+        {
+          "timestamp": "2026-08-07T09:00:00Z",
+          "value": 93.5
+        },
+        {
+          "timestamp": "2026-08-07T11:00:00Z",
+          "value": 94.6
+        },
+        {
+          "timestamp": "2026-08-07T13:00:00Z",
+          "value": 93.6
+        },
+        {
+          "timestamp": "2026-08-07T15:00:00Z",
+          "value": 93.4
+        },
+        {
+          "timestamp": "2026-08-07T17:00:00Z",
+          "value": 94.0
+        },
+        {
+          "timestamp": "2026-08-07T19:00:00Z",
+          "value": 94.6
+        },
+        {
+          "timestamp": "2026-08-07T21:00:00Z",
+          "value": 93.9
+        }
+      ],
+      "sourceDatasets": [
+        "06-ai"
+      ],
+      "visualization": {
+        "preferredChart": "Line Chart",
+        "compatibleCharts": [
+          "Line Chart"
+        ],
+        "colorThresholds": {
+          "critical": 40,
+          "watch": 65,
+          "onTarget": 80,
+          "excellent": 92
+        },
+        "dashboardCompatibility": [
+          "Executive Dashboard",
+          "Operational Dashboard",
+          "Digital Twin Overview"
+        ]
+      },
+      "displayPriority": 2,
+      "lastUpdated": "2026-08-07T21:00:00Z"
+    },
+    {
+      "id": "AIA-005",
+      "category": "AI Performance",
+      "title": "Response Plan Success",
+      "description": "Share of response plans that reached Completed status among all generated response plans.",
+      "value": 23.8,
+      "unit": "%",
+      "benchmark": 75.0,
+      "target": 85.0,
+      "status": "Critical",
+      "trend": "Improving",
+      "change24Hours": 0.7,
+      "change7Days": 2.3,
+      "change30Days": 5.4,
+      "confidence": 60.0,
+      "history": [
+        {
+          "timestamp": "2026-08-06T23:00:00Z",
+          "value": 25.7
+        },
+        {
+          "timestamp": "2026-08-07T01:00:00Z",
+          "value": 24.4
+        },
+        {
+          "timestamp": "2026-08-07T03:00:00Z",
+          "value": 24.0
+        },
+        {
+          "timestamp": "2026-08-07T05:00:00Z",
+          "value": 23.5
+        },
+        {
+          "timestamp": "2026-08-07T07:00:00Z",
+          "value": 22.8
+        },
+        {
+          "timestamp": "2026-08-07T09:00:00Z",
+          "value": 23.4
+        },
+        {
+          "timestamp": "2026-08-07T11:00:00Z",
+          "value": 22.7
+        },
+        {
+          "timestamp": "2026-08-07T13:00:00Z",
+          "value": 24.1
+        },
+        {
+          "timestamp": "2026-08-07T15:00:00Z",
+          "value": 22.8
+        },
+        {
+          "timestamp": "2026-08-07T17:00:00Z",
+          "value": 22.1
+        },
+        {
+          "timestamp": "2026-08-07T19:00:00Z",
+          "value": 23.7
+        },
+        {
+          "timestamp": "2026-08-07T21:00:00Z",
+          "value": 23.8
+        }
+      ],
+      "sourceDatasets": [
+        "06-ai"
+      ],
+      "visualization": {
+        "preferredChart": "Line Chart",
+        "compatibleCharts": [
+          "Line Chart"
+        ],
+        "colorThresholds": {
+          "critical": 40,
+          "watch": 65,
+          "onTarget": 80,
+          "excellent": 92
+        },
+        "dashboardCompatibility": [
+          "Executive Dashboard",
+          "Operational Dashboard",
+          "Digital Twin Overview"
+        ]
+      },
+      "displayPriority": 2,
+      "lastUpdated": "2026-08-07T21:00:00Z"
+    },
+    {
+      "id": "AIA-006",
+      "category": "AI Performance",
+      "title": "Decision Accuracy",
+      "description": "Average accuracy score across all recorded AI Decision Engine decisions.",
+      "value": 83.5,
+      "unit": "%",
+      "benchmark": 82.0,
+      "target": 90.0,
+      "status": "On Target",
+      "trend": "Declining",
+      "change24Hours": -0.7,
+      "change7Days": -1.5,
+      "change30Days": -4.2,
+      "confidence": 83.2,
+      "history": [
+        {
+          "timestamp": "2026-08-06T23:00:00Z",
+          "value": 87.9
+        },
+        {
+          "timestamp": "2026-08-07T01:00:00Z",
+          "value": 87.0
+        },
+        {
+          "timestamp": "2026-08-07T03:00:00Z",
+          "value": 85.8
+        },
+        {
+          "timestamp": "2026-08-07T05:00:00Z",
+          "value": 85.9
+        },
+        {
+          "timestamp": "2026-08-07T07:00:00Z",
+          "value": 87.3
+        },
+        {
+          "timestamp": "2026-08-07T09:00:00Z",
+          "value": 86.0
+        },
+        {
+          "timestamp": "2026-08-07T11:00:00Z",
+          "value": 85.6
+        },
+        {
+          "timestamp": "2026-08-07T13:00:00Z",
+          "value": 84.7
+        },
+        {
+          "timestamp": "2026-08-07T15:00:00Z",
+          "value": 84.5
+        },
+        {
+          "timestamp": "2026-08-07T17:00:00Z",
+          "value": 84.9
+        },
+        {
+          "timestamp": "2026-08-07T19:00:00Z",
+          "value": 84.7
+        },
+        {
+          "timestamp": "2026-08-07T21:00:00Z",
+          "value": 83.5
+        }
+      ],
+      "sourceDatasets": [
+        "06-ai"
+      ],
+      "visualization": {
+        "preferredChart": "Line Chart",
+        "compatibleCharts": [
+          "Line Chart"
+        ],
+        "colorThresholds": {
+          "critical": 40,
+          "watch": 65,
+          "onTarget": 80,
+          "excellent": 92
+        },
+        "dashboardCompatibility": [
+          "Executive Dashboard",
+          "Operational Dashboard",
+          "Digital Twin Overview"
+        ]
+      },
+      "displayPriority": 1,
+      "lastUpdated": "2026-08-07T21:00:00Z"
+    },
+    {
+      "id": "AIA-007",
+      "category": "AI Performance",
+      "title": "Simulation Accuracy",
+      "description": "Estimated accuracy of simulated mission outcomes versus actual mission results.",
+      "value": 82.4,
+      "unit": "%",
+      "benchmark": 80.0,
+      "target": 88.0,
+      "status": "On Target",
+      "trend": "Declining",
+      "change24Hours": -0.7,
+      "change7Days": -2.6,
+      "change30Days": -3.9,
+      "confidence": 84.0,
+      "history": [
+        {
+          "timestamp": "2026-08-06T23:00:00Z",
+          "value": 81.1
+        },
+        {
+          "timestamp": "2026-08-07T01:00:00Z",
+          "value": 81.2
+        },
+        {
+          "timestamp": "2026-08-07T03:00:00Z",
+          "value": 80.8
+        },
+        {
+          "timestamp": "2026-08-07T05:00:00Z",
+          "value": 81.2
+        },
+        {
+          "timestamp": "2026-08-07T07:00:00Z",
+          "value": 81.0
+        },
+        {
+          "timestamp": "2026-08-07T09:00:00Z",
+          "value": 81.7
+        },
+        {
+          "timestamp": "2026-08-07T11:00:00Z",
+          "value": 82.0
+        },
+        {
+          "timestamp": "2026-08-07T13:00:00Z",
+          "value": 81.7
+        },
+        {
+          "timestamp": "2026-08-07T15:00:00Z",
+          "value": 82.9
+        },
+        {
+          "timestamp": "2026-08-07T17:00:00Z",
+          "value": 81.5
+        },
+        {
+          "timestamp": "2026-08-07T19:00:00Z",
+          "value": 82.7
+        },
+        {
+          "timestamp": "2026-08-07T21:00:00Z",
+          "value": 82.4
+        }
+      ],
+      "sourceDatasets": [
+        "06-ai"
+      ],
+      "visualization": {
+        "preferredChart": "Line Chart",
+        "compatibleCharts": [
+          "Line Chart"
+        ],
+        "colorThresholds": {
+          "critical": 40,
+          "watch": 65,
+          "onTarget": 80,
+          "excellent": 92
+        },
+        "dashboardCompatibility": [
+          "Executive Dashboard",
+          "Operational Dashboard",
+          "Digital Twin Overview"
+        ]
+      },
+      "displayPriority": 3,
+      "lastUpdated": "2026-08-07T21:00:00Z"
+    },
+    {
+      "id": "AIA-008",
+      "category": "AI Performance",
+      "title": "Executive Insight Accuracy",
+      "description": "Estimated reliability of executive-level insights derived from the AI Decision Engine.",
+      "value": 90.1,
+      "unit": "%",
+      "benchmark": 85.0,
+      "target": 92.0,
+      "status": "Excellent",
+      "trend": "Declining",
+      "change24Hours": -0.7,
+      "change7Days": -2.2,
+      "change30Days": -5.2,
+      "confidence": 87.6,
+      "history": [
+        {
+          "timestamp": "2026-08-06T23:00:00Z",
+          "value": 89.4
+        },
+        {
+          "timestamp": "2026-08-07T01:00:00Z",
+          "value": 88.7
+        },
+        {
+          "timestamp": "2026-08-07T03:00:00Z",
+          "value": 88.7
+        },
+        {
+          "timestamp": "2026-08-07T05:00:00Z",
+          "value": 89.2
+        },
+        {
+          "timestamp": "2026-08-07T07:00:00Z",
+          "value": 89.0
+        },
+        {
+          "timestamp": "2026-08-07T09:00:00Z",
+          "value": 88.7
+        },
+        {
+          "timestamp": "2026-08-07T11:00:00Z",
+          "value": 89.6
+        },
+        {
+          "timestamp": "2026-08-07T13:00:00Z",
+          "value": 89.5
+        },
+        {
+          "timestamp": "2026-08-07T15:00:00Z",
+          "value": 89.9
+        },
+        {
+          "timestamp": "2026-08-07T17:00:00Z",
+          "value": 90.3
+        },
+        {
+          "timestamp": "2026-08-07T19:00:00Z",
+          "value": 90.7
+        },
+        {
+          "timestamp": "2026-08-07T21:00:00Z",
+          "value": 90.1
+        }
+      ],
+      "sourceDatasets": [
+        "06-ai"
+      ],
+      "visualization": {
+        "preferredChart": "Line Chart",
+        "compatibleCharts": [
+          "Line Chart"
+        ],
+        "colorThresholds": {
+          "critical": 40,
+          "watch": 65,
+          "onTarget": 80,
+          "excellent": 92
+        },
+        "dashboardCompatibility": [
+          "Executive Dashboard",
+          "Operational Dashboard",
+          "Digital Twin Overview"
+        ]
+      },
+      "displayPriority": 3,
+      "lastUpdated": "2026-08-07T21:00:00Z"
+    },
+    {
+      "id": "AIA-009",
+      "category": "AI Performance",
+      "title": "Mission Success Influence",
+      "description": "Estimated contribution of AI recommendations to overall mission success rate.",
+      "value": 59.2,
+      "unit": "%",
+      "benchmark": 70.0,
+      "target": 82.0,
+      "status": "Critical",
+      "trend": "Improving",
+      "change24Hours": 0.9,
+      "change7Days": 3.0,
+      "change30Days": 6.9,
+      "confidence": 60.0,
+      "history": [
+        {
+          "timestamp": "2026-08-06T23:00:00Z",
+          "value": 58.2
+        },
+        {
+          "timestamp": "2026-08-07T01:00:00Z",
+          "value": 58.7
+        },
+        {
+          "timestamp": "2026-08-07T03:00:00Z",
+          "value": 58.5
+        },
+        {
+          "timestamp": "2026-08-07T05:00:00Z",
+          "value": 58.4
+        },
+        {
+          "timestamp": "2026-08-07T07:00:00Z",
+          "value": 59.8
+        },
+        {
+          "timestamp": "2026-08-07T09:00:00Z",
+          "value": 60.6
+        },
+        {
+          "timestamp": "2026-08-07T11:00:00Z",
+          "value": 60.1
+        },
+        {
+          "timestamp": "2026-08-07T13:00:00Z",
+          "value": 58.7
+        },
+        {
+          "timestamp": "2026-08-07T15:00:00Z",
+          "value": 60.5
+        },
+        {
+          "timestamp": "2026-08-07T17:00:00Z",
+          "value": 59.7
+        },
+        {
+          "timestamp": "2026-08-07T19:00:00Z",
+          "value": 60.1
+        },
+        {
+          "timestamp": "2026-08-07T21:00:00Z",
+          "value": 59.2
+        }
+      ],
+      "sourceDatasets": [
+        "05-missions",
+        "06-ai"
+      ],
+      "visualization": {
+        "preferredChart": "Line Chart",
+        "compatibleCharts": [
+          "Line Chart"
+        ],
+        "colorThresholds": {
+          "critical": 40,
+          "watch": 65,
+          "onTarget": 80,
+          "excellent": 92
+        },
+        "dashboardCompatibility": [
+          "Executive Dashboard",
+          "Operational Dashboard",
+          "Digital Twin Overview"
+        ]
+      },
+      "displayPriority": 2,
+      "lastUpdated": "2026-08-07T21:00:00Z"
+    },
+    {
+      "id": "AIA-010",
+      "category": "Model Analytics",
+      "title": "Average Model Confidence",
+      "description": "Average confidence score reported across all 15 active AI models.",
+      "value": 90.3,
+      "unit": "%",
+      "benchmark": 85.0,
+      "target": 92.0,
+      "status": "Excellent",
+      "trend": "Improving",
+      "change24Hours": 1.0,
+      "change7Days": 3.8,
+      "change30Days": 8.1,
+      "confidence": 88.3,
+      "history": [
+        {
+          "timestamp": "2026-08-06T23:00:00Z",
+          "value": 90.9
+        },
+        {
+          "timestamp": "2026-08-07T01:00:00Z",
+          "value": 91.1
+        },
+        {
+          "timestamp": "2026-08-07T03:00:00Z",
+          "value": 89.4
+        },
+        {
+          "timestamp": "2026-08-07T05:00:00Z",
+          "value": 90.4
+        },
+        {
+          "timestamp": "2026-08-07T07:00:00Z",
+          "value": 89.3
+        },
+        {
+          "timestamp": "2026-08-07T09:00:00Z",
+          "value": 90.6
+        },
+        {
+          "timestamp": "2026-08-07T11:00:00Z",
+          "value": 90.1
+        },
+        {
+          "timestamp": "2026-08-07T13:00:00Z",
+          "value": 89.9
+        },
+        {
+          "timestamp": "2026-08-07T15:00:00Z",
+          "value": 89.9
+        },
+        {
+          "timestamp": "2026-08-07T17:00:00Z",
+          "value": 90.5
+        },
+        {
+          "timestamp": "2026-08-07T19:00:00Z",
+          "value": 90.6
+        },
+        {
+          "timestamp": "2026-08-07T21:00:00Z",
+          "value": 90.3
+        }
+      ],
+      "sourceDatasets": [
+        "06-ai"
+      ],
+      "visualization": {
+        "preferredChart": "Line Chart",
+        "compatibleCharts": [
+          "Line Chart"
+        ],
+        "colorThresholds": {
+          "critical": 40,
+          "watch": 65,
+          "onTarget": 80,
+          "excellent": 92
+        },
+        "dashboardCompatibility": [
+          "Executive Dashboard",
+          "Operational Dashboard",
+          "Digital Twin Overview"
+        ]
+      },
+      "displayPriority": 2,
+      "lastUpdated": "2026-08-07T21:00:00Z"
+    },
+    {
+      "id": "AIA-011",
+      "category": "Model Analytics",
+      "title": "Average Model Accuracy",
+      "description": "Average overall accuracy across all 15 active AI models.",
+      "value": 93.0,
+      "unit": "%",
+      "benchmark": 88.0,
+      "target": 94.0,
+      "status": "Excellent",
+      "trend": "Stable",
+      "change24Hours": 0.1,
+      "change7Days": 0.3,
+      "change30Days": 0.7,
+      "confidence": 93.2,
+      "history": [
+        {
+          "timestamp": "2026-08-06T23:00:00Z",
+          "value": 93.4
+        },
+        {
+          "timestamp": "2026-08-07T01:00:00Z",
+          "value": 92.5
+        },
+        {
+          "timestamp": "2026-08-07T03:00:00Z",
+          "value": 92.6
+        },
+        {
+          "timestamp": "2026-08-07T05:00:00Z",
+          "value": 91.6
+        },
+        {
+          "timestamp": "2026-08-07T07:00:00Z",
+          "value": 92.7
+        },
+        {
+          "timestamp": "2026-08-07T09:00:00Z",
+          "value": 93.8
+        },
+        {
+          "timestamp": "2026-08-07T11:00:00Z",
+          "value": 92.6
+        },
+        {
+          "timestamp": "2026-08-07T13:00:00Z",
+          "value": 93.9
+        },
+        {
+          "timestamp": "2026-08-07T15:00:00Z",
+          "value": 94.4
+        },
+        {
+          "timestamp": "2026-08-07T17:00:00Z",
+          "value": 93.2
+        },
+        {
+          "timestamp": "2026-08-07T19:00:00Z",
+          "value": 93.6
+        },
+        {
+          "timestamp": "2026-08-07T21:00:00Z",
+          "value": 93.0
+        }
+      ],
+      "sourceDatasets": [
+        "06-ai"
+      ],
+      "visualization": {
+        "preferredChart": "Line Chart",
+        "compatibleCharts": [
+          "Line Chart"
+        ],
+        "colorThresholds": {
+          "critical": 40,
+          "watch": 65,
+          "onTarget": 80,
+          "excellent": 92
+        },
+        "dashboardCompatibility": [
+          "Executive Dashboard",
+          "Operational Dashboard",
+          "Digital Twin Overview"
+        ]
+      },
+      "displayPriority": 1,
+      "lastUpdated": "2026-08-07T21:00:00Z"
+    },
+    {
+      "id": "AIA-012",
+      "category": "Model Analytics",
+      "title": "Average Inference Time",
+      "description": "Average model execution time across all AI models, in milliseconds.",
+      "value": 585.7,
+      "unit": "ms",
+      "benchmark": 700.0,
+      "target": 500.0,
+      "status": "Excellent",
+      "trend": "Declining",
+      "change24Hours": 0.8,
+      "change7Days": 2.5,
+      "change30Days": 5.1,
+      "confidence": 99.0,
+      "history": [
+        {
+          "timestamp": "2026-08-06T23:00:00Z",
+          "value": 639.8
+        },
+        {
+          "timestamp": "2026-08-07T01:00:00Z",
+          "value": 633.9
+        },
+        {
+          "timestamp": "2026-08-07T03:00:00Z",
+          "value": 632.8
+        },
+        {
+          "timestamp": "2026-08-07T05:00:00Z",
+          "value": 611.7
+        },
+        {
+          "timestamp": "2026-08-07T07:00:00Z",
+          "value": 564.1
+        },
+        {
+          "timestamp": "2026-08-07T09:00:00Z",
+          "value": 602.6
+        },
+        {
+          "timestamp": "2026-08-07T11:00:00Z",
+          "value": 624.9
+        },
+        {
+          "timestamp": "2026-08-07T13:00:00Z",
+          "value": 597.8
+        },
+        {
+          "timestamp": "2026-08-07T15:00:00Z",
+          "value": 579.1
+        },
+        {
+          "timestamp": "2026-08-07T17:00:00Z",
+          "value": 543.3
+        },
+        {
+          "timestamp": "2026-08-07T19:00:00Z",
+          "value": 548.3
+        },
+        {
+          "timestamp": "2026-08-07T21:00:00Z",
+          "value": 585.7
+        }
+      ],
+      "sourceDatasets": [
+        "06-ai"
+      ],
+      "visualization": {
+        "preferredChart": "Line Chart",
+        "compatibleCharts": [
+          "Line Chart"
+        ],
+        "colorThresholds": {
+          "critical": 40,
+          "watch": 65,
+          "onTarget": 80,
+          "excellent": 92
+        },
+        "dashboardCompatibility": [
+          "Executive Dashboard",
+          "Operational Dashboard",
+          "Digital Twin Overview"
+        ]
+      },
+      "displayPriority": 3,
+      "lastUpdated": "2026-08-07T21:00:00Z"
+    },
+    {
+      "id": "AIA-013",
+      "category": "Model Analytics",
+      "title": "Model Availability",
+      "description": "Average operational availability across all active AI models.",
+      "value": 98.4,
+      "unit": "%",
+      "benchmark": 96.0,
+      "target": 99.0,
+      "status": "On Target",
+      "trend": "Declining",
+      "change24Hours": -0.6,
+      "change7Days": -1.6,
+      "change30Days": -4.5,
+      "confidence": 98.3,
+      "history": [
+        {
+          "timestamp": "2026-08-06T23:00:00Z",
+          "value": 93.1
+        },
+        {
+          "timestamp": "2026-08-07T01:00:00Z",
+          "value": 92.5
+        },
+        {
+          "timestamp": "2026-08-07T03:00:00Z",
+          "value": 94.2
+        },
+        {
+          "timestamp": "2026-08-07T05:00:00Z",
+          "value": 95.5
+        },
+        {
+          "timestamp": "2026-08-07T07:00:00Z",
+          "value": 94.8
+        },
+        {
+          "timestamp": "2026-08-07T09:00:00Z",
+          "value": 95.6
+        },
+        {
+          "timestamp": "2026-08-07T11:00:00Z",
+          "value": 96.9
+        },
+        {
+          "timestamp": "2026-08-07T13:00:00Z",
+          "value": 95.1
+        },
+        {
+          "timestamp": "2026-08-07T15:00:00Z",
+          "value": 95.7
+        },
+        {
+          "timestamp": "2026-08-07T17:00:00Z",
+          "value": 97.2
+        },
+        {
+          "timestamp": "2026-08-07T19:00:00Z",
+          "value": 98.2
+        },
+        {
+          "timestamp": "2026-08-07T21:00:00Z",
+          "value": 98.4
+        }
+      ],
+      "sourceDatasets": [
+        "06-ai"
+      ],
+      "visualization": {
+        "preferredChart": "Line Chart",
+        "compatibleCharts": [
+          "Line Chart"
+        ],
+        "colorThresholds": {
+          "critical": 40,
+          "watch": 65,
+          "onTarget": 80,
+          "excellent": 92
+        },
+        "dashboardCompatibility": [
+          "Executive Dashboard",
+          "Operational Dashboard",
+          "Digital Twin Overview"
+        ]
+      },
+      "displayPriority": 2,
+      "lastUpdated": "2026-08-07T21:00:00Z"
+    },
+    {
+      "id": "AIA-014",
+      "category": "Model Analytics",
+      "title": "Model Reliability",
+      "description": "Average system reliability across all active AI models.",
+      "value": 97.4,
+      "unit": "%",
+      "benchmark": 96.0,
+      "target": 99.0,
+      "status": "On Target",
+      "trend": "Declining",
+      "change24Hours": -0.3,
+      "change7Days": -0.7,
+      "change30Days": -1.8,
+      "confidence": 95.0,
+      "history": [
+        {
+          "timestamp": "2026-08-06T23:00:00Z",
+          "value": 100.0
+        },
+        {
+          "timestamp": "2026-08-07T01:00:00Z",
+          "value": 99.6
+        },
+        {
+          "timestamp": "2026-08-07T03:00:00Z",
+          "value": 99.2
+        },
+        {
+          "timestamp": "2026-08-07T05:00:00Z",
+          "value": 98.8
+        },
+        {
+          "timestamp": "2026-08-07T07:00:00Z",
+          "value": 100.0
+        },
+        {
+          "timestamp": "2026-08-07T09:00:00Z",
+          "value": 100.0
+        },
+        {
+          "timestamp": "2026-08-07T11:00:00Z",
+          "value": 100.0
+        },
+        {
+          "timestamp": "2026-08-07T13:00:00Z",
+          "value": 99.2
+        },
+        {
+          "timestamp": "2026-08-07T15:00:00Z",
+          "value": 98.5
+        },
+        {
+          "timestamp": "2026-08-07T17:00:00Z",
+          "value": 97.0
+        },
+        {
+          "timestamp": "2026-08-07T19:00:00Z",
+          "value": 96.2
+        },
+        {
+          "timestamp": "2026-08-07T21:00:00Z",
+          "value": 97.4
+        }
+      ],
+      "sourceDatasets": [
+        "06-ai"
+      ],
+      "visualization": {
+        "preferredChart": "Line Chart",
+        "compatibleCharts": [
+          "Line Chart"
+        ],
+        "colorThresholds": {
+          "critical": 40,
+          "watch": 65,
+          "onTarget": 80,
+          "excellent": 92
+        },
+        "dashboardCompatibility": [
+          "Executive Dashboard",
+          "Operational Dashboard",
+          "Digital Twin Overview"
+        ]
+      },
+      "displayPriority": 2,
+      "lastUpdated": "2026-08-07T21:00:00Z"
+    },
+    {
+      "id": "AIA-015",
+      "category": "Explainable AI",
+      "title": "Average Explanation Quality",
+      "description": "Estimated quality and completeness of AI-generated decision explanations.",
+      "value": 86.2,
+      "unit": "%",
+      "benchmark": 75.0,
+      "target": 85.0,
+      "status": "Excellent",
+      "trend": "Declining",
+      "change24Hours": -0.5,
+      "change7Days": -1.6,
+      "change30Days": -2.9,
+      "confidence": 88.4,
+      "history": [
+        {
+          "timestamp": "2026-08-06T23:00:00Z",
+          "value": 87.5
+        },
+        {
+          "timestamp": "2026-08-07T01:00:00Z",
+          "value": 88.0
+        },
+        {
+          "timestamp": "2026-08-07T03:00:00Z",
+          "value": 86.8
+        },
+        {
+          "timestamp": "2026-08-07T05:00:00Z",
+          "value": 85.4
+        },
+        {
+          "timestamp": "2026-08-07T07:00:00Z",
+          "value": 84.7
+        },
+        {
+          "timestamp": "2026-08-07T09:00:00Z",
+          "value": 86.0
+        },
+        {
+          "timestamp": "2026-08-07T11:00:00Z",
+          "value": 87.7
+        },
+        {
+          "timestamp": "2026-08-07T13:00:00Z",
+          "value": 88.5
+        },
+        {
+          "timestamp": "2026-08-07T15:00:00Z",
+          "value": 87.7
+        },
+        {
+          "timestamp": "2026-08-07T17:00:00Z",
+          "value": 88.3
+        },
+        {
+          "timestamp": "2026-08-07T19:00:00Z",
+          "value": 87.3
+        },
+        {
+          "timestamp": "2026-08-07T21:00:00Z",
+          "value": 86.2
+        }
+      ],
+      "sourceDatasets": [
+        "06-ai"
+      ],
+      "visualization": {
+        "preferredChart": "Line Chart",
+        "compatibleCharts": [
+          "Line Chart"
+        ],
+        "colorThresholds": {
+          "critical": 40,
+          "watch": 65,
+          "onTarget": 80,
+          "excellent": 92
+        },
+        "dashboardCompatibility": [
+          "Executive Dashboard",
+          "Operational Dashboard",
+          "Digital Twin Overview"
+        ]
+      },
+      "displayPriority": 3,
+      "lastUpdated": "2026-08-07T21:00:00Z"
+    },
+    {
+      "id": "AIA-016",
+      "category": "Explainable AI",
+      "title": "Operator Trust",
+      "description": "Average operator trust score across all active AI models.",
+      "value": 91.9,
+      "unit": "%",
+      "benchmark": 85.0,
+      "target": 92.0,
+      "status": "Excellent",
+      "trend": "Declining",
+      "change24Hours": -0.5,
+      "change7Days": -1.1,
+      "change30Days": -2.8,
+      "confidence": 90.6,
+      "history": [
+        {
+          "timestamp": "2026-08-06T23:00:00Z",
+          "value": 90.8
+        },
+        {
+          "timestamp": "2026-08-07T01:00:00Z",
+          "value": 89.8
+        },
+        {
+          "timestamp": "2026-08-07T03:00:00Z",
+          "value": 90.0
+        },
+        {
+          "timestamp": "2026-08-07T05:00:00Z",
+          "value": 90.4
+        },
+        {
+          "timestamp": "2026-08-07T07:00:00Z",
+          "value": 91.3
+        },
+        {
+          "timestamp": "2026-08-07T09:00:00Z",
+          "value": 92.6
+        },
+        {
+          "timestamp": "2026-08-07T11:00:00Z",
+          "value": 91.7
+        },
+        {
+          "timestamp": "2026-08-07T13:00:00Z",
+          "value": 91.3
+        },
+        {
+          "timestamp": "2026-08-07T15:00:00Z",
+          "value": 91.7
+        },
+        {
+          "timestamp": "2026-08-07T17:00:00Z",
+          "value": 92.6
+        },
+        {
+          "timestamp": "2026-08-07T19:00:00Z",
+          "value": 93.0
+        },
+        {
+          "timestamp": "2026-08-07T21:00:00Z",
+          "value": 91.9
+        }
+      ],
+      "sourceDatasets": [
+        "06-ai"
+      ],
+      "visualization": {
+        "preferredChart": "Line Chart",
+        "compatibleCharts": [
+          "Line Chart"
+        ],
+        "colorThresholds": {
+          "critical": 40,
+          "watch": 65,
+          "onTarget": 80,
+          "excellent": 92
+        },
+        "dashboardCompatibility": [
+          "Executive Dashboard",
+          "Operational Dashboard",
+          "Digital Twin Overview"
+        ]
+      },
+      "displayPriority": 1,
+      "lastUpdated": "2026-08-07T21:00:00Z"
+    },
+    {
+      "id": "AIA-017",
+      "category": "Explainable AI",
+      "title": "Operator Acceptance Rate",
+      "description": "Share of AI Decision Engine decisions approved by operators across the decision history.",
+      "value": 28.0,
+      "unit": "%",
+      "benchmark": 70.0,
+      "target": 82.0,
+      "status": "Critical",
+      "trend": "Improving",
+      "change24Hours": 0.4,
+      "change7Days": 0.8,
+      "change30Days": 1.2,
+      "confidence": 60.0,
+      "history": [
+        {
+          "timestamp": "2026-08-06T23:00:00Z",
+          "value": 28.1
+        },
+        {
+          "timestamp": "2026-08-07T01:00:00Z",
+          "value": 29.0
+        },
+        {
+          "timestamp": "2026-08-07T03:00:00Z",
+          "value": 28.5
+        },
+        {
+          "timestamp": "2026-08-07T05:00:00Z",
+          "value": 27.9
+        },
+        {
+          "timestamp": "2026-08-07T07:00:00Z",
+          "value": 26.8
+        },
+        {
+          "timestamp": "2026-08-07T09:00:00Z",
+          "value": 27.0
+        },
+        {
+          "timestamp": "2026-08-07T11:00:00Z",
+          "value": 26.7
+        },
+        {
+          "timestamp": "2026-08-07T13:00:00Z",
+          "value": 27.0
+        },
+        {
+          "timestamp": "2026-08-07T15:00:00Z",
+          "value": 26.9
+        },
+        {
+          "timestamp": "2026-08-07T17:00:00Z",
+          "value": 28.4
+        },
+        {
+          "timestamp": "2026-08-07T19:00:00Z",
+          "value": 28.8
+        },
+        {
+          "timestamp": "2026-08-07T21:00:00Z",
+          "value": 28.0
+        }
+      ],
+      "sourceDatasets": [
+        "06-ai"
+      ],
+      "visualization": {
+        "preferredChart": "Line Chart",
+        "compatibleCharts": [
+          "Line Chart"
+        ],
+        "colorThresholds": {
+          "critical": 40,
+          "watch": 65,
+          "onTarget": 80,
+          "excellent": 92
+        },
+        "dashboardCompatibility": [
+          "Executive Dashboard",
+          "Operational Dashboard",
+          "Digital Twin Overview"
+        ]
+      },
+      "displayPriority": 2,
+      "lastUpdated": "2026-08-07T21:00:00Z"
+    },
+    {
+      "id": "AIA-018",
+      "category": "Explainable AI",
+      "title": "Recommendation Acceptance Rate",
+      "description": "Average recommendation acceptance rate across all active AI models.",
+      "value": 80.8,
+      "unit": "%",
+      "benchmark": 75.0,
+      "target": 85.0,
+      "status": "Excellent",
+      "trend": "Declining",
+      "change24Hours": -0.5,
+      "change7Days": -1.1,
+      "change30Days": -3.0,
+      "confidence": 79.0,
+      "history": [
+        {
+          "timestamp": "2026-08-06T23:00:00Z",
+          "value": 85.1
+        },
+        {
+          "timestamp": "2026-08-07T01:00:00Z",
+          "value": 85.9
+        },
+        {
+          "timestamp": "2026-08-07T03:00:00Z",
+          "value": 84.1
+        },
+        {
+          "timestamp": "2026-08-07T05:00:00Z",
+          "value": 85.2
+        },
+        {
+          "timestamp": "2026-08-07T07:00:00Z",
+          "value": 83.3
+        },
+        {
+          "timestamp": "2026-08-07T09:00:00Z",
+          "value": 84.0
+        },
+        {
+          "timestamp": "2026-08-07T11:00:00Z",
+          "value": 83.4
+        },
+        {
+          "timestamp": "2026-08-07T13:00:00Z",
+          "value": 83.3
+        },
+        {
+          "timestamp": "2026-08-07T15:00:00Z",
+          "value": 82.0
+        },
+        {
+          "timestamp": "2026-08-07T17:00:00Z",
+          "value": 81.2
+        },
+        {
+          "timestamp": "2026-08-07T19:00:00Z",
+          "value": 81.4
+        },
+        {
+          "timestamp": "2026-08-07T21:00:00Z",
+          "value": 80.8
+        }
+      ],
+      "sourceDatasets": [
+        "06-ai"
+      ],
+      "visualization": {
+        "preferredChart": "Line Chart",
+        "compatibleCharts": [
+          "Line Chart"
+        ],
+        "colorThresholds": {
+          "critical": 40,
+          "watch": 65,
+          "onTarget": 80,
+          "excellent": 92
+        },
+        "dashboardCompatibility": [
+          "Executive Dashboard",
+          "Operational Dashboard",
+          "Digital Twin Overview"
+        ]
+      },
+      "displayPriority": 2,
+      "lastUpdated": "2026-08-07T21:00:00Z"
+    },
+    {
+      "id": "AIA-019",
+      "category": "Explainable AI",
+      "title": "Recommendation Rejection Rate",
+      "description": "Average recommendation rejection rate across all active AI models.",
+      "value": 19.2,
+      "unit": "%",
+      "benchmark": 20.0,
+      "target": 12.0,
+      "status": "On Target",
+      "trend": "Improving",
+      "change24Hours": -0.7,
+      "change7Days": -2.5,
+      "change30Days": -3.9,
+      "confidence": 60.0,
+      "history": [
+        {
+          "timestamp": "2026-08-06T23:00:00Z",
+          "value": 19.9
+        },
+        {
+          "timestamp": "2026-08-07T01:00:00Z",
+          "value": 19.4
+        },
+        {
+          "timestamp": "2026-08-07T03:00:00Z",
+          "value": 20.1
+        },
+        {
+          "timestamp": "2026-08-07T05:00:00Z",
+          "value": 20.5
+        },
+        {
+          "timestamp": "2026-08-07T07:00:00Z",
+          "value": 21.3
+        },
+        {
+          "timestamp": "2026-08-07T09:00:00Z",
+          "value": 21.6
+        },
+        {
+          "timestamp": "2026-08-07T11:00:00Z",
+          "value": 20.9
+        },
+        {
+          "timestamp": "2026-08-07T13:00:00Z",
+          "value": 19.1
+        },
+        {
+          "timestamp": "2026-08-07T15:00:00Z",
+          "value": 20.3
+        },
+        {
+          "timestamp": "2026-08-07T17:00:00Z",
+          "value": 19.7
+        },
+        {
+          "timestamp": "2026-08-07T19:00:00Z",
+          "value": 18.3
+        },
+        {
+          "timestamp": "2026-08-07T21:00:00Z",
+          "value": 19.2
+        }
+      ],
+      "sourceDatasets": [
+        "06-ai"
+      ],
+      "visualization": {
+        "preferredChart": "Line Chart",
+        "compatibleCharts": [
+          "Line Chart"
+        ],
+        "colorThresholds": {
+          "critical": 40,
+          "watch": 65,
+          "onTarget": 80,
+          "excellent": 92
+        },
+        "dashboardCompatibility": [
+          "Executive Dashboard",
+          "Operational Dashboard",
+          "Digital Twin Overview"
+        ]
+      },
+      "displayPriority": 3,
+      "lastUpdated": "2026-08-07T21:00:00Z"
+    },
+    {
+      "id": "AIA-020",
+      "category": "AI Learning",
+      "title": "Model Confidence Adjustment Trend",
+      "description": "Average model confidence adjustment recorded across the AI decision history, rescaled to a 0-100 stability index.",
+      "value": 52.1,
+      "unit": "index",
+      "benchmark": 48.0,
+      "target": 55.0,
+      "status": "Excellent",
+      "trend": "Improving",
+      "change24Hours": 0.8,
+      "change7Days": 1.8,
+      "change30Days": 4.2,
+      "confidence": 60.0,
+      "history": [
+        {
+          "timestamp": "2026-08-06T23:00:00Z",
+          "value": 54.4
+        },
+        {
+          "timestamp": "2026-08-07T01:00:00Z",
+          "value": 54.2
+        },
+        {
+          "timestamp": "2026-08-07T03:00:00Z",
+          "value": 53.5
+        },
+        {
+          "timestamp": "2026-08-07T05:00:00Z",
+          "value": 52.7
+        },
+        {
+          "timestamp": "2026-08-07T07:00:00Z",
+          "value": 53.5
+        },
+        {
+          "timestamp": "2026-08-07T09:00:00Z",
+          "value": 52.2
+        },
+        {
+          "timestamp": "2026-08-07T11:00:00Z",
+          "value": 51.5
+        },
+        {
+          "timestamp": "2026-08-07T13:00:00Z",
+          "value": 51.2
+        },
+        {
+          "timestamp": "2026-08-07T15:00:00Z",
+          "value": 51.0
+        },
+        {
+          "timestamp": "2026-08-07T17:00:00Z",
+          "value": 51.3
+        },
+        {
+          "timestamp": "2026-08-07T19:00:00Z",
+          "value": 50.9
+        },
+        {
+          "timestamp": "2026-08-07T21:00:00Z",
+          "value": 52.1
+        }
+      ],
+      "sourceDatasets": [
+        "06-ai"
+      ],
+      "visualization": {
+        "preferredChart": "Line Chart",
+        "compatibleCharts": [
+          "Line Chart"
+        ],
+        "colorThresholds": {
+          "critical": 40,
+          "watch": 65,
+          "onTarget": 80,
+          "excellent": 92
+        },
+        "dashboardCompatibility": [
+          "Executive Dashboard",
+          "Operational Dashboard",
+          "Digital Twin Overview"
+        ]
+      },
+      "displayPriority": 3,
+      "lastUpdated": "2026-08-07T21:00:00Z"
+    },
+    {
+      "id": "AIA-021",
+      "category": "AI Learning",
+      "title": "Previous Success Rate Trend",
+      "description": "Average previous success rate recorded for recommendations reused across the decision history.",
+      "value": 78.8,
+      "unit": "%",
+      "benchmark": 75.0,
+      "target": 85.0,
+      "status": "Excellent",
+      "trend": "Declining",
+      "change24Hours": -0.7,
+      "change7Days": -1.5,
+      "change30Days": -2.3,
+      "confidence": 81.7,
+      "history": [
+        {
+          "timestamp": "2026-08-06T23:00:00Z",
+          "value": 76.6
+        },
+        {
+          "timestamp": "2026-08-07T01:00:00Z",
+          "value": 76.7
+        },
+        {
+          "timestamp": "2026-08-07T03:00:00Z",
+          "value": 75.7
+        },
+        {
+          "timestamp": "2026-08-07T05:00:00Z",
+          "value": 76.4
+        },
+        {
+          "timestamp": "2026-08-07T07:00:00Z",
+          "value": 76.1
+        },
+        {
+          "timestamp": "2026-08-07T09:00:00Z",
+          "value": 75.8
+        },
+        {
+          "timestamp": "2026-08-07T11:00:00Z",
+          "value": 75.3
+        },
+        {
+          "timestamp": "2026-08-07T13:00:00Z",
+          "value": 76.7
+        },
+        {
+          "timestamp": "2026-08-07T15:00:00Z",
+          "value": 76.3
+        },
+        {
+          "timestamp": "2026-08-07T17:00:00Z",
+          "value": 76.7
+        },
+        {
+          "timestamp": "2026-08-07T19:00:00Z",
+          "value": 77.9
+        },
+        {
+          "timestamp": "2026-08-07T21:00:00Z",
+          "value": 78.8
+        }
+      ],
+      "sourceDatasets": [
+        "06-ai"
+      ],
+      "visualization": {
+        "preferredChart": "Line Chart",
+        "compatibleCharts": [
+          "Line Chart"
+        ],
+        "colorThresholds": {
+          "critical": 40,
+          "watch": 65,
+          "onTarget": 80,
+          "excellent": 92
+        },
+        "dashboardCompatibility": [
+          "Executive Dashboard",
+          "Operational Dashboard",
+          "Digital Twin Overview"
+        ]
+      },
+      "displayPriority": 3,
+      "lastUpdated": "2026-08-07T21:00:00Z"
+    }
+  ],
+  "modelDirectory": [
+    {
+      "modelId": "AIM-001",
+      "modelName": "Incident Analyzer",
+      "category": "Infrastructure Analysis",
+      "version": "4.3.7",
+      "status": "Active",
+      "overallAccuracy": 91.4,
+      "averageConfidence": 87.2,
+      "operatorTrustScore": 91.3,
+      "averageExecutionTimeMilliseconds": 926,
+      "systemReliability": 99.8,
+      "recommendationAcceptanceRate": 79.3
+    },
+    {
+      "modelId": "AIM-002",
+      "modelName": "Threat Assessment Engine",
+      "category": "Risk Assessment",
+      "version": "2.0.6",
+      "status": "Active",
+      "overallAccuracy": 92.0,
+      "averageConfidence": 90.3,
+      "operatorTrustScore": 90.6,
+      "averageExecutionTimeMilliseconds": 473,
+      "systemReliability": 96.7,
+      "recommendationAcceptanceRate": 80.0
+    },
+    {
+      "modelId": "AIM-003",
+      "modelName": "Infrastructure Health Predictor",
+      "category": "Prediction",
+      "version": "2.4.2",
+      "status": "Active",
+      "overallAccuracy": 97.0,
+      "averageConfidence": 89.6,
+      "operatorTrustScore": 95.0,
+      "averageExecutionTimeMilliseconds": 344,
+      "systemReliability": 98.1,
+      "recommendationAcceptanceRate": 79.6
+    },
+    {
+      "modelId": "AIM-004",
+      "modelName": "Mission Planner",
+      "category": "Mission Planning",
+      "version": "3.2.3",
+      "status": "Active",
+      "overallAccuracy": 95.0,
+      "averageConfidence": 88.2,
+      "operatorTrustScore": 97.0,
+      "averageExecutionTimeMilliseconds": 278,
+      "systemReliability": 95.8,
+      "recommendationAcceptanceRate": 89.1
+    },
+    {
+      "modelId": "AIM-005",
+      "modelName": "Mission Optimizer",
+      "category": "Optimization",
+      "version": "2.7.1",
+      "status": "Active",
+      "overallAccuracy": 89.9,
+      "averageConfidence": 89.7,
+      "operatorTrustScore": 89.9,
+      "averageExecutionTimeMilliseconds": 865,
+      "systemReliability": 95.1,
+      "recommendationAcceptanceRate": 87.9
+    },
+    {
+      "modelId": "AIM-006",
+      "modelName": "Recovery Planner",
+      "category": "Recovery Planning",
+      "version": "4.4.8",
+      "status": "Active",
+      "overallAccuracy": 88.0,
+      "averageConfidence": 92.5,
+      "operatorTrustScore": 85.2,
+      "averageExecutionTimeMilliseconds": 211,
+      "systemReliability": 97.4,
+      "recommendationAcceptanceRate": 89.6
+    },
+    {
+      "modelId": "AIM-007",
+      "modelName": "Population Impact Analyzer",
+      "category": "Population Analysis",
+      "version": "3.2.7",
+      "status": "Active",
+      "overallAccuracy": 94.5,
+      "averageConfidence": 90.9,
+      "operatorTrustScore": 91.8,
+      "averageExecutionTimeMilliseconds": 833,
+      "systemReliability": 96.7,
+      "recommendationAcceptanceRate": 69.9
+    },
+    {
+      "modelId": "AIM-008",
+      "modelName": "Generator Runtime Predictor",
+      "category": "Energy Analysis",
+      "version": "2.5.1",
+      "status": "Active",
+      "overallAccuracy": 98.0,
+      "averageConfidence": 98.0,
+      "operatorTrustScore": 98.0,
+      "averageExecutionTimeMilliseconds": 638,
+      "systemReliability": 99.9,
+      "recommendationAcceptanceRate": 78.4
+    },
+    {
+      "modelId": "AIM-009",
+      "modelName": "Fuel Consumption Predictor",
+      "category": "Energy Analysis",
+      "version": "3.3.0",
+      "status": "Active",
+      "overallAccuracy": 94.5,
+      "averageConfidence": 90.9,
+      "operatorTrustScore": 94.4,
+      "averageExecutionTimeMilliseconds": 415,
+      "systemReliability": 97.5,
+      "recommendationAcceptanceRate": 69.7
+    },
+    {
+      "modelId": "AIM-010",
+      "modelName": "Risk Assessment Engine",
+      "category": "Risk Assessment",
+      "version": "3.0.4",
+      "status": "Active",
+      "overallAccuracy": 94.9,
+      "averageConfidence": 91.0,
+      "operatorTrustScore": 92.1,
+      "averageExecutionTimeMilliseconds": 905,
+      "systemReliability": 98.2,
+      "recommendationAcceptanceRate": 69.7
+    },
+    {
+      "modelId": "AIM-011",
+      "modelName": "Infrastructure Failure Predictor",
+      "category": "Prediction",
+      "version": "4.2.7",
+      "status": "Active",
+      "overallAccuracy": 88.3,
+      "averageConfidence": 86.7,
+      "operatorTrustScore": 85.7,
+      "averageExecutionTimeMilliseconds": 868,
+      "systemReliability": 96.1,
+      "recommendationAcceptanceRate": 89.9
+    },
+    {
+      "modelId": "AIM-012",
+      "modelName": "Communication Risk Analyzer",
+      "category": "Communication Analysis",
+      "version": "2.0.9",
+      "status": "Active",
+      "overallAccuracy": 92.9,
+      "averageConfidence": 91.7,
+      "operatorTrustScore": 93.0,
+      "averageExecutionTimeMilliseconds": 427,
+      "systemReliability": 98.1,
+      "recommendationAcceptanceRate": 79.6
+    },
+    {
+      "modelId": "AIM-013",
+      "modelName": "Energy Recovery Estimator",
+      "category": "Energy Analysis",
+      "version": "2.1.4",
+      "status": "Active",
+      "overallAccuracy": 89.6,
+      "averageConfidence": 91.5,
+      "operatorTrustScore": 88.3,
+      "averageExecutionTimeMilliseconds": 684,
+      "systemReliability": 96.8,
+      "recommendationAcceptanceRate": 79.8
+    },
+    {
+      "modelId": "AIM-014",
+      "modelName": "Weather Impact Predictor",
+      "category": "Prediction",
+      "version": "4.5.3",
+      "status": "Maintenance",
+      "overallAccuracy": 94.8,
+      "averageConfidence": 89.1,
+      "operatorTrustScore": 94.8,
+      "averageExecutionTimeMilliseconds": 782,
+      "systemReliability": 95.6,
+      "recommendationAcceptanceRate": 89.5
+    },
+    {
+      "modelId": "AIM-015",
+      "modelName": "Resource Allocation Optimizer",
+      "category": "Resource Allocation",
+      "version": "4.0.6",
+      "status": "Maintenance",
+      "overallAccuracy": 94.1,
+      "averageConfidence": 87.8,
+      "operatorTrustScore": 91.2,
+      "averageExecutionTimeMilliseconds": 137,
+      "systemReliability": 99.2,
+      "recommendationAcceptanceRate": 79.5
+    }
+  ],
+  "modelLeaderboards": {
+    "bestPerformingModel": {
+      "modelId": "AIM-008",
+      "modelName": "Generator Runtime Predictor",
+      "value": 98.0
+    },
+    "lowestPerformingModel": {
+      "modelId": "AIM-006",
+      "modelName": "Recovery Planner",
+      "value": 88.0
+    },
+    "highestAccuracyModel": {
+      "modelId": "AIM-008",
+      "modelName": "Generator Runtime Predictor",
+      "value": 98.0
+    },
+    "highestConfidenceModel": {
+      "modelId": "AIM-008",
+      "modelName": "Generator Runtime Predictor",
+      "value": 98.0
+    },
+    "fastestModel": {
+      "modelId": "AIM-015",
+      "modelName": "Resource Allocation Optimizer",
+      "value": 137
+    },
+    "mostTrustedModel": {
+      "modelId": "AIM-008",
+      "modelName": "Generator Runtime Predictor",
+      "value": 98.0
+    },
+    "mostReliableModel": {
+      "modelId": "AIM-008",
+      "modelName": "Generator Runtime Predictor",
+      "value": 99.9
+    },
+    "mostFrequentlyUsedModel": {
+      "modelId": "AIM-011",
+      "modelName": "Infrastructure Failure Predictor",
+      "value": 89.9
+    }
+  },
+  "sourceDatasets": [
+    "06-ai"
+  ],
+  "lastUpdated": "2026-08-07T21:00:00Z"
+}

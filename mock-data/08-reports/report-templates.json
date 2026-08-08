@@ -1,0 +1,527 @@
+[
+  {
+    "id": "TPL-EXB",
+    "templateName": "Executive Briefing Template",
+    "reportType": "Executive Briefing",
+    "description": "Standardized layout defining section order, header, footer and export configuration for Executive Briefing documents.",
+    "supportedSections": [
+      "Title",
+      "Executive Summary",
+      "Situation Overview",
+      "Operational Status",
+      "Infrastructure Status",
+      "Mission Summary",
+      "Resource Summary",
+      "AI Insights",
+      "Forecast",
+      "Recommendations",
+      "Appendix"
+    ],
+    "defaultSectionOrder": [
+      "Title",
+      "Executive Summary",
+      "Situation Overview",
+      "AI Insights",
+      "Recommendations"
+    ],
+    "headerConfiguration": {
+      "showLogo": true,
+      "showReportNumber": true,
+      "showGeneratedAt": true,
+      "showConfidence": true,
+      "showStatusBadge": true
+    },
+    "footerConfiguration": {
+      "showPageNumbers": true,
+      "showGeneratedBy": true,
+      "showLastUpdated": true,
+      "showDataLineage": true
+    },
+    "pageSettings": {
+      "pageSize": "A4",
+      "orientation": "Portrait",
+      "margins": "Standard",
+      "printable": true
+    },
+    "branding": {
+      "platform": "SVITLO",
+      "colorScheme": "Enterprise Dark",
+      "primaryColor": "#264653",
+      "accentColor": "#2a9d8f"
+    },
+    "supportedExports": [
+      "PDF",
+      "HTML",
+      "JSON",
+      "CSV Summary",
+      "Printable View"
+    ]
+  },
+  {
+    "id": "TPL-DOR",
+    "templateName": "Operational Report Template",
+    "reportType": "Daily Operational Report",
+    "description": "Standardized layout defining section order, header, footer and export configuration for Daily Operational Report documents.",
+    "supportedSections": [
+      "Title",
+      "Executive Summary",
+      "Situation Overview",
+      "Operational Status",
+      "Infrastructure Status",
+      "Mission Summary",
+      "Resource Summary",
+      "AI Insights",
+      "Forecast",
+      "Recommendations",
+      "Appendix"
+    ],
+    "defaultSectionOrder": [
+      "Title",
+      "Situation Overview",
+      "Operational Status",
+      "Recommendations",
+      "Appendix"
+    ],
+    "headerConfiguration": {
+      "showLogo": true,
+      "showReportNumber": true,
+      "showGeneratedAt": true,
+      "showConfidence": true,
+      "showStatusBadge": true
+    },
+    "footerConfiguration": {
+      "showPageNumbers": true,
+      "showGeneratedBy": true,
+      "showLastUpdated": true,
+      "showDataLineage": true
+    },
+    "pageSettings": {
+      "pageSize": "A4",
+      "orientation": "Portrait",
+      "margins": "Standard",
+      "printable": true
+    },
+    "branding": {
+      "platform": "SVITLO",
+      "colorScheme": "Enterprise Dark",
+      "primaryColor": "#264653",
+      "accentColor": "#2a9d8f"
+    },
+    "supportedExports": [
+      "PDF",
+      "HTML",
+      "JSON",
+      "CSV Summary",
+      "Printable View"
+    ]
+  },
+  {
+    "id": "TPL-IRP",
+    "templateName": "Incident Report Template",
+    "reportType": "Incident Report",
+    "description": "Standardized layout defining section order, header, footer and export configuration for Incident Report documents.",
+    "supportedSections": [
+      "Title",
+      "Executive Summary",
+      "Situation Overview",
+      "Operational Status",
+      "Infrastructure Status",
+      "Mission Summary",
+      "Resource Summary",
+      "AI Insights",
+      "Forecast",
+      "Recommendations",
+      "Appendix"
+    ],
+    "defaultSectionOrder": [
+      "Title",
+      "Executive Summary",
+      "Situation Overview",
+      "Operational Status",
+      "AI Insights",
+      "Recommendations",
+      "Appendix"
+    ],
+    "headerConfiguration": {
+      "showLogo": true,
+      "showReportNumber": true,
+      "showGeneratedAt": true,
+      "showConfidence": true,
+      "showStatusBadge": true
+    },
+    "footerConfiguration": {
+      "showPageNumbers": true,
+      "showGeneratedBy": true,
+      "showLastUpdated": true,
+      "showDataLineage": true
+    },
+    "pageSettings": {
+      "pageSize": "A4",
+      "orientation": "Portrait",
+      "margins": "Standard",
+      "printable": true
+    },
+    "branding": {
+      "platform": "SVITLO",
+      "colorScheme": "Enterprise Dark",
+      "primaryColor": "#264653",
+      "accentColor": "#2a9d8f"
+    },
+    "supportedExports": [
+      "PDF",
+      "HTML",
+      "JSON",
+      "CSV Summary",
+      "Printable View"
+    ]
+  },
+  {
+    "id": "TPL-MRP",
+    "templateName": "Mission Report Template",
+    "reportType": "Mission Report",
+    "description": "Standardized layout defining section order, header, footer and export configuration for Mission Report documents.",
+    "supportedSections": [
+      "Title",
+      "Executive Summary",
+      "Situation Overview",
+      "Operational Status",
+      "Infrastructure Status",
+      "Mission Summary",
+      "Resource Summary",
+      "AI Insights",
+      "Forecast",
+      "Recommendations",
+      "Appendix"
+    ],
+    "defaultSectionOrder": [
+      "Title",
+      "Mission Summary",
+      "Resource Summary",
+      "AI Insights",
+      "Recommendations"
+    ],
+    "headerConfiguration": {
+      "showLogo": true,
+      "showReportNumber": true,
+      "showGeneratedAt": true,
+      "showConfidence": true,
+      "showStatusBadge": true
+    },
+    "footerConfiguration": {
+      "showPageNumbers": true,
+      "showGeneratedBy": true,
+      "showLastUpdated": true,
+      "showDataLineage": true
+    },
+    "pageSettings": {
+      "pageSize": "A4",
+      "orientation": "Portrait",
+      "margins": "Standard",
+      "printable": true
+    },
+    "branding": {
+      "platform": "SVITLO",
+      "colorScheme": "Enterprise Dark",
+      "primaryColor": "#264653",
+      "accentColor": "#2a9d8f"
+    },
+    "supportedExports": [
+      "PDF",
+      "HTML",
+      "JSON",
+      "CSV Summary",
+      "Printable View"
+    ]
+  },
+  {
+    "id": "TPL-INR",
+    "templateName": "Infrastructure Report Template",
+    "reportType": "Infrastructure Report",
+    "description": "Standardized layout defining section order, header, footer and export configuration for Infrastructure Report documents.",
+    "supportedSections": [
+      "Title",
+      "Executive Summary",
+      "Situation Overview",
+      "Operational Status",
+      "Infrastructure Status",
+      "Mission Summary",
+      "Resource Summary",
+      "AI Insights",
+      "Forecast",
+      "Recommendations",
+      "Appendix"
+    ],
+    "defaultSectionOrder": [
+      "Title",
+      "Executive Summary",
+      "Infrastructure Status",
+      "Operational Status",
+      "Recommendations",
+      "Appendix"
+    ],
+    "headerConfiguration": {
+      "showLogo": true,
+      "showReportNumber": true,
+      "showGeneratedAt": true,
+      "showConfidence": true,
+      "showStatusBadge": true
+    },
+    "footerConfiguration": {
+      "showPageNumbers": true,
+      "showGeneratedBy": true,
+      "showLastUpdated": true,
+      "showDataLineage": true
+    },
+    "pageSettings": {
+      "pageSize": "A4",
+      "orientation": "Portrait",
+      "margins": "Standard",
+      "printable": true
+    },
+    "branding": {
+      "platform": "SVITLO",
+      "colorScheme": "Enterprise Dark",
+      "primaryColor": "#264653",
+      "accentColor": "#2a9d8f"
+    },
+    "supportedExports": [
+      "PDF",
+      "HTML",
+      "JSON",
+      "CSV Summary",
+      "Printable View"
+    ]
+  },
+  {
+    "id": "TPL-RSR",
+    "templateName": "Resource Report Template",
+    "reportType": "Resource Report",
+    "description": "Standardized layout defining section order, header, footer and export configuration for Resource Report documents.",
+    "supportedSections": [
+      "Title",
+      "Executive Summary",
+      "Situation Overview",
+      "Operational Status",
+      "Infrastructure Status",
+      "Mission Summary",
+      "Resource Summary",
+      "AI Insights",
+      "Forecast",
+      "Recommendations",
+      "Appendix"
+    ],
+    "defaultSectionOrder": [
+      "Title",
+      "Resource Summary",
+      "Operational Status",
+      "Recommendations"
+    ],
+    "headerConfiguration": {
+      "showLogo": true,
+      "showReportNumber": true,
+      "showGeneratedAt": true,
+      "showConfidence": true,
+      "showStatusBadge": true
+    },
+    "footerConfiguration": {
+      "showPageNumbers": true,
+      "showGeneratedBy": true,
+      "showLastUpdated": true,
+      "showDataLineage": true
+    },
+    "pageSettings": {
+      "pageSize": "A4",
+      "orientation": "Portrait",
+      "margins": "Standard",
+      "printable": true
+    },
+    "branding": {
+      "platform": "SVITLO",
+      "colorScheme": "Enterprise Dark",
+      "primaryColor": "#264653",
+      "accentColor": "#2a9d8f"
+    },
+    "supportedExports": [
+      "PDF",
+      "HTML",
+      "JSON",
+      "CSV Summary",
+      "Printable View"
+    ]
+  },
+  {
+    "id": "TPL-AIR",
+    "templateName": "AI Decision Report Template",
+    "reportType": "AI Decision Report",
+    "description": "Standardized layout defining section order, header, footer and export configuration for AI Decision Report documents.",
+    "supportedSections": [
+      "Title",
+      "Executive Summary",
+      "Situation Overview",
+      "Operational Status",
+      "Infrastructure Status",
+      "Mission Summary",
+      "Resource Summary",
+      "AI Insights",
+      "Forecast",
+      "Recommendations",
+      "Appendix"
+    ],
+    "defaultSectionOrder": [
+      "Title",
+      "Executive Summary",
+      "AI Insights",
+      "Recommendations",
+      "Appendix"
+    ],
+    "headerConfiguration": {
+      "showLogo": true,
+      "showReportNumber": true,
+      "showGeneratedAt": true,
+      "showConfidence": true,
+      "showStatusBadge": true
+    },
+    "footerConfiguration": {
+      "showPageNumbers": true,
+      "showGeneratedBy": true,
+      "showLastUpdated": true,
+      "showDataLineage": true
+    },
+    "pageSettings": {
+      "pageSize": "A4",
+      "orientation": "Portrait",
+      "margins": "Standard",
+      "printable": true
+    },
+    "branding": {
+      "platform": "SVITLO",
+      "colorScheme": "Enterprise Dark",
+      "primaryColor": "#264653",
+      "accentColor": "#2a9d8f"
+    },
+    "supportedExports": [
+      "PDF",
+      "HTML",
+      "JSON",
+      "CSV Summary",
+      "Printable View"
+    ]
+  },
+  {
+    "id": "TPL-RCV",
+    "templateName": "Recovery Report Template",
+    "reportType": "Recovery Report",
+    "description": "Standardized layout defining section order, header, footer and export configuration for Recovery Report documents.",
+    "supportedSections": [
+      "Title",
+      "Executive Summary",
+      "Situation Overview",
+      "Operational Status",
+      "Infrastructure Status",
+      "Mission Summary",
+      "Resource Summary",
+      "AI Insights",
+      "Forecast",
+      "Recommendations",
+      "Appendix"
+    ],
+    "defaultSectionOrder": [
+      "Title",
+      "Executive Summary",
+      "Infrastructure Status",
+      "Mission Summary",
+      "Forecast",
+      "Recommendations"
+    ],
+    "headerConfiguration": {
+      "showLogo": true,
+      "showReportNumber": true,
+      "showGeneratedAt": true,
+      "showConfidence": true,
+      "showStatusBadge": true
+    },
+    "footerConfiguration": {
+      "showPageNumbers": true,
+      "showGeneratedBy": true,
+      "showLastUpdated": true,
+      "showDataLineage": true
+    },
+    "pageSettings": {
+      "pageSize": "A4",
+      "orientation": "Portrait",
+      "margins": "Standard",
+      "printable": true
+    },
+    "branding": {
+      "platform": "SVITLO",
+      "colorScheme": "Enterprise Dark",
+      "primaryColor": "#264653",
+      "accentColor": "#2a9d8f"
+    },
+    "supportedExports": [
+      "PDF",
+      "HTML",
+      "JSON",
+      "CSV Summary",
+      "Printable View"
+    ]
+  },
+  {
+    "id": "TPL-FCR",
+    "templateName": "Forecast Report Template",
+    "reportType": "Forecast Report",
+    "description": "Standardized layout defining section order, header, footer and export configuration for Forecast Report documents.",
+    "supportedSections": [
+      "Title",
+      "Executive Summary",
+      "Situation Overview",
+      "Operational Status",
+      "Infrastructure Status",
+      "Mission Summary",
+      "Resource Summary",
+      "AI Insights",
+      "Forecast",
+      "Recommendations",
+      "Appendix"
+    ],
+    "defaultSectionOrder": [
+      "Title",
+      "Executive Summary",
+      "Forecast",
+      "AI Insights",
+      "Recommendations"
+    ],
+    "headerConfiguration": {
+      "showLogo": true,
+      "showReportNumber": true,
+      "showGeneratedAt": true,
+      "showConfidence": true,
+      "showStatusBadge": true
+    },
+    "footerConfiguration": {
+      "showPageNumbers": true,
+      "showGeneratedBy": true,
+      "showLastUpdated": true,
+      "showDataLineage": true
+    },
+    "pageSettings": {
+      "pageSize": "A4",
+      "orientation": "Portrait",
+      "margins": "Standard",
+      "printable": true
+    },
+    "branding": {
+      "platform": "SVITLO",
+      "colorScheme": "Enterprise Dark",
+      "primaryColor": "#264653",
+      "accentColor": "#2a9d8f"
+    },
+    "supportedExports": [
+      "PDF",
+      "HTML",
+      "JSON",
+      "CSV Summary",
+      "Printable View"
+    ]
+  }
+]

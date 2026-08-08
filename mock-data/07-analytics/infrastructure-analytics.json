@@ -1,0 +1,1138 @@
+[
+  {
+    "id": "INF-001",
+    "assetType": "Hospitals",
+    "totalAssets": 45,
+    "operationalAssets": 40,
+    "offlineAssets": 5,
+    "criticalAssets": 6,
+    "averageHealth": 88.2,
+    "averageRisk": 40.1,
+    "averageConfidence": 89.9,
+    "availability": 85.6,
+    "utilization": 55.6,
+    "benchmark": 80.0,
+    "target": 90.0,
+    "trend": "Improving",
+    "change24Hours": 0.7,
+    "change7Days": -3.4,
+    "change30Days": 4.0,
+    "history": [
+      {
+        "timestamp": "2026-08-06T23:00:00Z",
+        "value": 87.7
+      },
+      {
+        "timestamp": "2026-08-07T01:00:00Z",
+        "value": 89.3
+      },
+      {
+        "timestamp": "2026-08-07T03:00:00Z",
+        "value": 88.3
+      },
+      {
+        "timestamp": "2026-08-07T05:00:00Z",
+        "value": 88.1
+      },
+      {
+        "timestamp": "2026-08-07T07:00:00Z",
+        "value": 87.3
+      },
+      {
+        "timestamp": "2026-08-07T09:00:00Z",
+        "value": 86.1
+      },
+      {
+        "timestamp": "2026-08-07T11:00:00Z",
+        "value": 87.2
+      },
+      {
+        "timestamp": "2026-08-07T13:00:00Z",
+        "value": 87.8
+      },
+      {
+        "timestamp": "2026-08-07T15:00:00Z",
+        "value": 87.5
+      },
+      {
+        "timestamp": "2026-08-07T17:00:00Z",
+        "value": 89.1
+      },
+      {
+        "timestamp": "2026-08-07T19:00:00Z",
+        "value": 88.7
+      },
+      {
+        "timestamp": "2026-08-07T21:00:00Z",
+        "value": 88.2
+      }
+    ],
+    "sourceDatasets": [
+      "01-infrastructure",
+      "03-telemetry",
+      "06-ai"
+    ],
+    "visualization": {
+      "preferredChart": "Heatmap",
+      "compatibleCharts": [
+        "Heatmap",
+        "Health Gauges",
+        "Availability Charts",
+        "Trend Charts",
+        "Recovery Charts",
+        "Regional Comparison"
+      ],
+      "colorThresholds": {
+        "critical": 40,
+        "watch": 65,
+        "onTarget": 80,
+        "excellent": 92
+      },
+      "dashboardCompatibility": [
+        "Executive Dashboard",
+        "Operational Dashboard",
+        "Digital Twin Overview"
+      ]
+    },
+    "displayPriority": 1,
+    "lastUpdated": "2026-08-07T21:00:00Z",
+    "hospitalMetrics": {
+      "generatorUsage": 61.0,
+      "generatorAvailability": 85.5,
+      "fuelRemainingPercent": 76.1,
+      "batteryCapacityPercent": 76.0,
+      "powerReliability": 88.2,
+      "medicalEquipmentHealth": 77.7,
+      "patientCapacityPercent": 60.0,
+      "averageRecoveryTimeMinutes": 146.8
+    }
+  },
+  {
+    "id": "INF-002",
+    "assetType": "Shelters",
+    "totalAssets": 61,
+    "operationalAssets": 54,
+    "offlineAssets": 7,
+    "criticalAssets": 7,
+    "averageHealth": 88.9,
+    "averageRisk": 36.4,
+    "averageConfidence": 89.3,
+    "availability": 86.2,
+    "utilization": 41.0,
+    "benchmark": 80.0,
+    "target": 90.0,
+    "trend": "Improving",
+    "change24Hours": 0.3,
+    "change7Days": 0.9,
+    "change30Days": -4.2,
+    "history": [
+      {
+        "timestamp": "2026-08-06T23:00:00Z",
+        "value": 88.4
+      },
+      {
+        "timestamp": "2026-08-07T01:00:00Z",
+        "value": 89.9
+      },
+      {
+        "timestamp": "2026-08-07T03:00:00Z",
+        "value": 90.1
+      },
+      {
+        "timestamp": "2026-08-07T05:00:00Z",
+        "value": 89.9
+      },
+      {
+        "timestamp": "2026-08-07T07:00:00Z",
+        "value": 89.3
+      },
+      {
+        "timestamp": "2026-08-07T09:00:00Z",
+        "value": 90.3
+      },
+      {
+        "timestamp": "2026-08-07T11:00:00Z",
+        "value": 91.3
+      },
+      {
+        "timestamp": "2026-08-07T13:00:00Z",
+        "value": 92.0
+      },
+      {
+        "timestamp": "2026-08-07T15:00:00Z",
+        "value": 91.0
+      },
+      {
+        "timestamp": "2026-08-07T17:00:00Z",
+        "value": 89.3
+      },
+      {
+        "timestamp": "2026-08-07T19:00:00Z",
+        "value": 90.4
+      },
+      {
+        "timestamp": "2026-08-07T21:00:00Z",
+        "value": 88.9
+      }
+    ],
+    "sourceDatasets": [
+      "01-infrastructure",
+      "03-telemetry",
+      "06-ai"
+    ],
+    "visualization": {
+      "preferredChart": "Heatmap",
+      "compatibleCharts": [
+        "Heatmap",
+        "Health Gauges",
+        "Availability Charts",
+        "Trend Charts",
+        "Recovery Charts",
+        "Regional Comparison"
+      ],
+      "colorThresholds": {
+        "critical": 40,
+        "watch": 65,
+        "onTarget": 80,
+        "excellent": 92
+      },
+      "dashboardCompatibility": [
+        "Executive Dashboard",
+        "Operational Dashboard",
+        "Digital Twin Overview"
+      ]
+    },
+    "displayPriority": 2,
+    "lastUpdated": "2026-08-07T21:00:00Z",
+    "shelterMetrics": {
+      "occupancyPercent": 79.2,
+      "powerReliability": 88.9,
+      "medicalCoverage": 72.8,
+      "suppliesRemainingPercent": 75.3
+    }
+  },
+  {
+    "id": "INF-003",
+    "assetType": "Power Stations",
+    "totalAssets": 14,
+    "operationalAssets": 12,
+    "offlineAssets": 2,
+    "criticalAssets": 2,
+    "averageHealth": 88.0,
+    "averageRisk": 36.6,
+    "averageConfidence": 89.6,
+    "availability": 85.4,
+    "utilization": 71.7,
+    "benchmark": 80.0,
+    "target": 90.0,
+    "trend": "Improving",
+    "change24Hours": -0.6,
+    "change7Days": 0.1,
+    "change30Days": -3.0,
+    "history": [
+      {
+        "timestamp": "2026-08-06T23:00:00Z",
+        "value": 89.8
+      },
+      {
+        "timestamp": "2026-08-07T01:00:00Z",
+        "value": 89.6
+      },
+      {
+        "timestamp": "2026-08-07T03:00:00Z",
+        "value": 88.6
+      },
+      {
+        "timestamp": "2026-08-07T05:00:00Z",
+        "value": 87.7
+      },
+      {
+        "timestamp": "2026-08-07T07:00:00Z",
+        "value": 87.5
+      },
+      {
+        "timestamp": "2026-08-07T09:00:00Z",
+        "value": 88.4
+      },
+      {
+        "timestamp": "2026-08-07T11:00:00Z",
+        "value": 88.1
+      },
+      {
+        "timestamp": "2026-08-07T13:00:00Z",
+        "value": 89.7
+      },
+      {
+        "timestamp": "2026-08-07T15:00:00Z",
+        "value": 89.5
+      },
+      {
+        "timestamp": "2026-08-07T17:00:00Z",
+        "value": 91.0
+      },
+      {
+        "timestamp": "2026-08-07T19:00:00Z",
+        "value": 89.1
+      },
+      {
+        "timestamp": "2026-08-07T21:00:00Z",
+        "value": 88.0
+      }
+    ],
+    "sourceDatasets": [
+      "01-infrastructure",
+      "03-telemetry",
+      "06-ai"
+    ],
+    "visualization": {
+      "preferredChart": "Heatmap",
+      "compatibleCharts": [
+        "Heatmap",
+        "Health Gauges",
+        "Availability Charts",
+        "Trend Charts",
+        "Recovery Charts",
+        "Regional Comparison"
+      ],
+      "colorThresholds": {
+        "critical": 40,
+        "watch": 65,
+        "onTarget": 80,
+        "excellent": 92
+      },
+      "dashboardCompatibility": [
+        "Executive Dashboard",
+        "Operational Dashboard",
+        "Digital Twin Overview"
+      ]
+    },
+    "displayPriority": 3,
+    "lastUpdated": "2026-08-07T21:00:00Z",
+    "powerGridMetrics": {
+      "energyProductionMWh": 1432.9,
+      "energyDistributionMWh": 998.4,
+      "energyLossMWh": 90.5,
+      "gridStability": 88.0,
+      "transformerHealth": 83.9,
+      "substationLoadPercent": 52.5,
+      "peakDemandMW": 297.5,
+      "averageDemandMW": 181.7,
+      "recoveryProgress": 46.7
+    }
+  },
+  {
+    "id": "INF-004",
+    "assetType": "Substations",
+    "totalAssets": 25,
+    "operationalAssets": 22,
+    "offlineAssets": 3,
+    "criticalAssets": 4,
+    "averageHealth": 88.5,
+    "averageRisk": 42.8,
+    "averageConfidence": 89.8,
+    "availability": 85.8,
+    "utilization": 51.6,
+    "benchmark": 80.0,
+    "target": 90.0,
+    "trend": "Improving",
+    "change24Hours": -1.3,
+    "change7Days": -2.8,
+    "change30Days": 2.6,
+    "history": [
+      {
+        "timestamp": "2026-08-06T23:00:00Z",
+        "value": 89.1
+      },
+      {
+        "timestamp": "2026-08-07T01:00:00Z",
+        "value": 89.9
+      },
+      {
+        "timestamp": "2026-08-07T03:00:00Z",
+        "value": 87.9
+      },
+      {
+        "timestamp": "2026-08-07T05:00:00Z",
+        "value": 89.4
+      },
+      {
+        "timestamp": "2026-08-07T07:00:00Z",
+        "value": 88.4
+      },
+      {
+        "timestamp": "2026-08-07T09:00:00Z",
+        "value": 88.4
+      },
+      {
+        "timestamp": "2026-08-07T11:00:00Z",
+        "value": 88.4
+      },
+      {
+        "timestamp": "2026-08-07T13:00:00Z",
+        "value": 88.9
+      },
+      {
+        "timestamp": "2026-08-07T15:00:00Z",
+        "value": 88.0
+      },
+      {
+        "timestamp": "2026-08-07T17:00:00Z",
+        "value": 87.8
+      },
+      {
+        "timestamp": "2026-08-07T19:00:00Z",
+        "value": 88.0
+      },
+      {
+        "timestamp": "2026-08-07T21:00:00Z",
+        "value": 88.5
+      }
+    ],
+    "sourceDatasets": [
+      "01-infrastructure",
+      "03-telemetry",
+      "06-ai"
+    ],
+    "visualization": {
+      "preferredChart": "Heatmap",
+      "compatibleCharts": [
+        "Heatmap",
+        "Health Gauges",
+        "Availability Charts",
+        "Trend Charts",
+        "Recovery Charts",
+        "Regional Comparison"
+      ],
+      "colorThresholds": {
+        "critical": 40,
+        "watch": 65,
+        "onTarget": 80,
+        "excellent": 92
+      },
+      "dashboardCompatibility": [
+        "Executive Dashboard",
+        "Operational Dashboard",
+        "Digital Twin Overview"
+      ]
+    },
+    "displayPriority": 4,
+    "lastUpdated": "2026-08-07T21:00:00Z",
+    "powerGridMetrics": {
+      "energyProductionMWh": 2442.1,
+      "energyDistributionMWh": 2005.4,
+      "energyLossMWh": 169.3,
+      "gridStability": 88.5,
+      "transformerHealth": 90.4,
+      "substationLoadPercent": 73.0,
+      "peakDemandMW": 486.2,
+      "averageDemandMW": 139.8,
+      "recoveryProgress": 46.7
+    }
+  },
+  {
+    "id": "INF-005",
+    "assetType": "Warehouses",
+    "totalAssets": 9,
+    "operationalAssets": 8,
+    "offlineAssets": 1,
+    "criticalAssets": 1,
+    "averageHealth": 89.0,
+    "averageRisk": 23.2,
+    "averageConfidence": 89.3,
+    "availability": 86.4,
+    "utilization": 75.7,
+    "benchmark": 80.0,
+    "target": 90.0,
+    "trend": "Improving",
+    "change24Hours": 0.0,
+    "change7Days": -3.5,
+    "change30Days": 2.0,
+    "history": [
+      {
+        "timestamp": "2026-08-06T23:00:00Z",
+        "value": 92.9
+      },
+      {
+        "timestamp": "2026-08-07T01:00:00Z",
+        "value": 92.5
+      },
+      {
+        "timestamp": "2026-08-07T03:00:00Z",
+        "value": 92.7
+      },
+      {
+        "timestamp": "2026-08-07T05:00:00Z",
+        "value": 92.4
+      },
+      {
+        "timestamp": "2026-08-07T07:00:00Z",
+        "value": 93.3
+      },
+      {
+        "timestamp": "2026-08-07T09:00:00Z",
+        "value": 91.9
+      },
+      {
+        "timestamp": "2026-08-07T11:00:00Z",
+        "value": 90.3
+      },
+      {
+        "timestamp": "2026-08-07T13:00:00Z",
+        "value": 89.2
+      },
+      {
+        "timestamp": "2026-08-07T15:00:00Z",
+        "value": 88.1
+      },
+      {
+        "timestamp": "2026-08-07T17:00:00Z",
+        "value": 88.5
+      },
+      {
+        "timestamp": "2026-08-07T19:00:00Z",
+        "value": 88.8
+      },
+      {
+        "timestamp": "2026-08-07T21:00:00Z",
+        "value": 89.0
+      }
+    ],
+    "sourceDatasets": [
+      "01-infrastructure",
+      "03-telemetry",
+      "06-ai"
+    ],
+    "visualization": {
+      "preferredChart": "Heatmap",
+      "compatibleCharts": [
+        "Heatmap",
+        "Health Gauges",
+        "Availability Charts",
+        "Trend Charts",
+        "Recovery Charts",
+        "Regional Comparison"
+      ],
+      "colorThresholds": {
+        "critical": 40,
+        "watch": 65,
+        "onTarget": 80,
+        "excellent": 92
+      },
+      "dashboardCompatibility": [
+        "Executive Dashboard",
+        "Operational Dashboard",
+        "Digital Twin Overview"
+      ]
+    },
+    "displayPriority": 5,
+    "lastUpdated": "2026-08-07T21:00:00Z",
+    "logisticsMetrics": {
+      "warehouseCapacityPercent": 55.8,
+      "medicalSuppliesPercent": 76.5,
+      "fuelStoragePercent": 78.5,
+      "generatorInventory": 18,
+      "batteryInventory": 61,
+      "repairEquipmentPercent": 83.7
+    }
+  },
+  {
+    "id": "INF-006",
+    "assetType": "Generators",
+    "totalAssets": 29,
+    "operationalAssets": 26,
+    "offlineAssets": 3,
+    "criticalAssets": 3,
+    "averageHealth": 88.7,
+    "averageRisk": 31.0,
+    "averageConfidence": 89.9,
+    "availability": 86.0,
+    "utilization": 79.8,
+    "benchmark": 80.0,
+    "target": 90.0,
+    "trend": "Improving",
+    "change24Hours": 1.4,
+    "change7Days": -1.6,
+    "change30Days": 6.9,
+    "history": [
+      {
+        "timestamp": "2026-08-06T23:00:00Z",
+        "value": 93.4
+      },
+      {
+        "timestamp": "2026-08-07T01:00:00Z",
+        "value": 93.5
+      },
+      {
+        "timestamp": "2026-08-07T03:00:00Z",
+        "value": 93.7
+      },
+      {
+        "timestamp": "2026-08-07T05:00:00Z",
+        "value": 93.5
+      },
+      {
+        "timestamp": "2026-08-07T07:00:00Z",
+        "value": 94.3
+      },
+      {
+        "timestamp": "2026-08-07T09:00:00Z",
+        "value": 92.6
+      },
+      {
+        "timestamp": "2026-08-07T11:00:00Z",
+        "value": 91.6
+      },
+      {
+        "timestamp": "2026-08-07T13:00:00Z",
+        "value": 90.0
+      },
+      {
+        "timestamp": "2026-08-07T15:00:00Z",
+        "value": 88.4
+      },
+      {
+        "timestamp": "2026-08-07T17:00:00Z",
+        "value": 87.7
+      },
+      {
+        "timestamp": "2026-08-07T19:00:00Z",
+        "value": 88.0
+      },
+      {
+        "timestamp": "2026-08-07T21:00:00Z",
+        "value": 88.7
+      }
+    ],
+    "sourceDatasets": [
+      "01-infrastructure",
+      "03-telemetry",
+      "06-ai"
+    ],
+    "visualization": {
+      "preferredChart": "Heatmap",
+      "compatibleCharts": [
+        "Heatmap",
+        "Health Gauges",
+        "Availability Charts",
+        "Trend Charts",
+        "Recovery Charts",
+        "Regional Comparison"
+      ],
+      "colorThresholds": {
+        "critical": 40,
+        "watch": 65,
+        "onTarget": 80,
+        "excellent": 92
+      },
+      "dashboardCompatibility": [
+        "Executive Dashboard",
+        "Operational Dashboard",
+        "Digital Twin Overview"
+      ]
+    },
+    "displayPriority": 6,
+    "lastUpdated": "2026-08-07T21:00:00Z"
+  },
+  {
+    "id": "INF-007",
+    "assetType": "Battery Units",
+    "totalAssets": 25,
+    "operationalAssets": 22,
+    "offlineAssets": 3,
+    "criticalAssets": 3,
+    "averageHealth": 88.1,
+    "averageRisk": 31.9,
+    "averageConfidence": 88.7,
+    "availability": 85.4,
+    "utilization": 75.8,
+    "benchmark": 80.0,
+    "target": 90.0,
+    "trend": "Improving",
+    "change24Hours": -0.8,
+    "change7Days": 3.1,
+    "change30Days": 4.6,
+    "history": [
+      {
+        "timestamp": "2026-08-06T23:00:00Z",
+        "value": 91.0
+      },
+      {
+        "timestamp": "2026-08-07T01:00:00Z",
+        "value": 88.9
+      },
+      {
+        "timestamp": "2026-08-07T03:00:00Z",
+        "value": 89.6
+      },
+      {
+        "timestamp": "2026-08-07T05:00:00Z",
+        "value": 89.8
+      },
+      {
+        "timestamp": "2026-08-07T07:00:00Z",
+        "value": 90.9
+      },
+      {
+        "timestamp": "2026-08-07T09:00:00Z",
+        "value": 91.5
+      },
+      {
+        "timestamp": "2026-08-07T11:00:00Z",
+        "value": 92.0
+      },
+      {
+        "timestamp": "2026-08-07T13:00:00Z",
+        "value": 91.1
+      },
+      {
+        "timestamp": "2026-08-07T15:00:00Z",
+        "value": 89.5
+      },
+      {
+        "timestamp": "2026-08-07T17:00:00Z",
+        "value": 91.0
+      },
+      {
+        "timestamp": "2026-08-07T19:00:00Z",
+        "value": 89.4
+      },
+      {
+        "timestamp": "2026-08-07T21:00:00Z",
+        "value": 88.1
+      }
+    ],
+    "sourceDatasets": [
+      "01-infrastructure",
+      "03-telemetry",
+      "06-ai"
+    ],
+    "visualization": {
+      "preferredChart": "Heatmap",
+      "compatibleCharts": [
+        "Heatmap",
+        "Health Gauges",
+        "Availability Charts",
+        "Trend Charts",
+        "Recovery Charts",
+        "Regional Comparison"
+      ],
+      "colorThresholds": {
+        "critical": 40,
+        "watch": 65,
+        "onTarget": 80,
+        "excellent": 92
+      },
+      "dashboardCompatibility": [
+        "Executive Dashboard",
+        "Operational Dashboard",
+        "Digital Twin Overview"
+      ]
+    },
+    "displayPriority": 7,
+    "lastUpdated": "2026-08-07T21:00:00Z"
+  },
+  {
+    "id": "INF-008",
+    "assetType": "Communication Towers",
+    "totalAssets": 20,
+    "operationalAssets": 16,
+    "offlineAssets": 4,
+    "criticalAssets": 4,
+    "averageHealth": 80.3,
+    "averageRisk": 54.2,
+    "averageConfidence": 80.3,
+    "availability": 77.9,
+    "utilization": 68.0,
+    "benchmark": 80.0,
+    "target": 90.0,
+    "trend": "Stable",
+    "change24Hours": -1.2,
+    "change7Days": 2.0,
+    "change30Days": 2.1,
+    "history": [
+      {
+        "timestamp": "2026-08-06T23:00:00Z",
+        "value": 81.7
+      },
+      {
+        "timestamp": "2026-08-07T01:00:00Z",
+        "value": 82.7
+      },
+      {
+        "timestamp": "2026-08-07T03:00:00Z",
+        "value": 80.7
+      },
+      {
+        "timestamp": "2026-08-07T05:00:00Z",
+        "value": 80.2
+      },
+      {
+        "timestamp": "2026-08-07T07:00:00Z",
+        "value": 81.0
+      },
+      {
+        "timestamp": "2026-08-07T09:00:00Z",
+        "value": 81.9
+      },
+      {
+        "timestamp": "2026-08-07T11:00:00Z",
+        "value": 81.8
+      },
+      {
+        "timestamp": "2026-08-07T13:00:00Z",
+        "value": 80.3
+      },
+      {
+        "timestamp": "2026-08-07T15:00:00Z",
+        "value": 81.1
+      },
+      {
+        "timestamp": "2026-08-07T17:00:00Z",
+        "value": 80.3
+      },
+      {
+        "timestamp": "2026-08-07T19:00:00Z",
+        "value": 81.3
+      },
+      {
+        "timestamp": "2026-08-07T21:00:00Z",
+        "value": 80.3
+      }
+    ],
+    "sourceDatasets": [
+      "01-infrastructure",
+      "03-telemetry",
+      "06-ai"
+    ],
+    "visualization": {
+      "preferredChart": "Heatmap",
+      "compatibleCharts": [
+        "Heatmap",
+        "Health Gauges",
+        "Availability Charts",
+        "Trend Charts",
+        "Recovery Charts",
+        "Regional Comparison"
+      ],
+      "colorThresholds": {
+        "critical": 40,
+        "watch": 65,
+        "onTarget": 80,
+        "excellent": 92
+      },
+      "dashboardCompatibility": [
+        "Executive Dashboard",
+        "Operational Dashboard",
+        "Digital Twin Overview"
+      ]
+    },
+    "displayPriority": 8,
+    "lastUpdated": "2026-08-07T21:00:00Z",
+    "communicationMetrics": {
+      "coveragePercent": 65.7,
+      "signalStrengthPercent": 75.4,
+      "networkAvailability": 84.1,
+      "networkHealth": 70.1,
+      "fiberAvailabilityPercent": 56.2,
+      "latencyMs": 23.4,
+      "communicationReliability": 83.8
+    }
+  },
+  {
+    "id": "INF-009",
+    "assetType": "Fuel Depots",
+    "totalAssets": 0,
+    "operationalAssets": 0,
+    "offlineAssets": 0,
+    "criticalAssets": 0,
+    "averageHealth": 0.0,
+    "averageRisk": 0.0,
+    "averageConfidence": 0.0,
+    "availability": 0.0,
+    "utilization": 0.0,
+    "benchmark": 80.0,
+    "target": 90.0,
+    "trend": "No Data",
+    "change24Hours": 1.0,
+    "change7Days": 0.6,
+    "change30Days": -3.4,
+    "history": [
+      {
+        "timestamp": "2026-08-06T23:00:00Z",
+        "value": 84.1
+      },
+      {
+        "timestamp": "2026-08-07T01:00:00Z",
+        "value": 84.1
+      },
+      {
+        "timestamp": "2026-08-07T03:00:00Z",
+        "value": 84.6
+      },
+      {
+        "timestamp": "2026-08-07T05:00:00Z",
+        "value": 85.1
+      },
+      {
+        "timestamp": "2026-08-07T07:00:00Z",
+        "value": 86.7
+      },
+      {
+        "timestamp": "2026-08-07T09:00:00Z",
+        "value": 85.7
+      },
+      {
+        "timestamp": "2026-08-07T11:00:00Z",
+        "value": 86.0
+      },
+      {
+        "timestamp": "2026-08-07T13:00:00Z",
+        "value": 87.0
+      },
+      {
+        "timestamp": "2026-08-07T15:00:00Z",
+        "value": 85.2
+      },
+      {
+        "timestamp": "2026-08-07T17:00:00Z",
+        "value": 84.2
+      },
+      {
+        "timestamp": "2026-08-07T19:00:00Z",
+        "value": 84.0
+      },
+      {
+        "timestamp": "2026-08-07T21:00:00Z",
+        "value": 84.7
+      }
+    ],
+    "sourceDatasets": [
+      "01-infrastructure",
+      "03-telemetry",
+      "06-ai"
+    ],
+    "visualization": {
+      "preferredChart": "Heatmap",
+      "compatibleCharts": [
+        "Heatmap",
+        "Health Gauges",
+        "Availability Charts",
+        "Trend Charts",
+        "Recovery Charts",
+        "Regional Comparison"
+      ],
+      "colorThresholds": {
+        "critical": 40,
+        "watch": 65,
+        "onTarget": 80,
+        "excellent": 92
+      },
+      "dashboardCompatibility": [
+        "Executive Dashboard",
+        "Operational Dashboard",
+        "Digital Twin Overview"
+      ]
+    },
+    "displayPriority": 9,
+    "lastUpdated": "2026-08-07T21:00:00Z",
+    "status": "Not Monitored"
+  },
+  {
+    "id": "INF-010",
+    "assetType": "Road Network",
+    "totalAssets": 0,
+    "operationalAssets": 0,
+    "offlineAssets": 0,
+    "criticalAssets": 0,
+    "averageHealth": 0.0,
+    "averageRisk": 0.0,
+    "averageConfidence": 0.0,
+    "availability": 0.0,
+    "utilization": 0.0,
+    "benchmark": 80.0,
+    "target": 90.0,
+    "trend": "No Data",
+    "change24Hours": -0.5,
+    "change7Days": -3.2,
+    "change30Days": 6.9,
+    "history": [
+      {
+        "timestamp": "2026-08-06T23:00:00Z",
+        "value": 77.9
+      },
+      {
+        "timestamp": "2026-08-07T01:00:00Z",
+        "value": 78.6
+      },
+      {
+        "timestamp": "2026-08-07T03:00:00Z",
+        "value": 77.9
+      },
+      {
+        "timestamp": "2026-08-07T05:00:00Z",
+        "value": 79.0
+      },
+      {
+        "timestamp": "2026-08-07T07:00:00Z",
+        "value": 78.5
+      },
+      {
+        "timestamp": "2026-08-07T09:00:00Z",
+        "value": 79.0
+      },
+      {
+        "timestamp": "2026-08-07T11:00:00Z",
+        "value": 79.7
+      },
+      {
+        "timestamp": "2026-08-07T13:00:00Z",
+        "value": 81.1
+      },
+      {
+        "timestamp": "2026-08-07T15:00:00Z",
+        "value": 82.5
+      },
+      {
+        "timestamp": "2026-08-07T17:00:00Z",
+        "value": 82.7
+      },
+      {
+        "timestamp": "2026-08-07T19:00:00Z",
+        "value": 82.7
+      },
+      {
+        "timestamp": "2026-08-07T21:00:00Z",
+        "value": 84.1
+      }
+    ],
+    "sourceDatasets": [
+      "01-infrastructure",
+      "03-telemetry",
+      "06-ai"
+    ],
+    "visualization": {
+      "preferredChart": "Heatmap",
+      "compatibleCharts": [
+        "Heatmap",
+        "Health Gauges",
+        "Availability Charts",
+        "Trend Charts",
+        "Recovery Charts",
+        "Regional Comparison"
+      ],
+      "colorThresholds": {
+        "critical": 40,
+        "watch": 65,
+        "onTarget": 80,
+        "excellent": 92
+      },
+      "dashboardCompatibility": [
+        "Executive Dashboard",
+        "Operational Dashboard",
+        "Digital Twin Overview"
+      ]
+    },
+    "displayPriority": 10,
+    "lastUpdated": "2026-08-07T21:00:00Z",
+    "status": "Not Monitored"
+  },
+  {
+    "id": "INF-011",
+    "assetType": "Bridge Network",
+    "totalAssets": 0,
+    "operationalAssets": 0,
+    "offlineAssets": 0,
+    "criticalAssets": 0,
+    "averageHealth": 0.0,
+    "averageRisk": 0.0,
+    "averageConfidence": 0.0,
+    "availability": 0.0,
+    "utilization": 0.0,
+    "benchmark": 80.0,
+    "target": 90.0,
+    "trend": "No Data",
+    "change24Hours": -0.7,
+    "change7Days": -2.2,
+    "change30Days": -2.7,
+    "history": [
+      {
+        "timestamp": "2026-08-06T23:00:00Z",
+        "value": 84.1
+      },
+      {
+        "timestamp": "2026-08-07T01:00:00Z",
+        "value": 83.7
+      },
+      {
+        "timestamp": "2026-08-07T03:00:00Z",
+        "value": 84.1
+      },
+      {
+        "timestamp": "2026-08-07T05:00:00Z",
+        "value": 85.3
+      },
+      {
+        "timestamp": "2026-08-07T07:00:00Z",
+        "value": 85.6
+      },
+      {
+        "timestamp": "2026-08-07T09:00:00Z",
+        "value": 86.5
+      },
+      {
+        "timestamp": "2026-08-07T11:00:00Z",
+        "value": 86.6
+      },
+      {
+        "timestamp": "2026-08-07T13:00:00Z",
+        "value": 88.5
+      },
+      {
+        "timestamp": "2026-08-07T15:00:00Z",
+        "value": 89.8
+      },
+      {
+        "timestamp": "2026-08-07T17:00:00Z",
+        "value": 90.4
+      },
+      {
+        "timestamp": "2026-08-07T19:00:00Z",
+        "value": 89.9
+      },
+      {
+        "timestamp": "2026-08-07T21:00:00Z",
+        "value": 90.5
+      }
+    ],
+    "sourceDatasets": [
+      "01-infrastructure",
+      "03-telemetry",
+      "06-ai"
+    ],
+    "visualization": {
+      "preferredChart": "Heatmap",
+      "compatibleCharts": [
+        "Heatmap",
+        "Health Gauges",
+        "Availability Charts",
+        "Trend Charts",
+        "Recovery Charts",
+        "Regional Comparison"
+      ],
+      "colorThresholds": {
+        "critical": 40,
+        "watch": 65,
+        "onTarget": 80,
+        "excellent": 92
+      },
+      "dashboardCompatibility": [
+        "Executive Dashboard",
+        "Operational Dashboard",
+        "Digital Twin Overview"
+      ]
+    },
+    "displayPriority": 11,
+    "lastUpdated": "2026-08-07T21:00:00Z",
+    "status": "Not Monitored"
+  }
+]

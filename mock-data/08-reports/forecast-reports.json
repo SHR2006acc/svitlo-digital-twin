@@ -1,0 +1,3995 @@
+[
+  {
+    "id": "FCR-0001",
+    "reportNumber": "FCR-0001",
+    "reportVersion": "1.0.0",
+    "reportType": "Forecast Report",
+    "reportCategory": "Forecast",
+    "forecastId": "FCA-0062",
+    "title": "Forecast Report — AI Confidence",
+    "summary": "AI Confidence forecast at 91.7 (Improving) over Next 24 Hours.",
+    "description": "Projection derived from 3 active AI prediction(s) and current mission/recovery trajectory over the next 24 hours horizon.",
+    "generatedAt": "2026-08-07T21:50:00Z",
+    "reportPeriod": "Custom",
+    "estimatedReadingTime": "2 min",
+    "status": "Generated",
+    "priority": "Medium",
+    "confidence": 88.6,
+    "tags": [
+      "Forecast",
+      "Infrastructure"
+    ],
+    "sourceDatasets": [
+      "06-ai",
+      "07-analytics"
+    ],
+    "relatedObjects": {
+      "forecastAnalyticsIds": [
+        "FCA-0061",
+        "FCA-0062",
+        "FCA-0063",
+        "FCA-0064",
+        "FCA-0065"
+      ],
+      "predictions": [
+        "PRED-000003",
+        "PRED-000005",
+        "PRED-000008"
+      ],
+      "riskAssessments": [
+        "RISK-000001",
+        "RISK-000002"
+      ],
+      "recommendations": [
+        "REC-000022"
+      ]
+    },
+    "sections": [
+      {
+        "id": "FCR-0001-SEC-01",
+        "title": "Executive Summary",
+        "description": "Forecast objective, current and expected situation for AI Confidence.",
+        "content": {
+          "forecastObjective": "Project the trajectory of AI Confidence nationwide.",
+          "currentSituation": "Current value 90.3, trend Improving.",
+          "expectedSituation": "Forecast value 91.7 (range 88.2–95.2).",
+          "forecastConfidence": 88.6,
+          "businessImpact": "Projection derived from 3 active AI prediction(s) and current mission/recovery trajectory over the next 24 hours horizon.",
+          "operationalImpact": "Benchmark 85.8, target 97.6."
+        },
+        "importance": "critical",
+        "relatedObjects": [
+          "FCA-0062"
+        ],
+        "visualization": {
+          "preferredChart": "Forecast Card",
+          "compatibleCharts": [
+            "Forecast Card",
+            "Line Chart"
+          ]
+        }
+      },
+      {
+        "id": "FCR-0001-SEC-02",
+        "title": "Forecast Details",
+        "description": "Forecast values across each supported horizon.",
+        "content": {
+          "Next 6 Hours": {
+            "currentValue": 90.3,
+            "forecastValue": 91.4,
+            "expectedMinimum": 88.0,
+            "expectedMaximum": 94.8,
+            "confidence": 89.5,
+            "trend": "Improving"
+          },
+          "Next 24 Hours": {
+            "currentValue": 90.3,
+            "forecastValue": 91.7,
+            "expectedMinimum": 88.2,
+            "expectedMaximum": 95.2,
+            "confidence": 88.6,
+            "trend": "Improving"
+          },
+          "Next 48 Hours": {
+            "currentValue": 90.3,
+            "forecastValue": 92.3,
+            "expectedMinimum": 88.4,
+            "expectedMaximum": 96.2,
+            "confidence": 87.4,
+            "trend": "Improving"
+          },
+          "Next 72 Hours": {
+            "currentValue": 90.3,
+            "forecastValue": 94.2,
+            "expectedMinimum": 89.2,
+            "expectedMaximum": 99.2,
+            "confidence": 86.2,
+            "trend": "Improving"
+          },
+          "Next 7 Days": {
+            "currentValue": 90.3,
+            "forecastValue": 93.6,
+            "expectedMinimum": 89.0,
+            "expectedMaximum": 98.2,
+            "confidence": 81.4,
+            "trend": "Improving"
+          }
+        },
+        "importance": "high",
+        "relatedObjects": [
+          "FCA-0061",
+          "FCA-0062",
+          "FCA-0063",
+          "FCA-0064",
+          "FCA-0065"
+        ],
+        "visualization": {
+          "preferredChart": "Line Chart",
+          "compatibleCharts": [
+            "Line Chart",
+            "Area Chart"
+          ]
+        }
+      },
+      {
+        "id": "FCR-0001-SEC-03",
+        "title": "Expected Changes",
+        "description": "Expected improvements, risks and bottlenecks derived from the forecast trajectory.",
+        "content": {
+          "expectedImprovements": [
+            "Next 6 Hours",
+            "Next 24 Hours",
+            "Next 48 Hours",
+            "Next 72 Hours",
+            "Next 7 Days"
+          ],
+          "expectedRisks": [],
+          "expectedBottlenecks": [],
+          "expectedMissionLoad": null,
+          "expectedResourceDemand": null,
+          "expectedRecoveryProgress": 1.4
+        },
+        "importance": "high",
+        "relatedObjects": [],
+        "visualization": {
+          "preferredChart": "Bar Chart",
+          "compatibleCharts": [
+            "Bar Chart"
+          ]
+        }
+      },
+      {
+        "id": "FCR-0001-SEC-04",
+        "title": "AI Support",
+        "description": "Predictions, recommendations and risk assessments supporting this forecast.",
+        "content": {
+          "predictionsUsed": [
+            "PRED-000003",
+            "PRED-000005",
+            "PRED-000008"
+          ],
+          "recommendationsUsed": [
+            "REC-000022"
+          ],
+          "riskAssessmentsUsed": [
+            "RISK-000001",
+            "RISK-000002"
+          ],
+          "decisionConfidence": 88.6,
+          "forecastConfidence": 88.6
+        },
+        "importance": "medium",
+        "relatedObjects": [
+          "PRED-000003",
+          "PRED-000005",
+          "PRED-000008",
+          "RISK-000001",
+          "RISK-000002"
+        ],
+        "visualization": {
+          "preferredChart": "AI Card",
+          "compatibleCharts": [
+            "AI Card"
+          ]
+        }
+      },
+      {
+        "id": "FCR-0001-SEC-05",
+        "title": "Strategic Outlook",
+        "description": "Forecast trajectory across the next 6 hours, 24 hours, 48 hours and 7 days.",
+        "content": {
+          "next6Hours": 91.4,
+          "next24Hours": 91.7,
+          "next48Hours": 92.3,
+          "next7Days": 93.6,
+          "strategicPriorities": "Maintain AI Confidence above benchmark of 85.8",
+          "operationalPriorities": "Projection derived from 3 active AI prediction(s) and current mission/recovery trajectory over the next 24 hours horizon."
+        },
+        "importance": "high",
+        "relatedObjects": [
+          "FCA-0061",
+          "FCA-0062",
+          "FCA-0063",
+          "FCA-0064",
+          "FCA-0065"
+        ],
+        "visualization": {
+          "preferredChart": "Line Chart",
+          "compatibleCharts": [
+            "Line Chart"
+          ]
+        }
+      }
+    ],
+    "recommendations": [
+      {
+        "id": "FCR-0001-REC-01",
+        "title": "Sustain current trajectory for AI Confidence",
+        "description": "Projection derived from 3 active AI prediction(s) and current mission/recovery trajectory over the next 24 hours horizon.",
+        "priority": "Medium",
+        "category": "Forecast",
+        "expectedImpact": "Support movement toward target of 97.6",
+        "relatedObjects": [
+          "REC-000022"
+        ],
+        "sourceReference": "FCA-0062"
+      }
+    ],
+    "attachments": [
+      {
+        "id": "FCR-0001-ATT-01",
+        "type": "forecast",
+        "title": "AI Confidence — Next 6 Hours",
+        "referenceId": "FCA-0061",
+        "referenceDataset": "07-analytics",
+        "description": "Forecast analytics record supporting this report."
+      },
+      {
+        "id": "FCR-0001-ATT-02",
+        "type": "forecast",
+        "title": "AI Confidence — Next 24 Hours",
+        "referenceId": "FCA-0062",
+        "referenceDataset": "07-analytics",
+        "description": "Forecast analytics record supporting this report."
+      },
+      {
+        "id": "FCR-0001-ATT-03",
+        "type": "forecast",
+        "title": "AI Confidence — Next 48 Hours",
+        "referenceId": "FCA-0063",
+        "referenceDataset": "07-analytics",
+        "description": "Forecast analytics record supporting this report."
+      },
+      {
+        "id": "FCR-0001-ATT-04",
+        "type": "forecast",
+        "title": "AI Confidence — Next 72 Hours",
+        "referenceId": "FCA-0064",
+        "referenceDataset": "07-analytics",
+        "description": "Forecast analytics record supporting this report."
+      },
+      {
+        "id": "FCR-0001-ATT-05",
+        "type": "forecast",
+        "title": "AI Confidence — Next 7 Days",
+        "referenceId": "FCA-0065",
+        "referenceDataset": "07-analytics",
+        "description": "Forecast analytics record supporting this report."
+      }
+    ],
+    "generatedBy": "SVITLO Enterprise Reporting Engine v1.0.0",
+    "lastUpdated": "2026-08-07T21:50:00Z"
+  },
+  {
+    "id": "FCR-0002",
+    "reportNumber": "FCR-0002",
+    "reportVersion": "1.0.0",
+    "reportType": "Forecast Report",
+    "reportCategory": "Forecast",
+    "forecastId": "FCA-0057",
+    "title": "Forecast Report — Communication Coverage",
+    "summary": "Communication Coverage forecast at 80.0 (Improving) over Next 24 Hours.",
+    "description": "Projection derived from 3 active AI prediction(s) and current mission/recovery trajectory over the next 24 hours horizon.",
+    "generatedAt": "2026-08-07T21:50:00Z",
+    "reportPeriod": "Custom",
+    "estimatedReadingTime": "2 min",
+    "status": "Generated",
+    "priority": "Medium",
+    "confidence": 89.8,
+    "tags": [
+      "Forecast",
+      "Infrastructure"
+    ],
+    "sourceDatasets": [
+      "06-ai",
+      "07-analytics"
+    ],
+    "relatedObjects": {
+      "forecastAnalyticsIds": [
+        "FCA-0056",
+        "FCA-0057",
+        "FCA-0058",
+        "FCA-0059",
+        "FCA-0060"
+      ],
+      "predictions": [
+        "PRED-000030",
+        "PRED-000046",
+        "PRED-000049"
+      ],
+      "riskAssessments": [
+        "RISK-000020",
+        "RISK-000021"
+      ],
+      "recommendations": [
+        "REC-000019"
+      ]
+    },
+    "sections": [
+      {
+        "id": "FCR-0002-SEC-01",
+        "title": "Executive Summary",
+        "description": "Forecast objective, current and expected situation for Communication Coverage.",
+        "content": {
+          "forecastObjective": "Project the trajectory of Communication Coverage nationwide.",
+          "currentSituation": "Current value 78.0, trend Improving.",
+          "expectedSituation": "Forecast value 80.0 (range 76.4–83.6).",
+          "forecastConfidence": 89.8,
+          "businessImpact": "Projection derived from 3 active AI prediction(s) and current mission/recovery trajectory over the next 24 hours horizon.",
+          "operationalImpact": "Benchmark 74.1, target 84.2."
+        },
+        "importance": "critical",
+        "relatedObjects": [
+          "FCA-0057"
+        ],
+        "visualization": {
+          "preferredChart": "Forecast Card",
+          "compatibleCharts": [
+            "Forecast Card",
+            "Line Chart"
+          ]
+        }
+      },
+      {
+        "id": "FCR-0002-SEC-02",
+        "title": "Forecast Details",
+        "description": "Forecast values across each supported horizon.",
+        "content": {
+          "Next 6 Hours": {
+            "currentValue": 78.0,
+            "forecastValue": 78.8,
+            "expectedMinimum": 76.0,
+            "expectedMaximum": 81.6,
+            "confidence": 90.7,
+            "trend": "Improving"
+          },
+          "Next 24 Hours": {
+            "currentValue": 78.0,
+            "forecastValue": 80.0,
+            "expectedMinimum": 76.4,
+            "expectedMaximum": 83.6,
+            "confidence": 89.8,
+            "trend": "Improving"
+          },
+          "Next 48 Hours": {
+            "currentValue": 78.0,
+            "forecastValue": 79.9,
+            "expectedMinimum": 76.4,
+            "expectedMaximum": 83.4,
+            "confidence": 88.6,
+            "trend": "Improving"
+          },
+          "Next 72 Hours": {
+            "currentValue": 78.0,
+            "forecastValue": 80.7,
+            "expectedMinimum": 76.7,
+            "expectedMaximum": 84.7,
+            "confidence": 87.4,
+            "trend": "Improving"
+          },
+          "Next 7 Days": {
+            "currentValue": 78.0,
+            "forecastValue": 84.3,
+            "expectedMinimum": 78.2,
+            "expectedMaximum": 90.4,
+            "confidence": 82.6,
+            "trend": "Improving"
+          }
+        },
+        "importance": "high",
+        "relatedObjects": [
+          "FCA-0056",
+          "FCA-0057",
+          "FCA-0058",
+          "FCA-0059",
+          "FCA-0060"
+        ],
+        "visualization": {
+          "preferredChart": "Line Chart",
+          "compatibleCharts": [
+            "Line Chart",
+            "Area Chart"
+          ]
+        }
+      },
+      {
+        "id": "FCR-0002-SEC-03",
+        "title": "Expected Changes",
+        "description": "Expected improvements, risks and bottlenecks derived from the forecast trajectory.",
+        "content": {
+          "expectedImprovements": [
+            "Next 6 Hours",
+            "Next 24 Hours",
+            "Next 48 Hours",
+            "Next 72 Hours",
+            "Next 7 Days"
+          ],
+          "expectedRisks": [],
+          "expectedBottlenecks": [],
+          "expectedMissionLoad": null,
+          "expectedResourceDemand": null,
+          "expectedRecoveryProgress": 2.0
+        },
+        "importance": "high",
+        "relatedObjects": [],
+        "visualization": {
+          "preferredChart": "Bar Chart",
+          "compatibleCharts": [
+            "Bar Chart"
+          ]
+        }
+      },
+      {
+        "id": "FCR-0002-SEC-04",
+        "title": "AI Support",
+        "description": "Predictions, recommendations and risk assessments supporting this forecast.",
+        "content": {
+          "predictionsUsed": [
+            "PRED-000030",
+            "PRED-000046",
+            "PRED-000049"
+          ],
+          "recommendationsUsed": [
+            "REC-000019"
+          ],
+          "riskAssessmentsUsed": [
+            "RISK-000020",
+            "RISK-000021"
+          ],
+          "decisionConfidence": 89.8,
+          "forecastConfidence": 89.8
+        },
+        "importance": "medium",
+        "relatedObjects": [
+          "PRED-000030",
+          "PRED-000046",
+          "PRED-000049",
+          "RISK-000020",
+          "RISK-000021"
+        ],
+        "visualization": {
+          "preferredChart": "AI Card",
+          "compatibleCharts": [
+            "AI Card"
+          ]
+        }
+      },
+      {
+        "id": "FCR-0002-SEC-05",
+        "title": "Strategic Outlook",
+        "description": "Forecast trajectory across the next 6 hours, 24 hours, 48 hours and 7 days.",
+        "content": {
+          "next6Hours": 78.8,
+          "next24Hours": 80.0,
+          "next48Hours": 79.9,
+          "next7Days": 84.3,
+          "strategicPriorities": "Maintain Communication Coverage above benchmark of 74.1",
+          "operationalPriorities": "Projection derived from 3 active AI prediction(s) and current mission/recovery trajectory over the next 24 hours horizon."
+        },
+        "importance": "high",
+        "relatedObjects": [
+          "FCA-0056",
+          "FCA-0057",
+          "FCA-0058",
+          "FCA-0059",
+          "FCA-0060"
+        ],
+        "visualization": {
+          "preferredChart": "Line Chart",
+          "compatibleCharts": [
+            "Line Chart"
+          ]
+        }
+      }
+    ],
+    "recommendations": [
+      {
+        "id": "FCR-0002-REC-01",
+        "title": "Sustain current trajectory for Communication Coverage",
+        "description": "Projection derived from 3 active AI prediction(s) and current mission/recovery trajectory over the next 24 hours horizon.",
+        "priority": "Medium",
+        "category": "Forecast",
+        "expectedImpact": "Support movement toward target of 84.2",
+        "relatedObjects": [
+          "REC-000019"
+        ],
+        "sourceReference": "FCA-0057"
+      }
+    ],
+    "attachments": [
+      {
+        "id": "FCR-0002-ATT-01",
+        "type": "forecast",
+        "title": "Communication Coverage — Next 6 Hours",
+        "referenceId": "FCA-0056",
+        "referenceDataset": "07-analytics",
+        "description": "Forecast analytics record supporting this report."
+      },
+      {
+        "id": "FCR-0002-ATT-02",
+        "type": "forecast",
+        "title": "Communication Coverage — Next 24 Hours",
+        "referenceId": "FCA-0057",
+        "referenceDataset": "07-analytics",
+        "description": "Forecast analytics record supporting this report."
+      },
+      {
+        "id": "FCR-0002-ATT-03",
+        "type": "forecast",
+        "title": "Communication Coverage — Next 48 Hours",
+        "referenceId": "FCA-0058",
+        "referenceDataset": "07-analytics",
+        "description": "Forecast analytics record supporting this report."
+      },
+      {
+        "id": "FCR-0002-ATT-04",
+        "type": "forecast",
+        "title": "Communication Coverage — Next 72 Hours",
+        "referenceId": "FCA-0059",
+        "referenceDataset": "07-analytics",
+        "description": "Forecast analytics record supporting this report."
+      },
+      {
+        "id": "FCR-0002-ATT-05",
+        "type": "forecast",
+        "title": "Communication Coverage — Next 7 Days",
+        "referenceId": "FCA-0060",
+        "referenceDataset": "07-analytics",
+        "description": "Forecast analytics record supporting this report."
+      }
+    ],
+    "generatedBy": "SVITLO Enterprise Reporting Engine v1.0.0",
+    "lastUpdated": "2026-08-07T21:50:00Z"
+  },
+  {
+    "id": "FCR-0003",
+    "reportNumber": "FCR-0003",
+    "reportVersion": "1.0.0",
+    "reportType": "Forecast Report",
+    "reportCategory": "Forecast",
+    "forecastId": "FCA-0027",
+    "title": "Forecast Report — Energy Demand",
+    "summary": "Energy Demand forecast at 17056.5 (Improving) over Next 24 Hours.",
+    "description": "Projection derived from 3 active AI prediction(s) and current mission/recovery trajectory over the next 24 hours horizon.",
+    "generatedAt": "2026-08-07T21:50:00Z",
+    "reportPeriod": "Custom",
+    "estimatedReadingTime": "2 min",
+    "status": "Generated",
+    "priority": "Medium",
+    "confidence": 90.7,
+    "tags": [
+      "Forecast",
+      "Infrastructure"
+    ],
+    "sourceDatasets": [
+      "06-ai",
+      "07-analytics"
+    ],
+    "relatedObjects": {
+      "forecastAnalyticsIds": [
+        "FCA-0026",
+        "FCA-0027",
+        "FCA-0028",
+        "FCA-0029",
+        "FCA-0030"
+      ],
+      "predictions": [
+        "PRED-000009",
+        "PRED-000011",
+        "PRED-000013"
+      ],
+      "riskAssessments": [
+        "RISK-000015",
+        "RISK-000016"
+      ],
+      "recommendations": [
+        "REC-000027",
+        "REC-000148"
+      ]
+    },
+    "sections": [
+      {
+        "id": "FCR-0003-SEC-01",
+        "title": "Executive Summary",
+        "description": "Forecast objective, current and expected situation for Energy Demand.",
+        "content": {
+          "forecastObjective": "Project the trajectory of Energy Demand nationwide.",
+          "currentSituation": "Current value 17058.9, trend Improving.",
+          "expectedSituation": "Forecast value 17056.5 (range 16543.4–17569.7).",
+          "forecastConfidence": 90.7,
+          "businessImpact": "Projection derived from 3 active AI prediction(s) and current mission/recovery trajectory over the next 24 hours horizon.",
+          "operationalImpact": "Benchmark 17911.8, target 15353.0."
+        },
+        "importance": "critical",
+        "relatedObjects": [
+          "FCA-0027"
+        ],
+        "visualization": {
+          "preferredChart": "Forecast Card",
+          "compatibleCharts": [
+            "Forecast Card",
+            "Line Chart"
+          ]
+        }
+      },
+      {
+        "id": "FCR-0003-SEC-02",
+        "title": "Forecast Details",
+        "description": "Forecast values across each supported horizon.",
+        "content": {
+          "Next 6 Hours": {
+            "currentValue": 17058.9,
+            "forecastValue": 17057.7,
+            "expectedMinimum": 16545.2,
+            "expectedMaximum": 17570.2,
+            "confidence": 91.6,
+            "trend": "Improving"
+          },
+          "Next 24 Hours": {
+            "currentValue": 17058.9,
+            "forecastValue": 17056.5,
+            "expectedMinimum": 16543.4,
+            "expectedMaximum": 17569.7,
+            "confidence": 90.7,
+            "trend": "Improving"
+          },
+          "Next 48 Hours": {
+            "currentValue": 17058.9,
+            "forecastValue": 17056.4,
+            "expectedMinimum": 16543.2,
+            "expectedMaximum": 17569.7,
+            "confidence": 89.5,
+            "trend": "Improving"
+          },
+          "Next 72 Hours": {
+            "currentValue": 17058.9,
+            "forecastValue": 17055.8,
+            "expectedMinimum": 16542.2,
+            "expectedMaximum": 17569.4,
+            "confidence": 88.3,
+            "trend": "Improving"
+          },
+          "Next 7 Days": {
+            "currentValue": 17058.9,
+            "forecastValue": 17054.9,
+            "expectedMinimum": 16540.8,
+            "expectedMaximum": 17569.1,
+            "confidence": 83.5,
+            "trend": "Improving"
+          }
+        },
+        "importance": "high",
+        "relatedObjects": [
+          "FCA-0026",
+          "FCA-0027",
+          "FCA-0028",
+          "FCA-0029",
+          "FCA-0030"
+        ],
+        "visualization": {
+          "preferredChart": "Line Chart",
+          "compatibleCharts": [
+            "Line Chart",
+            "Area Chart"
+          ]
+        }
+      },
+      {
+        "id": "FCR-0003-SEC-03",
+        "title": "Expected Changes",
+        "description": "Expected improvements, risks and bottlenecks derived from the forecast trajectory.",
+        "content": {
+          "expectedImprovements": [
+            "Next 6 Hours",
+            "Next 24 Hours",
+            "Next 48 Hours",
+            "Next 72 Hours",
+            "Next 7 Days"
+          ],
+          "expectedRisks": [],
+          "expectedBottlenecks": [
+            "Next 6 Hours",
+            "Next 24 Hours",
+            "Next 48 Hours",
+            "Next 72 Hours",
+            "Next 7 Days"
+          ],
+          "expectedMissionLoad": null,
+          "expectedResourceDemand": null,
+          "expectedRecoveryProgress": -2.4
+        },
+        "importance": "high",
+        "relatedObjects": [],
+        "visualization": {
+          "preferredChart": "Bar Chart",
+          "compatibleCharts": [
+            "Bar Chart"
+          ]
+        }
+      },
+      {
+        "id": "FCR-0003-SEC-04",
+        "title": "AI Support",
+        "description": "Predictions, recommendations and risk assessments supporting this forecast.",
+        "content": {
+          "predictionsUsed": [
+            "PRED-000009",
+            "PRED-000011",
+            "PRED-000013"
+          ],
+          "recommendationsUsed": [
+            "REC-000027",
+            "REC-000148"
+          ],
+          "riskAssessmentsUsed": [
+            "RISK-000015",
+            "RISK-000016"
+          ],
+          "decisionConfidence": 90.7,
+          "forecastConfidence": 90.7
+        },
+        "importance": "medium",
+        "relatedObjects": [
+          "PRED-000009",
+          "PRED-000011",
+          "PRED-000013",
+          "RISK-000015",
+          "RISK-000016"
+        ],
+        "visualization": {
+          "preferredChart": "AI Card",
+          "compatibleCharts": [
+            "AI Card"
+          ]
+        }
+      },
+      {
+        "id": "FCR-0003-SEC-05",
+        "title": "Strategic Outlook",
+        "description": "Forecast trajectory across the next 6 hours, 24 hours, 48 hours and 7 days.",
+        "content": {
+          "next6Hours": 17057.7,
+          "next24Hours": 17056.5,
+          "next48Hours": 17056.4,
+          "next7Days": 17054.9,
+          "strategicPriorities": "Maintain Energy Demand above benchmark of 17911.8",
+          "operationalPriorities": "Projection derived from 3 active AI prediction(s) and current mission/recovery trajectory over the next 24 hours horizon."
+        },
+        "importance": "high",
+        "relatedObjects": [
+          "FCA-0026",
+          "FCA-0027",
+          "FCA-0028",
+          "FCA-0029",
+          "FCA-0030"
+        ],
+        "visualization": {
+          "preferredChart": "Line Chart",
+          "compatibleCharts": [
+            "Line Chart"
+          ]
+        }
+      }
+    ],
+    "recommendations": [
+      {
+        "id": "FCR-0003-REC-01",
+        "title": "Sustain current trajectory for Energy Demand",
+        "description": "Projection derived from 3 active AI prediction(s) and current mission/recovery trajectory over the next 24 hours horizon.",
+        "priority": "Medium",
+        "category": "Forecast",
+        "expectedImpact": "Support movement toward target of 15353.0",
+        "relatedObjects": [
+          "REC-000027",
+          "REC-000148"
+        ],
+        "sourceReference": "FCA-0027"
+      }
+    ],
+    "attachments": [
+      {
+        "id": "FCR-0003-ATT-01",
+        "type": "forecast",
+        "title": "Energy Demand — Next 6 Hours",
+        "referenceId": "FCA-0026",
+        "referenceDataset": "07-analytics",
+        "description": "Forecast analytics record supporting this report."
+      },
+      {
+        "id": "FCR-0003-ATT-02",
+        "type": "forecast",
+        "title": "Energy Demand — Next 24 Hours",
+        "referenceId": "FCA-0027",
+        "referenceDataset": "07-analytics",
+        "description": "Forecast analytics record supporting this report."
+      },
+      {
+        "id": "FCR-0003-ATT-03",
+        "type": "forecast",
+        "title": "Energy Demand — Next 48 Hours",
+        "referenceId": "FCA-0028",
+        "referenceDataset": "07-analytics",
+        "description": "Forecast analytics record supporting this report."
+      },
+      {
+        "id": "FCR-0003-ATT-04",
+        "type": "forecast",
+        "title": "Energy Demand — Next 72 Hours",
+        "referenceId": "FCA-0029",
+        "referenceDataset": "07-analytics",
+        "description": "Forecast analytics record supporting this report."
+      },
+      {
+        "id": "FCR-0003-ATT-05",
+        "type": "forecast",
+        "title": "Energy Demand — Next 7 Days",
+        "referenceId": "FCA-0030",
+        "referenceDataset": "07-analytics",
+        "description": "Forecast analytics record supporting this report."
+      }
+    ],
+    "generatedBy": "SVITLO Enterprise Reporting Engine v1.0.0",
+    "lastUpdated": "2026-08-07T21:50:00Z"
+  },
+  {
+    "id": "FCR-0004",
+    "reportNumber": "FCR-0004",
+    "reportVersion": "1.0.0",
+    "reportType": "Forecast Report",
+    "reportCategory": "Forecast",
+    "forecastId": "FCA-0032",
+    "title": "Forecast Report — Energy Recovery",
+    "summary": "Energy Recovery forecast at 10663.9 (Improving) over Next 24 Hours.",
+    "description": "Projection derived from 3 active AI prediction(s) and current mission/recovery trajectory over the next 24 hours horizon.",
+    "generatedAt": "2026-08-07T21:50:00Z",
+    "reportPeriod": "Custom",
+    "estimatedReadingTime": "2 min",
+    "status": "Generated",
+    "priority": "Medium",
+    "confidence": 90.7,
+    "tags": [
+      "Forecast",
+      "Infrastructure"
+    ],
+    "sourceDatasets": [
+      "06-ai",
+      "07-analytics"
+    ],
+    "relatedObjects": {
+      "forecastAnalyticsIds": [
+        "FCA-0031",
+        "FCA-0032",
+        "FCA-0033",
+        "FCA-0034",
+        "FCA-0035"
+      ],
+      "predictions": [
+        "PRED-000009",
+        "PRED-000011",
+        "PRED-000013"
+      ],
+      "riskAssessments": [
+        "RISK-000015",
+        "RISK-000016"
+      ],
+      "recommendations": [
+        "REC-000027",
+        "REC-000148"
+      ]
+    },
+    "sections": [
+      {
+        "id": "FCR-0004-SEC-01",
+        "title": "Executive Summary",
+        "description": "Forecast objective, current and expected situation for Energy Recovery.",
+        "content": {
+          "forecastObjective": "Project the trajectory of Energy Recovery nationwide.",
+          "currentSituation": "Current value 10661.8, trend Improving.",
+          "expectedSituation": "Forecast value 10663.9 (range 10342.8–10985.0).",
+          "forecastConfidence": 90.7,
+          "businessImpact": "Projection derived from 3 active AI prediction(s) and current mission/recovery trajectory over the next 24 hours horizon.",
+          "operationalImpact": "Benchmark 10128.7, target 11514.7."
+        },
+        "importance": "critical",
+        "relatedObjects": [
+          "FCA-0032"
+        ],
+        "visualization": {
+          "preferredChart": "Forecast Card",
+          "compatibleCharts": [
+            "Forecast Card",
+            "Line Chart"
+          ]
+        }
+      },
+      {
+        "id": "FCR-0004-SEC-02",
+        "title": "Forecast Details",
+        "description": "Forecast values across each supported horizon.",
+        "content": {
+          "Next 6 Hours": {
+            "currentValue": 10661.8,
+            "forecastValue": 10662.6,
+            "expectedMinimum": 10342.3,
+            "expectedMaximum": 10983.0,
+            "confidence": 91.6,
+            "trend": "Improving"
+          },
+          "Next 24 Hours": {
+            "currentValue": 10661.8,
+            "forecastValue": 10663.9,
+            "expectedMinimum": 10342.8,
+            "expectedMaximum": 10985.0,
+            "confidence": 90.7,
+            "trend": "Improving"
+          },
+          "Next 48 Hours": {
+            "currentValue": 10661.8,
+            "forecastValue": 10664.8,
+            "expectedMinimum": 10343.1,
+            "expectedMaximum": 10986.4,
+            "confidence": 89.5,
+            "trend": "Improving"
+          },
+          "Next 72 Hours": {
+            "currentValue": 10661.8,
+            "forecastValue": 10665.8,
+            "expectedMinimum": 10343.5,
+            "expectedMaximum": 10988.1,
+            "confidence": 88.3,
+            "trend": "Improving"
+          },
+          "Next 7 Days": {
+            "currentValue": 10661.8,
+            "forecastValue": 10667.5,
+            "expectedMinimum": 10344.2,
+            "expectedMaximum": 10990.8,
+            "confidence": 83.5,
+            "trend": "Improving"
+          }
+        },
+        "importance": "high",
+        "relatedObjects": [
+          "FCA-0031",
+          "FCA-0032",
+          "FCA-0033",
+          "FCA-0034",
+          "FCA-0035"
+        ],
+        "visualization": {
+          "preferredChart": "Line Chart",
+          "compatibleCharts": [
+            "Line Chart",
+            "Area Chart"
+          ]
+        }
+      },
+      {
+        "id": "FCR-0004-SEC-03",
+        "title": "Expected Changes",
+        "description": "Expected improvements, risks and bottlenecks derived from the forecast trajectory.",
+        "content": {
+          "expectedImprovements": [
+            "Next 6 Hours",
+            "Next 24 Hours",
+            "Next 48 Hours",
+            "Next 72 Hours",
+            "Next 7 Days"
+          ],
+          "expectedRisks": [],
+          "expectedBottlenecks": [],
+          "expectedMissionLoad": null,
+          "expectedResourceDemand": null,
+          "expectedRecoveryProgress": 2.1
+        },
+        "importance": "high",
+        "relatedObjects": [],
+        "visualization": {
+          "preferredChart": "Bar Chart",
+          "compatibleCharts": [
+            "Bar Chart"
+          ]
+        }
+      },
+      {
+        "id": "FCR-0004-SEC-04",
+        "title": "AI Support",
+        "description": "Predictions, recommendations and risk assessments supporting this forecast.",
+        "content": {
+          "predictionsUsed": [
+            "PRED-000009",
+            "PRED-000011",
+            "PRED-000013"
+          ],
+          "recommendationsUsed": [
+            "REC-000027",
+            "REC-000148"
+          ],
+          "riskAssessmentsUsed": [
+            "RISK-000015",
+            "RISK-000016"
+          ],
+          "decisionConfidence": 90.7,
+          "forecastConfidence": 90.7
+        },
+        "importance": "medium",
+        "relatedObjects": [
+          "PRED-000009",
+          "PRED-000011",
+          "PRED-000013",
+          "RISK-000015",
+          "RISK-000016"
+        ],
+        "visualization": {
+          "preferredChart": "AI Card",
+          "compatibleCharts": [
+            "AI Card"
+          ]
+        }
+      },
+      {
+        "id": "FCR-0004-SEC-05",
+        "title": "Strategic Outlook",
+        "description": "Forecast trajectory across the next 6 hours, 24 hours, 48 hours and 7 days.",
+        "content": {
+          "next6Hours": 10662.6,
+          "next24Hours": 10663.9,
+          "next48Hours": 10664.8,
+          "next7Days": 10667.5,
+          "strategicPriorities": "Maintain Energy Recovery above benchmark of 10128.7",
+          "operationalPriorities": "Projection derived from 3 active AI prediction(s) and current mission/recovery trajectory over the next 24 hours horizon."
+        },
+        "importance": "high",
+        "relatedObjects": [
+          "FCA-0031",
+          "FCA-0032",
+          "FCA-0033",
+          "FCA-0034",
+          "FCA-0035"
+        ],
+        "visualization": {
+          "preferredChart": "Line Chart",
+          "compatibleCharts": [
+            "Line Chart"
+          ]
+        }
+      }
+    ],
+    "recommendations": [
+      {
+        "id": "FCR-0004-REC-01",
+        "title": "Sustain current trajectory for Energy Recovery",
+        "description": "Projection derived from 3 active AI prediction(s) and current mission/recovery trajectory over the next 24 hours horizon.",
+        "priority": "Medium",
+        "category": "Forecast",
+        "expectedImpact": "Support movement toward target of 11514.7",
+        "relatedObjects": [
+          "REC-000027",
+          "REC-000148"
+        ],
+        "sourceReference": "FCA-0032"
+      }
+    ],
+    "attachments": [
+      {
+        "id": "FCR-0004-ATT-01",
+        "type": "forecast",
+        "title": "Energy Recovery — Next 6 Hours",
+        "referenceId": "FCA-0031",
+        "referenceDataset": "07-analytics",
+        "description": "Forecast analytics record supporting this report."
+      },
+      {
+        "id": "FCR-0004-ATT-02",
+        "type": "forecast",
+        "title": "Energy Recovery — Next 24 Hours",
+        "referenceId": "FCA-0032",
+        "referenceDataset": "07-analytics",
+        "description": "Forecast analytics record supporting this report."
+      },
+      {
+        "id": "FCR-0004-ATT-03",
+        "type": "forecast",
+        "title": "Energy Recovery — Next 48 Hours",
+        "referenceId": "FCA-0033",
+        "referenceDataset": "07-analytics",
+        "description": "Forecast analytics record supporting this report."
+      },
+      {
+        "id": "FCR-0004-ATT-04",
+        "type": "forecast",
+        "title": "Energy Recovery — Next 72 Hours",
+        "referenceId": "FCA-0034",
+        "referenceDataset": "07-analytics",
+        "description": "Forecast analytics record supporting this report."
+      },
+      {
+        "id": "FCR-0004-ATT-05",
+        "type": "forecast",
+        "title": "Energy Recovery — Next 7 Days",
+        "referenceId": "FCA-0035",
+        "referenceDataset": "07-analytics",
+        "description": "Forecast analytics record supporting this report."
+      }
+    ],
+    "generatedBy": "SVITLO Enterprise Reporting Engine v1.0.0",
+    "lastUpdated": "2026-08-07T21:50:00Z"
+  },
+  {
+    "id": "FCR-0005",
+    "reportNumber": "FCR-0005",
+    "reportVersion": "1.0.0",
+    "reportType": "Forecast Report",
+    "reportCategory": "Forecast",
+    "forecastId": "FCA-0042",
+    "title": "Forecast Report — Fuel Consumption",
+    "summary": "Fuel Consumption forecast at 0 (Improving) over Next 24 Hours.",
+    "description": "Projection derived from 3 active AI prediction(s) and current mission/recovery trajectory over the next 24 hours horizon.",
+    "generatedAt": "2026-08-07T21:50:00Z",
+    "reportPeriod": "Custom",
+    "estimatedReadingTime": "2 min",
+    "status": "Generated",
+    "priority": "Medium",
+    "confidence": 87.7,
+    "tags": [
+      "Forecast",
+      "Infrastructure"
+    ],
+    "sourceDatasets": [
+      "06-ai",
+      "07-analytics"
+    ],
+    "relatedObjects": {
+      "forecastAnalyticsIds": [
+        "FCA-0041",
+        "FCA-0042",
+        "FCA-0043",
+        "FCA-0044",
+        "FCA-0045"
+      ],
+      "predictions": [
+        "PRED-000052",
+        "PRED-000072",
+        "PRED-000079"
+      ],
+      "riskAssessments": [
+        "RISK-000009",
+        "RISK-000010"
+      ],
+      "recommendations": [
+        "REC-000149"
+      ]
+    },
+    "sections": [
+      {
+        "id": "FCR-0005-SEC-01",
+        "title": "Executive Summary",
+        "description": "Forecast objective, current and expected situation for Fuel Consumption.",
+        "content": {
+          "forecastObjective": "Project the trajectory of Fuel Consumption nationwide.",
+          "currentSituation": "Current value 1.4, trend Improving.",
+          "expectedSituation": "Forecast value 0 (range 0–1.0).",
+          "forecastConfidence": 87.7,
+          "businessImpact": "Projection derived from 3 active AI prediction(s) and current mission/recovery trajectory over the next 24 hours horizon.",
+          "operationalImpact": "Benchmark 1.5, target 1.3."
+        },
+        "importance": "critical",
+        "relatedObjects": [
+          "FCA-0042"
+        ],
+        "visualization": {
+          "preferredChart": "Forecast Card",
+          "compatibleCharts": [
+            "Forecast Card",
+            "Line Chart"
+          ]
+        }
+      },
+      {
+        "id": "FCR-0005-SEC-02",
+        "title": "Forecast Details",
+        "description": "Forecast values across each supported horizon.",
+        "content": {
+          "Next 6 Hours": {
+            "currentValue": 1.4,
+            "forecastValue": 0.8,
+            "expectedMinimum": 0.4,
+            "expectedMaximum": 1.2,
+            "confidence": 88.6,
+            "trend": "Improving"
+          },
+          "Next 24 Hours": {
+            "currentValue": 1.4,
+            "forecastValue": 0,
+            "expectedMinimum": 0,
+            "expectedMaximum": 1.0,
+            "confidence": 87.7,
+            "trend": "Improving"
+          },
+          "Next 48 Hours": {
+            "currentValue": 1.4,
+            "forecastValue": 0,
+            "expectedMinimum": 0,
+            "expectedMaximum": 1.5,
+            "confidence": 86.5,
+            "trend": "Improving"
+          },
+          "Next 72 Hours": {
+            "currentValue": 1.4,
+            "forecastValue": 0,
+            "expectedMinimum": 0,
+            "expectedMaximum": 2.2,
+            "confidence": 85.3,
+            "trend": "Improving"
+          },
+          "Next 7 Days": {
+            "currentValue": 1.4,
+            "forecastValue": 0,
+            "expectedMinimum": 0,
+            "expectedMaximum": 3.1,
+            "confidence": 80.5,
+            "trend": "Improving"
+          }
+        },
+        "importance": "high",
+        "relatedObjects": [
+          "FCA-0041",
+          "FCA-0042",
+          "FCA-0043",
+          "FCA-0044",
+          "FCA-0045"
+        ],
+        "visualization": {
+          "preferredChart": "Line Chart",
+          "compatibleCharts": [
+            "Line Chart",
+            "Area Chart"
+          ]
+        }
+      },
+      {
+        "id": "FCR-0005-SEC-03",
+        "title": "Expected Changes",
+        "description": "Expected improvements, risks and bottlenecks derived from the forecast trajectory.",
+        "content": {
+          "expectedImprovements": [
+            "Next 6 Hours",
+            "Next 24 Hours",
+            "Next 48 Hours",
+            "Next 72 Hours",
+            "Next 7 Days"
+          ],
+          "expectedRisks": [],
+          "expectedBottlenecks": [
+            "Next 6 Hours",
+            "Next 24 Hours",
+            "Next 48 Hours",
+            "Next 72 Hours",
+            "Next 7 Days"
+          ],
+          "expectedMissionLoad": null,
+          "expectedResourceDemand": null,
+          "expectedRecoveryProgress": -1.4
+        },
+        "importance": "high",
+        "relatedObjects": [],
+        "visualization": {
+          "preferredChart": "Bar Chart",
+          "compatibleCharts": [
+            "Bar Chart"
+          ]
+        }
+      },
+      {
+        "id": "FCR-0005-SEC-04",
+        "title": "AI Support",
+        "description": "Predictions, recommendations and risk assessments supporting this forecast.",
+        "content": {
+          "predictionsUsed": [
+            "PRED-000052",
+            "PRED-000072",
+            "PRED-000079"
+          ],
+          "recommendationsUsed": [
+            "REC-000149"
+          ],
+          "riskAssessmentsUsed": [
+            "RISK-000009",
+            "RISK-000010"
+          ],
+          "decisionConfidence": 87.7,
+          "forecastConfidence": 87.7
+        },
+        "importance": "medium",
+        "relatedObjects": [
+          "PRED-000052",
+          "PRED-000072",
+          "PRED-000079",
+          "RISK-000009",
+          "RISK-000010"
+        ],
+        "visualization": {
+          "preferredChart": "AI Card",
+          "compatibleCharts": [
+            "AI Card"
+          ]
+        }
+      },
+      {
+        "id": "FCR-0005-SEC-05",
+        "title": "Strategic Outlook",
+        "description": "Forecast trajectory across the next 6 hours, 24 hours, 48 hours and 7 days.",
+        "content": {
+          "next6Hours": 0.8,
+          "next24Hours": 0,
+          "next48Hours": 0,
+          "next7Days": 0,
+          "strategicPriorities": "Maintain Fuel Consumption above benchmark of 1.5",
+          "operationalPriorities": "Projection derived from 3 active AI prediction(s) and current mission/recovery trajectory over the next 24 hours horizon."
+        },
+        "importance": "high",
+        "relatedObjects": [
+          "FCA-0041",
+          "FCA-0042",
+          "FCA-0043",
+          "FCA-0044",
+          "FCA-0045"
+        ],
+        "visualization": {
+          "preferredChart": "Line Chart",
+          "compatibleCharts": [
+            "Line Chart"
+          ]
+        }
+      }
+    ],
+    "recommendations": [
+      {
+        "id": "FCR-0005-REC-01",
+        "title": "Sustain current trajectory for Fuel Consumption",
+        "description": "Projection derived from 3 active AI prediction(s) and current mission/recovery trajectory over the next 24 hours horizon.",
+        "priority": "Medium",
+        "category": "Forecast",
+        "expectedImpact": "Support movement toward target of 1.3",
+        "relatedObjects": [
+          "REC-000149"
+        ],
+        "sourceReference": "FCA-0042"
+      }
+    ],
+    "attachments": [
+      {
+        "id": "FCR-0005-ATT-01",
+        "type": "forecast",
+        "title": "Fuel Consumption — Next 6 Hours",
+        "referenceId": "FCA-0041",
+        "referenceDataset": "07-analytics",
+        "description": "Forecast analytics record supporting this report."
+      },
+      {
+        "id": "FCR-0005-ATT-02",
+        "type": "forecast",
+        "title": "Fuel Consumption — Next 24 Hours",
+        "referenceId": "FCA-0042",
+        "referenceDataset": "07-analytics",
+        "description": "Forecast analytics record supporting this report."
+      },
+      {
+        "id": "FCR-0005-ATT-03",
+        "type": "forecast",
+        "title": "Fuel Consumption — Next 48 Hours",
+        "referenceId": "FCA-0043",
+        "referenceDataset": "07-analytics",
+        "description": "Forecast analytics record supporting this report."
+      },
+      {
+        "id": "FCR-0005-ATT-04",
+        "type": "forecast",
+        "title": "Fuel Consumption — Next 72 Hours",
+        "referenceId": "FCA-0044",
+        "referenceDataset": "07-analytics",
+        "description": "Forecast analytics record supporting this report."
+      },
+      {
+        "id": "FCR-0005-ATT-05",
+        "type": "forecast",
+        "title": "Fuel Consumption — Next 7 Days",
+        "referenceId": "FCA-0045",
+        "referenceDataset": "07-analytics",
+        "description": "Forecast analytics record supporting this report."
+      }
+    ],
+    "generatedBy": "SVITLO Enterprise Reporting Engine v1.0.0",
+    "lastUpdated": "2026-08-07T21:50:00Z"
+  },
+  {
+    "id": "FCR-0006",
+    "reportNumber": "FCR-0006",
+    "reportVersion": "1.0.0",
+    "reportType": "Forecast Report",
+    "reportCategory": "Forecast",
+    "forecastId": "FCA-0047",
+    "title": "Forecast Report — Generator Usage",
+    "summary": "Generator Usage forecast at 66.6 (Improving) over Next 24 Hours.",
+    "description": "Projection derived from 3 active AI prediction(s) and current mission/recovery trajectory over the next 24 hours horizon.",
+    "generatedAt": "2026-08-07T21:50:00Z",
+    "reportPeriod": "Custom",
+    "estimatedReadingTime": "2 min",
+    "status": "Generated",
+    "priority": "Medium",
+    "confidence": 86.6,
+    "tags": [
+      "Forecast",
+      "Infrastructure"
+    ],
+    "sourceDatasets": [
+      "06-ai",
+      "07-analytics"
+    ],
+    "relatedObjects": {
+      "forecastAnalyticsIds": [
+        "FCA-0046",
+        "FCA-0047",
+        "FCA-0048",
+        "FCA-0049",
+        "FCA-0050"
+      ],
+      "predictions": [
+        "PRED-000019",
+        "PRED-000045",
+        "PRED-000052"
+      ],
+      "riskAssessments": [
+        "RISK-000001",
+        "RISK-000002"
+      ],
+      "recommendations": [
+        "REC-000054",
+        "REC-000096"
+      ]
+    },
+    "sections": [
+      {
+        "id": "FCR-0006-SEC-01",
+        "title": "Executive Summary",
+        "description": "Forecast objective, current and expected situation for Generator Usage.",
+        "content": {
+          "forecastObjective": "Project the trajectory of Generator Usage nationwide.",
+          "currentSituation": "Current value 65.0, trend Improving.",
+          "expectedSituation": "Forecast value 66.6 (range 63.7–69.5).",
+          "forecastConfidence": 86.6,
+          "businessImpact": "Projection derived from 3 active AI prediction(s) and current mission/recovery trajectory over the next 24 hours horizon.",
+          "operationalImpact": "Benchmark 61.8, target 70.2."
+        },
+        "importance": "critical",
+        "relatedObjects": [
+          "FCA-0047"
+        ],
+        "visualization": {
+          "preferredChart": "Forecast Card",
+          "compatibleCharts": [
+            "Forecast Card",
+            "Line Chart"
+          ]
+        }
+      },
+      {
+        "id": "FCR-0006-SEC-02",
+        "title": "Forecast Details",
+        "description": "Forecast values across each supported horizon.",
+        "content": {
+          "Next 6 Hours": {
+            "currentValue": 65.0,
+            "forecastValue": 65.9,
+            "expectedMinimum": 63.4,
+            "expectedMaximum": 68.4,
+            "confidence": 87.5,
+            "trend": "Improving"
+          },
+          "Next 24 Hours": {
+            "currentValue": 65.0,
+            "forecastValue": 66.6,
+            "expectedMinimum": 63.7,
+            "expectedMaximum": 69.5,
+            "confidence": 86.6,
+            "trend": "Improving"
+          },
+          "Next 48 Hours": {
+            "currentValue": 65.0,
+            "forecastValue": 67.5,
+            "expectedMinimum": 64.1,
+            "expectedMaximum": 70.9,
+            "confidence": 85.4,
+            "trend": "Improving"
+          },
+          "Next 72 Hours": {
+            "currentValue": 65.0,
+            "forecastValue": 68.8,
+            "expectedMinimum": 64.6,
+            "expectedMaximum": 73.0,
+            "confidence": 84.2,
+            "trend": "Improving"
+          },
+          "Next 7 Days": {
+            "currentValue": 65.0,
+            "forecastValue": 71.7,
+            "expectedMinimum": 65.7,
+            "expectedMaximum": 77.7,
+            "confidence": 79.4,
+            "trend": "Improving"
+          }
+        },
+        "importance": "high",
+        "relatedObjects": [
+          "FCA-0046",
+          "FCA-0047",
+          "FCA-0048",
+          "FCA-0049",
+          "FCA-0050"
+        ],
+        "visualization": {
+          "preferredChart": "Line Chart",
+          "compatibleCharts": [
+            "Line Chart",
+            "Area Chart"
+          ]
+        }
+      },
+      {
+        "id": "FCR-0006-SEC-03",
+        "title": "Expected Changes",
+        "description": "Expected improvements, risks and bottlenecks derived from the forecast trajectory.",
+        "content": {
+          "expectedImprovements": [
+            "Next 6 Hours",
+            "Next 24 Hours",
+            "Next 48 Hours",
+            "Next 72 Hours",
+            "Next 7 Days"
+          ],
+          "expectedRisks": [],
+          "expectedBottlenecks": [],
+          "expectedMissionLoad": null,
+          "expectedResourceDemand": null,
+          "expectedRecoveryProgress": 1.6
+        },
+        "importance": "high",
+        "relatedObjects": [],
+        "visualization": {
+          "preferredChart": "Bar Chart",
+          "compatibleCharts": [
+            "Bar Chart"
+          ]
+        }
+      },
+      {
+        "id": "FCR-0006-SEC-04",
+        "title": "AI Support",
+        "description": "Predictions, recommendations and risk assessments supporting this forecast.",
+        "content": {
+          "predictionsUsed": [
+            "PRED-000019",
+            "PRED-000045",
+            "PRED-000052"
+          ],
+          "recommendationsUsed": [
+            "REC-000054",
+            "REC-000096"
+          ],
+          "riskAssessmentsUsed": [
+            "RISK-000001",
+            "RISK-000002"
+          ],
+          "decisionConfidence": 86.6,
+          "forecastConfidence": 86.6
+        },
+        "importance": "medium",
+        "relatedObjects": [
+          "PRED-000019",
+          "PRED-000045",
+          "PRED-000052",
+          "RISK-000001",
+          "RISK-000002"
+        ],
+        "visualization": {
+          "preferredChart": "AI Card",
+          "compatibleCharts": [
+            "AI Card"
+          ]
+        }
+      },
+      {
+        "id": "FCR-0006-SEC-05",
+        "title": "Strategic Outlook",
+        "description": "Forecast trajectory across the next 6 hours, 24 hours, 48 hours and 7 days.",
+        "content": {
+          "next6Hours": 65.9,
+          "next24Hours": 66.6,
+          "next48Hours": 67.5,
+          "next7Days": 71.7,
+          "strategicPriorities": "Maintain Generator Usage above benchmark of 61.8",
+          "operationalPriorities": "Projection derived from 3 active AI prediction(s) and current mission/recovery trajectory over the next 24 hours horizon."
+        },
+        "importance": "high",
+        "relatedObjects": [
+          "FCA-0046",
+          "FCA-0047",
+          "FCA-0048",
+          "FCA-0049",
+          "FCA-0050"
+        ],
+        "visualization": {
+          "preferredChart": "Line Chart",
+          "compatibleCharts": [
+            "Line Chart"
+          ]
+        }
+      }
+    ],
+    "recommendations": [
+      {
+        "id": "FCR-0006-REC-01",
+        "title": "Sustain current trajectory for Generator Usage",
+        "description": "Projection derived from 3 active AI prediction(s) and current mission/recovery trajectory over the next 24 hours horizon.",
+        "priority": "Medium",
+        "category": "Forecast",
+        "expectedImpact": "Support movement toward target of 70.2",
+        "relatedObjects": [
+          "REC-000054",
+          "REC-000096"
+        ],
+        "sourceReference": "FCA-0047"
+      }
+    ],
+    "attachments": [
+      {
+        "id": "FCR-0006-ATT-01",
+        "type": "forecast",
+        "title": "Generator Usage — Next 6 Hours",
+        "referenceId": "FCA-0046",
+        "referenceDataset": "07-analytics",
+        "description": "Forecast analytics record supporting this report."
+      },
+      {
+        "id": "FCR-0006-ATT-02",
+        "type": "forecast",
+        "title": "Generator Usage — Next 24 Hours",
+        "referenceId": "FCA-0047",
+        "referenceDataset": "07-analytics",
+        "description": "Forecast analytics record supporting this report."
+      },
+      {
+        "id": "FCR-0006-ATT-03",
+        "type": "forecast",
+        "title": "Generator Usage — Next 48 Hours",
+        "referenceId": "FCA-0048",
+        "referenceDataset": "07-analytics",
+        "description": "Forecast analytics record supporting this report."
+      },
+      {
+        "id": "FCR-0006-ATT-04",
+        "type": "forecast",
+        "title": "Generator Usage — Next 72 Hours",
+        "referenceId": "FCA-0049",
+        "referenceDataset": "07-analytics",
+        "description": "Forecast analytics record supporting this report."
+      },
+      {
+        "id": "FCR-0006-ATT-05",
+        "type": "forecast",
+        "title": "Generator Usage — Next 7 Days",
+        "referenceId": "FCA-0050",
+        "referenceDataset": "07-analytics",
+        "description": "Forecast analytics record supporting this report."
+      }
+    ],
+    "generatedBy": "SVITLO Enterprise Reporting Engine v1.0.0",
+    "lastUpdated": "2026-08-07T21:50:00Z"
+  },
+  {
+    "id": "FCR-0007",
+    "reportNumber": "FCR-0007",
+    "reportVersion": "1.0.0",
+    "reportType": "Forecast Report",
+    "reportCategory": "Forecast",
+    "forecastId": "FCA-0007",
+    "title": "Forecast Report — Grid Stability",
+    "summary": "Grid Stability forecast at 90.1 (Improving) over Next 24 Hours.",
+    "description": "Projection derived from 3 active AI prediction(s) and current mission/recovery trajectory over the next 24 hours horizon.",
+    "generatedAt": "2026-08-07T21:50:00Z",
+    "reportPeriod": "Custom",
+    "estimatedReadingTime": "2 min",
+    "status": "Generated",
+    "priority": "Medium",
+    "confidence": 90.6,
+    "tags": [
+      "Forecast",
+      "Infrastructure"
+    ],
+    "sourceDatasets": [
+      "06-ai",
+      "07-analytics"
+    ],
+    "relatedObjects": {
+      "forecastAnalyticsIds": [
+        "FCA-0006",
+        "FCA-0007",
+        "FCA-0008",
+        "FCA-0009",
+        "FCA-0010"
+      ],
+      "predictions": [
+        "PRED-000163",
+        "PRED-000166",
+        "PRED-000190"
+      ],
+      "riskAssessments": [
+        "RISK-000001",
+        "RISK-000002"
+      ],
+      "recommendations": [
+        "REC-000002",
+        "REC-000008"
+      ]
+    },
+    "sections": [
+      {
+        "id": "FCR-0007-SEC-01",
+        "title": "Executive Summary",
+        "description": "Forecast objective, current and expected situation for Grid Stability.",
+        "content": {
+          "forecastObjective": "Project the trajectory of Grid Stability nationwide.",
+          "currentSituation": "Current value 88.3, trend Improving.",
+          "expectedSituation": "Forecast value 90.1 (range 86.4–93.8).",
+          "forecastConfidence": 90.6,
+          "businessImpact": "Projection derived from 3 active AI prediction(s) and current mission/recovery trajectory over the next 24 hours horizon.",
+          "operationalImpact": "Benchmark 83.9, target 95.4."
+        },
+        "importance": "critical",
+        "relatedObjects": [
+          "FCA-0007"
+        ],
+        "visualization": {
+          "preferredChart": "Forecast Card",
+          "compatibleCharts": [
+            "Forecast Card",
+            "Line Chart"
+          ]
+        }
+      },
+      {
+        "id": "FCR-0007-SEC-02",
+        "title": "Forecast Details",
+        "description": "Forecast values across each supported horizon.",
+        "content": {
+          "Next 6 Hours": {
+            "currentValue": 88.3,
+            "forecastValue": 88.8,
+            "expectedMinimum": 85.8,
+            "expectedMaximum": 91.8,
+            "confidence": 91.5,
+            "trend": "Stable"
+          },
+          "Next 24 Hours": {
+            "currentValue": 88.3,
+            "forecastValue": 90.1,
+            "expectedMinimum": 86.4,
+            "expectedMaximum": 93.8,
+            "confidence": 90.6,
+            "trend": "Improving"
+          },
+          "Next 48 Hours": {
+            "currentValue": 88.3,
+            "forecastValue": 90.7,
+            "expectedMinimum": 86.6,
+            "expectedMaximum": 94.8,
+            "confidence": 89.4,
+            "trend": "Improving"
+          },
+          "Next 72 Hours": {
+            "currentValue": 88.3,
+            "forecastValue": 90.3,
+            "expectedMinimum": 86.4,
+            "expectedMaximum": 94.2,
+            "confidence": 88.2,
+            "trend": "Improving"
+          },
+          "Next 7 Days": {
+            "currentValue": 88.3,
+            "forecastValue": 92.0,
+            "expectedMinimum": 87.2,
+            "expectedMaximum": 96.8,
+            "confidence": 83.4,
+            "trend": "Improving"
+          }
+        },
+        "importance": "high",
+        "relatedObjects": [
+          "FCA-0006",
+          "FCA-0007",
+          "FCA-0008",
+          "FCA-0009",
+          "FCA-0010"
+        ],
+        "visualization": {
+          "preferredChart": "Line Chart",
+          "compatibleCharts": [
+            "Line Chart",
+            "Area Chart"
+          ]
+        }
+      },
+      {
+        "id": "FCR-0007-SEC-03",
+        "title": "Expected Changes",
+        "description": "Expected improvements, risks and bottlenecks derived from the forecast trajectory.",
+        "content": {
+          "expectedImprovements": [
+            "Next 24 Hours",
+            "Next 48 Hours",
+            "Next 72 Hours",
+            "Next 7 Days"
+          ],
+          "expectedRisks": [],
+          "expectedBottlenecks": [],
+          "expectedMissionLoad": null,
+          "expectedResourceDemand": null,
+          "expectedRecoveryProgress": 1.8
+        },
+        "importance": "high",
+        "relatedObjects": [],
+        "visualization": {
+          "preferredChart": "Bar Chart",
+          "compatibleCharts": [
+            "Bar Chart"
+          ]
+        }
+      },
+      {
+        "id": "FCR-0007-SEC-04",
+        "title": "AI Support",
+        "description": "Predictions, recommendations and risk assessments supporting this forecast.",
+        "content": {
+          "predictionsUsed": [
+            "PRED-000163",
+            "PRED-000166",
+            "PRED-000190"
+          ],
+          "recommendationsUsed": [
+            "REC-000002",
+            "REC-000008"
+          ],
+          "riskAssessmentsUsed": [
+            "RISK-000001",
+            "RISK-000002"
+          ],
+          "decisionConfidence": 90.6,
+          "forecastConfidence": 90.6
+        },
+        "importance": "medium",
+        "relatedObjects": [
+          "PRED-000163",
+          "PRED-000166",
+          "PRED-000190",
+          "RISK-000001",
+          "RISK-000002"
+        ],
+        "visualization": {
+          "preferredChart": "AI Card",
+          "compatibleCharts": [
+            "AI Card"
+          ]
+        }
+      },
+      {
+        "id": "FCR-0007-SEC-05",
+        "title": "Strategic Outlook",
+        "description": "Forecast trajectory across the next 6 hours, 24 hours, 48 hours and 7 days.",
+        "content": {
+          "next6Hours": 88.8,
+          "next24Hours": 90.1,
+          "next48Hours": 90.7,
+          "next7Days": 92.0,
+          "strategicPriorities": "Maintain Grid Stability above benchmark of 83.9",
+          "operationalPriorities": "Projection derived from 3 active AI prediction(s) and current mission/recovery trajectory over the next 24 hours horizon."
+        },
+        "importance": "high",
+        "relatedObjects": [
+          "FCA-0006",
+          "FCA-0007",
+          "FCA-0008",
+          "FCA-0009",
+          "FCA-0010"
+        ],
+        "visualization": {
+          "preferredChart": "Line Chart",
+          "compatibleCharts": [
+            "Line Chart"
+          ]
+        }
+      }
+    ],
+    "recommendations": [
+      {
+        "id": "FCR-0007-REC-01",
+        "title": "Sustain current trajectory for Grid Stability",
+        "description": "Projection derived from 3 active AI prediction(s) and current mission/recovery trajectory over the next 24 hours horizon.",
+        "priority": "Medium",
+        "category": "Forecast",
+        "expectedImpact": "Support movement toward target of 95.4",
+        "relatedObjects": [
+          "REC-000002",
+          "REC-000008"
+        ],
+        "sourceReference": "FCA-0007"
+      }
+    ],
+    "attachments": [
+      {
+        "id": "FCR-0007-ATT-01",
+        "type": "forecast",
+        "title": "Grid Stability — Next 6 Hours",
+        "referenceId": "FCA-0006",
+        "referenceDataset": "07-analytics",
+        "description": "Forecast analytics record supporting this report."
+      },
+      {
+        "id": "FCR-0007-ATT-02",
+        "type": "forecast",
+        "title": "Grid Stability — Next 24 Hours",
+        "referenceId": "FCA-0007",
+        "referenceDataset": "07-analytics",
+        "description": "Forecast analytics record supporting this report."
+      },
+      {
+        "id": "FCR-0007-ATT-03",
+        "type": "forecast",
+        "title": "Grid Stability — Next 48 Hours",
+        "referenceId": "FCA-0008",
+        "referenceDataset": "07-analytics",
+        "description": "Forecast analytics record supporting this report."
+      },
+      {
+        "id": "FCR-0007-ATT-04",
+        "type": "forecast",
+        "title": "Grid Stability — Next 72 Hours",
+        "referenceId": "FCA-0009",
+        "referenceDataset": "07-analytics",
+        "description": "Forecast analytics record supporting this report."
+      },
+      {
+        "id": "FCR-0007-ATT-05",
+        "type": "forecast",
+        "title": "Grid Stability — Next 7 Days",
+        "referenceId": "FCA-0010",
+        "referenceDataset": "07-analytics",
+        "description": "Forecast analytics record supporting this report."
+      }
+    ],
+    "generatedBy": "SVITLO Enterprise Reporting Engine v1.0.0",
+    "lastUpdated": "2026-08-07T21:50:00Z"
+  },
+  {
+    "id": "FCR-0008",
+    "reportNumber": "FCR-0008",
+    "reportVersion": "1.0.0",
+    "reportType": "Forecast Report",
+    "reportCategory": "Forecast",
+    "forecastId": "FCA-0052",
+    "title": "Forecast Report — Hospital Availability",
+    "summary": "Hospital Availability forecast at 90.1 (Improving) over Next 24 Hours.",
+    "description": "Projection derived from 3 active AI prediction(s) and current mission/recovery trajectory over the next 24 hours horizon.",
+    "generatedAt": "2026-08-07T21:50:00Z",
+    "reportPeriod": "Custom",
+    "estimatedReadingTime": "2 min",
+    "status": "Generated",
+    "priority": "Medium",
+    "confidence": 90.0,
+    "tags": [
+      "Forecast",
+      "Infrastructure"
+    ],
+    "sourceDatasets": [
+      "06-ai",
+      "07-analytics"
+    ],
+    "relatedObjects": {
+      "forecastAnalyticsIds": [
+        "FCA-0051",
+        "FCA-0052",
+        "FCA-0053",
+        "FCA-0054",
+        "FCA-0055"
+      ],
+      "predictions": [
+        "PRED-000029",
+        "PRED-000031",
+        "PRED-000056"
+      ],
+      "riskAssessments": [
+        "RISK-000001",
+        "RISK-000002"
+      ],
+      "recommendations": [
+        "REC-000011",
+        "REC-000062"
+      ]
+    },
+    "sections": [
+      {
+        "id": "FCR-0008-SEC-01",
+        "title": "Executive Summary",
+        "description": "Forecast objective, current and expected situation for Hospital Availability.",
+        "content": {
+          "forecastObjective": "Project the trajectory of Hospital Availability nationwide.",
+          "currentSituation": "Current value 88.2, trend Improving.",
+          "expectedSituation": "Forecast value 90.1 (range 86.4–93.8).",
+          "forecastConfidence": 90.0,
+          "businessImpact": "Projection derived from 3 active AI prediction(s) and current mission/recovery trajectory over the next 24 hours horizon.",
+          "operationalImpact": "Benchmark 83.8, target 95.3."
+        },
+        "importance": "critical",
+        "relatedObjects": [
+          "FCA-0052"
+        ],
+        "visualization": {
+          "preferredChart": "Forecast Card",
+          "compatibleCharts": [
+            "Forecast Card",
+            "Line Chart"
+          ]
+        }
+      },
+      {
+        "id": "FCR-0008-SEC-02",
+        "title": "Forecast Details",
+        "description": "Forecast values across each supported horizon.",
+        "content": {
+          "Next 6 Hours": {
+            "currentValue": 88.2,
+            "forecastValue": 89.1,
+            "expectedMinimum": 85.9,
+            "expectedMaximum": 92.3,
+            "confidence": 90.9,
+            "trend": "Improving"
+          },
+          "Next 24 Hours": {
+            "currentValue": 88.2,
+            "forecastValue": 90.1,
+            "expectedMinimum": 86.4,
+            "expectedMaximum": 93.8,
+            "confidence": 90.0,
+            "trend": "Improving"
+          },
+          "Next 48 Hours": {
+            "currentValue": 88.2,
+            "forecastValue": 90.6,
+            "expectedMinimum": 86.5,
+            "expectedMaximum": 94.7,
+            "confidence": 88.8,
+            "trend": "Improving"
+          },
+          "Next 72 Hours": {
+            "currentValue": 88.2,
+            "forecastValue": 90.6,
+            "expectedMinimum": 86.5,
+            "expectedMaximum": 94.7,
+            "confidence": 87.6,
+            "trend": "Improving"
+          },
+          "Next 7 Days": {
+            "currentValue": 88.2,
+            "forecastValue": 92.2,
+            "expectedMinimum": 87.2,
+            "expectedMaximum": 97.2,
+            "confidence": 82.8,
+            "trend": "Improving"
+          }
+        },
+        "importance": "high",
+        "relatedObjects": [
+          "FCA-0051",
+          "FCA-0052",
+          "FCA-0053",
+          "FCA-0054",
+          "FCA-0055"
+        ],
+        "visualization": {
+          "preferredChart": "Line Chart",
+          "compatibleCharts": [
+            "Line Chart",
+            "Area Chart"
+          ]
+        }
+      },
+      {
+        "id": "FCR-0008-SEC-03",
+        "title": "Expected Changes",
+        "description": "Expected improvements, risks and bottlenecks derived from the forecast trajectory.",
+        "content": {
+          "expectedImprovements": [
+            "Next 6 Hours",
+            "Next 24 Hours",
+            "Next 48 Hours",
+            "Next 72 Hours",
+            "Next 7 Days"
+          ],
+          "expectedRisks": [],
+          "expectedBottlenecks": [],
+          "expectedMissionLoad": null,
+          "expectedResourceDemand": null,
+          "expectedRecoveryProgress": 1.9
+        },
+        "importance": "high",
+        "relatedObjects": [],
+        "visualization": {
+          "preferredChart": "Bar Chart",
+          "compatibleCharts": [
+            "Bar Chart"
+          ]
+        }
+      },
+      {
+        "id": "FCR-0008-SEC-04",
+        "title": "AI Support",
+        "description": "Predictions, recommendations and risk assessments supporting this forecast.",
+        "content": {
+          "predictionsUsed": [
+            "PRED-000029",
+            "PRED-000031",
+            "PRED-000056"
+          ],
+          "recommendationsUsed": [
+            "REC-000011",
+            "REC-000062"
+          ],
+          "riskAssessmentsUsed": [
+            "RISK-000001",
+            "RISK-000002"
+          ],
+          "decisionConfidence": 90.0,
+          "forecastConfidence": 90.0
+        },
+        "importance": "medium",
+        "relatedObjects": [
+          "PRED-000029",
+          "PRED-000031",
+          "PRED-000056",
+          "RISK-000001",
+          "RISK-000002"
+        ],
+        "visualization": {
+          "preferredChart": "AI Card",
+          "compatibleCharts": [
+            "AI Card"
+          ]
+        }
+      },
+      {
+        "id": "FCR-0008-SEC-05",
+        "title": "Strategic Outlook",
+        "description": "Forecast trajectory across the next 6 hours, 24 hours, 48 hours and 7 days.",
+        "content": {
+          "next6Hours": 89.1,
+          "next24Hours": 90.1,
+          "next48Hours": 90.6,
+          "next7Days": 92.2,
+          "strategicPriorities": "Maintain Hospital Availability above benchmark of 83.8",
+          "operationalPriorities": "Projection derived from 3 active AI prediction(s) and current mission/recovery trajectory over the next 24 hours horizon."
+        },
+        "importance": "high",
+        "relatedObjects": [
+          "FCA-0051",
+          "FCA-0052",
+          "FCA-0053",
+          "FCA-0054",
+          "FCA-0055"
+        ],
+        "visualization": {
+          "preferredChart": "Line Chart",
+          "compatibleCharts": [
+            "Line Chart"
+          ]
+        }
+      }
+    ],
+    "recommendations": [
+      {
+        "id": "FCR-0008-REC-01",
+        "title": "Sustain current trajectory for Hospital Availability",
+        "description": "Projection derived from 3 active AI prediction(s) and current mission/recovery trajectory over the next 24 hours horizon.",
+        "priority": "Medium",
+        "category": "Forecast",
+        "expectedImpact": "Support movement toward target of 95.3",
+        "relatedObjects": [
+          "REC-000011",
+          "REC-000062"
+        ],
+        "sourceReference": "FCA-0052"
+      }
+    ],
+    "attachments": [
+      {
+        "id": "FCR-0008-ATT-01",
+        "type": "forecast",
+        "title": "Hospital Availability — Next 6 Hours",
+        "referenceId": "FCA-0051",
+        "referenceDataset": "07-analytics",
+        "description": "Forecast analytics record supporting this report."
+      },
+      {
+        "id": "FCR-0008-ATT-02",
+        "type": "forecast",
+        "title": "Hospital Availability — Next 24 Hours",
+        "referenceId": "FCA-0052",
+        "referenceDataset": "07-analytics",
+        "description": "Forecast analytics record supporting this report."
+      },
+      {
+        "id": "FCR-0008-ATT-03",
+        "type": "forecast",
+        "title": "Hospital Availability — Next 48 Hours",
+        "referenceId": "FCA-0053",
+        "referenceDataset": "07-analytics",
+        "description": "Forecast analytics record supporting this report."
+      },
+      {
+        "id": "FCR-0008-ATT-04",
+        "type": "forecast",
+        "title": "Hospital Availability — Next 72 Hours",
+        "referenceId": "FCA-0054",
+        "referenceDataset": "07-analytics",
+        "description": "Forecast analytics record supporting this report."
+      },
+      {
+        "id": "FCR-0008-ATT-05",
+        "type": "forecast",
+        "title": "Hospital Availability — Next 7 Days",
+        "referenceId": "FCA-0055",
+        "referenceDataset": "07-analytics",
+        "description": "Forecast analytics record supporting this report."
+      }
+    ],
+    "generatedBy": "SVITLO Enterprise Reporting Engine v1.0.0",
+    "lastUpdated": "2026-08-07T21:50:00Z"
+  },
+  {
+    "id": "FCR-0009",
+    "reportNumber": "FCR-0009",
+    "reportVersion": "1.0.0",
+    "reportType": "Forecast Report",
+    "reportCategory": "Forecast",
+    "forecastId": "FCA-0012",
+    "title": "Forecast Report — Incident Count",
+    "summary": "Incident Count forecast at 22.3 (Improving) over Next 24 Hours.",
+    "description": "Projection derived from 3 active AI prediction(s) and current mission/recovery trajectory over the next 24 hours horizon.",
+    "generatedAt": "2026-08-07T21:50:00Z",
+    "reportPeriod": "Custom",
+    "estimatedReadingTime": "2 min",
+    "status": "Generated",
+    "priority": "Medium",
+    "confidence": 87.5,
+    "tags": [
+      "Forecast",
+      "Infrastructure"
+    ],
+    "sourceDatasets": [
+      "06-ai",
+      "07-analytics"
+    ],
+    "relatedObjects": {
+      "forecastAnalyticsIds": [
+        "FCA-0011",
+        "FCA-0012",
+        "FCA-0013",
+        "FCA-0014",
+        "FCA-0015"
+      ],
+      "predictions": [
+        "PRED-000088",
+        "PRED-000204",
+        "PRED-000228"
+      ],
+      "riskAssessments": [
+        "RISK-000009",
+        "RISK-000010"
+      ],
+      "recommendations": [
+        "REC-000003",
+        "REC-000005"
+      ]
+    },
+    "sections": [
+      {
+        "id": "FCR-0009-SEC-01",
+        "title": "Executive Summary",
+        "description": "Forecast objective, current and expected situation for Incident Count.",
+        "content": {
+          "forecastObjective": "Project the trajectory of Incident Count nationwide.",
+          "currentSituation": "Current value 24, trend Improving.",
+          "expectedSituation": "Forecast value 22.3 (range 20.6–24.1).",
+          "forecastConfidence": 87.5,
+          "businessImpact": "Projection derived from 3 active AI prediction(s) and current mission/recovery trajectory over the next 24 hours horizon.",
+          "operationalImpact": "Benchmark 25.2, target 21.6."
+        },
+        "importance": "critical",
+        "relatedObjects": [
+          "FCA-0012"
+        ],
+        "visualization": {
+          "preferredChart": "Forecast Card",
+          "compatibleCharts": [
+            "Forecast Card",
+            "Line Chart"
+          ]
+        }
+      },
+      {
+        "id": "FCR-0009-SEC-02",
+        "title": "Forecast Details",
+        "description": "Forecast values across each supported horizon.",
+        "content": {
+          "Next 6 Hours": {
+            "currentValue": 24,
+            "forecastValue": 23.4,
+            "expectedMinimum": 22.4,
+            "expectedMaximum": 24.5,
+            "confidence": 88.4,
+            "trend": "Improving"
+          },
+          "Next 24 Hours": {
+            "currentValue": 24,
+            "forecastValue": 22.3,
+            "expectedMinimum": 20.6,
+            "expectedMaximum": 24.1,
+            "confidence": 87.5,
+            "trend": "Improving"
+          },
+          "Next 48 Hours": {
+            "currentValue": 24,
+            "forecastValue": 21.4,
+            "expectedMinimum": 19.2,
+            "expectedMaximum": 23.7,
+            "confidence": 86.3,
+            "trend": "Improving"
+          },
+          "Next 72 Hours": {
+            "currentValue": 24,
+            "forecastValue": 22.0,
+            "expectedMinimum": 20.1,
+            "expectedMaximum": 23.9,
+            "confidence": 85.1,
+            "trend": "Improving"
+          },
+          "Next 7 Days": {
+            "currentValue": 24,
+            "forecastValue": 17.5,
+            "expectedMinimum": 12.9,
+            "expectedMaximum": 22.1,
+            "confidence": 80.3,
+            "trend": "Improving"
+          }
+        },
+        "importance": "high",
+        "relatedObjects": [
+          "FCA-0011",
+          "FCA-0012",
+          "FCA-0013",
+          "FCA-0014",
+          "FCA-0015"
+        ],
+        "visualization": {
+          "preferredChart": "Line Chart",
+          "compatibleCharts": [
+            "Line Chart",
+            "Area Chart"
+          ]
+        }
+      },
+      {
+        "id": "FCR-0009-SEC-03",
+        "title": "Expected Changes",
+        "description": "Expected improvements, risks and bottlenecks derived from the forecast trajectory.",
+        "content": {
+          "expectedImprovements": [
+            "Next 6 Hours",
+            "Next 24 Hours",
+            "Next 48 Hours",
+            "Next 72 Hours",
+            "Next 7 Days"
+          ],
+          "expectedRisks": [],
+          "expectedBottlenecks": [
+            "Next 6 Hours",
+            "Next 24 Hours",
+            "Next 48 Hours",
+            "Next 72 Hours",
+            "Next 7 Days"
+          ],
+          "expectedMissionLoad": null,
+          "expectedResourceDemand": null,
+          "expectedRecoveryProgress": -1.7
+        },
+        "importance": "high",
+        "relatedObjects": [],
+        "visualization": {
+          "preferredChart": "Bar Chart",
+          "compatibleCharts": [
+            "Bar Chart"
+          ]
+        }
+      },
+      {
+        "id": "FCR-0009-SEC-04",
+        "title": "AI Support",
+        "description": "Predictions, recommendations and risk assessments supporting this forecast.",
+        "content": {
+          "predictionsUsed": [
+            "PRED-000088",
+            "PRED-000204",
+            "PRED-000228"
+          ],
+          "recommendationsUsed": [
+            "REC-000003",
+            "REC-000005"
+          ],
+          "riskAssessmentsUsed": [
+            "RISK-000009",
+            "RISK-000010"
+          ],
+          "decisionConfidence": 87.5,
+          "forecastConfidence": 87.5
+        },
+        "importance": "medium",
+        "relatedObjects": [
+          "PRED-000088",
+          "PRED-000204",
+          "PRED-000228",
+          "RISK-000009",
+          "RISK-000010"
+        ],
+        "visualization": {
+          "preferredChart": "AI Card",
+          "compatibleCharts": [
+            "AI Card"
+          ]
+        }
+      },
+      {
+        "id": "FCR-0009-SEC-05",
+        "title": "Strategic Outlook",
+        "description": "Forecast trajectory across the next 6 hours, 24 hours, 48 hours and 7 days.",
+        "content": {
+          "next6Hours": 23.4,
+          "next24Hours": 22.3,
+          "next48Hours": 21.4,
+          "next7Days": 17.5,
+          "strategicPriorities": "Maintain Incident Count above benchmark of 25.2",
+          "operationalPriorities": "Projection derived from 3 active AI prediction(s) and current mission/recovery trajectory over the next 24 hours horizon."
+        },
+        "importance": "high",
+        "relatedObjects": [
+          "FCA-0011",
+          "FCA-0012",
+          "FCA-0013",
+          "FCA-0014",
+          "FCA-0015"
+        ],
+        "visualization": {
+          "preferredChart": "Line Chart",
+          "compatibleCharts": [
+            "Line Chart"
+          ]
+        }
+      }
+    ],
+    "recommendations": [
+      {
+        "id": "FCR-0009-REC-01",
+        "title": "Sustain current trajectory for Incident Count",
+        "description": "Projection derived from 3 active AI prediction(s) and current mission/recovery trajectory over the next 24 hours horizon.",
+        "priority": "Medium",
+        "category": "Forecast",
+        "expectedImpact": "Support movement toward target of 21.6",
+        "relatedObjects": [
+          "REC-000003",
+          "REC-000005"
+        ],
+        "sourceReference": "FCA-0012"
+      }
+    ],
+    "attachments": [
+      {
+        "id": "FCR-0009-ATT-01",
+        "type": "forecast",
+        "title": "Incident Count — Next 6 Hours",
+        "referenceId": "FCA-0011",
+        "referenceDataset": "07-analytics",
+        "description": "Forecast analytics record supporting this report."
+      },
+      {
+        "id": "FCR-0009-ATT-02",
+        "type": "forecast",
+        "title": "Incident Count — Next 24 Hours",
+        "referenceId": "FCA-0012",
+        "referenceDataset": "07-analytics",
+        "description": "Forecast analytics record supporting this report."
+      },
+      {
+        "id": "FCR-0009-ATT-03",
+        "type": "forecast",
+        "title": "Incident Count — Next 48 Hours",
+        "referenceId": "FCA-0013",
+        "referenceDataset": "07-analytics",
+        "description": "Forecast analytics record supporting this report."
+      },
+      {
+        "id": "FCR-0009-ATT-04",
+        "type": "forecast",
+        "title": "Incident Count — Next 72 Hours",
+        "referenceId": "FCA-0014",
+        "referenceDataset": "07-analytics",
+        "description": "Forecast analytics record supporting this report."
+      },
+      {
+        "id": "FCR-0009-ATT-05",
+        "type": "forecast",
+        "title": "Incident Count — Next 7 Days",
+        "referenceId": "FCA-0015",
+        "referenceDataset": "07-analytics",
+        "description": "Forecast analytics record supporting this report."
+      }
+    ],
+    "generatedBy": "SVITLO Enterprise Reporting Engine v1.0.0",
+    "lastUpdated": "2026-08-07T21:50:00Z"
+  },
+  {
+    "id": "FCR-0010",
+    "reportNumber": "FCR-0010",
+    "reportVersion": "1.0.0",
+    "reportType": "Forecast Report",
+    "reportCategory": "Forecast",
+    "forecastId": "FCA-0002",
+    "title": "Forecast Report — Infrastructure Health",
+    "summary": "Infrastructure Health forecast at 90.6 (Improving) over Next 24 Hours.",
+    "description": "Projection derived from 3 active AI prediction(s) and current mission/recovery trajectory over the next 24 hours horizon.",
+    "generatedAt": "2026-08-07T21:50:00Z",
+    "reportPeriod": "Custom",
+    "estimatedReadingTime": "2 min",
+    "status": "Generated",
+    "priority": "Medium",
+    "confidence": 86.9,
+    "tags": [
+      "Forecast",
+      "Infrastructure"
+    ],
+    "sourceDatasets": [
+      "06-ai",
+      "07-analytics"
+    ],
+    "relatedObjects": {
+      "forecastAnalyticsIds": [
+        "FCA-0001",
+        "FCA-0002",
+        "FCA-0003",
+        "FCA-0004",
+        "FCA-0005"
+      ],
+      "predictions": [
+        "PRED-000004",
+        "PRED-000005",
+        "PRED-000007"
+      ],
+      "riskAssessments": [
+        "RISK-000009",
+        "RISK-000010"
+      ],
+      "recommendations": [
+        "REC-000022",
+        "REC-000063"
+      ]
+    },
+    "sections": [
+      {
+        "id": "FCR-0010-SEC-01",
+        "title": "Executive Summary",
+        "description": "Forecast objective, current and expected situation for Infrastructure Health.",
+        "content": {
+          "forecastObjective": "Project the trajectory of Infrastructure Health nationwide.",
+          "currentSituation": "Current value 88.5, trend Improving.",
+          "expectedSituation": "Forecast value 90.6 (range 86.7–94.5).",
+          "forecastConfidence": 86.9,
+          "businessImpact": "Projection derived from 3 active AI prediction(s) and current mission/recovery trajectory over the next 24 hours horizon.",
+          "operationalImpact": "Benchmark 84.1, target 95.6."
+        },
+        "importance": "critical",
+        "relatedObjects": [
+          "FCA-0002"
+        ],
+        "visualization": {
+          "preferredChart": "Forecast Card",
+          "compatibleCharts": [
+            "Forecast Card",
+            "Line Chart"
+          ]
+        }
+      },
+      {
+        "id": "FCR-0010-SEC-02",
+        "title": "Forecast Details",
+        "description": "Forecast values across each supported horizon.",
+        "content": {
+          "Next 6 Hours": {
+            "currentValue": 88.5,
+            "forecastValue": 89.2,
+            "expectedMinimum": 86.2,
+            "expectedMaximum": 92.2,
+            "confidence": 87.8,
+            "trend": "Improving"
+          },
+          "Next 24 Hours": {
+            "currentValue": 88.5,
+            "forecastValue": 90.6,
+            "expectedMinimum": 86.7,
+            "expectedMaximum": 94.5,
+            "confidence": 86.9,
+            "trend": "Improving"
+          },
+          "Next 48 Hours": {
+            "currentValue": 88.5,
+            "forecastValue": 91.7,
+            "expectedMinimum": 87.1,
+            "expectedMaximum": 96.3,
+            "confidence": 85.7,
+            "trend": "Improving"
+          },
+          "Next 72 Hours": {
+            "currentValue": 88.5,
+            "forecastValue": 92.5,
+            "expectedMinimum": 87.5,
+            "expectedMaximum": 97.5,
+            "confidence": 84.5,
+            "trend": "Improving"
+          },
+          "Next 7 Days": {
+            "currentValue": 88.5,
+            "forecastValue": 94.0,
+            "expectedMinimum": 88.0,
+            "expectedMaximum": 100.0,
+            "confidence": 79.7,
+            "trend": "Improving"
+          }
+        },
+        "importance": "high",
+        "relatedObjects": [
+          "FCA-0001",
+          "FCA-0002",
+          "FCA-0003",
+          "FCA-0004",
+          "FCA-0005"
+        ],
+        "visualization": {
+          "preferredChart": "Line Chart",
+          "compatibleCharts": [
+            "Line Chart",
+            "Area Chart"
+          ]
+        }
+      },
+      {
+        "id": "FCR-0010-SEC-03",
+        "title": "Expected Changes",
+        "description": "Expected improvements, risks and bottlenecks derived from the forecast trajectory.",
+        "content": {
+          "expectedImprovements": [
+            "Next 6 Hours",
+            "Next 24 Hours",
+            "Next 48 Hours",
+            "Next 72 Hours",
+            "Next 7 Days"
+          ],
+          "expectedRisks": [],
+          "expectedBottlenecks": [],
+          "expectedMissionLoad": null,
+          "expectedResourceDemand": null,
+          "expectedRecoveryProgress": 2.1
+        },
+        "importance": "high",
+        "relatedObjects": [],
+        "visualization": {
+          "preferredChart": "Bar Chart",
+          "compatibleCharts": [
+            "Bar Chart"
+          ]
+        }
+      },
+      {
+        "id": "FCR-0010-SEC-04",
+        "title": "AI Support",
+        "description": "Predictions, recommendations and risk assessments supporting this forecast.",
+        "content": {
+          "predictionsUsed": [
+            "PRED-000004",
+            "PRED-000005",
+            "PRED-000007"
+          ],
+          "recommendationsUsed": [
+            "REC-000022",
+            "REC-000063"
+          ],
+          "riskAssessmentsUsed": [
+            "RISK-000009",
+            "RISK-000010"
+          ],
+          "decisionConfidence": 86.9,
+          "forecastConfidence": 86.9
+        },
+        "importance": "medium",
+        "relatedObjects": [
+          "PRED-000004",
+          "PRED-000005",
+          "PRED-000007",
+          "RISK-000009",
+          "RISK-000010"
+        ],
+        "visualization": {
+          "preferredChart": "AI Card",
+          "compatibleCharts": [
+            "AI Card"
+          ]
+        }
+      },
+      {
+        "id": "FCR-0010-SEC-05",
+        "title": "Strategic Outlook",
+        "description": "Forecast trajectory across the next 6 hours, 24 hours, 48 hours and 7 days.",
+        "content": {
+          "next6Hours": 89.2,
+          "next24Hours": 90.6,
+          "next48Hours": 91.7,
+          "next7Days": 94.0,
+          "strategicPriorities": "Maintain Infrastructure Health above benchmark of 84.1",
+          "operationalPriorities": "Projection derived from 3 active AI prediction(s) and current mission/recovery trajectory over the next 24 hours horizon."
+        },
+        "importance": "high",
+        "relatedObjects": [
+          "FCA-0001",
+          "FCA-0002",
+          "FCA-0003",
+          "FCA-0004",
+          "FCA-0005"
+        ],
+        "visualization": {
+          "preferredChart": "Line Chart",
+          "compatibleCharts": [
+            "Line Chart"
+          ]
+        }
+      }
+    ],
+    "recommendations": [
+      {
+        "id": "FCR-0010-REC-01",
+        "title": "Sustain current trajectory for Infrastructure Health",
+        "description": "Projection derived from 3 active AI prediction(s) and current mission/recovery trajectory over the next 24 hours horizon.",
+        "priority": "Medium",
+        "category": "Forecast",
+        "expectedImpact": "Support movement toward target of 95.6",
+        "relatedObjects": [
+          "REC-000022",
+          "REC-000063"
+        ],
+        "sourceReference": "FCA-0002"
+      }
+    ],
+    "attachments": [
+      {
+        "id": "FCR-0010-ATT-01",
+        "type": "forecast",
+        "title": "Infrastructure Health — Next 6 Hours",
+        "referenceId": "FCA-0001",
+        "referenceDataset": "07-analytics",
+        "description": "Forecast analytics record supporting this report."
+      },
+      {
+        "id": "FCR-0010-ATT-02",
+        "type": "forecast",
+        "title": "Infrastructure Health — Next 24 Hours",
+        "referenceId": "FCA-0002",
+        "referenceDataset": "07-analytics",
+        "description": "Forecast analytics record supporting this report."
+      },
+      {
+        "id": "FCR-0010-ATT-03",
+        "type": "forecast",
+        "title": "Infrastructure Health — Next 48 Hours",
+        "referenceId": "FCA-0003",
+        "referenceDataset": "07-analytics",
+        "description": "Forecast analytics record supporting this report."
+      },
+      {
+        "id": "FCR-0010-ATT-04",
+        "type": "forecast",
+        "title": "Infrastructure Health — Next 72 Hours",
+        "referenceId": "FCA-0004",
+        "referenceDataset": "07-analytics",
+        "description": "Forecast analytics record supporting this report."
+      },
+      {
+        "id": "FCR-0010-ATT-05",
+        "type": "forecast",
+        "title": "Infrastructure Health — Next 7 Days",
+        "referenceId": "FCA-0005",
+        "referenceDataset": "07-analytics",
+        "description": "Forecast analytics record supporting this report."
+      }
+    ],
+    "generatedBy": "SVITLO Enterprise Reporting Engine v1.0.0",
+    "lastUpdated": "2026-08-07T21:50:00Z"
+  },
+  {
+    "id": "FCR-0011",
+    "reportNumber": "FCR-0011",
+    "reportVersion": "1.0.0",
+    "reportType": "Forecast Report",
+    "reportCategory": "Forecast",
+    "forecastId": "FCA-0017",
+    "title": "Forecast Report — Mission Load",
+    "summary": "Mission Load forecast at 38.7 (Improving) over Next 24 Hours.",
+    "description": "Projection derived from 3 active AI prediction(s) and current mission/recovery trajectory over the next 24 hours horizon.",
+    "generatedAt": "2026-08-07T21:50:00Z",
+    "reportPeriod": "Custom",
+    "estimatedReadingTime": "2 min",
+    "status": "Generated",
+    "priority": "Medium",
+    "confidence": 87.3,
+    "tags": [
+      "Forecast",
+      "Infrastructure"
+    ],
+    "sourceDatasets": [
+      "06-ai",
+      "07-analytics"
+    ],
+    "relatedObjects": {
+      "forecastAnalyticsIds": [
+        "FCA-0016",
+        "FCA-0017",
+        "FCA-0018",
+        "FCA-0019",
+        "FCA-0020"
+      ],
+      "predictions": [
+        "PRED-000026",
+        "PRED-000033",
+        "PRED-000152"
+      ],
+      "riskAssessments": [
+        "RISK-000020",
+        "RISK-000021"
+      ],
+      "recommendations": [
+        "REC-000009",
+        "REC-000021"
+      ]
+    },
+    "sections": [
+      {
+        "id": "FCR-0011-SEC-01",
+        "title": "Executive Summary",
+        "description": "Forecast objective, current and expected situation for Mission Load.",
+        "content": {
+          "forecastObjective": "Project the trajectory of Mission Load nationwide.",
+          "currentSituation": "Current value 40, trend Improving.",
+          "expectedSituation": "Forecast value 38.7 (range 36.7–40.7).",
+          "forecastConfidence": 87.3,
+          "businessImpact": "Projection derived from 3 active AI prediction(s) and current mission/recovery trajectory over the next 24 hours horizon.",
+          "operationalImpact": "Benchmark 42.0, target 36.0."
+        },
+        "importance": "critical",
+        "relatedObjects": [
+          "FCA-0017"
+        ],
+        "visualization": {
+          "preferredChart": "Forecast Card",
+          "compatibleCharts": [
+            "Forecast Card",
+            "Line Chart"
+          ]
+        }
+      },
+      {
+        "id": "FCR-0011-SEC-02",
+        "title": "Forecast Details",
+        "description": "Forecast values across each supported horizon.",
+        "content": {
+          "Next 6 Hours": {
+            "currentValue": 40,
+            "forecastValue": 39.4,
+            "expectedMinimum": 37.9,
+            "expectedMaximum": 41.0,
+            "confidence": 88.2,
+            "trend": "Improving"
+          },
+          "Next 24 Hours": {
+            "currentValue": 40,
+            "forecastValue": 38.7,
+            "expectedMinimum": 36.7,
+            "expectedMaximum": 40.7,
+            "confidence": 87.3,
+            "trend": "Improving"
+          },
+          "Next 48 Hours": {
+            "currentValue": 40,
+            "forecastValue": 37.1,
+            "expectedMinimum": 34.1,
+            "expectedMaximum": 40.0,
+            "confidence": 86.1,
+            "trend": "Improving"
+          },
+          "Next 72 Hours": {
+            "currentValue": 40,
+            "forecastValue": 38.3,
+            "expectedMinimum": 36.0,
+            "expectedMaximum": 40.5,
+            "confidence": 84.9,
+            "trend": "Improving"
+          },
+          "Next 7 Days": {
+            "currentValue": 40,
+            "forecastValue": 36.6,
+            "expectedMinimum": 33.4,
+            "expectedMaximum": 39.8,
+            "confidence": 80.1,
+            "trend": "Improving"
+          }
+        },
+        "importance": "high",
+        "relatedObjects": [
+          "FCA-0016",
+          "FCA-0017",
+          "FCA-0018",
+          "FCA-0019",
+          "FCA-0020"
+        ],
+        "visualization": {
+          "preferredChart": "Line Chart",
+          "compatibleCharts": [
+            "Line Chart",
+            "Area Chart"
+          ]
+        }
+      },
+      {
+        "id": "FCR-0011-SEC-03",
+        "title": "Expected Changes",
+        "description": "Expected improvements, risks and bottlenecks derived from the forecast trajectory.",
+        "content": {
+          "expectedImprovements": [
+            "Next 6 Hours",
+            "Next 24 Hours",
+            "Next 48 Hours",
+            "Next 72 Hours",
+            "Next 7 Days"
+          ],
+          "expectedRisks": [],
+          "expectedBottlenecks": [
+            "Next 6 Hours",
+            "Next 24 Hours",
+            "Next 48 Hours",
+            "Next 72 Hours",
+            "Next 7 Days"
+          ],
+          "expectedMissionLoad": null,
+          "expectedResourceDemand": null,
+          "expectedRecoveryProgress": -1.3
+        },
+        "importance": "high",
+        "relatedObjects": [],
+        "visualization": {
+          "preferredChart": "Bar Chart",
+          "compatibleCharts": [
+            "Bar Chart"
+          ]
+        }
+      },
+      {
+        "id": "FCR-0011-SEC-04",
+        "title": "AI Support",
+        "description": "Predictions, recommendations and risk assessments supporting this forecast.",
+        "content": {
+          "predictionsUsed": [
+            "PRED-000026",
+            "PRED-000033",
+            "PRED-000152"
+          ],
+          "recommendationsUsed": [
+            "REC-000009",
+            "REC-000021"
+          ],
+          "riskAssessmentsUsed": [
+            "RISK-000020",
+            "RISK-000021"
+          ],
+          "decisionConfidence": 87.3,
+          "forecastConfidence": 87.3
+        },
+        "importance": "medium",
+        "relatedObjects": [
+          "PRED-000026",
+          "PRED-000033",
+          "PRED-000152",
+          "RISK-000020",
+          "RISK-000021"
+        ],
+        "visualization": {
+          "preferredChart": "AI Card",
+          "compatibleCharts": [
+            "AI Card"
+          ]
+        }
+      },
+      {
+        "id": "FCR-0011-SEC-05",
+        "title": "Strategic Outlook",
+        "description": "Forecast trajectory across the next 6 hours, 24 hours, 48 hours and 7 days.",
+        "content": {
+          "next6Hours": 39.4,
+          "next24Hours": 38.7,
+          "next48Hours": 37.1,
+          "next7Days": 36.6,
+          "strategicPriorities": "Maintain Mission Load above benchmark of 42.0",
+          "operationalPriorities": "Projection derived from 3 active AI prediction(s) and current mission/recovery trajectory over the next 24 hours horizon."
+        },
+        "importance": "high",
+        "relatedObjects": [
+          "FCA-0016",
+          "FCA-0017",
+          "FCA-0018",
+          "FCA-0019",
+          "FCA-0020"
+        ],
+        "visualization": {
+          "preferredChart": "Line Chart",
+          "compatibleCharts": [
+            "Line Chart"
+          ]
+        }
+      }
+    ],
+    "recommendations": [
+      {
+        "id": "FCR-0011-REC-01",
+        "title": "Sustain current trajectory for Mission Load",
+        "description": "Projection derived from 3 active AI prediction(s) and current mission/recovery trajectory over the next 24 hours horizon.",
+        "priority": "Medium",
+        "category": "Forecast",
+        "expectedImpact": "Support movement toward target of 36.0",
+        "relatedObjects": [
+          "REC-000009",
+          "REC-000021"
+        ],
+        "sourceReference": "FCA-0017"
+      }
+    ],
+    "attachments": [
+      {
+        "id": "FCR-0011-ATT-01",
+        "type": "forecast",
+        "title": "Mission Load — Next 6 Hours",
+        "referenceId": "FCA-0016",
+        "referenceDataset": "07-analytics",
+        "description": "Forecast analytics record supporting this report."
+      },
+      {
+        "id": "FCR-0011-ATT-02",
+        "type": "forecast",
+        "title": "Mission Load — Next 24 Hours",
+        "referenceId": "FCA-0017",
+        "referenceDataset": "07-analytics",
+        "description": "Forecast analytics record supporting this report."
+      },
+      {
+        "id": "FCR-0011-ATT-03",
+        "type": "forecast",
+        "title": "Mission Load — Next 48 Hours",
+        "referenceId": "FCA-0018",
+        "referenceDataset": "07-analytics",
+        "description": "Forecast analytics record supporting this report."
+      },
+      {
+        "id": "FCR-0011-ATT-04",
+        "type": "forecast",
+        "title": "Mission Load — Next 72 Hours",
+        "referenceId": "FCA-0019",
+        "referenceDataset": "07-analytics",
+        "description": "Forecast analytics record supporting this report."
+      },
+      {
+        "id": "FCR-0011-ATT-05",
+        "type": "forecast",
+        "title": "Mission Load — Next 7 Days",
+        "referenceId": "FCA-0020",
+        "referenceDataset": "07-analytics",
+        "description": "Forecast analytics record supporting this report."
+      }
+    ],
+    "generatedBy": "SVITLO Enterprise Reporting Engine v1.0.0",
+    "lastUpdated": "2026-08-07T21:50:00Z"
+  },
+  {
+    "id": "FCR-0012",
+    "reportNumber": "FCR-0012",
+    "reportVersion": "1.0.0",
+    "reportType": "Forecast Report",
+    "reportCategory": "Forecast",
+    "forecastId": "FCA-0067",
+    "title": "Forecast Report — Operational Readiness",
+    "summary": "Operational Readiness forecast at 88.6 (Improving) over Next 24 Hours.",
+    "description": "Projection derived from 3 active AI prediction(s) and current mission/recovery trajectory over the next 24 hours horizon.",
+    "generatedAt": "2026-08-07T21:50:00Z",
+    "reportPeriod": "Custom",
+    "estimatedReadingTime": "2 min",
+    "status": "Generated",
+    "priority": "Medium",
+    "confidence": 87.5,
+    "tags": [
+      "Forecast",
+      "Infrastructure"
+    ],
+    "sourceDatasets": [
+      "06-ai",
+      "07-analytics"
+    ],
+    "relatedObjects": {
+      "forecastAnalyticsIds": [
+        "FCA-0066",
+        "FCA-0067",
+        "FCA-0068",
+        "FCA-0069",
+        "FCA-0070"
+      ],
+      "predictions": [
+        "PRED-000026",
+        "PRED-000033",
+        "PRED-000037"
+      ],
+      "riskAssessments": [
+        "RISK-000020",
+        "RISK-000021"
+      ],
+      "recommendations": [
+        "REC-000009",
+        "REC-000021"
+      ]
+    },
+    "sections": [
+      {
+        "id": "FCR-0012-SEC-01",
+        "title": "Executive Summary",
+        "description": "Forecast objective, current and expected situation for Operational Readiness.",
+        "content": {
+          "forecastObjective": "Project the trajectory of Operational Readiness nationwide.",
+          "currentSituation": "Current value 86.5, trend Improving.",
+          "expectedSituation": "Forecast value 88.6 (range 84.8–92.4).",
+          "forecastConfidence": 87.5,
+          "businessImpact": "Projection derived from 3 active AI prediction(s) and current mission/recovery trajectory over the next 24 hours horizon.",
+          "operationalImpact": "Benchmark 82.1, target 93.4."
+        },
+        "importance": "critical",
+        "relatedObjects": [
+          "FCA-0067"
+        ],
+        "visualization": {
+          "preferredChart": "Forecast Card",
+          "compatibleCharts": [
+            "Forecast Card",
+            "Line Chart"
+          ]
+        }
+      },
+      {
+        "id": "FCR-0012-SEC-02",
+        "title": "Forecast Details",
+        "description": "Forecast values across each supported horizon.",
+        "content": {
+          "Next 6 Hours": {
+            "currentValue": 86.5,
+            "forecastValue": 87.1,
+            "expectedMinimum": 84.2,
+            "expectedMaximum": 90.0,
+            "confidence": 88.4,
+            "trend": "Improving"
+          },
+          "Next 24 Hours": {
+            "currentValue": 86.5,
+            "forecastValue": 88.6,
+            "expectedMinimum": 84.8,
+            "expectedMaximum": 92.4,
+            "confidence": 87.5,
+            "trend": "Improving"
+          },
+          "Next 48 Hours": {
+            "currentValue": 86.5,
+            "forecastValue": 89.4,
+            "expectedMinimum": 85.0,
+            "expectedMaximum": 93.8,
+            "confidence": 86.3,
+            "trend": "Improving"
+          },
+          "Next 72 Hours": {
+            "currentValue": 86.5,
+            "forecastValue": 89.3,
+            "expectedMinimum": 85.0,
+            "expectedMaximum": 93.6,
+            "confidence": 85.1,
+            "trend": "Improving"
+          },
+          "Next 7 Days": {
+            "currentValue": 86.5,
+            "forecastValue": 89.5,
+            "expectedMinimum": 85.1,
+            "expectedMaximum": 93.9,
+            "confidence": 80.3,
+            "trend": "Improving"
+          }
+        },
+        "importance": "high",
+        "relatedObjects": [
+          "FCA-0066",
+          "FCA-0067",
+          "FCA-0068",
+          "FCA-0069",
+          "FCA-0070"
+        ],
+        "visualization": {
+          "preferredChart": "Line Chart",
+          "compatibleCharts": [
+            "Line Chart",
+            "Area Chart"
+          ]
+        }
+      },
+      {
+        "id": "FCR-0012-SEC-03",
+        "title": "Expected Changes",
+        "description": "Expected improvements, risks and bottlenecks derived from the forecast trajectory.",
+        "content": {
+          "expectedImprovements": [
+            "Next 6 Hours",
+            "Next 24 Hours",
+            "Next 48 Hours",
+            "Next 72 Hours",
+            "Next 7 Days"
+          ],
+          "expectedRisks": [],
+          "expectedBottlenecks": [],
+          "expectedMissionLoad": null,
+          "expectedResourceDemand": null,
+          "expectedRecoveryProgress": 2.1
+        },
+        "importance": "high",
+        "relatedObjects": [],
+        "visualization": {
+          "preferredChart": "Bar Chart",
+          "compatibleCharts": [
+            "Bar Chart"
+          ]
+        }
+      },
+      {
+        "id": "FCR-0012-SEC-04",
+        "title": "AI Support",
+        "description": "Predictions, recommendations and risk assessments supporting this forecast.",
+        "content": {
+          "predictionsUsed": [
+            "PRED-000026",
+            "PRED-000033",
+            "PRED-000037"
+          ],
+          "recommendationsUsed": [
+            "REC-000009",
+            "REC-000021"
+          ],
+          "riskAssessmentsUsed": [
+            "RISK-000020",
+            "RISK-000021"
+          ],
+          "decisionConfidence": 87.5,
+          "forecastConfidence": 87.5
+        },
+        "importance": "medium",
+        "relatedObjects": [
+          "PRED-000026",
+          "PRED-000033",
+          "PRED-000037",
+          "RISK-000020",
+          "RISK-000021"
+        ],
+        "visualization": {
+          "preferredChart": "AI Card",
+          "compatibleCharts": [
+            "AI Card"
+          ]
+        }
+      },
+      {
+        "id": "FCR-0012-SEC-05",
+        "title": "Strategic Outlook",
+        "description": "Forecast trajectory across the next 6 hours, 24 hours, 48 hours and 7 days.",
+        "content": {
+          "next6Hours": 87.1,
+          "next24Hours": 88.6,
+          "next48Hours": 89.4,
+          "next7Days": 89.5,
+          "strategicPriorities": "Maintain Operational Readiness above benchmark of 82.1",
+          "operationalPriorities": "Projection derived from 3 active AI prediction(s) and current mission/recovery trajectory over the next 24 hours horizon."
+        },
+        "importance": "high",
+        "relatedObjects": [
+          "FCA-0066",
+          "FCA-0067",
+          "FCA-0068",
+          "FCA-0069",
+          "FCA-0070"
+        ],
+        "visualization": {
+          "preferredChart": "Line Chart",
+          "compatibleCharts": [
+            "Line Chart"
+          ]
+        }
+      }
+    ],
+    "recommendations": [
+      {
+        "id": "FCR-0012-REC-01",
+        "title": "Sustain current trajectory for Operational Readiness",
+        "description": "Projection derived from 3 active AI prediction(s) and current mission/recovery trajectory over the next 24 hours horizon.",
+        "priority": "Medium",
+        "category": "Forecast",
+        "expectedImpact": "Support movement toward target of 93.4",
+        "relatedObjects": [
+          "REC-000009",
+          "REC-000021"
+        ],
+        "sourceReference": "FCA-0067"
+      }
+    ],
+    "attachments": [
+      {
+        "id": "FCR-0012-ATT-01",
+        "type": "forecast",
+        "title": "Operational Readiness — Next 6 Hours",
+        "referenceId": "FCA-0066",
+        "referenceDataset": "07-analytics",
+        "description": "Forecast analytics record supporting this report."
+      },
+      {
+        "id": "FCR-0012-ATT-02",
+        "type": "forecast",
+        "title": "Operational Readiness — Next 24 Hours",
+        "referenceId": "FCA-0067",
+        "referenceDataset": "07-analytics",
+        "description": "Forecast analytics record supporting this report."
+      },
+      {
+        "id": "FCR-0012-ATT-03",
+        "type": "forecast",
+        "title": "Operational Readiness — Next 48 Hours",
+        "referenceId": "FCA-0068",
+        "referenceDataset": "07-analytics",
+        "description": "Forecast analytics record supporting this report."
+      },
+      {
+        "id": "FCR-0012-ATT-04",
+        "type": "forecast",
+        "title": "Operational Readiness — Next 72 Hours",
+        "referenceId": "FCA-0069",
+        "referenceDataset": "07-analytics",
+        "description": "Forecast analytics record supporting this report."
+      },
+      {
+        "id": "FCR-0012-ATT-05",
+        "type": "forecast",
+        "title": "Operational Readiness — Next 7 Days",
+        "referenceId": "FCA-0070",
+        "referenceDataset": "07-analytics",
+        "description": "Forecast analytics record supporting this report."
+      }
+    ],
+    "generatedBy": "SVITLO Enterprise Reporting Engine v1.0.0",
+    "lastUpdated": "2026-08-07T21:50:00Z"
+  },
+  {
+    "id": "FCR-0013",
+    "reportNumber": "FCR-0013",
+    "reportVersion": "1.0.0",
+    "reportType": "Forecast Report",
+    "reportCategory": "Forecast",
+    "forecastId": "FCA-0037",
+    "title": "Forecast Report — Population Risk",
+    "summary": "Population Risk forecast at 47.6 (Improving) over Next 24 Hours.",
+    "description": "Projection derived from 3 active AI prediction(s) and current mission/recovery trajectory over the next 24 hours horizon.",
+    "generatedAt": "2026-08-07T21:50:00Z",
+    "reportPeriod": "Custom",
+    "estimatedReadingTime": "2 min",
+    "status": "Generated",
+    "priority": "Medium",
+    "confidence": 89.9,
+    "tags": [
+      "Forecast",
+      "Infrastructure"
+    ],
+    "sourceDatasets": [
+      "06-ai",
+      "07-analytics"
+    ],
+    "relatedObjects": {
+      "forecastAnalyticsIds": [
+        "FCA-0036",
+        "FCA-0037",
+        "FCA-0038",
+        "FCA-0039",
+        "FCA-0040"
+      ],
+      "predictions": [
+        "PRED-000001",
+        "PRED-000016",
+        "PRED-000018"
+      ],
+      "riskAssessments": [
+        "RISK-000001",
+        "RISK-000002"
+      ],
+      "recommendations": [
+        "REC-000080"
+      ]
+    },
+    "sections": [
+      {
+        "id": "FCR-0013-SEC-01",
+        "title": "Executive Summary",
+        "description": "Forecast objective, current and expected situation for Population Risk.",
+        "content": {
+          "forecastObjective": "Project the trajectory of Population Risk nationwide.",
+          "currentSituation": "Current value 48.7, trend Improving.",
+          "expectedSituation": "Forecast value 47.6 (range 45.5–49.7).",
+          "forecastConfidence": 89.9,
+          "businessImpact": "Projection derived from 3 active AI prediction(s) and current mission/recovery trajectory over the next 24 hours horizon.",
+          "operationalImpact": "Benchmark 51.1, target 43.8."
+        },
+        "importance": "critical",
+        "relatedObjects": [
+          "FCA-0037"
+        ],
+        "visualization": {
+          "preferredChart": "Forecast Card",
+          "compatibleCharts": [
+            "Forecast Card",
+            "Line Chart"
+          ]
+        }
+      },
+      {
+        "id": "FCR-0013-SEC-02",
+        "title": "Forecast Details",
+        "description": "Forecast values across each supported horizon.",
+        "content": {
+          "Next 6 Hours": {
+            "currentValue": 48.7,
+            "forecastValue": 47.5,
+            "expectedMinimum": 45.4,
+            "expectedMaximum": 49.7,
+            "confidence": 90.8,
+            "trend": "Improving"
+          },
+          "Next 24 Hours": {
+            "currentValue": 48.7,
+            "forecastValue": 47.6,
+            "expectedMinimum": 45.5,
+            "expectedMaximum": 49.7,
+            "confidence": 89.9,
+            "trend": "Improving"
+          },
+          "Next 48 Hours": {
+            "currentValue": 48.7,
+            "forecastValue": 46.8,
+            "expectedMinimum": 44.3,
+            "expectedMaximum": 49.4,
+            "confidence": 88.7,
+            "trend": "Improving"
+          },
+          "Next 72 Hours": {
+            "currentValue": 48.7,
+            "forecastValue": 46.6,
+            "expectedMinimum": 43.8,
+            "expectedMaximum": 49.3,
+            "confidence": 87.5,
+            "trend": "Improving"
+          },
+          "Next 7 Days": {
+            "currentValue": 48.7,
+            "forecastValue": 45.9,
+            "expectedMinimum": 42.7,
+            "expectedMaximum": 49.0,
+            "confidence": 82.7,
+            "trend": "Improving"
+          }
+        },
+        "importance": "high",
+        "relatedObjects": [
+          "FCA-0036",
+          "FCA-0037",
+          "FCA-0038",
+          "FCA-0039",
+          "FCA-0040"
+        ],
+        "visualization": {
+          "preferredChart": "Line Chart",
+          "compatibleCharts": [
+            "Line Chart",
+            "Area Chart"
+          ]
+        }
+      },
+      {
+        "id": "FCR-0013-SEC-03",
+        "title": "Expected Changes",
+        "description": "Expected improvements, risks and bottlenecks derived from the forecast trajectory.",
+        "content": {
+          "expectedImprovements": [
+            "Next 6 Hours",
+            "Next 24 Hours",
+            "Next 48 Hours",
+            "Next 72 Hours",
+            "Next 7 Days"
+          ],
+          "expectedRisks": [],
+          "expectedBottlenecks": [
+            "Next 6 Hours",
+            "Next 24 Hours",
+            "Next 48 Hours",
+            "Next 72 Hours",
+            "Next 7 Days"
+          ],
+          "expectedMissionLoad": null,
+          "expectedResourceDemand": null,
+          "expectedRecoveryProgress": -1.1
+        },
+        "importance": "high",
+        "relatedObjects": [],
+        "visualization": {
+          "preferredChart": "Bar Chart",
+          "compatibleCharts": [
+            "Bar Chart"
+          ]
+        }
+      },
+      {
+        "id": "FCR-0013-SEC-04",
+        "title": "AI Support",
+        "description": "Predictions, recommendations and risk assessments supporting this forecast.",
+        "content": {
+          "predictionsUsed": [
+            "PRED-000001",
+            "PRED-000016",
+            "PRED-000018"
+          ],
+          "recommendationsUsed": [
+            "REC-000080"
+          ],
+          "riskAssessmentsUsed": [
+            "RISK-000001",
+            "RISK-000002"
+          ],
+          "decisionConfidence": 89.9,
+          "forecastConfidence": 89.9
+        },
+        "importance": "medium",
+        "relatedObjects": [
+          "PRED-000001",
+          "PRED-000016",
+          "PRED-000018",
+          "RISK-000001",
+          "RISK-000002"
+        ],
+        "visualization": {
+          "preferredChart": "AI Card",
+          "compatibleCharts": [
+            "AI Card"
+          ]
+        }
+      },
+      {
+        "id": "FCR-0013-SEC-05",
+        "title": "Strategic Outlook",
+        "description": "Forecast trajectory across the next 6 hours, 24 hours, 48 hours and 7 days.",
+        "content": {
+          "next6Hours": 47.5,
+          "next24Hours": 47.6,
+          "next48Hours": 46.8,
+          "next7Days": 45.9,
+          "strategicPriorities": "Maintain Population Risk above benchmark of 51.1",
+          "operationalPriorities": "Projection derived from 3 active AI prediction(s) and current mission/recovery trajectory over the next 24 hours horizon."
+        },
+        "importance": "high",
+        "relatedObjects": [
+          "FCA-0036",
+          "FCA-0037",
+          "FCA-0038",
+          "FCA-0039",
+          "FCA-0040"
+        ],
+        "visualization": {
+          "preferredChart": "Line Chart",
+          "compatibleCharts": [
+            "Line Chart"
+          ]
+        }
+      }
+    ],
+    "recommendations": [
+      {
+        "id": "FCR-0013-REC-01",
+        "title": "Sustain current trajectory for Population Risk",
+        "description": "Projection derived from 3 active AI prediction(s) and current mission/recovery trajectory over the next 24 hours horizon.",
+        "priority": "Medium",
+        "category": "Forecast",
+        "expectedImpact": "Support movement toward target of 43.8",
+        "relatedObjects": [
+          "REC-000080"
+        ],
+        "sourceReference": "FCA-0037"
+      }
+    ],
+    "attachments": [
+      {
+        "id": "FCR-0013-ATT-01",
+        "type": "forecast",
+        "title": "Population Risk — Next 6 Hours",
+        "referenceId": "FCA-0036",
+        "referenceDataset": "07-analytics",
+        "description": "Forecast analytics record supporting this report."
+      },
+      {
+        "id": "FCR-0013-ATT-02",
+        "type": "forecast",
+        "title": "Population Risk — Next 24 Hours",
+        "referenceId": "FCA-0037",
+        "referenceDataset": "07-analytics",
+        "description": "Forecast analytics record supporting this report."
+      },
+      {
+        "id": "FCR-0013-ATT-03",
+        "type": "forecast",
+        "title": "Population Risk — Next 48 Hours",
+        "referenceId": "FCA-0038",
+        "referenceDataset": "07-analytics",
+        "description": "Forecast analytics record supporting this report."
+      },
+      {
+        "id": "FCR-0013-ATT-04",
+        "type": "forecast",
+        "title": "Population Risk — Next 72 Hours",
+        "referenceId": "FCA-0039",
+        "referenceDataset": "07-analytics",
+        "description": "Forecast analytics record supporting this report."
+      },
+      {
+        "id": "FCR-0013-ATT-05",
+        "type": "forecast",
+        "title": "Population Risk — Next 7 Days",
+        "referenceId": "FCA-0040",
+        "referenceDataset": "07-analytics",
+        "description": "Forecast analytics record supporting this report."
+      }
+    ],
+    "generatedBy": "SVITLO Enterprise Reporting Engine v1.0.0",
+    "lastUpdated": "2026-08-07T21:50:00Z"
+  },
+  {
+    "id": "FCR-0014",
+    "reportNumber": "FCR-0014",
+    "reportVersion": "1.0.0",
+    "reportType": "Forecast Report",
+    "reportCategory": "Forecast",
+    "forecastId": "FCA-0022",
+    "title": "Forecast Report — Recovery Progress",
+    "summary": "Recovery Progress forecast at 50.0 (Improving) over Next 24 Hours.",
+    "description": "Projection derived from 3 active AI prediction(s) and current mission/recovery trajectory over the next 24 hours horizon.",
+    "generatedAt": "2026-08-07T21:50:00Z",
+    "reportPeriod": "Custom",
+    "estimatedReadingTime": "2 min",
+    "status": "Generated",
+    "priority": "Medium",
+    "confidence": 87.2,
+    "tags": [
+      "Forecast",
+      "Infrastructure"
+    ],
+    "sourceDatasets": [
+      "06-ai",
+      "07-analytics"
+    ],
+    "relatedObjects": {
+      "forecastAnalyticsIds": [
+        "FCA-0021",
+        "FCA-0022",
+        "FCA-0023",
+        "FCA-0024",
+        "FCA-0025"
+      ],
+      "predictions": [
+        "PRED-000037",
+        "PRED-000096",
+        "PRED-000103"
+      ],
+      "riskAssessments": [
+        "RISK-000020",
+        "RISK-000021"
+      ],
+      "recommendations": [
+        "REC-000004",
+        "REC-000005"
+      ]
+    },
+    "sections": [
+      {
+        "id": "FCR-0014-SEC-01",
+        "title": "Executive Summary",
+        "description": "Forecast objective, current and expected situation for Recovery Progress.",
+        "content": {
+          "forecastObjective": "Project the trajectory of Recovery Progress nationwide.",
+          "currentSituation": "Current value 47.6, trend Improving.",
+          "expectedSituation": "Forecast value 50.0 (range 47.1–52.9).",
+          "forecastConfidence": 87.2,
+          "businessImpact": "Projection derived from 3 active AI prediction(s) and current mission/recovery trajectory over the next 24 hours horizon.",
+          "operationalImpact": "Benchmark 45.2, target 51.4."
+        },
+        "importance": "critical",
+        "relatedObjects": [
+          "FCA-0022"
+        ],
+        "visualization": {
+          "preferredChart": "Forecast Card",
+          "compatibleCharts": [
+            "Forecast Card",
+            "Line Chart"
+          ]
+        }
+      },
+      {
+        "id": "FCR-0014-SEC-02",
+        "title": "Forecast Details",
+        "description": "Forecast values across each supported horizon.",
+        "content": {
+          "Next 6 Hours": {
+            "currentValue": 47.6,
+            "forecastValue": 48.3,
+            "expectedMinimum": 46.4,
+            "expectedMaximum": 50.2,
+            "confidence": 88.1,
+            "trend": "Improving"
+          },
+          "Next 24 Hours": {
+            "currentValue": 47.6,
+            "forecastValue": 50.0,
+            "expectedMinimum": 47.1,
+            "expectedMaximum": 52.9,
+            "confidence": 87.2,
+            "trend": "Improving"
+          },
+          "Next 48 Hours": {
+            "currentValue": 47.6,
+            "forecastValue": 51.1,
+            "expectedMinimum": 47.6,
+            "expectedMaximum": 54.6,
+            "confidence": 86.0,
+            "trend": "Improving"
+          },
+          "Next 72 Hours": {
+            "currentValue": 47.6,
+            "forecastValue": 50.8,
+            "expectedMinimum": 47.5,
+            "expectedMaximum": 54.1,
+            "confidence": 84.8,
+            "trend": "Improving"
+          },
+          "Next 7 Days": {
+            "currentValue": 47.6,
+            "forecastValue": 51.5,
+            "expectedMinimum": 47.7,
+            "expectedMaximum": 55.3,
+            "confidence": 80.0,
+            "trend": "Improving"
+          }
+        },
+        "importance": "high",
+        "relatedObjects": [
+          "FCA-0021",
+          "FCA-0022",
+          "FCA-0023",
+          "FCA-0024",
+          "FCA-0025"
+        ],
+        "visualization": {
+          "preferredChart": "Line Chart",
+          "compatibleCharts": [
+            "Line Chart",
+            "Area Chart"
+          ]
+        }
+      },
+      {
+        "id": "FCR-0014-SEC-03",
+        "title": "Expected Changes",
+        "description": "Expected improvements, risks and bottlenecks derived from the forecast trajectory.",
+        "content": {
+          "expectedImprovements": [
+            "Next 6 Hours",
+            "Next 24 Hours",
+            "Next 48 Hours",
+            "Next 72 Hours",
+            "Next 7 Days"
+          ],
+          "expectedRisks": [],
+          "expectedBottlenecks": [],
+          "expectedMissionLoad": null,
+          "expectedResourceDemand": null,
+          "expectedRecoveryProgress": 2.4
+        },
+        "importance": "high",
+        "relatedObjects": [],
+        "visualization": {
+          "preferredChart": "Bar Chart",
+          "compatibleCharts": [
+            "Bar Chart"
+          ]
+        }
+      },
+      {
+        "id": "FCR-0014-SEC-04",
+        "title": "AI Support",
+        "description": "Predictions, recommendations and risk assessments supporting this forecast.",
+        "content": {
+          "predictionsUsed": [
+            "PRED-000037",
+            "PRED-000096",
+            "PRED-000103"
+          ],
+          "recommendationsUsed": [
+            "REC-000004",
+            "REC-000005"
+          ],
+          "riskAssessmentsUsed": [
+            "RISK-000020",
+            "RISK-000021"
+          ],
+          "decisionConfidence": 87.2,
+          "forecastConfidence": 87.2
+        },
+        "importance": "medium",
+        "relatedObjects": [
+          "PRED-000037",
+          "PRED-000096",
+          "PRED-000103",
+          "RISK-000020",
+          "RISK-000021"
+        ],
+        "visualization": {
+          "preferredChart": "AI Card",
+          "compatibleCharts": [
+            "AI Card"
+          ]
+        }
+      },
+      {
+        "id": "FCR-0014-SEC-05",
+        "title": "Strategic Outlook",
+        "description": "Forecast trajectory across the next 6 hours, 24 hours, 48 hours and 7 days.",
+        "content": {
+          "next6Hours": 48.3,
+          "next24Hours": 50.0,
+          "next48Hours": 51.1,
+          "next7Days": 51.5,
+          "strategicPriorities": "Maintain Recovery Progress above benchmark of 45.2",
+          "operationalPriorities": "Projection derived from 3 active AI prediction(s) and current mission/recovery trajectory over the next 24 hours horizon."
+        },
+        "importance": "high",
+        "relatedObjects": [
+          "FCA-0021",
+          "FCA-0022",
+          "FCA-0023",
+          "FCA-0024",
+          "FCA-0025"
+        ],
+        "visualization": {
+          "preferredChart": "Line Chart",
+          "compatibleCharts": [
+            "Line Chart"
+          ]
+        }
+      }
+    ],
+    "recommendations": [
+      {
+        "id": "FCR-0014-REC-01",
+        "title": "Sustain current trajectory for Recovery Progress",
+        "description": "Projection derived from 3 active AI prediction(s) and current mission/recovery trajectory over the next 24 hours horizon.",
+        "priority": "Medium",
+        "category": "Forecast",
+        "expectedImpact": "Support movement toward target of 51.4",
+        "relatedObjects": [
+          "REC-000004",
+          "REC-000005"
+        ],
+        "sourceReference": "FCA-0022"
+      }
+    ],
+    "attachments": [
+      {
+        "id": "FCR-0014-ATT-01",
+        "type": "forecast",
+        "title": "Recovery Progress — Next 6 Hours",
+        "referenceId": "FCA-0021",
+        "referenceDataset": "07-analytics",
+        "description": "Forecast analytics record supporting this report."
+      },
+      {
+        "id": "FCR-0014-ATT-02",
+        "type": "forecast",
+        "title": "Recovery Progress — Next 24 Hours",
+        "referenceId": "FCA-0022",
+        "referenceDataset": "07-analytics",
+        "description": "Forecast analytics record supporting this report."
+      },
+      {
+        "id": "FCR-0014-ATT-03",
+        "type": "forecast",
+        "title": "Recovery Progress — Next 48 Hours",
+        "referenceId": "FCA-0023",
+        "referenceDataset": "07-analytics",
+        "description": "Forecast analytics record supporting this report."
+      },
+      {
+        "id": "FCR-0014-ATT-04",
+        "type": "forecast",
+        "title": "Recovery Progress — Next 72 Hours",
+        "referenceId": "FCA-0024",
+        "referenceDataset": "07-analytics",
+        "description": "Forecast analytics record supporting this report."
+      },
+      {
+        "id": "FCR-0014-ATT-05",
+        "type": "forecast",
+        "title": "Recovery Progress — Next 7 Days",
+        "referenceId": "FCA-0025",
+        "referenceDataset": "07-analytics",
+        "description": "Forecast analytics record supporting this report."
+      }
+    ],
+    "generatedBy": "SVITLO Enterprise Reporting Engine v1.0.0",
+    "lastUpdated": "2026-08-07T21:50:00Z"
+  }
+]

@@ -1,0 +1,1692 @@
+[
+  {
+    "id": "CTA-001",
+    "cityId": "CTY-CHE",
+    "cityName": "Chernihiv",
+    "region": "North",
+    "population": 285234,
+    "overallHealth": 88.8,
+    "overallRisk": 41.4,
+    "overallReadiness": 72.8,
+    "overallConfidence": 90.0,
+    "status": "Stable",
+    "trend": "Improving",
+    "benchmark": 82.0,
+    "target": 90.0,
+    "change24Hours": -0.4,
+    "change7Days": -0.2,
+    "change30Days": 2.9,
+    "history": [
+      {
+        "timestamp": "2026-08-06T23:00:00Z",
+        "value": 91.2
+      },
+      {
+        "timestamp": "2026-08-07T01:00:00Z",
+        "value": 92.9
+      },
+      {
+        "timestamp": "2026-08-07T03:00:00Z",
+        "value": 91.5
+      },
+      {
+        "timestamp": "2026-08-07T05:00:00Z",
+        "value": 90.3
+      },
+      {
+        "timestamp": "2026-08-07T07:00:00Z",
+        "value": 90.1
+      },
+      {
+        "timestamp": "2026-08-07T09:00:00Z",
+        "value": 88.1
+      },
+      {
+        "timestamp": "2026-08-07T11:00:00Z",
+        "value": 88.0
+      },
+      {
+        "timestamp": "2026-08-07T13:00:00Z",
+        "value": 88.9
+      },
+      {
+        "timestamp": "2026-08-07T15:00:00Z",
+        "value": 86.7
+      },
+      {
+        "timestamp": "2026-08-07T17:00:00Z",
+        "value": 87.4
+      },
+      {
+        "timestamp": "2026-08-07T19:00:00Z",
+        "value": 87.7
+      },
+      {
+        "timestamp": "2026-08-07T21:00:00Z",
+        "value": 88.8
+      }
+    ],
+    "infrastructureSummary": {
+      "totalAssets": 17,
+      "healthyAssets": 15,
+      "damagedAssets": 1,
+      "destroyedAssets": 1,
+      "operationalAssets": 15,
+      "infrastructureAvailability": 87.0,
+      "infrastructureHealth": 88.8
+    },
+    "energySummary": {
+      "energyProducedMWh": 1737.9,
+      "energyConsumedMWh": 1313.7,
+      "energyLostMWh": 175.7,
+      "energyRestoredMWh": 768.9,
+      "gridStability": 88.4,
+      "averageLoadMW": 324.9,
+      "peakLoadMW": 499.1,
+      "fuelAvailability": 87.3,
+      "batteryCapacity": 69.1
+    },
+    "incidentSummary": {
+      "activeIncidents": 2,
+      "resolvedIncidents": 2,
+      "criticalIncidents": 0,
+      "averageSeverity": 41.4,
+      "incidentGrowth": 0.7,
+      "averageResolutionTimeMinutes": 97.5
+    },
+    "missionSummary": {
+      "activeMissions": 3,
+      "completedMissions": 2,
+      "missionSuccessRate": 100.0,
+      "missionDelay": 0.1,
+      "averageResponseTimeMinutes": 20.0,
+      "averageRecoveryTimeMinutes": 97.5,
+      "resourcesAssigned": 10
+    },
+    "resourceSummary": {
+      "repairTeamsAvailable": 1,
+      "fuelTrucksAvailable": 2,
+      "medicalTeamsAvailable": 2,
+      "communicationTeamsAvailable": 1,
+      "generatorsAvailable": 3,
+      "batteryUnitsAvailable": 5,
+      "warehouseCapacityPercent": 51.6
+    },
+    "aiSummary": {
+      "predictionAccuracy": 90.0,
+      "recommendationAccuracy": 88.1,
+      "averageAIConfidence": 90.0,
+      "averageRiskScore": 41.4,
+      "executiveReadiness": 72.8,
+      "operationalReadiness": 70.2
+    },
+    "populationSummary": {
+      "populationProtected": 94257,
+      "populationAtRisk": 29501,
+      "populationEvacuated": 0,
+      "shelterOccupancy": 53.3,
+      "medicalCoverage": 78.0
+    },
+    "weatherSummary": {
+      "currentWeather": "storm",
+      "weatherSeverity": 12.0,
+      "infrastructureImpact": 19.6,
+      "weatherRisk": 33.1,
+      "forecastSummary": "Conditions expected to remain within normal seasonal variance over the next 24 hours."
+    },
+    "sourceDatasets": [
+      "01-infrastructure",
+      "03-telemetry",
+      "04-incidents",
+      "05-missions",
+      "06-ai"
+    ],
+    "visualization": {
+      "preferredChart": "Map Popup",
+      "compatibleCharts": [
+        "Map Popup",
+        "City Card",
+        "Trend Card",
+        "Mini Charts",
+        "Gauge",
+        "Heatmap",
+        "Comparison Table",
+        "Ranking Table"
+      ],
+      "colorThresholds": {
+        "critical": 40,
+        "watch": 65,
+        "onTarget": 80,
+        "excellent": 92
+      },
+      "dashboardCompatibility": [
+        "Executive Dashboard",
+        "Operational Dashboard",
+        "Digital Twin Overview"
+      ]
+    },
+    "displayPriority": 1,
+    "lastUpdated": "2026-08-07T21:00:00Z"
+  },
+  {
+    "id": "CTA-002",
+    "cityId": "CTY-DNI",
+    "cityName": "Dnipro",
+    "region": "East-Central",
+    "population": 968502,
+    "overallHealth": 88.4,
+    "overallRisk": 42.1,
+    "overallReadiness": 71.8,
+    "overallConfidence": 89.7,
+    "status": "Stable",
+    "trend": "Improving",
+    "benchmark": 82.0,
+    "target": 90.0,
+    "change24Hours": -0.0,
+    "change7Days": -0.4,
+    "change30Days": -3.2,
+    "history": [
+      {
+        "timestamp": "2026-08-06T23:00:00Z",
+        "value": 86.1
+      },
+      {
+        "timestamp": "2026-08-07T01:00:00Z",
+        "value": 85.1
+      },
+      {
+        "timestamp": "2026-08-07T03:00:00Z",
+        "value": 86.6
+      },
+      {
+        "timestamp": "2026-08-07T05:00:00Z",
+        "value": 87.7
+      },
+      {
+        "timestamp": "2026-08-07T07:00:00Z",
+        "value": 87.2
+      },
+      {
+        "timestamp": "2026-08-07T09:00:00Z",
+        "value": 85.4
+      },
+      {
+        "timestamp": "2026-08-07T11:00:00Z",
+        "value": 84.8
+      },
+      {
+        "timestamp": "2026-08-07T13:00:00Z",
+        "value": 85.6
+      },
+      {
+        "timestamp": "2026-08-07T15:00:00Z",
+        "value": 87.7
+      },
+      {
+        "timestamp": "2026-08-07T17:00:00Z",
+        "value": 87.2
+      },
+      {
+        "timestamp": "2026-08-07T19:00:00Z",
+        "value": 89.0
+      },
+      {
+        "timestamp": "2026-08-07T21:00:00Z",
+        "value": 88.4
+      }
+    ],
+    "infrastructureSummary": {
+      "totalAssets": 30,
+      "healthyAssets": 27,
+      "damagedAssets": 2,
+      "destroyedAssets": 1,
+      "operationalAssets": 27,
+      "infrastructureAvailability": 86.6,
+      "infrastructureHealth": 88.4
+    },
+    "energySummary": {
+      "energyProducedMWh": 1880.7,
+      "energyConsumedMWh": 1568.8,
+      "energyLostMWh": 162.9,
+      "energyRestoredMWh": 998.0,
+      "gridStability": 84.2,
+      "averageLoadMW": 409.3,
+      "peakLoadMW": 671.4,
+      "fuelAvailability": 90.2,
+      "batteryCapacity": 63.6
+    },
+    "incidentSummary": {
+      "activeIncidents": 3,
+      "resolvedIncidents": 3,
+      "criticalIncidents": 3,
+      "averageSeverity": 42.1,
+      "incidentGrowth": 4.3,
+      "averageResolutionTimeMinutes": 103.5
+    },
+    "missionSummary": {
+      "activeMissions": 4,
+      "completedMissions": 4,
+      "missionSuccessRate": 80.0,
+      "missionDelay": 8.6,
+      "averageResponseTimeMinutes": 20.0,
+      "averageRecoveryTimeMinutes": 103.5,
+      "resourcesAssigned": 15
+    },
+    "resourceSummary": {
+      "repairTeamsAvailable": 3,
+      "fuelTrucksAvailable": 2,
+      "medicalTeamsAvailable": 2,
+      "communicationTeamsAvailable": 1,
+      "generatorsAvailable": 5,
+      "batteryUnitsAvailable": 5,
+      "warehouseCapacityPercent": 80.0
+    },
+    "aiSummary": {
+      "predictionAccuracy": 89.7,
+      "recommendationAccuracy": 88.1,
+      "averageAIConfidence": 89.7,
+      "averageRiskScore": 42.1,
+      "executiveReadiness": 71.8,
+      "operationalReadiness": 68.9
+    },
+    "populationSummary": {
+      "populationProtected": 604908,
+      "populationAtRisk": 101980,
+      "populationEvacuated": 0,
+      "shelterOccupancy": 76.3,
+      "medicalCoverage": 77.7
+    },
+    "weatherSummary": {
+      "currentWeather": "clear",
+      "weatherSeverity": 14.8,
+      "infrastructureImpact": 1.0,
+      "weatherRisk": 24.9,
+      "forecastSummary": "Conditions expected to remain within normal seasonal variance over the next 24 hours."
+    },
+    "sourceDatasets": [
+      "01-infrastructure",
+      "03-telemetry",
+      "04-incidents",
+      "05-missions",
+      "06-ai"
+    ],
+    "visualization": {
+      "preferredChart": "Map Popup",
+      "compatibleCharts": [
+        "Map Popup",
+        "City Card",
+        "Trend Card",
+        "Mini Charts",
+        "Gauge",
+        "Heatmap",
+        "Comparison Table",
+        "Ranking Table"
+      ],
+      "colorThresholds": {
+        "critical": 40,
+        "watch": 65,
+        "onTarget": 80,
+        "excellent": 92
+      },
+      "dashboardCompatibility": [
+        "Executive Dashboard",
+        "Operational Dashboard",
+        "Digital Twin Overview"
+      ]
+    },
+    "displayPriority": 2,
+    "lastUpdated": "2026-08-07T21:00:00Z"
+  },
+  {
+    "id": "CTA-003",
+    "cityId": "CTY-KHA",
+    "cityName": "Kharkiv",
+    "region": "East",
+    "population": 1421125,
+    "overallHealth": 88.2,
+    "overallRisk": 37.6,
+    "overallReadiness": 78.2,
+    "overallConfidence": 89.4,
+    "status": "Stable",
+    "trend": "Improving",
+    "benchmark": 82.0,
+    "target": 90.0,
+    "change24Hours": -1.0,
+    "change7Days": -0.7,
+    "change30Days": -3.5,
+    "history": [
+      {
+        "timestamp": "2026-08-06T23:00:00Z",
+        "value": 81.9
+      },
+      {
+        "timestamp": "2026-08-07T01:00:00Z",
+        "value": 83.3
+      },
+      {
+        "timestamp": "2026-08-07T03:00:00Z",
+        "value": 84.6
+      },
+      {
+        "timestamp": "2026-08-07T05:00:00Z",
+        "value": 85.6
+      },
+      {
+        "timestamp": "2026-08-07T07:00:00Z",
+        "value": 87.3
+      },
+      {
+        "timestamp": "2026-08-07T09:00:00Z",
+        "value": 86.8
+      },
+      {
+        "timestamp": "2026-08-07T11:00:00Z",
+        "value": 88.1
+      },
+      {
+        "timestamp": "2026-08-07T13:00:00Z",
+        "value": 89.1
+      },
+      {
+        "timestamp": "2026-08-07T15:00:00Z",
+        "value": 89.6
+      },
+      {
+        "timestamp": "2026-08-07T17:00:00Z",
+        "value": 90.1
+      },
+      {
+        "timestamp": "2026-08-07T19:00:00Z",
+        "value": 90.2
+      },
+      {
+        "timestamp": "2026-08-07T21:00:00Z",
+        "value": 88.2
+      }
+    ],
+    "infrastructureSummary": {
+      "totalAssets": 30,
+      "healthyAssets": 26,
+      "damagedAssets": 2,
+      "destroyedAssets": 1,
+      "operationalAssets": 26,
+      "infrastructureAvailability": 86.5,
+      "infrastructureHealth": 88.2
+    },
+    "energySummary": {
+      "energyProducedMWh": 3364.4,
+      "energyConsumedMWh": 3047.4,
+      "energyLostMWh": 397.1,
+      "energyRestoredMWh": 1722.3,
+      "gridStability": 86.2,
+      "averageLoadMW": 710.9,
+      "peakLoadMW": 1087.2,
+      "fuelAvailability": 85.1,
+      "batteryCapacity": 63.6
+    },
+    "incidentSummary": {
+      "activeIncidents": 3,
+      "resolvedIncidents": 0,
+      "criticalIncidents": 3,
+      "averageSeverity": 37.6,
+      "incidentGrowth": 1.4,
+      "averageResolutionTimeMinutes": 93.3
+    },
+    "missionSummary": {
+      "activeMissions": 8,
+      "completedMissions": 0,
+      "missionSuccessRate": 90.0,
+      "missionDelay": 0.9,
+      "averageResponseTimeMinutes": 20.0,
+      "averageRecoveryTimeMinutes": 93.3,
+      "resourcesAssigned": 14
+    },
+    "resourceSummary": {
+      "repairTeamsAvailable": 4,
+      "fuelTrucksAvailable": 3,
+      "medicalTeamsAvailable": 1,
+      "communicationTeamsAvailable": 2,
+      "generatorsAvailable": 4,
+      "batteryUnitsAvailable": 5,
+      "warehouseCapacityPercent": 57.1
+    },
+    "aiSummary": {
+      "predictionAccuracy": 89.4,
+      "recommendationAccuracy": 87.4,
+      "averageAIConfidence": 89.4,
+      "averageRiskScore": 37.6,
+      "executiveReadiness": 78.2,
+      "operationalReadiness": 75.5
+    },
+    "populationSummary": {
+      "populationProtected": 413772,
+      "populationAtRisk": 133586,
+      "populationEvacuated": 0,
+      "shelterOccupancy": 34.5,
+      "medicalCoverage": 65.3
+    },
+    "weatherSummary": {
+      "currentWeather": "clear",
+      "weatherSeverity": 16.2,
+      "infrastructureImpact": 7.4,
+      "weatherRisk": 29.3,
+      "forecastSummary": "Conditions expected to remain within normal seasonal variance over the next 24 hours."
+    },
+    "sourceDatasets": [
+      "01-infrastructure",
+      "03-telemetry",
+      "04-incidents",
+      "05-missions",
+      "06-ai"
+    ],
+    "visualization": {
+      "preferredChart": "Map Popup",
+      "compatibleCharts": [
+        "Map Popup",
+        "City Card",
+        "Trend Card",
+        "Mini Charts",
+        "Gauge",
+        "Heatmap",
+        "Comparison Table",
+        "Ranking Table"
+      ],
+      "colorThresholds": {
+        "critical": 40,
+        "watch": 65,
+        "onTarget": 80,
+        "excellent": 92
+      },
+      "dashboardCompatibility": [
+        "Executive Dashboard",
+        "Operational Dashboard",
+        "Digital Twin Overview"
+      ]
+    },
+    "displayPriority": 3,
+    "lastUpdated": "2026-08-07T21:00:00Z"
+  },
+  {
+    "id": "CTA-004",
+    "cityId": "CTY-KHE",
+    "cityName": "Kherson",
+    "region": "South",
+    "population": 279131,
+    "overallHealth": 88.3,
+    "overallRisk": 37.6,
+    "overallReadiness": 75.6,
+    "overallConfidence": 90.0,
+    "status": "Stable",
+    "trend": "Improving",
+    "benchmark": 82.0,
+    "target": 90.0,
+    "change24Hours": -1.1,
+    "change7Days": -0.6,
+    "change30Days": 4.2,
+    "history": [
+      {
+        "timestamp": "2026-08-06T23:00:00Z",
+        "value": 91.7
+      },
+      {
+        "timestamp": "2026-08-07T01:00:00Z",
+        "value": 92.1
+      },
+      {
+        "timestamp": "2026-08-07T03:00:00Z",
+        "value": 92.2
+      },
+      {
+        "timestamp": "2026-08-07T05:00:00Z",
+        "value": 91.5
+      },
+      {
+        "timestamp": "2026-08-07T07:00:00Z",
+        "value": 89.5
+      },
+      {
+        "timestamp": "2026-08-07T09:00:00Z",
+        "value": 90.0
+      },
+      {
+        "timestamp": "2026-08-07T11:00:00Z",
+        "value": 90.7
+      },
+      {
+        "timestamp": "2026-08-07T13:00:00Z",
+        "value": 91.1
+      },
+      {
+        "timestamp": "2026-08-07T15:00:00Z",
+        "value": 92.1
+      },
+      {
+        "timestamp": "2026-08-07T17:00:00Z",
+        "value": 91.3
+      },
+      {
+        "timestamp": "2026-08-07T19:00:00Z",
+        "value": 90.6
+      },
+      {
+        "timestamp": "2026-08-07T21:00:00Z",
+        "value": 88.3
+      }
+    ],
+    "infrastructureSummary": {
+      "totalAssets": 13,
+      "healthyAssets": 11,
+      "damagedAssets": 1,
+      "destroyedAssets": 0,
+      "operationalAssets": 11,
+      "infrastructureAvailability": 86.5,
+      "infrastructureHealth": 88.3
+    },
+    "energySummary": {
+      "energyProducedMWh": 1727.7,
+      "energyConsumedMWh": 1426.1,
+      "energyLostMWh": 149.8,
+      "energyRestoredMWh": 756.9,
+      "gridStability": 87.9,
+      "averageLoadMW": 359.3,
+      "peakLoadMW": 539.1,
+      "fuelAvailability": 80.8,
+      "batteryCapacity": 74.0
+    },
+    "incidentSummary": {
+      "activeIncidents": 2,
+      "resolvedIncidents": 0,
+      "criticalIncidents": 0,
+      "averageSeverity": 37.6,
+      "incidentGrowth": -0.5,
+      "averageResolutionTimeMinutes": 92.5
+    },
+    "missionSummary": {
+      "activeMissions": 3,
+      "completedMissions": 0,
+      "missionSuccessRate": 90.0,
+      "missionDelay": 9.4,
+      "averageResponseTimeMinutes": 20.0,
+      "averageRecoveryTimeMinutes": 92.5,
+      "resourcesAssigned": 8
+    },
+    "resourceSummary": {
+      "repairTeamsAvailable": 2,
+      "fuelTrucksAvailable": 1,
+      "medicalTeamsAvailable": 1,
+      "communicationTeamsAvailable": 1,
+      "generatorsAvailable": 5,
+      "batteryUnitsAvailable": 2,
+      "warehouseCapacityPercent": 62.1
+    },
+    "aiSummary": {
+      "predictionAccuracy": 90.0,
+      "recommendationAccuracy": 87.3,
+      "averageAIConfidence": 90.0,
+      "averageRiskScore": 37.6,
+      "executiveReadiness": 75.6,
+      "operationalReadiness": 75.4
+    },
+    "populationSummary": {
+      "populationProtected": 33297,
+      "populationAtRisk": 26254,
+      "populationEvacuated": 0,
+      "shelterOccupancy": 41.6,
+      "medicalCoverage": 82.6
+    },
+    "weatherSummary": {
+      "currentWeather": "rain",
+      "weatherSeverity": 38.7,
+      "infrastructureImpact": 12.5,
+      "weatherRisk": 20.8,
+      "forecastSummary": "Conditions expected to remain within normal seasonal variance over the next 24 hours."
+    },
+    "sourceDatasets": [
+      "01-infrastructure",
+      "03-telemetry",
+      "04-incidents",
+      "05-missions",
+      "06-ai"
+    ],
+    "visualization": {
+      "preferredChart": "Map Popup",
+      "compatibleCharts": [
+        "Map Popup",
+        "City Card",
+        "Trend Card",
+        "Mini Charts",
+        "Gauge",
+        "Heatmap",
+        "Comparison Table",
+        "Ranking Table"
+      ],
+      "colorThresholds": {
+        "critical": 40,
+        "watch": 65,
+        "onTarget": 80,
+        "excellent": 92
+      },
+      "dashboardCompatibility": [
+        "Executive Dashboard",
+        "Operational Dashboard",
+        "Digital Twin Overview"
+      ]
+    },
+    "displayPriority": 4,
+    "lastUpdated": "2026-08-07T21:00:00Z"
+  },
+  {
+    "id": "CTA-005",
+    "cityId": "CTY-KYV",
+    "cityName": "Kyiv",
+    "region": "Central",
+    "population": 2952301,
+    "overallHealth": 89.2,
+    "overallRisk": 35.3,
+    "overallReadiness": 78.4,
+    "overallConfidence": 89.7,
+    "status": "Stable",
+    "trend": "Improving",
+    "benchmark": 82.0,
+    "target": 90.0,
+    "change24Hours": 0.4,
+    "change7Days": -3.4,
+    "change30Days": -4.4,
+    "history": [
+      {
+        "timestamp": "2026-08-06T23:00:00Z",
+        "value": 89.6
+      },
+      {
+        "timestamp": "2026-08-07T01:00:00Z",
+        "value": 87.9
+      },
+      {
+        "timestamp": "2026-08-07T03:00:00Z",
+        "value": 89.1
+      },
+      {
+        "timestamp": "2026-08-07T05:00:00Z",
+        "value": 87.6
+      },
+      {
+        "timestamp": "2026-08-07T07:00:00Z",
+        "value": 87.6
+      },
+      {
+        "timestamp": "2026-08-07T09:00:00Z",
+        "value": 89.2
+      },
+      {
+        "timestamp": "2026-08-07T11:00:00Z",
+        "value": 88.6
+      },
+      {
+        "timestamp": "2026-08-07T13:00:00Z",
+        "value": 88.1
+      },
+      {
+        "timestamp": "2026-08-07T15:00:00Z",
+        "value": 89.8
+      },
+      {
+        "timestamp": "2026-08-07T17:00:00Z",
+        "value": 89.1
+      },
+      {
+        "timestamp": "2026-08-07T19:00:00Z",
+        "value": 87.7
+      },
+      {
+        "timestamp": "2026-08-07T21:00:00Z",
+        "value": 89.2
+      }
+    ],
+    "infrastructureSummary": {
+      "totalAssets": 40,
+      "healthyAssets": 36,
+      "damagedAssets": 3,
+      "destroyedAssets": 1,
+      "operationalAssets": 36,
+      "infrastructureAvailability": 87.4,
+      "infrastructureHealth": 89.2
+    },
+    "energySummary": {
+      "energyProducedMWh": 2352.1,
+      "energyConsumedMWh": 1814.6,
+      "energyLostMWh": 227.3,
+      "energyRestoredMWh": 1144.8,
+      "gridStability": 85.7,
+      "averageLoadMW": 503.8,
+      "peakLoadMW": 732.2,
+      "fuelAvailability": 76.9,
+      "batteryCapacity": 60.2
+    },
+    "incidentSummary": {
+      "activeIncidents": 2,
+      "resolvedIncidents": 1,
+      "criticalIncidents": 4,
+      "averageSeverity": 35.3,
+      "incidentGrowth": -2.1,
+      "averageResolutionTimeMinutes": 99.4
+    },
+    "missionSummary": {
+      "activeMissions": 5,
+      "completedMissions": 1,
+      "missionSuccessRate": 100.0,
+      "missionDelay": 10.1,
+      "averageResponseTimeMinutes": 20.0,
+      "averageRecoveryTimeMinutes": 99.4,
+      "resourcesAssigned": 13
+    },
+    "resourceSummary": {
+      "repairTeamsAvailable": 1,
+      "fuelTrucksAvailable": 1,
+      "medicalTeamsAvailable": 2,
+      "communicationTeamsAvailable": 1,
+      "generatorsAvailable": 4,
+      "batteryUnitsAvailable": 3,
+      "warehouseCapacityPercent": 49.2
+    },
+    "aiSummary": {
+      "predictionAccuracy": 89.7,
+      "recommendationAccuracy": 87.7,
+      "averageAIConfidence": 89.7,
+      "averageRiskScore": 35.3,
+      "executiveReadiness": 78.4,
+      "operationalReadiness": 77.3
+    },
+    "populationSummary": {
+      "populationProtected": 912404,
+      "populationAtRisk": 260774,
+      "populationEvacuated": 0,
+      "shelterOccupancy": 35.5,
+      "medicalCoverage": 73.7
+    },
+    "weatherSummary": {
+      "currentWeather": "storm",
+      "weatherSeverity": 11.6,
+      "infrastructureImpact": 4.5,
+      "weatherRisk": 17.5,
+      "forecastSummary": "Conditions expected to remain within normal seasonal variance over the next 24 hours."
+    },
+    "sourceDatasets": [
+      "01-infrastructure",
+      "03-telemetry",
+      "04-incidents",
+      "05-missions",
+      "06-ai"
+    ],
+    "visualization": {
+      "preferredChart": "Map Popup",
+      "compatibleCharts": [
+        "Map Popup",
+        "City Card",
+        "Trend Card",
+        "Mini Charts",
+        "Gauge",
+        "Heatmap",
+        "Comparison Table",
+        "Ranking Table"
+      ],
+      "colorThresholds": {
+        "critical": 40,
+        "watch": 65,
+        "onTarget": 80,
+        "excellent": 92
+      },
+      "dashboardCompatibility": [
+        "Executive Dashboard",
+        "Operational Dashboard",
+        "Digital Twin Overview"
+      ]
+    },
+    "displayPriority": 5,
+    "lastUpdated": "2026-08-07T21:00:00Z"
+  },
+  {
+    "id": "CTA-006",
+    "cityId": "CTY-LVI",
+    "cityName": "Lviv",
+    "region": "West",
+    "population": 717803,
+    "overallHealth": 88.9,
+    "overallRisk": 35.2,
+    "overallReadiness": 79.8,
+    "overallConfidence": 89.4,
+    "status": "Stable",
+    "trend": "Improving",
+    "benchmark": 82.0,
+    "target": 90.0,
+    "change24Hours": -0.5,
+    "change7Days": -2.6,
+    "change30Days": -8.0,
+    "history": [
+      {
+        "timestamp": "2026-08-06T23:00:00Z",
+        "value": 85.3
+      },
+      {
+        "timestamp": "2026-08-07T01:00:00Z",
+        "value": 85.1
+      },
+      {
+        "timestamp": "2026-08-07T03:00:00Z",
+        "value": 83.2
+      },
+      {
+        "timestamp": "2026-08-07T05:00:00Z",
+        "value": 84.4
+      },
+      {
+        "timestamp": "2026-08-07T07:00:00Z",
+        "value": 84.2
+      },
+      {
+        "timestamp": "2026-08-07T09:00:00Z",
+        "value": 85.4
+      },
+      {
+        "timestamp": "2026-08-07T11:00:00Z",
+        "value": 86.4
+      },
+      {
+        "timestamp": "2026-08-07T13:00:00Z",
+        "value": 85.5
+      },
+      {
+        "timestamp": "2026-08-07T15:00:00Z",
+        "value": 84.5
+      },
+      {
+        "timestamp": "2026-08-07T17:00:00Z",
+        "value": 86.7
+      },
+      {
+        "timestamp": "2026-08-07T19:00:00Z",
+        "value": 86.7
+      },
+      {
+        "timestamp": "2026-08-07T21:00:00Z",
+        "value": 88.9
+      }
+    ],
+    "infrastructureSummary": {
+      "totalAssets": 24,
+      "healthyAssets": 21,
+      "damagedAssets": 2,
+      "destroyedAssets": 1,
+      "operationalAssets": 21,
+      "infrastructureAvailability": 87.1,
+      "infrastructureHealth": 88.9
+    },
+    "energySummary": {
+      "energyProducedMWh": 2468.9,
+      "energyConsumedMWh": 1976.9,
+      "energyLostMWh": 365.2,
+      "energyRestoredMWh": 1254.6,
+      "gridStability": 88.2,
+      "averageLoadMW": 560.1,
+      "peakLoadMW": 787.3,
+      "fuelAvailability": 75.7,
+      "batteryCapacity": 84.6
+    },
+    "incidentSummary": {
+      "activeIncidents": 2,
+      "resolvedIncidents": 2,
+      "criticalIncidents": 3,
+      "averageSeverity": 35.2,
+      "incidentGrowth": 3.2,
+      "averageResolutionTimeMinutes": 110.0
+    },
+    "missionSummary": {
+      "activeMissions": 2,
+      "completedMissions": 3,
+      "missionSuccessRate": 100.0,
+      "missionDelay": 5.2,
+      "averageResponseTimeMinutes": 20.0,
+      "averageRecoveryTimeMinutes": 110.0,
+      "resourcesAssigned": 9
+    },
+    "resourceSummary": {
+      "repairTeamsAvailable": 1,
+      "fuelTrucksAvailable": 3,
+      "medicalTeamsAvailable": 2,
+      "communicationTeamsAvailable": 1,
+      "generatorsAvailable": 4,
+      "batteryUnitsAvailable": 6,
+      "warehouseCapacityPercent": 76.8
+    },
+    "aiSummary": {
+      "predictionAccuracy": 89.4,
+      "recommendationAccuracy": 87.1,
+      "averageAIConfidence": 89.4,
+      "averageRiskScore": 35.2,
+      "executiveReadiness": 79.8,
+      "operationalReadiness": 78.8
+    },
+    "populationSummary": {
+      "populationProtected": 310890,
+      "populationAtRisk": 63237,
+      "populationEvacuated": 3483,
+      "shelterOccupancy": 66.9,
+      "medicalCoverage": 69.2
+    },
+    "weatherSummary": {
+      "currentWeather": "snow",
+      "weatherSeverity": 13.7,
+      "infrastructureImpact": 12.5,
+      "weatherRisk": 17.1,
+      "forecastSummary": "Conditions expected to remain within normal seasonal variance over the next 24 hours."
+    },
+    "sourceDatasets": [
+      "01-infrastructure",
+      "03-telemetry",
+      "04-incidents",
+      "05-missions",
+      "06-ai"
+    ],
+    "visualization": {
+      "preferredChart": "Map Popup",
+      "compatibleCharts": [
+        "Map Popup",
+        "City Card",
+        "Trend Card",
+        "Mini Charts",
+        "Gauge",
+        "Heatmap",
+        "Comparison Table",
+        "Ranking Table"
+      ],
+      "colorThresholds": {
+        "critical": 40,
+        "watch": 65,
+        "onTarget": 80,
+        "excellent": 92
+      },
+      "dashboardCompatibility": [
+        "Executive Dashboard",
+        "Operational Dashboard",
+        "Digital Twin Overview"
+      ]
+    },
+    "displayPriority": 6,
+    "lastUpdated": "2026-08-07T21:00:00Z"
+  },
+  {
+    "id": "CTA-007",
+    "cityId": "CTY-MYK",
+    "cityName": "Mykolaiv",
+    "region": "South",
+    "population": 476101,
+    "overallHealth": 88.6,
+    "overallRisk": 37.9,
+    "overallReadiness": 76.5,
+    "overallConfidence": 89.5,
+    "status": "Stable",
+    "trend": "Improving",
+    "benchmark": 82.0,
+    "target": 90.0,
+    "change24Hours": -0.1,
+    "change7Days": 2.2,
+    "change30Days": 4.6,
+    "history": [
+      {
+        "timestamp": "2026-08-06T23:00:00Z",
+        "value": 90.2
+      },
+      {
+        "timestamp": "2026-08-07T01:00:00Z",
+        "value": 88.5
+      },
+      {
+        "timestamp": "2026-08-07T03:00:00Z",
+        "value": 86.4
+      },
+      {
+        "timestamp": "2026-08-07T05:00:00Z",
+        "value": 86.9
+      },
+      {
+        "timestamp": "2026-08-07T07:00:00Z",
+        "value": 87.6
+      },
+      {
+        "timestamp": "2026-08-07T09:00:00Z",
+        "value": 89.4
+      },
+      {
+        "timestamp": "2026-08-07T11:00:00Z",
+        "value": 90.0
+      },
+      {
+        "timestamp": "2026-08-07T13:00:00Z",
+        "value": 92.3
+      },
+      {
+        "timestamp": "2026-08-07T15:00:00Z",
+        "value": 92.0
+      },
+      {
+        "timestamp": "2026-08-07T17:00:00Z",
+        "value": 90.3
+      },
+      {
+        "timestamp": "2026-08-07T19:00:00Z",
+        "value": 89.2
+      },
+      {
+        "timestamp": "2026-08-07T21:00:00Z",
+        "value": 88.6
+      }
+    ],
+    "infrastructureSummary": {
+      "totalAssets": 19,
+      "healthyAssets": 17,
+      "damagedAssets": 2,
+      "destroyedAssets": 1,
+      "operationalAssets": 17,
+      "infrastructureAvailability": 86.8,
+      "infrastructureHealth": 88.6
+    },
+    "energySummary": {
+      "energyProducedMWh": 2421.2,
+      "energyConsumedMWh": 1863.6,
+      "energyLostMWh": 130.5,
+      "energyRestoredMWh": 1031.1,
+      "gridStability": 86.1,
+      "averageLoadMW": 422.9,
+      "peakLoadMW": 703.8,
+      "fuelAvailability": 74.1,
+      "batteryCapacity": 80.8
+    },
+    "incidentSummary": {
+      "activeIncidents": 2,
+      "resolvedIncidents": 2,
+      "criticalIncidents": 3,
+      "averageSeverity": 37.9,
+      "incidentGrowth": -3.5,
+      "averageResolutionTimeMinutes": 142.5
+    },
+    "missionSummary": {
+      "activeMissions": 3,
+      "completedMissions": 2,
+      "missionSuccessRate": 100.0,
+      "missionDelay": 2.8,
+      "averageResponseTimeMinutes": 20.0,
+      "averageRecoveryTimeMinutes": 142.5,
+      "resourcesAssigned": 9
+    },
+    "resourceSummary": {
+      "repairTeamsAvailable": 3,
+      "fuelTrucksAvailable": 2,
+      "medicalTeamsAvailable": 2,
+      "communicationTeamsAvailable": 1,
+      "generatorsAvailable": 6,
+      "batteryUnitsAvailable": 3,
+      "warehouseCapacityPercent": 55.7
+    },
+    "aiSummary": {
+      "predictionAccuracy": 89.5,
+      "recommendationAccuracy": 87.7,
+      "averageAIConfidence": 89.5,
+      "averageRiskScore": 37.9,
+      "executiveReadiness": 76.5,
+      "operationalReadiness": 75.7
+    },
+    "populationSummary": {
+      "populationProtected": 161010,
+      "populationAtRisk": 45071,
+      "populationEvacuated": 3840,
+      "shelterOccupancy": 33.2,
+      "medicalCoverage": 56.0
+    },
+    "weatherSummary": {
+      "currentWeather": "storm",
+      "weatherSeverity": 24.1,
+      "infrastructureImpact": 3.2,
+      "weatherRisk": 17.8,
+      "forecastSummary": "Conditions expected to remain within normal seasonal variance over the next 24 hours."
+    },
+    "sourceDatasets": [
+      "01-infrastructure",
+      "03-telemetry",
+      "04-incidents",
+      "05-missions",
+      "06-ai"
+    ],
+    "visualization": {
+      "preferredChart": "Map Popup",
+      "compatibleCharts": [
+        "Map Popup",
+        "City Card",
+        "Trend Card",
+        "Mini Charts",
+        "Gauge",
+        "Heatmap",
+        "Comparison Table",
+        "Ranking Table"
+      ],
+      "colorThresholds": {
+        "critical": 40,
+        "watch": 65,
+        "onTarget": 80,
+        "excellent": 92
+      },
+      "dashboardCompatibility": [
+        "Executive Dashboard",
+        "Operational Dashboard",
+        "Digital Twin Overview"
+      ]
+    },
+    "displayPriority": 7,
+    "lastUpdated": "2026-08-07T21:00:00Z"
+  },
+  {
+    "id": "CTA-008",
+    "cityId": "CTY-ODE",
+    "cityName": "Odesa",
+    "region": "South",
+    "population": 1015826,
+    "overallHealth": 88.0,
+    "overallRisk": 32.4,
+    "overallReadiness": 78.2,
+    "overallConfidence": 89.4,
+    "status": "Stable",
+    "trend": "Improving",
+    "benchmark": 82.0,
+    "target": 90.0,
+    "change24Hours": -0.8,
+    "change7Days": -1.7,
+    "change30Days": 6.5,
+    "history": [
+      {
+        "timestamp": "2026-08-06T23:00:00Z",
+        "value": 90.8
+      },
+      {
+        "timestamp": "2026-08-07T01:00:00Z",
+        "value": 91.1
+      },
+      {
+        "timestamp": "2026-08-07T03:00:00Z",
+        "value": 90.5
+      },
+      {
+        "timestamp": "2026-08-07T05:00:00Z",
+        "value": 90.1
+      },
+      {
+        "timestamp": "2026-08-07T07:00:00Z",
+        "value": 91.4
+      },
+      {
+        "timestamp": "2026-08-07T09:00:00Z",
+        "value": 92.0
+      },
+      {
+        "timestamp": "2026-08-07T11:00:00Z",
+        "value": 91.0
+      },
+      {
+        "timestamp": "2026-08-07T13:00:00Z",
+        "value": 90.3
+      },
+      {
+        "timestamp": "2026-08-07T15:00:00Z",
+        "value": 89.6
+      },
+      {
+        "timestamp": "2026-08-07T17:00:00Z",
+        "value": 90.7
+      },
+      {
+        "timestamp": "2026-08-07T19:00:00Z",
+        "value": 89.8
+      },
+      {
+        "timestamp": "2026-08-07T21:00:00Z",
+        "value": 88.0
+      }
+    ],
+    "infrastructureSummary": {
+      "totalAssets": 28,
+      "healthyAssets": 25,
+      "damagedAssets": 2,
+      "destroyedAssets": 1,
+      "operationalAssets": 25,
+      "infrastructureAvailability": 86.3,
+      "infrastructureHealth": 88.0
+    },
+    "energySummary": {
+      "energyProducedMWh": 3344.4,
+      "energyConsumedMWh": 2504.3,
+      "energyLostMWh": 262.8,
+      "energyRestoredMWh": 1748.3,
+      "gridStability": 86.8,
+      "averageLoadMW": 735.6,
+      "peakLoadMW": 1114.5,
+      "fuelAvailability": 68.0,
+      "batteryCapacity": 73.9
+    },
+    "incidentSummary": {
+      "activeIncidents": 4,
+      "resolvedIncidents": 0,
+      "criticalIncidents": 4,
+      "averageSeverity": 32.4,
+      "incidentGrowth": -4.6,
+      "averageResolutionTimeMinutes": 90.0
+    },
+    "missionSummary": {
+      "activeMissions": 8,
+      "completedMissions": 0,
+      "missionSuccessRate": 0.0,
+      "missionDelay": 0.1,
+      "averageResponseTimeMinutes": 20.0,
+      "averageRecoveryTimeMinutes": 90.0,
+      "resourcesAssigned": 23
+    },
+    "resourceSummary": {
+      "repairTeamsAvailable": 2,
+      "fuelTrucksAvailable": 2,
+      "medicalTeamsAvailable": 2,
+      "communicationTeamsAvailable": 1,
+      "generatorsAvailable": 4,
+      "batteryUnitsAvailable": 3,
+      "warehouseCapacityPercent": 44.8
+    },
+    "aiSummary": {
+      "predictionAccuracy": 89.4,
+      "recommendationAccuracy": 86.7,
+      "averageAIConfidence": 89.4,
+      "averageRiskScore": 32.4,
+      "executiveReadiness": 78.2,
+      "operationalReadiness": 77.3
+    },
+    "populationSummary": {
+      "populationProtected": 744456,
+      "populationAtRisk": 82373,
+      "populationEvacuated": 2090,
+      "shelterOccupancy": 76.5,
+      "medicalCoverage": 66.2
+    },
+    "weatherSummary": {
+      "currentWeather": "cloudy",
+      "weatherSeverity": 20.7,
+      "infrastructureImpact": 5.2,
+      "weatherRisk": 28.3,
+      "forecastSummary": "Conditions expected to remain within normal seasonal variance over the next 24 hours."
+    },
+    "sourceDatasets": [
+      "01-infrastructure",
+      "03-telemetry",
+      "04-incidents",
+      "05-missions",
+      "06-ai"
+    ],
+    "visualization": {
+      "preferredChart": "Map Popup",
+      "compatibleCharts": [
+        "Map Popup",
+        "City Card",
+        "Trend Card",
+        "Mini Charts",
+        "Gauge",
+        "Heatmap",
+        "Comparison Table",
+        "Ranking Table"
+      ],
+      "colorThresholds": {
+        "critical": 40,
+        "watch": 65,
+        "onTarget": 80,
+        "excellent": 92
+      },
+      "dashboardCompatibility": [
+        "Executive Dashboard",
+        "Operational Dashboard",
+        "Digital Twin Overview"
+      ]
+    },
+    "displayPriority": 8,
+    "lastUpdated": "2026-08-07T21:00:00Z"
+  },
+  {
+    "id": "CTA-009",
+    "cityId": "CTY-SUM",
+    "cityName": "Sumy",
+    "region": "North-East",
+    "population": 256474,
+    "overallHealth": 88.2,
+    "overallRisk": 35.7,
+    "overallReadiness": 81.3,
+    "overallConfidence": 89.8,
+    "status": "Stable",
+    "trend": "Improving",
+    "benchmark": 82.0,
+    "target": 90.0,
+    "change24Hours": 0.2,
+    "change7Days": 1.1,
+    "change30Days": -6.5,
+    "history": [
+      {
+        "timestamp": "2026-08-06T23:00:00Z",
+        "value": 93.5
+      },
+      {
+        "timestamp": "2026-08-07T01:00:00Z",
+        "value": 92.2
+      },
+      {
+        "timestamp": "2026-08-07T03:00:00Z",
+        "value": 93.0
+      },
+      {
+        "timestamp": "2026-08-07T05:00:00Z",
+        "value": 91.5
+      },
+      {
+        "timestamp": "2026-08-07T07:00:00Z",
+        "value": 90.6
+      },
+      {
+        "timestamp": "2026-08-07T09:00:00Z",
+        "value": 89.8
+      },
+      {
+        "timestamp": "2026-08-07T11:00:00Z",
+        "value": 89.4
+      },
+      {
+        "timestamp": "2026-08-07T13:00:00Z",
+        "value": 89.5
+      },
+      {
+        "timestamp": "2026-08-07T15:00:00Z",
+        "value": 88.8
+      },
+      {
+        "timestamp": "2026-08-07T17:00:00Z",
+        "value": 88.9
+      },
+      {
+        "timestamp": "2026-08-07T19:00:00Z",
+        "value": 89.7
+      },
+      {
+        "timestamp": "2026-08-07T21:00:00Z",
+        "value": 88.2
+      }
+    ],
+    "infrastructureSummary": {
+      "totalAssets": 16,
+      "healthyAssets": 14,
+      "damagedAssets": 1,
+      "destroyedAssets": 1,
+      "operationalAssets": 14,
+      "infrastructureAvailability": 86.4,
+      "infrastructureHealth": 88.2
+    },
+    "energySummary": {
+      "energyProducedMWh": 1016.1,
+      "energyConsumedMWh": 935.5,
+      "energyLostMWh": 97.4,
+      "energyRestoredMWh": 535.3,
+      "gridStability": 86.7,
+      "averageLoadMW": 239.5,
+      "peakLoadMW": 407.9,
+      "fuelAvailability": 74.4,
+      "batteryCapacity": 77.0
+    },
+    "incidentSummary": {
+      "activeIncidents": 2,
+      "resolvedIncidents": 2,
+      "criticalIncidents": 0,
+      "averageSeverity": 35.7,
+      "incidentGrowth": -1.4,
+      "averageResolutionTimeMinutes": 94.3
+    },
+    "missionSummary": {
+      "activeMissions": 1,
+      "completedMissions": 3,
+      "missionSuccessRate": 60.0,
+      "missionDelay": 5.0,
+      "averageResponseTimeMinutes": 20.0,
+      "averageRecoveryTimeMinutes": 94.3,
+      "resourcesAssigned": 9
+    },
+    "resourceSummary": {
+      "repairTeamsAvailable": 3,
+      "fuelTrucksAvailable": 3,
+      "medicalTeamsAvailable": 1,
+      "communicationTeamsAvailable": 2,
+      "generatorsAvailable": 5,
+      "batteryUnitsAvailable": 3,
+      "warehouseCapacityPercent": 77.7
+    },
+    "aiSummary": {
+      "predictionAccuracy": 89.8,
+      "recommendationAccuracy": 87.3,
+      "averageAIConfidence": 89.8,
+      "averageRiskScore": 35.7,
+      "executiveReadiness": 81.3,
+      "operationalReadiness": 79.1
+    },
+    "populationSummary": {
+      "populationProtected": 122244,
+      "populationAtRisk": 22886,
+      "populationEvacuated": 0,
+      "shelterOccupancy": 51.2,
+      "medicalCoverage": 79.6
+    },
+    "weatherSummary": {
+      "currentWeather": "snow",
+      "weatherSeverity": 25.2,
+      "infrastructureImpact": 7.3,
+      "weatherRisk": 28.2,
+      "forecastSummary": "Conditions expected to remain within normal seasonal variance over the next 24 hours."
+    },
+    "sourceDatasets": [
+      "01-infrastructure",
+      "03-telemetry",
+      "04-incidents",
+      "05-missions",
+      "06-ai"
+    ],
+    "visualization": {
+      "preferredChart": "Map Popup",
+      "compatibleCharts": [
+        "Map Popup",
+        "City Card",
+        "Trend Card",
+        "Mini Charts",
+        "Gauge",
+        "Heatmap",
+        "Comparison Table",
+        "Ranking Table"
+      ],
+      "colorThresholds": {
+        "critical": 40,
+        "watch": 65,
+        "onTarget": 80,
+        "excellent": 92
+      },
+      "dashboardCompatibility": [
+        "Executive Dashboard",
+        "Operational Dashboard",
+        "Digital Twin Overview"
+      ]
+    },
+    "displayPriority": 9,
+    "lastUpdated": "2026-08-07T21:00:00Z"
+  },
+  {
+    "id": "CTA-010",
+    "cityId": "CTY-ZAP",
+    "cityName": "Zaporizhzhia",
+    "region": "South-East",
+    "population": 710052,
+    "overallHealth": 88.3,
+    "overallRisk": 39.8,
+    "overallReadiness": 73.9,
+    "overallConfidence": 89.4,
+    "status": "Stable",
+    "trend": "Improving",
+    "benchmark": 82.0,
+    "target": 90.0,
+    "change24Hours": 0.4,
+    "change7Days": -3.3,
+    "change30Days": 3.4,
+    "history": [
+      {
+        "timestamp": "2026-08-06T23:00:00Z",
+        "value": 92.2
+      },
+      {
+        "timestamp": "2026-08-07T01:00:00Z",
+        "value": 91.4
+      },
+      {
+        "timestamp": "2026-08-07T03:00:00Z",
+        "value": 89.1
+      },
+      {
+        "timestamp": "2026-08-07T05:00:00Z",
+        "value": 87.9
+      },
+      {
+        "timestamp": "2026-08-07T07:00:00Z",
+        "value": 88.5
+      },
+      {
+        "timestamp": "2026-08-07T09:00:00Z",
+        "value": 87.8
+      },
+      {
+        "timestamp": "2026-08-07T11:00:00Z",
+        "value": 87.2
+      },
+      {
+        "timestamp": "2026-08-07T13:00:00Z",
+        "value": 87.1
+      },
+      {
+        "timestamp": "2026-08-07T15:00:00Z",
+        "value": 88.5
+      },
+      {
+        "timestamp": "2026-08-07T17:00:00Z",
+        "value": 88.1
+      },
+      {
+        "timestamp": "2026-08-07T19:00:00Z",
+        "value": 89.4
+      },
+      {
+        "timestamp": "2026-08-07T21:00:00Z",
+        "value": 88.3
+      }
+    ],
+    "infrastructureSummary": {
+      "totalAssets": 24,
+      "healthyAssets": 21,
+      "damagedAssets": 2,
+      "destroyedAssets": 1,
+      "operationalAssets": 21,
+      "infrastructureAvailability": 86.5,
+      "infrastructureHealth": 88.3
+    },
+    "energySummary": {
+      "energyProducedMWh": 1552.6,
+      "energyConsumedMWh": 1294.9,
+      "energyLostMWh": 160.0,
+      "energyRestoredMWh": 701.6,
+      "gridStability": 84.0,
+      "averageLoadMW": 321.7,
+      "peakLoadMW": 484.0,
+      "fuelAvailability": 70.9,
+      "batteryCapacity": 74.2
+    },
+    "incidentSummary": {
+      "activeIncidents": 1,
+      "resolvedIncidents": 1,
+      "criticalIncidents": 0,
+      "averageSeverity": 39.8,
+      "incidentGrowth": 0.7,
+      "averageResolutionTimeMinutes": 103.1
+    },
+    "missionSummary": {
+      "activeMissions": 3,
+      "completedMissions": 1,
+      "missionSuccessRate": 25.0,
+      "missionDelay": 0.5,
+      "averageResponseTimeMinutes": 20.0,
+      "averageRecoveryTimeMinutes": 103.1,
+      "resourcesAssigned": 13
+    },
+    "resourceSummary": {
+      "repairTeamsAvailable": 2,
+      "fuelTrucksAvailable": 2,
+      "medicalTeamsAvailable": 2,
+      "communicationTeamsAvailable": 1,
+      "generatorsAvailable": 3,
+      "batteryUnitsAvailable": 3,
+      "warehouseCapacityPercent": 78.8
+    },
+    "aiSummary": {
+      "predictionAccuracy": 89.4,
+      "recommendationAccuracy": 88.1,
+      "averageAIConfidence": 89.4,
+      "averageRiskScore": 39.8,
+      "executiveReadiness": 73.9,
+      "operationalReadiness": 69.8
+    },
+    "populationSummary": {
+      "populationProtected": 253348,
+      "populationAtRisk": 70720,
+      "populationEvacuated": 0,
+      "shelterOccupancy": 32.1,
+      "medicalCoverage": 71.9
+    },
+    "weatherSummary": {
+      "currentWeather": "clear",
+      "weatherSeverity": 28.4,
+      "infrastructureImpact": 6.5,
+      "weatherRisk": 16.7,
+      "forecastSummary": "Conditions expected to remain within normal seasonal variance over the next 24 hours."
+    },
+    "sourceDatasets": [
+      "01-infrastructure",
+      "03-telemetry",
+      "04-incidents",
+      "05-missions",
+      "06-ai"
+    ],
+    "visualization": {
+      "preferredChart": "Map Popup",
+      "compatibleCharts": [
+        "Map Popup",
+        "City Card",
+        "Trend Card",
+        "Mini Charts",
+        "Gauge",
+        "Heatmap",
+        "Comparison Table",
+        "Ranking Table"
+      ],
+      "colorThresholds": {
+        "critical": 40,
+        "watch": 65,
+        "onTarget": 80,
+        "excellent": 92
+      },
+      "dashboardCompatibility": [
+        "Executive Dashboard",
+        "Operational Dashboard",
+        "Digital Twin Overview"
+      ]
+    },
+    "displayPriority": 10,
+    "lastUpdated": "2026-08-07T21:00:00Z"
+  }
+]

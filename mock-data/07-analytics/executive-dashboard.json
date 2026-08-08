@@ -1,0 +1,1294 @@
+{
+  "sections": [
+    {
+      "id": "EXS-001",
+      "title": "National Overview",
+      "description": "Composite operational readiness and infrastructure health summary across all monitored regions of Ukraine.",
+      "priority": "Critical",
+      "status": "Watch",
+      "overallConfidence": 78.9,
+      "benchmark": 78.0,
+      "target": 88.0,
+      "trend": "Improving",
+      "change24Hours": 1.1,
+      "change7Days": 4.1,
+      "change30Days": 8.1,
+      "history": [
+        {
+          "timestamp": "2026-08-06T23:00:00Z",
+          "value": 71.0
+        },
+        {
+          "timestamp": "2026-08-07T01:00:00Z",
+          "value": 71.5
+        },
+        {
+          "timestamp": "2026-08-07T03:00:00Z",
+          "value": 72.3
+        },
+        {
+          "timestamp": "2026-08-07T05:00:00Z",
+          "value": 74.2
+        },
+        {
+          "timestamp": "2026-08-07T07:00:00Z",
+          "value": 74.6
+        },
+        {
+          "timestamp": "2026-08-07T09:00:00Z",
+          "value": 75.3
+        },
+        {
+          "timestamp": "2026-08-07T11:00:00Z",
+          "value": 75.9
+        },
+        {
+          "timestamp": "2026-08-07T13:00:00Z",
+          "value": 76.4
+        },
+        {
+          "timestamp": "2026-08-07T15:00:00Z",
+          "value": 76.0
+        },
+        {
+          "timestamp": "2026-08-07T17:00:00Z",
+          "value": 76.4
+        },
+        {
+          "timestamp": "2026-08-07T19:00:00Z",
+          "value": 76.9
+        },
+        {
+          "timestamp": "2026-08-07T21:00:00Z",
+          "value": 76.7
+        }
+      ],
+      "metrics": {
+        "nationalReadiness": 76.7,
+        "nationalInfrastructureHealth": 88.5,
+        "nationalGridStability": 86.4,
+        "nationalOperationalReadiness": 74.8,
+        "nationalRecoveryProgress": 47.6,
+        "nationalRiskLevel": 37.5,
+        "nationalAIConfidence": 90.3,
+        "nationalMissionSuccess": 66.7
+      },
+      "sourceDatasets": [
+        "01-infrastructure",
+        "02-resources",
+        "03-telemetry",
+        "04-incidents",
+        "05-missions",
+        "06-ai"
+      ],
+      "visualization": {
+        "preferredChart": "Large KPI Cards",
+        "compatibleCharts": [
+          "Large KPI Cards",
+          "Executive Cards",
+          "Regional Comparison",
+          "Trend Charts",
+          "Summary Tables"
+        ],
+        "colorThresholds": {
+          "critical": 40,
+          "watch": 65,
+          "onTarget": 80,
+          "excellent": 92
+        },
+        "dashboardCompatibility": [
+          "Executive Dashboard",
+          "Operational Dashboard",
+          "Digital Twin Overview"
+        ]
+      },
+      "displayPriority": 1,
+      "lastUpdated": "2026-08-07T21:00:00Z"
+    },
+    {
+      "id": "EXS-002",
+      "title": "Infrastructure Overview",
+      "description": "Summary of infrastructure health, operational status, and critical-asset exposure nationwide.",
+      "priority": "High",
+      "status": "Excellent",
+      "overallConfidence": 90.6,
+      "benchmark": 80.0,
+      "target": 90.0,
+      "trend": "Improving",
+      "change24Hours": 0.6,
+      "change7Days": 1.9,
+      "change30Days": 4.9,
+      "history": [
+        {
+          "timestamp": "2026-08-06T23:00:00Z",
+          "value": 86.3
+        },
+        {
+          "timestamp": "2026-08-07T01:00:00Z",
+          "value": 86.8
+        },
+        {
+          "timestamp": "2026-08-07T03:00:00Z",
+          "value": 87.8
+        },
+        {
+          "timestamp": "2026-08-07T05:00:00Z",
+          "value": 87.0
+        },
+        {
+          "timestamp": "2026-08-07T07:00:00Z",
+          "value": 86.3
+        },
+        {
+          "timestamp": "2026-08-07T09:00:00Z",
+          "value": 86.9
+        },
+        {
+          "timestamp": "2026-08-07T11:00:00Z",
+          "value": 88.1
+        },
+        {
+          "timestamp": "2026-08-07T13:00:00Z",
+          "value": 87.8
+        },
+        {
+          "timestamp": "2026-08-07T15:00:00Z",
+          "value": 87.1
+        },
+        {
+          "timestamp": "2026-08-07T17:00:00Z",
+          "value": 85.6
+        },
+        {
+          "timestamp": "2026-08-07T19:00:00Z",
+          "value": 87.3
+        },
+        {
+          "timestamp": "2026-08-07T21:00:00Z",
+          "value": 88.5
+        }
+      ],
+      "metrics": {
+        "infrastructureHealth": 88.5,
+        "operationalAssets": 200,
+        "criticalAssets": 30,
+        "hospitalsOperational": 40,
+        "sheltersOperational": 54,
+        "communicationCoverage": 65.7,
+        "warehouseReadiness": 86.4,
+        "roadAvailability": 0.0,
+        "bridgeAvailability": 0.0
+      },
+      "sourceDatasets": [
+        "01-infrastructure",
+        "03-telemetry"
+      ],
+      "visualization": {
+        "preferredChart": "Large KPI Cards",
+        "compatibleCharts": [
+          "Large KPI Cards",
+          "Executive Cards",
+          "Regional Comparison",
+          "Trend Charts",
+          "Summary Tables"
+        ],
+        "colorThresholds": {
+          "critical": 40,
+          "watch": 65,
+          "onTarget": 80,
+          "excellent": 92
+        },
+        "dashboardCompatibility": [
+          "Executive Dashboard",
+          "Operational Dashboard",
+          "Digital Twin Overview"
+        ]
+      },
+      "displayPriority": 2,
+      "lastUpdated": "2026-08-07T21:00:00Z"
+    },
+    {
+      "id": "EXS-003",
+      "title": "Energy Overview",
+      "description": "National energy production, restoration, and grid stability summary.",
+      "priority": "High",
+      "status": "Excellent",
+      "overallConfidence": 85.8,
+      "benchmark": 78.0,
+      "target": 88.0,
+      "trend": "Declining",
+      "change24Hours": -0.3,
+      "change7Days": -1.1,
+      "change30Days": -2.2,
+      "history": [
+        {
+          "timestamp": "2026-08-06T23:00:00Z",
+          "value": 89.1
+        },
+        {
+          "timestamp": "2026-08-07T01:00:00Z",
+          "value": 90.6
+        },
+        {
+          "timestamp": "2026-08-07T03:00:00Z",
+          "value": 89.0
+        },
+        {
+          "timestamp": "2026-08-07T05:00:00Z",
+          "value": 87.7
+        },
+        {
+          "timestamp": "2026-08-07T07:00:00Z",
+          "value": 87.6
+        },
+        {
+          "timestamp": "2026-08-07T09:00:00Z",
+          "value": 86.6
+        },
+        {
+          "timestamp": "2026-08-07T11:00:00Z",
+          "value": 84.3
+        },
+        {
+          "timestamp": "2026-08-07T13:00:00Z",
+          "value": 86.0
+        },
+        {
+          "timestamp": "2026-08-07T15:00:00Z",
+          "value": 85.5
+        },
+        {
+          "timestamp": "2026-08-07T17:00:00Z",
+          "value": 86.6
+        },
+        {
+          "timestamp": "2026-08-07T19:00:00Z",
+          "value": 87.5
+        },
+        {
+          "timestamp": "2026-08-07T21:00:00Z",
+          "value": 86.4
+        }
+      ],
+      "metrics": {
+        "energyProducedMWh": 21866.0,
+        "energyRestoredMWh": 10661.8,
+        "energyLostMWh": 2128.7,
+        "peakDemandMW": 7026.5,
+        "gridStability": 86.4,
+        "powerStationAvailability": 85.4,
+        "substationAvailability": 85.8,
+        "generatorAvailability": 86.0,
+        "batteryCapacity": 72.1
+      },
+      "sourceDatasets": [
+        "01-infrastructure",
+        "03-telemetry"
+      ],
+      "visualization": {
+        "preferredChart": "Large KPI Cards",
+        "compatibleCharts": [
+          "Large KPI Cards",
+          "Executive Cards",
+          "Regional Comparison",
+          "Trend Charts",
+          "Summary Tables"
+        ],
+        "colorThresholds": {
+          "critical": 40,
+          "watch": 65,
+          "onTarget": 80,
+          "excellent": 92
+        },
+        "dashboardCompatibility": [
+          "Executive Dashboard",
+          "Operational Dashboard",
+          "Digital Twin Overview"
+        ]
+      },
+      "displayPriority": 3,
+      "lastUpdated": "2026-08-07T21:00:00Z"
+    },
+    {
+      "id": "EXS-004",
+      "title": "Operations Overview",
+      "description": "Current mission execution status and operational efficiency across all active mission groups.",
+      "priority": "High",
+      "status": "Critical",
+      "overallConfidence": 67.7,
+      "benchmark": 85.0,
+      "target": 92.0,
+      "trend": "Improving",
+      "change24Hours": 0.7,
+      "change7Days": 2.7,
+      "change30Days": 7.4,
+      "history": [
+        {
+          "timestamp": "2026-08-06T23:00:00Z",
+          "value": 68.8
+        },
+        {
+          "timestamp": "2026-08-07T01:00:00Z",
+          "value": 67.2
+        },
+        {
+          "timestamp": "2026-08-07T03:00:00Z",
+          "value": 66.7
+        },
+        {
+          "timestamp": "2026-08-07T05:00:00Z",
+          "value": 68.0
+        },
+        {
+          "timestamp": "2026-08-07T07:00:00Z",
+          "value": 67.8
+        },
+        {
+          "timestamp": "2026-08-07T09:00:00Z",
+          "value": 69.3
+        },
+        {
+          "timestamp": "2026-08-07T11:00:00Z",
+          "value": 69.9
+        },
+        {
+          "timestamp": "2026-08-07T13:00:00Z",
+          "value": 69.7
+        },
+        {
+          "timestamp": "2026-08-07T15:00:00Z",
+          "value": 68.3
+        },
+        {
+          "timestamp": "2026-08-07T17:00:00Z",
+          "value": 67.3
+        },
+        {
+          "timestamp": "2026-08-07T19:00:00Z",
+          "value": 68.2
+        },
+        {
+          "timestamp": "2026-08-07T21:00:00Z",
+          "value": 66.7
+        }
+      ],
+      "metrics": {
+        "activeMissions": 40,
+        "completedMissions": 16,
+        "missionSuccessRate": 66.7,
+        "averageResponseTimeMinutes": 20.0,
+        "averageRecoveryTimeMinutes": 100.9,
+        "resourcesUtilized": 33,
+        "operationalEfficiency": 69.4
+      },
+      "sourceDatasets": [
+        "05-missions"
+      ],
+      "visualization": {
+        "preferredChart": "Large KPI Cards",
+        "compatibleCharts": [
+          "Large KPI Cards",
+          "Executive Cards",
+          "Regional Comparison",
+          "Trend Charts",
+          "Summary Tables"
+        ],
+        "colorThresholds": {
+          "critical": 40,
+          "watch": 65,
+          "onTarget": 80,
+          "excellent": 92
+        },
+        "dashboardCompatibility": [
+          "Executive Dashboard",
+          "Operational Dashboard",
+          "Digital Twin Overview"
+        ]
+      },
+      "displayPriority": 2,
+      "lastUpdated": "2026-08-07T21:00:00Z"
+    },
+    {
+      "id": "EXS-005",
+      "title": "Mission Overview",
+      "description": "Detailed operational performance summary across all mission categories.",
+      "priority": "Medium",
+      "status": "Critical",
+      "overallConfidence": 67.9,
+      "benchmark": 80.0,
+      "target": 90.0,
+      "trend": "Declining",
+      "change24Hours": -1.0,
+      "change7Days": -3.7,
+      "change30Days": -8.1,
+      "history": [
+        {
+          "timestamp": "2026-08-06T23:00:00Z",
+          "value": 68.5
+        },
+        {
+          "timestamp": "2026-08-07T01:00:00Z",
+          "value": 69.2
+        },
+        {
+          "timestamp": "2026-08-07T03:00:00Z",
+          "value": 71.3
+        },
+        {
+          "timestamp": "2026-08-07T05:00:00Z",
+          "value": 69.4
+        },
+        {
+          "timestamp": "2026-08-07T07:00:00Z",
+          "value": 67.9
+        },
+        {
+          "timestamp": "2026-08-07T09:00:00Z",
+          "value": 68.5
+        },
+        {
+          "timestamp": "2026-08-07T11:00:00Z",
+          "value": 68.7
+        },
+        {
+          "timestamp": "2026-08-07T13:00:00Z",
+          "value": 70.7
+        },
+        {
+          "timestamp": "2026-08-07T15:00:00Z",
+          "value": 70.2
+        },
+        {
+          "timestamp": "2026-08-07T17:00:00Z",
+          "value": 70.1
+        },
+        {
+          "timestamp": "2026-08-07T19:00:00Z",
+          "value": 68.4
+        },
+        {
+          "timestamp": "2026-08-07T21:00:00Z",
+          "value": 69.4
+        }
+      ],
+      "metrics": {
+        "totalMissions": 80,
+        "topCategory": "Infrastructure Inspection",
+        "averageDurationMinutes": 107.0,
+        "populationProtected": 3650586,
+        "energyRestoredMWh": 10661.8
+      },
+      "sourceDatasets": [
+        "05-missions"
+      ],
+      "visualization": {
+        "preferredChart": "Large KPI Cards",
+        "compatibleCharts": [
+          "Large KPI Cards",
+          "Executive Cards",
+          "Regional Comparison",
+          "Trend Charts",
+          "Summary Tables"
+        ],
+        "colorThresholds": {
+          "critical": 40,
+          "watch": 65,
+          "onTarget": 80,
+          "excellent": 92
+        },
+        "dashboardCompatibility": [
+          "Executive Dashboard",
+          "Operational Dashboard",
+          "Digital Twin Overview"
+        ]
+      },
+      "displayPriority": 4,
+      "lastUpdated": "2026-08-07T21:00:00Z"
+    },
+    {
+      "id": "EXS-006",
+      "title": "Resource Overview",
+      "description": "Fleet and logistics resource availability across repair teams, medical units, generators, and fuel logistics.",
+      "priority": "Medium",
+      "status": "Critical",
+      "overallConfidence": 37.5,
+      "benchmark": 70.0,
+      "target": 85.0,
+      "trend": "Declining",
+      "change24Hours": -0.5,
+      "change7Days": -1.3,
+      "change30Days": -3.8,
+      "history": [
+        {
+          "timestamp": "2026-08-06T23:00:00Z",
+          "value": 34.5
+        },
+        {
+          "timestamp": "2026-08-07T01:00:00Z",
+          "value": 33.5
+        },
+        {
+          "timestamp": "2026-08-07T03:00:00Z",
+          "value": 34.9
+        },
+        {
+          "timestamp": "2026-08-07T05:00:00Z",
+          "value": 36.2
+        },
+        {
+          "timestamp": "2026-08-07T07:00:00Z",
+          "value": 35.3
+        },
+        {
+          "timestamp": "2026-08-07T09:00:00Z",
+          "value": 34.4
+        },
+        {
+          "timestamp": "2026-08-07T11:00:00Z",
+          "value": 34.8
+        },
+        {
+          "timestamp": "2026-08-07T13:00:00Z",
+          "value": 36.1
+        },
+        {
+          "timestamp": "2026-08-07T15:00:00Z",
+          "value": 38.0
+        },
+        {
+          "timestamp": "2026-08-07T17:00:00Z",
+          "value": 37.0
+        },
+        {
+          "timestamp": "2026-08-07T19:00:00Z",
+          "value": 37.3
+        },
+        {
+          "timestamp": "2026-08-07T21:00:00Z",
+          "value": 36.5
+        }
+      ],
+      "metrics": {
+        "repairTeamsAvailable": 1,
+        "fuelTrucksAvailable": 5,
+        "medicalTeamsAvailable": 0,
+        "droneTeamsAvailable": 6,
+        "generatorsAvailable": 4,
+        "batteryUnitsAvailable": 1,
+        "fuelRemainingPercent": 78.3,
+        "warehouseCapacity": 3
+      },
+      "sourceDatasets": [
+        "02-resources"
+      ],
+      "visualization": {
+        "preferredChart": "Large KPI Cards",
+        "compatibleCharts": [
+          "Large KPI Cards",
+          "Executive Cards",
+          "Regional Comparison",
+          "Trend Charts",
+          "Summary Tables"
+        ],
+        "colorThresholds": {
+          "critical": 40,
+          "watch": 65,
+          "onTarget": 80,
+          "excellent": 92
+        },
+        "dashboardCompatibility": [
+          "Executive Dashboard",
+          "Operational Dashboard",
+          "Digital Twin Overview"
+        ]
+      },
+      "displayPriority": 5,
+      "lastUpdated": "2026-08-07T21:00:00Z"
+    },
+    {
+      "id": "EXS-007",
+      "title": "Population Overview",
+      "description": "National population protection, evacuation, and shelter/medical coverage summary.",
+      "priority": "Critical",
+      "status": "Watch",
+      "overallConfidence": 73.3,
+      "benchmark": 75.0,
+      "target": 85.0,
+      "trend": "Improving",
+      "change24Hours": 0.3,
+      "change7Days": 1.1,
+      "change30Days": 3.0,
+      "history": [
+        {
+          "timestamp": "2026-08-06T23:00:00Z",
+          "value": 69.8
+        },
+        {
+          "timestamp": "2026-08-07T01:00:00Z",
+          "value": 69.3
+        },
+        {
+          "timestamp": "2026-08-07T03:00:00Z",
+          "value": 70.3
+        },
+        {
+          "timestamp": "2026-08-07T05:00:00Z",
+          "value": 69.1
+        },
+        {
+          "timestamp": "2026-08-07T07:00:00Z",
+          "value": 69.0
+        },
+        {
+          "timestamp": "2026-08-07T09:00:00Z",
+          "value": 69.5
+        },
+        {
+          "timestamp": "2026-08-07T11:00:00Z",
+          "value": 68.2
+        },
+        {
+          "timestamp": "2026-08-07T13:00:00Z",
+          "value": 70.0
+        },
+        {
+          "timestamp": "2026-08-07T15:00:00Z",
+          "value": 70.5
+        },
+        {
+          "timestamp": "2026-08-07T17:00:00Z",
+          "value": 70.8
+        },
+        {
+          "timestamp": "2026-08-07T19:00:00Z",
+          "value": 72.2
+        },
+        {
+          "timestamp": "2026-08-07T21:00:00Z",
+          "value": 72.0
+        }
+      ],
+      "metrics": {
+        "populationProtected": 3650586,
+        "populationAtRisk": 836382,
+        "populationEvacuated": 9413,
+        "shelterOccupancy": 50.1,
+        "medicalCoverage": 72.0,
+        "criticalServicesProtected": 40
+      },
+      "sourceDatasets": [
+        "04-incidents",
+        "05-missions"
+      ],
+      "visualization": {
+        "preferredChart": "Large KPI Cards",
+        "compatibleCharts": [
+          "Large KPI Cards",
+          "Executive Cards",
+          "Regional Comparison",
+          "Trend Charts",
+          "Summary Tables"
+        ],
+        "colorThresholds": {
+          "critical": 40,
+          "watch": 65,
+          "onTarget": 80,
+          "excellent": 92
+        },
+        "dashboardCompatibility": [
+          "Executive Dashboard",
+          "Operational Dashboard",
+          "Digital Twin Overview"
+        ]
+      },
+      "displayPriority": 1,
+      "lastUpdated": "2026-08-07T21:00:00Z"
+    },
+    {
+      "id": "EXS-008",
+      "title": "AI Overview",
+      "description": "AI Decision Engine performance, operator trust, and decision quality summary.",
+      "priority": "High",
+      "status": "Excellent",
+      "overallConfidence": 89.2,
+      "benchmark": 85.0,
+      "target": 92.0,
+      "trend": "Declining",
+      "change24Hours": -0.4,
+      "change7Days": -1.4,
+      "change30Days": -3.9,
+      "history": [
+        {
+          "timestamp": "2026-08-06T23:00:00Z",
+          "value": 92.2
+        },
+        {
+          "timestamp": "2026-08-07T01:00:00Z",
+          "value": 92.1
+        },
+        {
+          "timestamp": "2026-08-07T03:00:00Z",
+          "value": 91.1
+        },
+        {
+          "timestamp": "2026-08-07T05:00:00Z",
+          "value": 90.6
+        },
+        {
+          "timestamp": "2026-08-07T07:00:00Z",
+          "value": 90.3
+        },
+        {
+          "timestamp": "2026-08-07T09:00:00Z",
+          "value": 91.1
+        },
+        {
+          "timestamp": "2026-08-07T11:00:00Z",
+          "value": 89.6
+        },
+        {
+          "timestamp": "2026-08-07T13:00:00Z",
+          "value": 88.0
+        },
+        {
+          "timestamp": "2026-08-07T15:00:00Z",
+          "value": 88.9
+        },
+        {
+          "timestamp": "2026-08-07T17:00:00Z",
+          "value": 90.8
+        },
+        {
+          "timestamp": "2026-08-07T19:00:00Z",
+          "value": 90.2
+        },
+        {
+          "timestamp": "2026-08-07T21:00:00Z",
+          "value": 90.3
+        }
+      ],
+      "metrics": {
+        "predictionAccuracy": 92.2,
+        "recommendationAccuracy": 80.8,
+        "riskAssessmentAccuracy": 93.9,
+        "averageAIConfidence": 90.3,
+        "operatorTrust": 91.9,
+        "decisionQuality": 83.5,
+        "explainabilityScore": 86.2
+      },
+      "sourceDatasets": [
+        "06-ai"
+      ],
+      "visualization": {
+        "preferredChart": "Large KPI Cards",
+        "compatibleCharts": [
+          "Large KPI Cards",
+          "Executive Cards",
+          "Regional Comparison",
+          "Trend Charts",
+          "Summary Tables"
+        ],
+        "colorThresholds": {
+          "critical": 40,
+          "watch": 65,
+          "onTarget": 80,
+          "excellent": 92
+        },
+        "dashboardCompatibility": [
+          "Executive Dashboard",
+          "Operational Dashboard",
+          "Digital Twin Overview"
+        ]
+      },
+      "displayPriority": 2,
+      "lastUpdated": "2026-08-07T21:00:00Z"
+    },
+    {
+      "id": "EXS-009",
+      "title": "Forecast Overview",
+      "description": "Expected national trajectory across infrastructure, mission load, and recovery over the coming week.",
+      "priority": "Medium",
+      "status": "Excellent",
+      "overallConfidence": 100.0,
+      "benchmark": 78.0,
+      "target": 88.0,
+      "trend": "Declining",
+      "change24Hours": -0.5,
+      "change7Days": -1.1,
+      "change30Days": -2.8,
+      "history": [
+        {
+          "timestamp": "2026-08-06T23:00:00Z",
+          "value": 98.0
+        },
+        {
+          "timestamp": "2026-08-07T01:00:00Z",
+          "value": 98.5
+        },
+        {
+          "timestamp": "2026-08-07T03:00:00Z",
+          "value": 100.0
+        },
+        {
+          "timestamp": "2026-08-07T05:00:00Z",
+          "value": 99.9
+        },
+        {
+          "timestamp": "2026-08-07T07:00:00Z",
+          "value": 99.2
+        },
+        {
+          "timestamp": "2026-08-07T09:00:00Z",
+          "value": 100.0
+        },
+        {
+          "timestamp": "2026-08-07T11:00:00Z",
+          "value": 100.0
+        },
+        {
+          "timestamp": "2026-08-07T13:00:00Z",
+          "value": 100.0
+        },
+        {
+          "timestamp": "2026-08-07T15:00:00Z",
+          "value": 98.9
+        },
+        {
+          "timestamp": "2026-08-07T17:00:00Z",
+          "value": 99.9
+        },
+        {
+          "timestamp": "2026-08-07T19:00:00Z",
+          "value": 100.0
+        },
+        {
+          "timestamp": "2026-08-07T21:00:00Z",
+          "value": 2035.1
+        }
+      ],
+      "metrics": {
+        "expectedInfrastructureHealth": 94.0,
+        "expectedMissionLoad": 36.6,
+        "expectedEnergyDemand": 17054.9,
+        "expectedRecovery": 51.5,
+        "expectedPopulationRisk": 45.9,
+        "expectedGridStability": 92.0
+      },
+      "sourceDatasets": [
+        "06-ai"
+      ],
+      "visualization": {
+        "preferredChart": "Large KPI Cards",
+        "compatibleCharts": [
+          "Large KPI Cards",
+          "Executive Cards",
+          "Regional Comparison",
+          "Trend Charts",
+          "Summary Tables"
+        ],
+        "colorThresholds": {
+          "critical": 40,
+          "watch": 65,
+          "onTarget": 80,
+          "excellent": 92
+        },
+        "dashboardCompatibility": [
+          "Executive Dashboard",
+          "Operational Dashboard",
+          "Digital Twin Overview"
+        ]
+      },
+      "displayPriority": 6,
+      "lastUpdated": "2026-08-07T21:00:00Z"
+    },
+    {
+      "id": "EXS-010",
+      "title": "Recovery Overview",
+      "description": "National recovery progress and asset restoration summary across all active mission groups.",
+      "priority": "High",
+      "status": "Critical",
+      "overallConfidence": 49.5,
+      "benchmark": 55.0,
+      "target": 75.0,
+      "trend": "Declining",
+      "change24Hours": -0.8,
+      "change7Days": -2.1,
+      "change30Days": -3.9,
+      "history": [
+        {
+          "timestamp": "2026-08-06T23:00:00Z",
+          "value": 44.2
+        },
+        {
+          "timestamp": "2026-08-07T01:00:00Z",
+          "value": 44.6
+        },
+        {
+          "timestamp": "2026-08-07T03:00:00Z",
+          "value": 44.6
+        },
+        {
+          "timestamp": "2026-08-07T05:00:00Z",
+          "value": 46.4
+        },
+        {
+          "timestamp": "2026-08-07T07:00:00Z",
+          "value": 46.7
+        },
+        {
+          "timestamp": "2026-08-07T09:00:00Z",
+          "value": 47.2
+        },
+        {
+          "timestamp": "2026-08-07T11:00:00Z",
+          "value": 46.0
+        },
+        {
+          "timestamp": "2026-08-07T13:00:00Z",
+          "value": 47.1
+        },
+        {
+          "timestamp": "2026-08-07T15:00:00Z",
+          "value": 48.4
+        },
+        {
+          "timestamp": "2026-08-07T17:00:00Z",
+          "value": 46.5
+        },
+        {
+          "timestamp": "2026-08-07T19:00:00Z",
+          "value": 47.0
+        },
+        {
+          "timestamp": "2026-08-07T21:00:00Z",
+          "value": 47.6
+        }
+      ],
+      "metrics": {
+        "recoveryProgress": 47.6,
+        "averageRecoveryTimeMinutes": 100.9,
+        "recoveredAssets": 200,
+        "assetsAwaitingRecovery": 28,
+        "recoveryEfficiency": 44.2
+      },
+      "sourceDatasets": [
+        "05-missions",
+        "06-ai"
+      ],
+      "visualization": {
+        "preferredChart": "Large KPI Cards",
+        "compatibleCharts": [
+          "Large KPI Cards",
+          "Executive Cards",
+          "Regional Comparison",
+          "Trend Charts",
+          "Summary Tables"
+        ],
+        "colorThresholds": {
+          "critical": 40,
+          "watch": 65,
+          "onTarget": 80,
+          "excellent": 92
+        },
+        "dashboardCompatibility": [
+          "Executive Dashboard",
+          "Operational Dashboard",
+          "Digital Twin Overview"
+        ]
+      },
+      "displayPriority": 3,
+      "lastUpdated": "2026-08-07T21:00:00Z"
+    }
+  ],
+  "leaderboards": {
+    "topCities": [
+      {
+        "cityId": "CTY-KYV",
+        "cityName": "Kyiv",
+        "value": 89.2
+      },
+      {
+        "cityId": "CTY-LVI",
+        "cityName": "Lviv",
+        "value": 88.9
+      },
+      {
+        "cityId": "CTY-CHE",
+        "cityName": "Chernihiv",
+        "value": 88.8
+      },
+      {
+        "cityId": "CTY-MYK",
+        "cityName": "Mykolaiv",
+        "value": 88.6
+      },
+      {
+        "cityId": "CTY-DNI",
+        "cityName": "Dnipro",
+        "value": 88.4
+      }
+    ],
+    "topRegions": [
+      {
+        "region": "Central",
+        "value": 89.2
+      },
+      {
+        "region": "East",
+        "value": 88.2
+      },
+      {
+        "region": "East-Central",
+        "value": 88.4
+      },
+      {
+        "region": "North",
+        "value": 88.8
+      },
+      {
+        "region": "North-East",
+        "value": 88.2
+      },
+      {
+        "region": "South",
+        "value": 88.3
+      },
+      {
+        "region": "South-East",
+        "value": 88.3
+      },
+      {
+        "region": "West",
+        "value": 88.9
+      }
+    ],
+    "highestRiskCities": [
+      {
+        "cityId": "CTY-DNI",
+        "cityName": "Dnipro",
+        "value": 42.1
+      },
+      {
+        "cityId": "CTY-CHE",
+        "cityName": "Chernihiv",
+        "value": 41.4
+      },
+      {
+        "cityId": "CTY-ZAP",
+        "cityName": "Zaporizhzhia",
+        "value": 39.8
+      },
+      {
+        "cityId": "CTY-MYK",
+        "cityName": "Mykolaiv",
+        "value": 37.9
+      },
+      {
+        "cityId": "CTY-KHA",
+        "cityName": "Kharkiv",
+        "value": 37.6
+      }
+    ],
+    "fastestRecovery": [
+      {
+        "cityId": "CTY-ODE",
+        "cityName": "Odesa",
+        "value": 90.0
+      },
+      {
+        "cityId": "CTY-KHE",
+        "cityName": "Kherson",
+        "value": 92.5
+      },
+      {
+        "cityId": "CTY-KHA",
+        "cityName": "Kharkiv",
+        "value": 93.3
+      },
+      {
+        "cityId": "CTY-SUM",
+        "cityName": "Sumy",
+        "value": 94.3
+      },
+      {
+        "cityId": "CTY-CHE",
+        "cityName": "Chernihiv",
+        "value": 97.5
+      }
+    ],
+    "bestInfrastructure": [
+      {
+        "assetType": "Warehouses",
+        "value": 89.0
+      },
+      {
+        "assetType": "Shelters",
+        "value": 88.9
+      },
+      {
+        "assetType": "Generators",
+        "value": 88.7
+      },
+      {
+        "assetType": "Substations",
+        "value": 88.5
+      },
+      {
+        "assetType": "Hospitals",
+        "value": 88.2
+      }
+    ],
+    "bestMissionPerformance": [
+      {
+        "missionCategory": "Battery Deployment",
+        "value": 100.0
+      },
+      {
+        "missionCategory": "Communication Recovery",
+        "value": 100.0
+      },
+      {
+        "missionCategory": "Fuel Delivery",
+        "value": 100.0
+      },
+      {
+        "missionCategory": "Medical Support",
+        "value": 100.0
+      },
+      {
+        "missionCategory": "Population Evacuation",
+        "value": 100.0
+      }
+    ],
+    "bestAIPerformance": [
+      {
+        "modelId": "AIM-008",
+        "modelName": "Generator Runtime Predictor",
+        "value": 98.0
+      },
+      {
+        "modelId": "AIM-003",
+        "modelName": "Infrastructure Health Predictor",
+        "value": 97.0
+      },
+      {
+        "modelId": "AIM-004",
+        "modelName": "Mission Planner",
+        "value": 95.0
+      },
+      {
+        "modelId": "AIM-010",
+        "modelName": "Risk Assessment Engine",
+        "value": 94.9
+      },
+      {
+        "modelId": "AIM-014",
+        "modelName": "Weather Impact Predictor",
+        "value": 94.8
+      }
+    ]
+  },
+  "executiveBriefing": {
+    "executiveSummary": "National operational readiness stands at 76.7% with average infrastructure health of 88.5% across 10 monitored cities. 40 missions are currently active with a 66.7% success rate, while the AI Decision Engine maintains 90.3% average confidence and 91.9% operator trust across 15 active models.",
+    "top10Priorities": [
+      "Dnipro: stabilize infrastructure (risk 42.1)",
+      "Chernihiv: stabilize infrastructure (risk 41.4)",
+      "Zaporizhzhia: stabilize infrastructure (risk 39.8)",
+      "Mykolaiv: stabilize infrastructure (risk 37.9)",
+      "Kharkiv: stabilize infrastructure (risk 37.6)",
+      "Kherson: stabilize infrastructure (risk 37.6)",
+      "Sumy: stabilize infrastructure (risk 35.7)",
+      "Kyiv: stabilize infrastructure (risk 35.3)",
+      "Lviv: stabilize infrastructure (risk 35.2)",
+      "Odesa: stabilize infrastructure (risk 32.4)"
+    ],
+    "top10Risks": [
+      "Dnipro: overall risk score 42.1",
+      "Chernihiv: overall risk score 41.4",
+      "Zaporizhzhia: overall risk score 39.8",
+      "Mykolaiv: overall risk score 37.9",
+      "Kharkiv: overall risk score 37.6",
+      "Kherson: overall risk score 37.6",
+      "Sumy: overall risk score 35.7",
+      "Kyiv: overall risk score 35.3",
+      "Lviv: overall risk score 35.2",
+      "Odesa: overall risk score 32.4"
+    ],
+    "top10Opportunities": [
+      "Battery Deployment: success rate 100.0%, scale up deployment",
+      "Communication Recovery: success rate 100.0%, scale up deployment",
+      "Fuel Delivery: success rate 100.0%, scale up deployment",
+      "Medical Support: success rate 100.0%, scale up deployment",
+      "Population Evacuation: success rate 100.0%, scale up deployment",
+      "Power Restoration: success rate 100.0%, scale up deployment",
+      "Preventive Maintenance: success rate 100.0%, scale up deployment",
+      "Generator Deployment: success rate 50.0%, scale up deployment",
+      "Infrastructure Inspection: success rate 50.0%, scale up deployment",
+      "Emergency Logistics: success rate 33.3%, scale up deployment"
+    ],
+    "criticalDecisions": [
+      "Preventive Maintenance recommendation for PWR-LVI-01",
+      "Hospital Priority Support recommendation for HOS-LVI-03",
+      "Infrastructure Shutdown recommendation for PWR-ODE-01",
+      "Redistribute Grid Load recommendation for SUB-KYV-03",
+      "Mobile Command Deployment recommendation for RPT-ODE-02",
+      "Drone Inspection recommendation for SUB-KYV-03",
+      "Hospital Priority Support recommendation for HOS-DNI-02",
+      "Road Clearance recommendation for RPT-LVI-02",
+      "Medical Support recommendation for HOS-KYV-08",
+      "Hospital Priority Support recommendation for HOS-SUM-03"
+    ],
+    "immediateActions": [],
+    "strategicRecommendations": [
+      "Prioritize resource pre-positioning in highest-risk regions ahead of forecasted demand.",
+      "Increase automated approval thresholds for high-confidence, low-risk AI recommendations.",
+      "Expand generator and battery inventory in cities with sub-target energy resilience."
+    ],
+    "operationalHighlights": [
+      "16 missions completed nationwide with 66.7% success rate."
+    ],
+    "aiHighlights": [
+      "AI Decision Engine processed 300 decisions with 3.0% success rate."
+    ],
+    "expectedNext24Hours": "Projection derived from 3 active AI prediction(s) and current mission/recovery trajectory over the next 24 hours horizon.",
+    "expectedNext7Days": "Projection derived from 3 active AI prediction(s) and current mission/recovery trajectory over the next 7 days horizon."
+  },
+  "designedFor": [
+    "Government",
+    "Emergency Operations Center",
+    "National Grid Operators",
+    "Utility Executives",
+    "Civil Protection",
+    "Regional Command"
+  ],
+  "visualization": {
+    "supports": [
+      "Executive Cards",
+      "Large KPI Cards",
+      "Regional Comparison",
+      "National Heatmap",
+      "Leaderboards",
+      "Trend Charts",
+      "Forecast Charts",
+      "Summary Tables"
+    ]
+  },
+  "digitalTwinSupport": [
+    "National Command Center",
+    "Executive Situation Room",
+    "Digital Twin Overview",
+    "National Heatmap",
+    "Recovery Dashboard",
+    "Operational Overview",
+    "Strategic Dashboard"
+  ],
+  "sourceDatasets": [
+    "01-infrastructure",
+    "02-resources",
+    "03-telemetry",
+    "04-incidents",
+    "05-missions",
+    "06-ai"
+  ],
+  "lastUpdated": "2026-08-07T21:00:00Z"
+}

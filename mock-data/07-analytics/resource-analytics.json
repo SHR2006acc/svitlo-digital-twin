@@ -1,0 +1,962 @@
+[
+  {
+    "id": "RSA-001",
+    "resourceType": "Repair Teams",
+    "description": "Fleet and operational analytics for Repair Teams deployed across active missions.",
+    "totalResources": 16,
+    "availableResources": 1,
+    "busyResources": 12,
+    "maintenanceResources": 2,
+    "offlineResources": 1,
+    "availabilityRate": 6.2,
+    "utilizationRate": 75.0,
+    "deploymentRate": 33.8,
+    "averageHealth": 83.5,
+    "averageEfficiency": 84.5,
+    "averageMissionCount": 1.7,
+    "averageMissionDuration": 65.0,
+    "averageTravelDistanceKm": 4.7,
+    "averageFuelConsumptionLiters": 2.74,
+    "averageOperationalCost": 21709.87,
+    "averageRecoveryContribution": 29.7,
+    "averageResponseTimeMinutes": 20.0,
+    "overallConfidence": 87.6,
+    "utilizationMetrics": {
+      "idleTimePercent": 21.1,
+      "busyTimePercent": 75.0,
+      "averageDispatchTimeMinutes": 14.3,
+      "averageReturnTimeMinutes": 25.4,
+      "missionParticipationRate": 33.8,
+      "recoveryContribution": 29.7,
+      "failureRatePercent": 6.5,
+      "maintenanceRatePercent": 12.5
+    },
+    "benchmark": 70.0,
+    "target": 85.0,
+    "status": "Excellent",
+    "trend": "Improving",
+    "change24Hours": 0.3,
+    "change7Days": -2.1,
+    "change30Days": -8.8,
+    "history": [
+      {
+        "timestamp": "2026-08-06T23:00:00Z",
+        "value": 79.2
+      },
+      {
+        "timestamp": "2026-08-07T01:00:00Z",
+        "value": 79.8
+      },
+      {
+        "timestamp": "2026-08-07T03:00:00Z",
+        "value": 79.1
+      },
+      {
+        "timestamp": "2026-08-07T05:00:00Z",
+        "value": 77.2
+      },
+      {
+        "timestamp": "2026-08-07T07:00:00Z",
+        "value": 76.6
+      },
+      {
+        "timestamp": "2026-08-07T09:00:00Z",
+        "value": 76.0
+      },
+      {
+        "timestamp": "2026-08-07T11:00:00Z",
+        "value": 76.6
+      },
+      {
+        "timestamp": "2026-08-07T13:00:00Z",
+        "value": 74.7
+      },
+      {
+        "timestamp": "2026-08-07T15:00:00Z",
+        "value": 73.6
+      },
+      {
+        "timestamp": "2026-08-07T17:00:00Z",
+        "value": 75.5
+      },
+      {
+        "timestamp": "2026-08-07T19:00:00Z",
+        "value": 73.3
+      },
+      {
+        "timestamp": "2026-08-07T21:00:00Z",
+        "value": 75.0
+      }
+    ],
+    "sourceDatasets": [
+      "02-resources",
+      "05-missions"
+    ],
+    "visualization": {
+      "preferredChart": "Gauge",
+      "compatibleCharts": [
+        "Gauge",
+        "Fleet Dashboard",
+        "Logistics Dashboard",
+        "Resource Dashboard",
+        "Availability Gauges",
+        "Utilization Charts",
+        "Mission Assignment Dashboard",
+        "Resource Comparison"
+      ],
+      "colorThresholds": {
+        "critical": 40,
+        "watch": 65,
+        "onTarget": 80,
+        "excellent": 92
+      },
+      "dashboardCompatibility": [
+        "Executive Dashboard",
+        "Operational Dashboard",
+        "Digital Twin Overview"
+      ]
+    },
+    "displayPriority": 1,
+    "lastUpdated": "2026-08-07T21:00:00Z"
+  },
+  {
+    "id": "RSA-002",
+    "resourceType": "Fuel Trucks",
+    "description": "Fleet and operational analytics for Fuel Trucks deployed across active missions.",
+    "totalResources": 7,
+    "availableResources": 5,
+    "busyResources": 1,
+    "maintenanceResources": 1,
+    "offlineResources": 0,
+    "availabilityRate": 71.4,
+    "utilizationRate": 14.3,
+    "deploymentRate": 7.5,
+    "averageHealth": 90.3,
+    "averageEfficiency": 9.5,
+    "averageMissionCount": 0.9,
+    "averageMissionDuration": 120.0,
+    "averageTravelDistanceKm": 1.9,
+    "averageFuelConsumptionLiters": 1.06,
+    "averageOperationalCost": 15961.27,
+    "averageRecoveryContribution": 27.6,
+    "averageResponseTimeMinutes": 20.0,
+    "overallConfidence": 85.2,
+    "utilizationMetrics": {
+      "idleTimePercent": 75.9,
+      "busyTimePercent": 14.3,
+      "averageDispatchTimeMinutes": 14.4,
+      "averageReturnTimeMinutes": 21.5,
+      "missionParticipationRate": 7.5,
+      "recoveryContribution": 27.6,
+      "failureRatePercent": 6.4,
+      "maintenanceRatePercent": 14.3
+    },
+    "benchmark": 70.0,
+    "target": 85.0,
+    "status": "Critical",
+    "trend": "Declining",
+    "change24Hours": -0.0,
+    "change7Days": 0.3,
+    "change30Days": 0.8,
+    "history": [
+      {
+        "timestamp": "2026-08-06T23:00:00Z",
+        "value": 15.5
+      },
+      {
+        "timestamp": "2026-08-07T01:00:00Z",
+        "value": 18.1
+      },
+      {
+        "timestamp": "2026-08-07T03:00:00Z",
+        "value": 16.0
+      },
+      {
+        "timestamp": "2026-08-07T05:00:00Z",
+        "value": 17.5
+      },
+      {
+        "timestamp": "2026-08-07T07:00:00Z",
+        "value": 18.7
+      },
+      {
+        "timestamp": "2026-08-07T09:00:00Z",
+        "value": 18.4
+      },
+      {
+        "timestamp": "2026-08-07T11:00:00Z",
+        "value": 19.4
+      },
+      {
+        "timestamp": "2026-08-07T13:00:00Z",
+        "value": 18.4
+      },
+      {
+        "timestamp": "2026-08-07T15:00:00Z",
+        "value": 17.5
+      },
+      {
+        "timestamp": "2026-08-07T17:00:00Z",
+        "value": 16.7
+      },
+      {
+        "timestamp": "2026-08-07T19:00:00Z",
+        "value": 16.2
+      },
+      {
+        "timestamp": "2026-08-07T21:00:00Z",
+        "value": 14.3
+      }
+    ],
+    "sourceDatasets": [
+      "02-resources",
+      "05-missions"
+    ],
+    "visualization": {
+      "preferredChart": "Gauge",
+      "compatibleCharts": [
+        "Gauge",
+        "Fleet Dashboard",
+        "Logistics Dashboard",
+        "Resource Dashboard",
+        "Availability Gauges",
+        "Utilization Charts",
+        "Mission Assignment Dashboard",
+        "Resource Comparison"
+      ],
+      "colorThresholds": {
+        "critical": 40,
+        "watch": 65,
+        "onTarget": 80,
+        "excellent": 92
+      },
+      "dashboardCompatibility": [
+        "Executive Dashboard",
+        "Operational Dashboard",
+        "Digital Twin Overview"
+      ]
+    },
+    "displayPriority": 2,
+    "lastUpdated": "2026-08-07T21:00:00Z"
+  },
+  {
+    "id": "RSA-003",
+    "resourceType": "Generators",
+    "description": "Fleet and operational analytics for Generators deployed across active missions.",
+    "totalResources": 7,
+    "availableResources": 4,
+    "busyResources": 3,
+    "maintenanceResources": 0,
+    "offlineResources": 0,
+    "availabilityRate": 57.1,
+    "utilizationRate": 42.9,
+    "deploymentRate": 12.5,
+    "averageHealth": 87.3,
+    "averageEfficiency": 47.0,
+    "averageMissionCount": 1.4,
+    "averageMissionDuration": 150.0,
+    "averageTravelDistanceKm": 4.0,
+    "averageFuelConsumptionLiters": 2.33,
+    "averageOperationalCost": 13387.0,
+    "averageRecoveryContribution": 38.8,
+    "averageResponseTimeMinutes": 20.0,
+    "overallConfidence": 87.0,
+    "utilizationMetrics": {
+      "idleTimePercent": 51.5,
+      "busyTimePercent": 42.9,
+      "averageDispatchTimeMinutes": 11.2,
+      "averageReturnTimeMinutes": 21.2,
+      "missionParticipationRate": 12.5,
+      "recoveryContribution": 38.8,
+      "failureRatePercent": 2.0,
+      "maintenanceRatePercent": 0.0
+    },
+    "benchmark": 70.0,
+    "target": 85.0,
+    "status": "Critical",
+    "trend": "Declining",
+    "change24Hours": -1.8,
+    "change7Days": 5.0,
+    "change30Days": -2.5,
+    "history": [
+      {
+        "timestamp": "2026-08-06T23:00:00Z",
+        "value": 40.0
+      },
+      {
+        "timestamp": "2026-08-07T01:00:00Z",
+        "value": 41.1
+      },
+      {
+        "timestamp": "2026-08-07T03:00:00Z",
+        "value": 40.3
+      },
+      {
+        "timestamp": "2026-08-07T05:00:00Z",
+        "value": 41.2
+      },
+      {
+        "timestamp": "2026-08-07T07:00:00Z",
+        "value": 41.3
+      },
+      {
+        "timestamp": "2026-08-07T09:00:00Z",
+        "value": 42.3
+      },
+      {
+        "timestamp": "2026-08-07T11:00:00Z",
+        "value": 41.1
+      },
+      {
+        "timestamp": "2026-08-07T13:00:00Z",
+        "value": 41.9
+      },
+      {
+        "timestamp": "2026-08-07T15:00:00Z",
+        "value": 42.4
+      },
+      {
+        "timestamp": "2026-08-07T17:00:00Z",
+        "value": 42.9
+      },
+      {
+        "timestamp": "2026-08-07T19:00:00Z",
+        "value": 42.1
+      },
+      {
+        "timestamp": "2026-08-07T21:00:00Z",
+        "value": 42.9
+      }
+    ],
+    "sourceDatasets": [
+      "02-resources",
+      "05-missions"
+    ],
+    "visualization": {
+      "preferredChart": "Gauge",
+      "compatibleCharts": [
+        "Gauge",
+        "Fleet Dashboard",
+        "Logistics Dashboard",
+        "Resource Dashboard",
+        "Availability Gauges",
+        "Utilization Charts",
+        "Mission Assignment Dashboard",
+        "Resource Comparison"
+      ],
+      "colorThresholds": {
+        "critical": 40,
+        "watch": 65,
+        "onTarget": 80,
+        "excellent": 92
+      },
+      "dashboardCompatibility": [
+        "Executive Dashboard",
+        "Operational Dashboard",
+        "Digital Twin Overview"
+      ]
+    },
+    "displayPriority": 3,
+    "lastUpdated": "2026-08-07T21:00:00Z"
+  },
+  {
+    "id": "RSA-004",
+    "resourceType": "Battery Units",
+    "description": "Fleet and operational analytics for Battery Units deployed across active missions.",
+    "totalResources": 7,
+    "availableResources": 1,
+    "busyResources": 5,
+    "maintenanceResources": 1,
+    "offlineResources": 0,
+    "availabilityRate": 14.3,
+    "utilizationRate": 71.4,
+    "deploymentRate": 11.2,
+    "averageHealth": 83.3,
+    "averageEfficiency": 70.6,
+    "averageMissionCount": 1.3,
+    "averageMissionDuration": 55.0,
+    "averageTravelDistanceKm": 3.7,
+    "averageFuelConsumptionLiters": 1.46,
+    "averageOperationalCost": 9254.63,
+    "averageRecoveryContribution": 20.3,
+    "averageResponseTimeMinutes": 20.0,
+    "overallConfidence": 84.4,
+    "utilizationMetrics": {
+      "idleTimePercent": 23.7,
+      "busyTimePercent": 71.4,
+      "averageDispatchTimeMinutes": 14.8,
+      "averageReturnTimeMinutes": 24.9,
+      "missionParticipationRate": 11.2,
+      "recoveryContribution": 20.3,
+      "failureRatePercent": 7.0,
+      "maintenanceRatePercent": 14.3
+    },
+    "benchmark": 70.0,
+    "target": 85.0,
+    "status": "On Target",
+    "trend": "Improving",
+    "change24Hours": 0.6,
+    "change7Days": 4.2,
+    "change30Days": 4.1,
+    "history": [
+      {
+        "timestamp": "2026-08-06T23:00:00Z",
+        "value": 71.6
+      },
+      {
+        "timestamp": "2026-08-07T01:00:00Z",
+        "value": 70.7
+      },
+      {
+        "timestamp": "2026-08-07T03:00:00Z",
+        "value": 69.6
+      },
+      {
+        "timestamp": "2026-08-07T05:00:00Z",
+        "value": 71.7
+      },
+      {
+        "timestamp": "2026-08-07T07:00:00Z",
+        "value": 73.4
+      },
+      {
+        "timestamp": "2026-08-07T09:00:00Z",
+        "value": 74.4
+      },
+      {
+        "timestamp": "2026-08-07T11:00:00Z",
+        "value": 74.0
+      },
+      {
+        "timestamp": "2026-08-07T13:00:00Z",
+        "value": 73.8
+      },
+      {
+        "timestamp": "2026-08-07T15:00:00Z",
+        "value": 72.0
+      },
+      {
+        "timestamp": "2026-08-07T17:00:00Z",
+        "value": 72.1
+      },
+      {
+        "timestamp": "2026-08-07T19:00:00Z",
+        "value": 70.3
+      },
+      {
+        "timestamp": "2026-08-07T21:00:00Z",
+        "value": 71.4
+      }
+    ],
+    "sourceDatasets": [
+      "02-resources",
+      "05-missions"
+    ],
+    "visualization": {
+      "preferredChart": "Gauge",
+      "compatibleCharts": [
+        "Gauge",
+        "Fleet Dashboard",
+        "Logistics Dashboard",
+        "Resource Dashboard",
+        "Availability Gauges",
+        "Utilization Charts",
+        "Mission Assignment Dashboard",
+        "Resource Comparison"
+      ],
+      "colorThresholds": {
+        "critical": 40,
+        "watch": 65,
+        "onTarget": 80,
+        "excellent": 92
+      },
+      "dashboardCompatibility": [
+        "Executive Dashboard",
+        "Operational Dashboard",
+        "Digital Twin Overview"
+      ]
+    },
+    "displayPriority": 4,
+    "lastUpdated": "2026-08-07T21:00:00Z"
+  },
+  {
+    "id": "RSA-005",
+    "resourceType": "Medical Teams",
+    "description": "Fleet and operational analytics for Medical Teams deployed across active missions.",
+    "totalResources": 6,
+    "availableResources": 0,
+    "busyResources": 6,
+    "maintenanceResources": 1,
+    "offlineResources": 0,
+    "availabilityRate": 0.0,
+    "utilizationRate": 100.0,
+    "deploymentRate": 11.2,
+    "averageHealth": 89.7,
+    "averageEfficiency": 100.0,
+    "averageMissionCount": 1.5,
+    "averageMissionDuration": 180.0,
+    "averageTravelDistanceKm": 3.8,
+    "averageFuelConsumptionLiters": 2.25,
+    "averageOperationalCost": 12771.76,
+    "averageRecoveryContribution": 49.2,
+    "averageResponseTimeMinutes": 20.0,
+    "overallConfidence": 91.3,
+    "utilizationMetrics": {
+      "idleTimePercent": 0.0,
+      "busyTimePercent": 100.0,
+      "averageDispatchTimeMinutes": 14.1,
+      "averageReturnTimeMinutes": 17.1,
+      "missionParticipationRate": 11.2,
+      "recoveryContribution": 49.2,
+      "failureRatePercent": 3.3,
+      "maintenanceRatePercent": 16.7
+    },
+    "benchmark": 70.0,
+    "target": 85.0,
+    "status": "Excellent",
+    "trend": "Improving",
+    "change24Hours": -1.0,
+    "change7Days": -3.8,
+    "change30Days": -0.4,
+    "history": [
+      {
+        "timestamp": "2026-08-06T23:00:00Z",
+        "value": 95.9
+      },
+      {
+        "timestamp": "2026-08-07T01:00:00Z",
+        "value": 96.9
+      },
+      {
+        "timestamp": "2026-08-07T03:00:00Z",
+        "value": 97.3
+      },
+      {
+        "timestamp": "2026-08-07T05:00:00Z",
+        "value": 96.0
+      },
+      {
+        "timestamp": "2026-08-07T07:00:00Z",
+        "value": 95.9
+      },
+      {
+        "timestamp": "2026-08-07T09:00:00Z",
+        "value": 96.7
+      },
+      {
+        "timestamp": "2026-08-07T11:00:00Z",
+        "value": 98.7
+      },
+      {
+        "timestamp": "2026-08-07T13:00:00Z",
+        "value": 99.7
+      },
+      {
+        "timestamp": "2026-08-07T15:00:00Z",
+        "value": 99.0
+      },
+      {
+        "timestamp": "2026-08-07T17:00:00Z",
+        "value": 98.6
+      },
+      {
+        "timestamp": "2026-08-07T19:00:00Z",
+        "value": 99.7
+      },
+      {
+        "timestamp": "2026-08-07T21:00:00Z",
+        "value": 100.0
+      }
+    ],
+    "sourceDatasets": [
+      "02-resources",
+      "05-missions"
+    ],
+    "visualization": {
+      "preferredChart": "Gauge",
+      "compatibleCharts": [
+        "Gauge",
+        "Fleet Dashboard",
+        "Logistics Dashboard",
+        "Resource Dashboard",
+        "Availability Gauges",
+        "Utilization Charts",
+        "Mission Assignment Dashboard",
+        "Resource Comparison"
+      ],
+      "colorThresholds": {
+        "critical": 40,
+        "watch": 65,
+        "onTarget": 80,
+        "excellent": 92
+      },
+      "dashboardCompatibility": [
+        "Executive Dashboard",
+        "Operational Dashboard",
+        "Digital Twin Overview"
+      ]
+    },
+    "displayPriority": 5,
+    "lastUpdated": "2026-08-07T21:00:00Z"
+  },
+  {
+    "id": "RSA-006",
+    "resourceType": "Communication Teams",
+    "description": "Fleet and operational analytics for Communication Teams deployed across active missions.",
+    "totalResources": 3,
+    "availableResources": 0,
+    "busyResources": 3,
+    "maintenanceResources": 0,
+    "offlineResources": 0,
+    "availabilityRate": 0.0,
+    "utilizationRate": 100.0,
+    "deploymentRate": 6.2,
+    "averageHealth": 89.7,
+    "averageEfficiency": 100.0,
+    "averageMissionCount": 1.7,
+    "averageMissionDuration": 75.0,
+    "averageTravelDistanceKm": 5.1,
+    "averageFuelConsumptionLiters": 2.88,
+    "averageOperationalCost": 19829.09,
+    "averageRecoveryContribution": 27.7,
+    "averageResponseTimeMinutes": 20.0,
+    "overallConfidence": 86.7,
+    "utilizationMetrics": {
+      "idleTimePercent": 0.0,
+      "busyTimePercent": 100.0,
+      "averageDispatchTimeMinutes": 11.5,
+      "averageReturnTimeMinutes": 17.5,
+      "missionParticipationRate": 6.2,
+      "recoveryContribution": 27.7,
+      "failureRatePercent": 3.9,
+      "maintenanceRatePercent": 0.0
+    },
+    "benchmark": 70.0,
+    "target": 85.0,
+    "status": "Excellent",
+    "trend": "Improving",
+    "change24Hours": -1.0,
+    "change7Days": -4.7,
+    "change30Days": 1.4,
+    "history": [
+      {
+        "timestamp": "2026-08-06T23:00:00Z",
+        "value": 99.9
+      },
+      {
+        "timestamp": "2026-08-07T01:00:00Z",
+        "value": 98.7
+      },
+      {
+        "timestamp": "2026-08-07T03:00:00Z",
+        "value": 97.6
+      },
+      {
+        "timestamp": "2026-08-07T05:00:00Z",
+        "value": 96.3
+      },
+      {
+        "timestamp": "2026-08-07T07:00:00Z",
+        "value": 96.0
+      },
+      {
+        "timestamp": "2026-08-07T09:00:00Z",
+        "value": 93.6
+      },
+      {
+        "timestamp": "2026-08-07T11:00:00Z",
+        "value": 93.9
+      },
+      {
+        "timestamp": "2026-08-07T13:00:00Z",
+        "value": 95.0
+      },
+      {
+        "timestamp": "2026-08-07T15:00:00Z",
+        "value": 95.6
+      },
+      {
+        "timestamp": "2026-08-07T17:00:00Z",
+        "value": 96.2
+      },
+      {
+        "timestamp": "2026-08-07T19:00:00Z",
+        "value": 98.3
+      },
+      {
+        "timestamp": "2026-08-07T21:00:00Z",
+        "value": 100.0
+      }
+    ],
+    "sourceDatasets": [
+      "02-resources",
+      "05-missions"
+    ],
+    "visualization": {
+      "preferredChart": "Gauge",
+      "compatibleCharts": [
+        "Gauge",
+        "Fleet Dashboard",
+        "Logistics Dashboard",
+        "Resource Dashboard",
+        "Availability Gauges",
+        "Utilization Charts",
+        "Mission Assignment Dashboard",
+        "Resource Comparison"
+      ],
+      "colorThresholds": {
+        "critical": 40,
+        "watch": 65,
+        "onTarget": 80,
+        "excellent": 92
+      },
+      "dashboardCompatibility": [
+        "Executive Dashboard",
+        "Operational Dashboard",
+        "Digital Twin Overview"
+      ]
+    },
+    "displayPriority": 6,
+    "lastUpdated": "2026-08-07T21:00:00Z"
+  },
+  {
+    "id": "RSA-007",
+    "resourceType": "Drone Teams",
+    "description": "Fleet and operational analytics for Drone Teams deployed across active missions.",
+    "totalResources": 6,
+    "availableResources": 6,
+    "busyResources": 0,
+    "maintenanceResources": 0,
+    "offlineResources": 0,
+    "availabilityRate": 100.0,
+    "utilizationRate": 0.0,
+    "deploymentRate": 12.5,
+    "averageHealth": 89.8,
+    "averageEfficiency": 0.0,
+    "averageMissionCount": 1.7,
+    "averageMissionDuration": 90.0,
+    "averageTravelDistanceKm": 4.1,
+    "averageFuelConsumptionLiters": 1.79,
+    "averageOperationalCost": 25834.77,
+    "averageRecoveryContribution": 15.0,
+    "averageResponseTimeMinutes": 20.0,
+    "overallConfidence": 84.8,
+    "utilizationMetrics": {
+      "idleTimePercent": 94.9,
+      "busyTimePercent": 0.0,
+      "averageDispatchTimeMinutes": 11.5,
+      "averageReturnTimeMinutes": 23.9,
+      "missionParticipationRate": 12.5,
+      "recoveryContribution": 15.0,
+      "failureRatePercent": 7.6,
+      "maintenanceRatePercent": 0.0
+    },
+    "benchmark": 70.0,
+    "target": 85.0,
+    "status": "Critical",
+    "trend": "Declining",
+    "change24Hours": -0.9,
+    "change7Days": -1.4,
+    "change30Days": -9.2,
+    "history": [
+      {
+        "timestamp": "2026-08-06T23:00:00Z",
+        "value": 2.8
+      },
+      {
+        "timestamp": "2026-08-07T01:00:00Z",
+        "value": 2.5
+      },
+      {
+        "timestamp": "2026-08-07T03:00:00Z",
+        "value": 0.9
+      },
+      {
+        "timestamp": "2026-08-07T05:00:00Z",
+        "value": 1.4
+      },
+      {
+        "timestamp": "2026-08-07T07:00:00Z",
+        "value": 1.6
+      },
+      {
+        "timestamp": "2026-08-07T09:00:00Z",
+        "value": 0.8
+      },
+      {
+        "timestamp": "2026-08-07T11:00:00Z",
+        "value": 0.2
+      },
+      {
+        "timestamp": "2026-08-07T13:00:00Z",
+        "value": 2.2
+      },
+      {
+        "timestamp": "2026-08-07T15:00:00Z",
+        "value": 0.3
+      },
+      {
+        "timestamp": "2026-08-07T17:00:00Z",
+        "value": 0.0
+      },
+      {
+        "timestamp": "2026-08-07T19:00:00Z",
+        "value": 0.2
+      },
+      {
+        "timestamp": "2026-08-07T21:00:00Z",
+        "value": 0.0
+      }
+    ],
+    "sourceDatasets": [
+      "02-resources",
+      "05-missions"
+    ],
+    "visualization": {
+      "preferredChart": "Gauge",
+      "compatibleCharts": [
+        "Gauge",
+        "Fleet Dashboard",
+        "Logistics Dashboard",
+        "Resource Dashboard",
+        "Availability Gauges",
+        "Utilization Charts",
+        "Mission Assignment Dashboard",
+        "Resource Comparison"
+      ],
+      "colorThresholds": {
+        "critical": 40,
+        "watch": 65,
+        "onTarget": 80,
+        "excellent": 92
+      },
+      "dashboardCompatibility": [
+        "Executive Dashboard",
+        "Operational Dashboard",
+        "Digital Twin Overview"
+      ]
+    },
+    "displayPriority": 7,
+    "lastUpdated": "2026-08-07T21:00:00Z"
+  },
+  {
+    "id": "RSA-008",
+    "resourceType": "Warehouses",
+    "description": "Fleet and operational analytics for Warehouses deployed across active missions.",
+    "totalResources": 7,
+    "availableResources": 3,
+    "busyResources": 3,
+    "maintenanceResources": 1,
+    "offlineResources": 0,
+    "availabilityRate": 42.9,
+    "utilizationRate": 42.9,
+    "deploymentRate": 12.5,
+    "averageHealth": 90.7,
+    "averageEfficiency": 48.6,
+    "averageMissionCount": 1.4,
+    "averageMissionDuration": 95.0,
+    "averageTravelDistanceKm": 1.9,
+    "averageFuelConsumptionLiters": 0.67,
+    "averageOperationalCost": 10328.59,
+    "averageRecoveryContribution": 14.5,
+    "averageResponseTimeMinutes": 20.0,
+    "overallConfidence": 83.0,
+    "utilizationMetrics": {
+      "idleTimePercent": 56.9,
+      "busyTimePercent": 42.9,
+      "averageDispatchTimeMinutes": 15.3,
+      "averageReturnTimeMinutes": 20.8,
+      "missionParticipationRate": 12.5,
+      "recoveryContribution": 14.5,
+      "failureRatePercent": 7.1,
+      "maintenanceRatePercent": 14.3
+    },
+    "benchmark": 70.0,
+    "target": 85.0,
+    "status": "Critical",
+    "trend": "Declining",
+    "change24Hours": -0.9,
+    "change7Days": -3.1,
+    "change30Days": 6.6,
+    "history": [
+      {
+        "timestamp": "2026-08-06T23:00:00Z",
+        "value": 50.0
+      },
+      {
+        "timestamp": "2026-08-07T01:00:00Z",
+        "value": 51.4
+      },
+      {
+        "timestamp": "2026-08-07T03:00:00Z",
+        "value": 50.2
+      },
+      {
+        "timestamp": "2026-08-07T05:00:00Z",
+        "value": 48.0
+      },
+      {
+        "timestamp": "2026-08-07T07:00:00Z",
+        "value": 47.2
+      },
+      {
+        "timestamp": "2026-08-07T09:00:00Z",
+        "value": 45.1
+      },
+      {
+        "timestamp": "2026-08-07T11:00:00Z",
+        "value": 45.9
+      },
+      {
+        "timestamp": "2026-08-07T13:00:00Z",
+        "value": 46.3
+      },
+      {
+        "timestamp": "2026-08-07T15:00:00Z",
+        "value": 44.9
+      },
+      {
+        "timestamp": "2026-08-07T17:00:00Z",
+        "value": 45.3
+      },
+      {
+        "timestamp": "2026-08-07T19:00:00Z",
+        "value": 43.4
+      },
+      {
+        "timestamp": "2026-08-07T21:00:00Z",
+        "value": 42.9
+      }
+    ],
+    "sourceDatasets": [
+      "02-resources",
+      "05-missions"
+    ],
+    "visualization": {
+      "preferredChart": "Gauge",
+      "compatibleCharts": [
+        "Gauge",
+        "Fleet Dashboard",
+        "Logistics Dashboard",
+        "Resource Dashboard",
+        "Availability Gauges",
+        "Utilization Charts",
+        "Mission Assignment Dashboard",
+        "Resource Comparison"
+      ],
+      "colorThresholds": {
+        "critical": 40,
+        "watch": 65,
+        "onTarget": 80,
+        "excellent": 92
+      },
+      "dashboardCompatibility": [
+        "Executive Dashboard",
+        "Operational Dashboard",
+        "Digital Twin Overview"
+      ]
+    },
+    "displayPriority": 8,
+    "lastUpdated": "2026-08-07T21:00:00Z"
+  }
+]
