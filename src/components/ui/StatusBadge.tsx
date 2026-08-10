@@ -13,14 +13,17 @@ export function StatusBadge({ status, className = '', compact = false }: StatusB
     if (lower === 'excellent' || lower === 'operational' || lower === 'good' || lower === 'completed') {
       return 'bg-svitlo-success/15 border-svitlo-success/30 text-svitlo-success'
     }
-    if (lower === 'warning' || lower === 'fair' || lower === 'watch' || lower === 'pending') {
+    if (lower === 'warning' || lower === 'fair' || lower === 'watch' || lower === 'pending' || lower === 'pending approval' || lower === 'proposed' || lower === 'moderate' || lower === 'medium') {
       return 'bg-svitlo-warning/15 border-svitlo-warning/30 text-svitlo-warning'
     }
     if (lower === 'critical' || lower === 'high' || lower === 'failed') {
       return 'bg-svitlo-critical/15 border-svitlo-critical/30 text-svitlo-critical'
     }
-    if (lower === 'active' || lower === 'info') {
+    if (lower === 'active' || lower === 'info' || lower === 'monitoring' || lower === 'escalated') {
       return 'bg-svitlo-info/15 border-svitlo-info/30 text-svitlo-info'
+    }
+    if (lower === 'low' || lower === 'minimal' || lower === 'resolved') {
+      return 'bg-svitlo-success/15 border-svitlo-success/30 text-svitlo-success'
     }
     return 'bg-svitlo-card border-svitlo-border text-svitlo-text-secondary'
   }

@@ -21,15 +21,43 @@ export interface DecisionHistoryItem {
   [key: string]: unknown
 }
 
+export interface RecommendationConfidenceBreakdown {
+  telemetryQuality?: number
+  historicalSimilarity?: number
+  resourceAvailability?: number
+  weatherReliability?: number
+  infrastructureHealth?: number
+  missionSuccessPrediction?: number
+  overallConfidence?: number
+  [key: string]: unknown
+}
+
 export interface ExecutiveInsight {
   id: string
   title: string
   summary: string
+  insightLevel?: string
   category?: 'Grid Risk' | 'Resource Bottleneck' | 'Weather Threat' | 'Medical Impact' | 'Mission Efficiency' | string
+  priority?: 'Low' | 'Medium' | 'High' | 'Critical' | string
   severity?: 'low' | 'medium' | 'high' | 'critical' | string
-  recommendedFocus?: string
+  overallConfidence?: number
   confidenceScore?: number
+  confidenceBreakdown?: RecommendationConfidenceBreakdown
+  trend?: string
+  recommendedFocus?: string
+  strategicImpact?: string
+  recommendedExecutiveAction?: string
+  expectedRecoveryTimeMinutes?: number
+  estimatedEconomicImpact?: number
+  estimatedEnergyRecoveredMWh?: number
+  estimatedPopulationProtected?: number
+  affectedPopulation?: number
+  cityId?: string
+  affectedCities?: string[]
+  affectedAssets?: string[]
   generatedAt?: string
+  createdAt?: string
+  updatedAt?: string
   [key: string]: unknown
 }
 
@@ -49,12 +77,26 @@ export interface Prediction {
   assetType: string
   cityId: string
   predictionType: string
+  predictionCategory?: string
+  predictionStatus?: string
   timeframeHours?: number
   predictedFailureTime?: string
+  predictedStartTime?: string
+  predictedPeakTime?: string
+  predictedEndTime?: string
   failureProbabilityPercentage?: number
-  severity?: 'low' | 'medium' | 'high' | 'critical' | string
+  probability?: number
+  overallConfidence?: number
+  severity?: 'low' | 'medium' | 'high' | 'critical' | 'moderate' | string
   keyDrivers?: string[]
+  decisionExplanation?: string
+  recommendedAction?: string
+  estimatedDurationMinutes?: number
+  estimatedPopulationAffected?: number
+  estimatedEnergyLossMWh?: number
+  estimatedEconomicImpact?: number
   createdAt?: string
+  updatedAt?: string
   [key: string]: unknown
 }
 
@@ -65,17 +107,6 @@ export interface ReasoningPlaybook {
   name?: string
   strategy?: string
   rules?: string[]
-  [key: string]: unknown
-}
-
-export interface RecommendationConfidenceBreakdown {
-  telemetryQuality?: number
-  historicalSimilarity?: number
-  resourceAvailability?: number
-  weatherReliability?: number
-  infrastructureHealth?: number
-  missionSuccessPrediction?: number
-  overallConfidence?: number
   [key: string]: unknown
 }
 
@@ -94,13 +125,21 @@ export interface Recommendation {
   recommendationType: string
   priority?: 'Low' | 'Medium' | 'High' | 'Critical' | string
   severity?: 'low' | 'medium' | 'high' | 'critical' | string
-  status?: 'Pending' | 'Approved' | 'Rejected' | 'Executed' | string
+  status?: 'Pending' | 'Pending Approval' | 'Proposed' | 'Approved' | 'Rejected' | 'Executed' | string
   overallConfidence?: number
   confidenceBreakdown?: RecommendationConfidenceBreakdown
   decisionExplanation?: string
   reasoningPlaybookId?: string
   estimatedLivesSaved?: number
   estimatedTimeWindowHours?: number
+  estimatedRecoveryTimeMinutes?: number
+  estimatedEnergyRecoveredMWh?: number
+  estimatedPopulationProtected?: number
+  estimatedEconomicBenefit?: number
+  estimatedOperationalCost?: number
+  riskReductionPercentage?: number
+  createdAt?: string
+  updatedAt?: string
   [key: string]: unknown
 }
 
@@ -117,6 +156,18 @@ export interface ResponsePlan {
   [key: string]: unknown
 }
 
+export interface RiskMitigation {
+  primaryMitigation?: string
+  secondaryMitigation?: string
+  emergencyMitigation?: string
+  estimatedRecoveryMinutes?: number
+  estimatedCost?: number
+  expectedRiskReduction?: number
+  missionRecommendation?: string
+  resourceRecommendation?: string
+  [key: string]: unknown
+}
+
 export interface RiskAssessment {
   id: string
   modelId?: string
@@ -126,9 +177,15 @@ export interface RiskAssessment {
   riskScore?: number
   riskLevel?: 'Stable' | 'Low' | 'Medium' | 'High' | 'Critical' | string
   overallRisk?: string
+  riskTrend?: string
+  riskExplanation?: string
   primaryThreat?: string
   contributingFactors?: string[]
+  recommendedPriority?: string
+  recommendedMitigation?: RiskMitigation
   assessedAt?: string
+  createdAt?: string
+  updatedAt?: string
   overallConfidence?: number
   confidenceBreakdown?: Record<string, number>
   [key: string]: unknown
@@ -148,6 +205,7 @@ export interface SimulationScenario {
   affectedCities?: string[]
   affectedAssetTypes?: string[]
   affectedAssets?: string[]
+  affectedPopulation?: number
   active?: boolean
   [key: string]: unknown
 }
