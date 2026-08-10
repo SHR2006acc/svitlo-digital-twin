@@ -10,6 +10,7 @@ const LandingPage = lazy(() => import('@/pages/LandingPage'))
 const HomePage = lazy(() => import('@/pages/HomePage'))
 const DigitalTwinPage = lazy(() => import('@/pages/DigitalTwinPage'))
 const AiCommandPage = lazy(() => import('@/pages/AiCommandPage'))
+const AiCommanderPage = lazy(() => import('@/pages/AiCommanderPage'))
 const MissionsPage = lazy(() => import('@/pages/MissionsPage'))
 const InfrastructurePage = lazy(() => import('@/pages/InfrastructurePage'))
 const AnalyticsPage = lazy(() => import('@/pages/AnalyticsPage'))
@@ -30,6 +31,7 @@ export function AppRouter() {
         <Route path="/home" element={<HomePage />} />
         <Route path="/digital-twin" element={<DigitalTwinPage />} />
         <Route path="/ai-command" element={<AiCommandPage />} />
+        <Route path="/ai-commander" element={<AiCommanderPage />} />
         <Route path="/missions" element={<MissionsPage />} />
         <Route path="/infrastructure" element={<InfrastructurePage />} />
         <Route path="/analytics" element={<AnalyticsPage />} />

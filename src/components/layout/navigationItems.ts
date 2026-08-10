@@ -1,6 +1,7 @@
 import {
   AlertTriangle,
   BarChart3,
+  BrainCircuit,
   Compass,
   Cpu,
   FileText,
@@ -20,6 +21,7 @@ export const NAVIGATION_ITEMS: NavItem[] = [
   { label: 'Home', path: '/home', icon: Home },
   { label: 'Digital Twin', path: '/digital-twin', icon: Globe },
   { label: 'AI Command', path: '/ai-command', icon: Cpu },
+  { label: 'AI Commander', path: '/ai-commander', icon: BrainCircuit },
   { label: 'Missions', path: '/missions', icon: Compass },
   { label: 'Infrastructure', path: '/infrastructure', icon: Zap },
   { label: 'Analytics', path: '/analytics', icon: BarChart3 },
