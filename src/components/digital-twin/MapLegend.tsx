@@ -56,8 +56,8 @@ export function MapLegend() {
             </div>
             <div className="flex items-center gap-2">
               <span className="relative flex items-center justify-center w-4 h-4 shrink-0" aria-hidden="true">
-                <span className="absolute inset-0 rounded-full border border-[#3B82F6] animate-ping opacity-60" />
-                <span className="w-2.5 h-2.5 rounded-full bg-[#3B82F6]" />
+                <span className="absolute inset-0 rounded-full border border-[#D4AF37] animate-ping opacity-60" />
+                <span className="w-2.5 h-2.5 rounded-full bg-[#D4AF37]" />
               </span>
               <span className="text-svitlo-text-secondary">Low — informational</span>
             </div>

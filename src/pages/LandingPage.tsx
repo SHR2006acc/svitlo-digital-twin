@@ -2,7 +2,6 @@ import { useState, useEffect } from 'react'
 import { motion } from 'framer-motion'
 import {
   ArrowRight,
-  ShieldAlert,
   Activity,
   Globe,
   AlertTriangle,
@@ -14,23 +13,14 @@ import {
   Bell,
 } from 'lucide-react'
 import { Link } from 'react-router-dom'
-import { MapContainer, TileLayer, Marker, useMap } from 'react-leaflet'
-import 'leaflet/dist/leaflet.css'
 import { useQuery } from '@tanstack/react-query'
 import { infrastructureService } from '@/services/infrastructureService'
 import { resourceService } from '@/services/resourceService'
 import { alertService } from '@/services/alertService'
 import { queryKeys } from '@/constants/queryKeys'
-import { createCustomMarkerIcon } from '@/components/digital-twin/CustomMapMarkers'
+import logo from '/logo.png'
+import mapImage from '/map.png'
 
-// Map camera controller for smooth animations
-function MapCameraController({ center, zoom }: { center: [number, number]; zoom: number }) {
-  const map = useMap()
-  useEffect(() => {
-    map.flyTo(center, zoom, { duration: 2 })
-  }, [center, zoom, map])
-  return null
-}
 
 // Animated counter for statistics
 function AnimatedCounter({ value, duration = 2 }: { value: number; duration?: number }) {
@@ -101,22 +91,6 @@ export default function LandingPage() {
 
   const activeAlerts = alertsQuery.data?.length || 17
 
-  // Map entities for visualization
-  const mapEntities = [
-    ...(hospitalsQuery.data || []).slice(0, 20).map((h: any) => ({
-      ...h,
-      category: 'hospital',
-      statusLevel: h.riskScore > 75 ? 'critical' : h.riskScore > 50 ? 'warning' : 'operational',
-    })),
-    ...(generatorsQuery.data || []).slice(0, 15).map((g: any) => ({
-      ...g,
-      category: 'generator',
-      statusLevel: g.availability === 'available' ? 'operational' : 'warning',
-    })),
-  ]
-
-  const UKRAINE_CENTER: [number, number] = [48.3794, 31.1656]
-  const MAP_ZOOM = 6
 
   return (
     <div className="min-h-screen bg-[#08111f] text-white overflow-x-hidden">
@@ -130,21 +104,13 @@ export default function LandingPage() {
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="flex items-center justify-between h-16">
             {/* Logo */}
-            <div className="flex items-center gap-3">
-              <div className="w-10 h-10 rounded-lg bg-gradient-to-br from-[#3b82f6] to-[#1d4ed8] flex items-center justify-center border border-[#3b82f6]/30 shadow-lg shadow-[#3b82f6]/20">
-                <ShieldAlert className="w-5 h-5 text-white" />
-              </div>
-              <div>
-                <div className="text-sm font-bold tracking-wider text-white">ENERGY GUARDIAN AI</div>
-                <div className="text-[10px] text-[#6b7280] tracking-widest uppercase">
-                  AI-Powered Emergency Energy Command Center
-                </div>
-              </div>
-            </div>
+            <Link to="/" className="flex items-center">
+              <img src={logo} alt="SVITLO" className="h-10 w-auto" />
+            </Link>
 
             {/* Desktop Navigation */}
             <div className="hidden md:flex items-center gap-8">
-              <Link to="/" className="text-sm font-medium text-[#3b82f6] hover:text-[#60a5fa] transition-colors">
+              <Link to="/" className="text-sm font-medium text-[#d4af37] hover:text-[#f4cf67] transition-colors">
                 Home
               </Link>
               <Link to="/ai-command" className="text-sm font-medium text-[#b7c0d1] hover:text-white transition-colors">
@@ -168,7 +134,7 @@ export default function LandingPage() {
               </Link>
               <Link
                 to="/home"
-                className="flex items-center gap-2 px-4 py-2 rounded-lg bg-gradient-to-r from-[#3b82f6] to-[#1d4ed8] text-white text-sm font-bold hover:from-[#60a5fa] hover:to-[#3b82f6] transition-all shadow-lg shadow-[#3b82f6]/20 hover:shadow-[#3b82f6]/30"
+                className="flex items-center gap-2 px-4 py-2 rounded-lg bg-gradient-to-r from-[#d4af37] to-[#b8962e] text-white text-sm font-bold hover:from-[#f4cf67] hover:to-[#d4af37] transition-all shadow-lg shadow-[#d4af37]/20 hover:shadow-[#d4af37]/30"
               >
                 ENTER COMMAND CENTER
                 <ArrowRight className="w-4 h-4" />
@@ -216,7 +182,7 @@ export default function LandingPage() {
               >
                 INTELLIGENT DECISIONS.
                 <br />
-                <span className="text-transparent bg-clip-text bg-gradient-to-r from-[#3b82f6] to-[#60a5fa]">
+                <span className="text-transparent bg-clip-text bg-gradient-to-r from-[#d4af37] to-[#f4cf67]">
                   STRONGER COMMUNITIES.
                 </span>
                 <br />
@@ -241,13 +207,13 @@ export default function LandingPage() {
                 transition={{ delay: 0.8, duration: 0.8 }}
                 className="flex flex-col sm:flex-row gap-4"
               >
-                <button className="flex items-center justify-center gap-2 px-8 py-4 rounded-xl bg-gradient-to-r from-[#3b82f6] to-[#1d4ed8] text-white font-bold hover:from-[#60a5fa] hover:to-[#3b82f6] transition-all shadow-lg shadow-[#3b82f6]/20 hover:shadow-[#3b82f6]/30 hover:-translate-y-0.5">
+                <button className="flex items-center justify-center gap-2 px-8 py-4 rounded-xl bg-gradient-to-r from-[#d4af37] to-[#b8962e] text-white font-bold hover:from-[#f4cf67] hover:to-[#d4af37] transition-all shadow-lg shadow-[#d4af37]/20 hover:shadow-[#d4af37]/30 hover:-translate-y-0.5">
                   <Zap className="w-5 h-5" />
                   WATCH 90-SECOND DEMO
                 </button>
                 <Link
                   to="/home"
-                  className="flex items-center justify-center gap-2 px-8 py-4 rounded-xl border border-[#3b82f6]/30 text-white font-bold hover:bg-[#3b82f6]/10 transition-all hover:-translate-y-0.5"
+                  className="flex items-center justify-center gap-2 px-8 py-4 rounded-xl border border-[#d4af37]/30 text-white font-bold hover:bg-[#d4af37]/10 transition-all hover:-translate-y-0.5"
                 >
                   ENTER COMMAND CENTER
                   <ArrowRight className="w-5 h-5" />
@@ -272,43 +238,17 @@ export default function LandingPage() {
               transition={{ delay: 0.4, duration: 0.8 }}
               className="relative h-[500px] lg:h-[600px] rounded-2xl overflow-hidden border border-white/10 shadow-2xl"
             >
-              <div className="absolute inset-0 bg-gradient-to-br from-[#0a1525] to-[#08111f]" />
-              <MapContainer
-                center={UKRAINE_CENTER}
-                zoom={MAP_ZOOM}
-                className="w-full h-full relative z-10"
-                style={{ background: '#0B132B' }}
-              >
-                <MapCameraController center={UKRAINE_CENTER} zoom={MAP_ZOOM} />
-                <TileLayer
-                  attribution='&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap)</a> &copy; <a href="https://carto.com/attributions">CARTO</a>'
-                  url="https://{s}.basemaps.cartocdn.com/dark_all/{z}/{x}/{y}{r}.png"
-                  maxZoom={19}
-                />
-                {mapEntities.map((entity) => {
-                  if (entity.latitude && entity.longitude) {
-                    const icon = createCustomMarkerIcon(
-                      entity.category,
-                      entity.statusLevel,
-                      false
-                    )
-                    return (
-                      <Marker
-                        key={entity.id}
-                        position={[entity.latitude, entity.longitude]}
-                        icon={icon}
-                      />
-                    )
-                  }
-                  return null
-                })}
-              </MapContainer>
+              <img 
+                src={mapImage} 
+                alt="Ukraine Energy Infrastructure Map" 
+                className="w-full h-full object-cover"
+              />
 
               {/* Overlay stats */}
               <div className="absolute bottom-4 left-4 right-4 z-20 grid grid-cols-3 gap-2">
-                <div className="bg-[#08111f]/80 backdrop-blur-sm rounded-lg p-3 border border-[#3b82f6]/20">
+                <div className="bg-[#08111f]/80 backdrop-blur-sm rounded-lg p-3 border border-[#d4af37]/20">
                   <div className="text-[10px] text-[#6b7280] uppercase tracking-wider">Hospitals</div>
-                  <div className="text-lg font-bold text-[#3b82f6]">
+                  <div className="text-lg font-bold text-[#d4af37]">
                     {hospitalsQuery.data?.length || 0}
                   </div>
                 </div>
@@ -341,7 +281,7 @@ export default function LandingPage() {
                 description: 'Ask, analyze, and get intelligent recommendations in real-time.',
                 cta: 'Go to AI Command',
                 link: '/ai-command',
-                color: 'from-[#3b82f6] to-[#1d4ed8]',
+                color: 'from-[#d4af37] to-[#b8962e]',
               },
               {
                 icon: Globe,
@@ -385,7 +325,7 @@ export default function LandingPage() {
                   <p className="text-sm text-[#b7c0d1] mb-4 leading-relaxed">
                     {feature.description}
                   </p>
-                  <div className="flex items-center gap-2 text-sm font-semibold text-[#3b82f6] group-hover:text-[#60a5fa] transition-colors">
+                  <div className="flex items-center gap-2 text-sm font-semibold text-[#d4af37] group-hover:text-[#f4cf67] transition-colors">
                     {feature.cta}
                     <ArrowRight className="w-4 h-4 group-hover:translate-x-1 transition-transform" />
                   </div>
@@ -412,7 +352,7 @@ export default function LandingPage() {
               { label: 'AVAILABLE GENERATORS', value: availableGenerators, icon: Zap, color: 'text-[#22c55e]' },
               { label: 'POPULATION AT RISK', value: populationAtRisk, icon: Users, color: 'text-[#eb5757]' },
               { label: 'SHELTERS NEAR CAPACITY', value: sheltersNearCapacity, icon: Home, color: 'text-[#f59e0b]' },
-              { label: 'ACTIVE ALERTS', value: activeAlerts, icon: Bell, color: 'text-[#3b82f6]' },
+              { label: 'ACTIVE ALERTS', value: activeAlerts, icon: Bell, color: 'text-[#d4af37]' },
             ].map((stat, index) => (
               <motion.div
                 key={stat.label}
@@ -445,20 +385,12 @@ export default function LandingPage() {
             transition={{ duration: 0.6 }}
             className="text-center space-y-6"
           >
-            <div className="flex items-center justify-center gap-3 mb-8">
-              <div className="w-12 h-12 rounded-xl bg-gradient-to-br from-[#3b82f6] to-[#1d4ed8] flex items-center justify-center border border-[#3b82f6]/30 shadow-lg shadow-[#3b82f6]/20">
-                <ShieldAlert className="w-6 h-6 text-white" />
-              </div>
-              <div className="text-left">
-                <div className="text-lg font-bold tracking-wider text-white">ENERGY GUARDIAN AI</div>
-                <div className="text-xs text-[#6b7280] tracking-widest uppercase">
-                  AI-Powered Emergency Energy Command Center
-                </div>
-              </div>
+            <div className="flex items-center justify-center mb-8">
+              <img src={logo} alt="SVITLO" className="h-12 w-auto" />
             </div>
 
             <p className="max-w-2xl mx-auto text-[#b7c0d1] leading-relaxed">
-              Energy Guardian AI is designed for emergency response teams, humanitarian organizations, 
+              SVITLO is designed for emergency response teams, humanitarian organizations, 
               and infrastructure operators. Our platform provides real-time monitoring, intelligent 
               decision support, and coordinated response capabilities for critical energy infrastructure 
               during crisis situations.
@@ -483,7 +415,7 @@ export default function LandingPage() {
             </div>
 
             <p className="text-xs text-[#4b5563]">
-              © 2024 Energy Guardian AI. Built for emergency response and humanitarian impact.
+              © 2024 SVITLO. Built for emergency response and humanitarian impact.
             </p>
           </motion.div>
         </div>

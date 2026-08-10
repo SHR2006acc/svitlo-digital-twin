@@ -31,7 +31,7 @@ const destinationIcon = L.divIcon({
 })
 
 const vehicleIcon = L.divIcon({
-  html: `<div style="background:#0F172A; border:2px solid #3B82F6; border-radius:50%; width:28px; height:28px; display:flex; align-items:center; justify-content:center; color:#3B82F6; font-size:14px; box-shadow: 0 0 10px #3B82F6;">🚛</div>`,
+  html: `<div style="background:#0F172A; border:2px solid #D4AF37; border-radius:50%; width:28px; height:28px; display:flex; align-items:center; justify-content:center; color:#D4AF37; font-size:14px; box-shadow: 0 0 10px #D4AF37;">🚛</div>`,
   className: 'svitlo-map-marker',
   iconSize: [28, 28],
   iconAnchor: [14, 14],

@@ -5,25 +5,7 @@ import { motion, AnimatePresence } from 'framer-motion'
 import { useUiStore } from '@/store/useUiStore'
 import { SidebarNavigation } from './SidebarNavigation'
 import { UserMenu } from './UserMenu'
-
-/** SVG logo mark — gold lightning bolt on transparent background */
-function SvitloLogoMark({ className }: { className?: string }) {
-  return (
-    <svg
-      viewBox="0 0 32 32"
-      fill="none"
-      xmlns="http://www.w3.org/2000/svg"
-      className={className}
-      aria-hidden="true"
-    >
-      <rect width="32" height="32" rx="8" fill="var(--color-primary)" fillOpacity="0.12" />
-      <path
-        d="M19 4L9 18h8l-4 10 14-16h-8l4-8z"
-        fill="var(--color-primary)"
-      />
-    </svg>
-  )
-}
+import logo from '/logo.png'
 
 interface SidebarProps {
   /** If true, this sidebar is rendered inside a mobile overlay drawer */
@@ -56,14 +38,9 @@ export function Sidebar({ isMobileDrawer = false }: SidebarProps) {
         <Link
           to="/home"
           aria-label="SVITLO — Return to Home"
-          className="flex items-center gap-3 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-svitlo-primary rounded-lg"
+          className="flex items-center focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-svitlo-primary rounded-lg"
         >
-          <SvitloLogoMark className="w-8 h-8 shrink-0" />
-          {(!isCollapsed || isMobileDrawer) && (
-            <span className="font-extrabold text-base tracking-[0.12em] text-svitlo-text-primary select-none">
-              SVITLO
-            </span>
-          )}
+          <img src={logo} alt="SVITLO" className="h-8 w-auto shrink-0" />
         </Link>
 
         {/* Mobile drawer close button */}

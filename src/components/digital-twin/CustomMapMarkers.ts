@@ -6,8 +6,8 @@ const STATUS_COLORS: Record<OperationalStatusLevel, { fill: string; stroke: stri
   warning:     { fill: '#F59E0B', stroke: '#B45309' },
   critical:    { fill: '#EF4444', stroke: '#B91C1C' },
   offline:     { fill: '#64748B', stroke: '#334155' },
-  // info — blue, used exclusively for low/informational alert markers
-  info:        { fill: '#3B82F6', stroke: '#1D4ED8' },
+  // info — gold, used exclusively for low/informational alert markers
+  info:        { fill: '#D4AF37', stroke: '#B8962E' },
 }
 
 const CATEGORY_SYMBOLS: Record<MapEntityCategory, string> = {
