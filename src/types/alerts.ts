@@ -22,6 +22,9 @@ export interface Alert {
   assignedBatteryUnitId?: string | null
   estimatedImpact?: string
   affectedPopulation?: number
+  latitude?: number
+  longitude?: number
+  [key: string]: unknown
 }
 
 export interface AlertType {
