@@ -7,7 +7,11 @@ import { useAiCommanderData } from '@/features/ai-commander/useAiCommanderData'
 import { 
   AiCommanderHeader,
   DecisionOverview,
-  ResponsePlanVisualizer
+  ResponsePlanVisualizer,
+  ReasoningPanel,
+  DecisionWorkflow,
+  DecisionHistory,
+  SimulationControls
 } from '@/components/ai-commander'
 
 export default function AiCommanderPage() {
@@ -17,7 +21,12 @@ export default function AiCommanderPage() {
     refetch,
     header,
     selectedRecommendation,
-    responsePlan
+    responsePlan,
+    reasoningPlaybook,
+    decisionHistory,
+    scenarios,
+    activeScenario,
+    simulation
   } = useAiCommanderData()
 
   if (isLoading) {
@@ -74,23 +83,23 @@ export default function AiCommanderPage() {
               <ResponsePlanVisualizer responsePlan={responsePlan} />
 
               {/* 4. Explainability - Why this plan? */}
-              {/* <ReasoningPanel playbook={reasoningPlaybook} /> */}
+              <ReasoningPanel playbook={reasoningPlaybook} />
             </div>
 
             {/* Right Column - Controls & History (4 cols) */}
             <div className="xl:col-span-4 space-y-6">
               {/* 5. Human Decision Workflow - Approve/Deploy */}
-              {/* <DecisionWorkflow recommendation={selectedRecommendation} responsePlan={responsePlan} /> */}
+              <DecisionWorkflow recommendation={selectedRecommendation} responsePlan={responsePlan} />
 
               {/* 6. Simulation Sandbox - What-if? */}
-              {/* <SimulationControls 
+              <SimulationControls 
                 scenarios={scenarios} 
                 activeScenario={activeScenario} 
                 simulation={simulation}
-              /> */}
+              />
 
               {/* 7. Decision History - Audit Trail */}
-              {/* <DecisionHistory history={decisionHistory} /> */}
+              <DecisionHistory history={decisionHistory} />
             </div>
           </div>
         </div>

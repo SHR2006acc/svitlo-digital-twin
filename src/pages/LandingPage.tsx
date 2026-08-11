@@ -7,7 +7,7 @@ import {
   AlertTriangle,
   FileText,
   Zap,
-  Hospital,
+  Hospital as HospitalIcon,
   Users,
   Home,
   Bell,
@@ -18,6 +18,9 @@ import { infrastructureService } from '@/services/infrastructureService'
 import { resourceService } from '@/services/resourceService'
 import { alertService } from '@/services/alertService'
 import { queryKeys } from '@/constants/queryKeys'
+import type { Hospital, Shelter } from '@/types/infrastructure'
+import type { GeneratorUnit } from '@/types/resources'
+import type { Alert } from '@/types/alerts'
 import logo from '/logo.png'
 import mapImage from '/map.png'
 
@@ -69,23 +72,23 @@ export default function LandingPage() {
   })
 
   // Calculate statistics from real data
-  const criticalHospitals = hospitalsQuery.data?.filter((h: any) => 
+  const criticalHospitals = hospitalsQuery.data?.filter((h: Hospital) => 
     h.status?.toLowerCase().includes('critical') || h.riskScore > 75
   ).length || 3
 
-  const activeIncidents = alertsQuery.data?.filter((a: any) => 
+  const activeIncidents = alertsQuery.data?.filter((a: Alert) => 
     a.status === 'active' || a.status === 'open'
   ).length || 5
 
-  const availableGenerators = generatorsQuery.data?.filter((g: any) => 
+  const availableGenerators = generatorsQuery.data?.filter((g: GeneratorUnit) => 
     g.availability === 'available' || g.currentStatus === 'operational'
   ).length || 17
 
-  const populationAtRisk = hospitalsQuery.data?.reduce((sum: number, h: any) => 
-    sum + (h.affectedPopulation || 0), 0
+  const populationAtRisk = hospitalsQuery.data?.reduce((sum: number, h: Hospital) => 
+    sum + (h.populationServed || 0), 0
   ) || 182430
 
-  const sheltersNearCapacity = sheltersQuery.data?.filter((s: any) => 
+  const sheltersNearCapacity = sheltersQuery.data?.filter((s: Shelter) => 
     (s.occupancy || s.currentOccupancy || 0) / s.capacity > 0.85
   ).length || 11
 
@@ -347,7 +350,7 @@ export default function LandingPage() {
             className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-6 gap-4"
           >
             {[
-              { label: 'CRITICAL HOSPITALS', value: criticalHospitals, icon: Hospital, color: 'text-[#eb5757]' },
+              { label: 'CRITICAL HOSPITALS', value: criticalHospitals, icon: HospitalIcon, color: 'text-[#eb5757]' },
               { label: 'ACTIVE INCIDENTS', value: activeIncidents, icon: Activity, color: 'text-[#f59e0b]' },
               { label: 'AVAILABLE GENERATORS', value: availableGenerators, icon: Zap, color: 'text-[#22c55e]' },
               { label: 'POPULATION AT RISK', value: populationAtRisk, icon: Users, color: 'text-[#eb5757]' },
