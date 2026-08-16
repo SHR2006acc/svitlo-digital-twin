@@ -90,7 +90,26 @@ function getRecommendationScore(recommendation: Recommendation): number {
   return score
 }
 
-function recommendationMatchesAlert(recommendation: Recommendation, alertId: string): boolean {
+/**
+ * `supportingAlerts` / `supportingPredictions` / `supportingRiskAssessments` on a
+ * Recommendation are the evidence trail used to justify ITS OWN asset's fix — they
+ * frequently reference alerts/predictions/risks that occurred on OTHER assets within
+ * the same cascading incident (e.g. a hospital recommendation citing the upstream
+ * substation alert that triggered it). Matching on inclusion in those arrays alone,
+ * without also confirming the recommendation targets the SAME asset as the problem,
+ * pulls in recommendations for unrelated assets. Every tier below therefore requires
+ * an asset match in addition to the relationship match, mirroring the incident tier.
+ */
+function sameAsset(recommendation: Recommendation, relations: ProblemRelations): boolean {
+  return recommendation.assetId === relations.assetId && recommendation.assetType === relations.assetType
+}
+
+function recommendationMatchesAlert(
+  recommendation: Recommendation,
+  alertId: string,
+  relations: ProblemRelations,
+): boolean {
+  if (!sameAsset(recommendation, relations)) return false
   if (recommendation.alertId === alertId) return true
   return asStringArray(recommendation.supportingAlerts).includes(alertId)
 }
@@ -98,7 +117,9 @@ function recommendationMatchesAlert(recommendation: Recommendation, alertId: str
 function recommendationMatchesPrediction(
   recommendation: Recommendation,
   predictionId: string,
+  relations: ProblemRelations,
 ): boolean {
+  if (!sameAsset(recommendation, relations)) return false
   if (recommendation.predictionId === predictionId) return true
   return asStringArray(recommendation.supportingPredictions).includes(predictionId)
 }
@@ -106,7 +127,9 @@ function recommendationMatchesPrediction(
 function recommendationMatchesRiskAssessment(
   recommendation: Recommendation,
   riskAssessmentId: string,
+  relations: ProblemRelations,
 ): boolean {
+  if (!sameAsset(recommendation, relations)) return false
   if (recommendation.riskAssessmentId === riskAssessmentId) return true
   return asStringArray(recommendation.supportingRiskAssessments).includes(riskAssessmentId)
 }
@@ -140,7 +163,7 @@ export function findBestRecommendation(
     tiers.push({
       tier: 1,
       candidates: actionable.filter((recommendation) =>
-        recommendationMatchesAlert(recommendation, relations.alertId!),
+        recommendationMatchesAlert(recommendation, relations.alertId!, relations),
       ),
     })
   }
@@ -170,7 +193,7 @@ export function findBestRecommendation(
     tiers.push({
       tier: 4,
       candidates: actionable.filter((recommendation) =>
-        recommendationMatchesPrediction(recommendation, relations.predictionId!),
+        recommendationMatchesPrediction(recommendation, relations.predictionId!, relations),
       ),
     })
   }
@@ -179,7 +202,7 @@ export function findBestRecommendation(
     tiers.push({
       tier: 5,
       candidates: actionable.filter((recommendation) =>
-        recommendationMatchesRiskAssessment(recommendation, relations.riskAssessmentId!),
+        recommendationMatchesRiskAssessment(recommendation, relations.riskAssessmentId!, relations),
       ),
     })
   }

@@ -50,6 +50,14 @@ function AnimatedCounter({ value, duration = 2 }: { value: number; duration?: nu
 }
 
 export default function LandingPage() {
+  // Scroll to video section
+  const scrollToVideo = () => {
+    const videoSection = document.getElementById('video-section')
+    if (videoSection) {
+      videoSection.scrollIntoView({ behavior: 'smooth' })
+    }
+  }
+
   // Fetch data for statistics
   const hospitalsQuery = useQuery({
     queryKey: queryKeys.infrastructure.hospitals(),
@@ -210,7 +218,10 @@ export default function LandingPage() {
                 transition={{ delay: 0.8, duration: 0.8 }}
                 className="flex flex-col sm:flex-row gap-4"
               >
-                <button className="flex items-center justify-center gap-2 px-8 py-4 rounded-xl bg-gradient-to-r from-[#d4af37] to-[#b8962e] text-white font-bold hover:from-[#f4cf67] hover:to-[#d4af37] transition-all shadow-lg shadow-[#d4af37]/20 hover:shadow-[#d4af37]/30 hover:-translate-y-0.5">
+                <button 
+                  onClick={scrollToVideo}
+                  className="flex items-center justify-center gap-2 px-8 py-4 rounded-xl bg-gradient-to-r from-[#d4af37] to-[#b8962e] text-white font-bold hover:from-[#f4cf67] hover:to-[#d4af37] transition-all shadow-lg shadow-[#d4af37]/20 hover:shadow-[#d4af37]/30 hover:-translate-y-0.5"
+                >
                   <Zap className="w-5 h-5" />
                   WATCH 90-SECOND DEMO
                 </button>
@@ -270,6 +281,45 @@ export default function LandingPage() {
               </div>
             </motion.div>
           </div>
+        </div>
+      </section>
+
+      {/* Video Section */}
+      <section id="video-section" className="relative py-24 bg-gradient-to-b from-[#08111f] to-[#0a1525]">
+        <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+          <motion.div
+            initial={{ opacity: 0, y: 20 }}
+            whileInView={{ opacity: 1, y: 0 }}
+            viewport={{ once: true }}
+            transition={{ duration: 0.6 }}
+            className="text-center space-y-6"
+          >
+            <h2 className="text-3xl sm:text-4xl font-bold tracking-tight">
+              The Story Behind Svitlo
+            </h2>
+            <p className="text-[#b7c0d1] max-w-2xl mx-auto leading-relaxed">
+              Discover the idea and purpose behind Svitlo — an AI-powered emergency energy command center 
+              designed to protect critical infrastructure and save lives during crisis situations.
+            </p>
+          </motion.div>
+
+          <motion.div
+            initial={{ opacity: 0, y: 30 }}
+            whileInView={{ opacity: 1, y: 0 }}
+            viewport={{ once: true }}
+            transition={{ delay: 0.2, duration: 0.8 }}
+            className="mt-12"
+          >
+            <div className="relative rounded-2xl overflow-hidden border border-white/10 shadow-2xl bg-[#151f2f]">
+              <video
+                src="/video/svitlo-introduction.mp4"
+                controls
+                playsInline
+                preload="metadata"
+                className="w-full aspect-video"
+              />
+            </div>
+          </motion.div>
         </div>
       </section>
 
