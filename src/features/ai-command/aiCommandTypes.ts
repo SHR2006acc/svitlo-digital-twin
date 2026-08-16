@@ -6,6 +6,7 @@ import type {
   RiskAssessment,
   SimulationScenario,
 } from '@/types/ai'
+import type { Alert } from '@/types/alerts'
 
 /** Known city ID → display name (from infrastructure cities dataset). */
 export const CITY_LABELS: Record<string, string> = {
@@ -88,4 +89,65 @@ export interface AiCommandData {
   insightFeed: InsightFeedItem[]
   recommendedActions: RecommendedActionItem[]
   models: AiModel[]
+}
+
+// AI Analysis State Machine Types
+export type AIAnalysisState =
+  | 'idle'
+  | 'selected'
+  | 'analyzing'
+  | 'complete'
+  | 'reviewing'
+  | 'approved'
+  | 'rejected'
+  | 'error'
+
+export type AnalysisStage =
+  | 'telemetry'
+  | 'risk'
+  | 'resources'
+  | 'prediction'
+  | 'recommendation'
+
+export interface OperationalProblem {
+  id: string
+  type: 'alert' | 'risk' | 'prediction' | 'insight'
+  priority: 'critical' | 'high' | 'medium' | 'low'
+  assetId: string
+  assetType: string
+  cityId: string
+  cityLabel?: string
+  title: string
+  description: string
+  metrics: ProblemMetrics
+  relatedRecommendationId?: string
+  sourceData: Alert | RiskAssessmentViewItem | PredictionViewItem | ExecutiveInsight
+}
+
+export interface ProblemMetrics {
+  riskScore?: number
+  currentValue?: number
+  threshold?: number
+  batteryLevel?: number
+  powerDemand?: number
+  predictedFailureMinutes?: number
+  affectedPopulation?: number
+  estimatedRecoveryMinutes?: number
+  [key: string]: number | undefined
+}
+
+export interface AIAnalysisContext {
+  problem: OperationalProblem
+  state: AIAnalysisState
+  currentStage: AnalysisStage
+  progress: number
+  startedAt?: Date
+  completedAt?: Date
+  error?: string
+  generatedRecommendation?: RecommendationViewItem
+}
+
+export interface AnalysisStageConfig {
+  label: string
+  duration: number
 }
